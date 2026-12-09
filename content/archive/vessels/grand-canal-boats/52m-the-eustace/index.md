@@ -57,7 +57,7 @@ We know Michael and John Connolly from Graiguenamagh, with Matt Duggan, worked o
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [The Heritage Boat Association - 'Celebrating Ireland's Floating Heritage' (`vesselsCMCWp4452M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp4452m/index.md)
+- [Cool Metal Clear Water: M (`vesselsCMCWp4452M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp4452m/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 83`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001129/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=83&Itemid=64)*

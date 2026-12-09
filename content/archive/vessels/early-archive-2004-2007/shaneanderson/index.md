@@ -1,9 +1,11 @@
-Title: New Assistant Inspector Waterways Ireland (2004–2007 Early Archive)
+Title: shaneanderson (2004–2007 Early Archive)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/shaneanderson
 Save_as: archive/vessels/early-archive-2004-2007/shaneanderson/index.html
 URL: archive/vessels/early-archive-2004-2007/shaneanderson/index.html
 Template: page
+
+[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
 
 > **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `shaneanderson.htm`).
 

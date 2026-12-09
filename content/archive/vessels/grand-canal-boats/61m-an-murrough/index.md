@@ -118,7 +118,7 @@ An Murrough’s Home Port is Salmon Harbour situated in Dromineer Bay and since 
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [The Heritage Boat Association - 'Celebrating Ireland's Floating Heritage' (`HBASiteSpring2007__vesselsCMCW61MAnMurrough.htm`)]({filename}/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw61manmurrough/index.md)
+- [Spring 2007: vesselsCMCW61MAnMurrough (`HBASiteSpring2007__vesselsCMCW61MAnMurrough.htm`)]({filename}/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw61manmurrough/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 13`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001650/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=13&Itemid=64)*

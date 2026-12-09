@@ -71,7 +71,7 @@ At the end of the 1940s, Pat McGrath was on 41M when she sank in the Ardnacrusha
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vessels41M - HERITAGE BOAT ASSOCIATION (`vessels41M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels41m/index.md)
+- [Vessel 41M (`vessels41M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels41m/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 162`), last updated 2010-05-26. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20100706080917/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=162&Itemid=64)*

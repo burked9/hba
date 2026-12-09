@@ -52,8 +52,8 @@ Like all of the old barges that worked the navigation 35M’s heritage is so muc
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vessels35M - HERITAGE BOAT ASSOCIATION (`vessels35M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels35m/index.md)
-- [The Heritage Boat Association - 'Celebrating Ireland's Floating Heritage' (`vesselsCMCWp1635Mok.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp1635mok/index.md)
+- [Vessel 35M (`vessels35M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels35m/index.md)
+- [Cool Metal Clear Water: M (`vesselsCMCWp1635Mok.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp1635mok/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 32`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001539/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=32&Itemid=64)*

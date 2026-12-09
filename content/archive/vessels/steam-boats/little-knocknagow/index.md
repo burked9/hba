@@ -121,7 +121,7 @@ Michael Coady wrote in The Nationalist of August, 22, 1998: "I recall still summ
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [The Heritage Boat Association - 'Celebrating Ireland's Floating Heritage' (`HBASiteSpring2007__vesselsLittleKnockKnocknagow.htm`)]({filename}/archive/vessels/early-archive-2004-2007/spring2007-vesselslittleknockknocknagow/index.md)
+- [Spring 2007: vesselsLittleKnockKnocknagow (`HBASiteSpring2007__vesselsLittleKnockKnocknagow.htm`)]({filename}/archive/vessels/early-archive-2004-2007/spring2007-vesselslittleknockknocknagow/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 410`), last updated 2011-11-16. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002335/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=410&Itemid=64)*

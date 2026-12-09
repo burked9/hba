@@ -74,7 +74,7 @@ She was bought by the present owners in February 1988 and they carried out exten
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vesselsChangSha - HERITAGE BOAT ASSOCIATION (`vesselsChangSha.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselschangsha/index.md)
+- [Vessel ChangSha (`vesselsChangSha.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselschangsha/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 144`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002536/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=144&Itemid=64)*

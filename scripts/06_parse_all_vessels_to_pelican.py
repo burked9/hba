@@ -312,33 +312,81 @@ def main():
             continue
         raw_html = sf.read_text(encoding="utf-8", errors="replace")
         soup = BeautifulSoup(raw_html, "html.parser")
-        title_tag = soup.find("title")
-        page_title = " ".join(title_tag.get_text().split()) if title_tag else sf.stem
-        if page_title.lower() in ("vessels", "heritage boat association", "untitled document", ""):
-            h_tag = soup.find(["h1", "h2", "h3", "b"])
-            if h_tag:
-                page_title = f"{sf.stem} - {' '.join(h_tag.get_text().split())[:60]}"
-            else:
-                page_title = sf.stem
 
-        # Rewrite images in static page
-        for img in soup.find_all("img"):
-            src = img.get("src", "").strip()
-            if not src or "menubutton" in src.lower():
-                img.decompose()
-                continue
-            img["src"] = static_img(resolve_local_img(src, media_lookup))
-
-        for tag in soup.find_all(True):
-            if tag.name in ("font", "span", "script", "style") or ":" in tag.name:
-                if tag.name in ("script", "style"):
-                    tag.decompose()
-                else:
-                    tag.unwrap()
+        # Remove scripts, styles, and meta tags (never decompose <head> because some 2007 HTML files omit </head><body>!)
+        for tag in soup.find_all(["script", "style", "title", "meta", "link"]):
+            tag.decompose()
 
         body_el = soup.find("body") or soup
+
+        # Rewrite or remove images
+        for img in list(body_el.find_all("img")):
+            src = img.get("src", "").strip()
+            if not src or any(k in src.lower() for k in ["menubutton", "headerimage", "hbalogo", "ornamental", "spacer", "wiwwwlogo"]):
+                img.decompose()
+                continue
+            resolved = resolve_local_img(src, media_lookup)
+            if resolved.startswith("/images/"):
+                img["src"] = static_img(resolved)
+                if not img.get("alt"):
+                    img["alt"] = Path(resolved).stem.replace("-", " ").title()
+            else:
+                # Image was not captured by Wayback Machine
+                note = soup.new_tag("em")
+                note.string = f"[Historical image not captured in Internet Archive: {Path(src).name}]"
+                img.replace_with(note)
+
+        # Remove legacy header cells ("HERITAGE BOAT ASSOCIATION", "Celebrating Ireland's Floating Heritage", "Back to Vessels")
+        for p in list(body_el.find_all(["p", "tr"])):
+            txt = " ".join(p.get_text().split())
+            if txt in (
+                "HERITAGE BOAT ASSOCIATION",
+                '"Celebrating Ireland\'s Floating Heritage"',
+                "Celebrating Ireland's Floating Heritage",
+                "HERITAGE BOAT ASSOCIATION \"Celebrating Ireland's Floating Heritage\"",
+            ):
+                p.decompose()
+
+        # Unwrap all nested FrontPage layout tables into clean block divs so markdownify never makes broken nested pipe tables
+        for tag_name in ["table", "tbody", "thead", "tfoot", "center"]:
+            for t in list(body_el.find_all(tag_name)):
+                t.name = "div"
+                t.attrs = {}
+        for tr in list(body_el.find_all("tr")):
+            tr.name = "div"
+            tr.attrs = {}
+        for td in list(body_el.find_all(["td", "th"])):
+            td.name = "div"
+            td.attrs = {}
+
+        # Strip legacy font/span/u/MS-Office smart tags while keeping bold/italic/paragraphs/images
+        for tag in list(body_el.find_all(True)):
+            if tag.name in ("font", "span", "u") or ":" in tag.name:
+                tag.unwrap()
+
+        # Remove relative broken links like "Back to Vessels" (vesselb.htm)
+        for a in list(body_el.find_all("a")):
+            href = (a.get("href") or "").lower()
+            if href.endswith(".htm") or href.endswith(".html"):
+                if "back to" in a.get_text().lower() or "vessels" in a.get_text().lower():
+                    a.decompose()
+                else:
+                    a.unwrap()
+
         md_text = md(str(body_el), heading_style="ATX").replace("\xa0", " ")
+        # Clean up stray leading/trailing whitespace on lines and excessive blank lines
+        cleaned_lines = [line.rstrip() for line in md_text.splitlines()]
+        md_text = "\n".join(cleaned_lines)
         md_text = re.sub(r"\n{3,}", "\n\n", md_text).strip()
+        # Clean stray "Back to " left over from removed vesselb.htm link
+        md_text = re.sub(r"\s*Back to\s*$", "", md_text, flags=re.MULTILINE)
+
+        # Derive a clean readable title from the filename
+        clean_stem = sf.stem.replace("HBASiteSpring2007__", "Spring 2007: ")
+        clean_stem = re.sub(r"^vesselsCMCWp\d+", "Cool Metal Clear Water: ", clean_stem)
+        clean_stem = re.sub(r"^vesselsCMCW", "Cool Metal Clear Water: ", clean_stem)
+        clean_stem = re.sub(r"^vessels", "Vessel ", clean_stem)
+        page_title = clean_stem.replace("Ok", "").replace("ok", "").strip()
 
         eslug = slugify(sf.stem.replace("HBASiteSpring2007__", "spring2007-"))
         e_dir = early_Dir / eslug
@@ -351,6 +399,8 @@ Slug: archive/vessels/early-archive-2004-2007/{eslug}
 Save_as: archive/vessels/early-archive-2004-2007/{eslug}/index.html
 URL: archive/vessels/early-archive-2004-2007/{eslug}/index.html
 Template: page
+
+[&larr; Back to 2004–2007 Static Website Archive]({{filename}}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({{filename}}/archive/vessels/index.md)
 
 > **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `{sf.name}`).
 

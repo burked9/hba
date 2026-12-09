@@ -71,7 +71,7 @@ Having owned the barge for 40 years Sean found it was becoming too much without 
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vessels49M - HERITAGE BOAT ASSOCIATION (`vessels49M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels49m/index.md)
+- [Vessel 49M (`vessels49M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels49m/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 84`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001029/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=84&Itemid=64)*

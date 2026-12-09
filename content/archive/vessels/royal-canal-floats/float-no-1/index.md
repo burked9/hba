@@ -266,7 +266,7 @@ Will be in touch.....
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vesselsFloatNumberOneRCC - HERITAGE BOAT ASSOCIATION (`vesselsFloatNumberOneRCC.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.md)
+- [Vessel FloatNumberOneRCC (`vesselsFloatNumberOneRCC.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 135`), last updated 2013-12-31. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002128/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=135&Itemid=64)*

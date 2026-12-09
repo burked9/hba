@@ -92,9 +92,9 @@ In 1975 after buying it from CIE for Â£20 Donnacha Kennedy salvaged 45M from w
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vessels45M - HERITAGE BOAT ASSOCIATION (`vessels45M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels45m/index.md)
-- [vessels45Mraisingweatherandsalebill - HERITAGE BOAT ASSOCIATION (`vessels45Mraisingweatherandsalebill.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels45mraisingweatherandsalebill/index.md)
-- [The Heritage Boat Association - 'Celebrating Ireland's Floating Heritage' (`vesselsCMCWp3245MOk.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp3245mok/index.md)
+- [Vessel 45M (`vessels45M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels45m/index.md)
+- [Vessel 45Mraisingweatherandsalebill (`vessels45Mraisingweatherandsalebill.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels45mraisingweatherandsalebill/index.md)
+- [Cool Metal Clear Water: M (`vesselsCMCWp3245MOk.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp3245mok/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 20`), last updated 2015-01-06. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001549/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=20&Itemid=64)*

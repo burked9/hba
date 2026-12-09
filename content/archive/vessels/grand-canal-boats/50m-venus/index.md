@@ -78,7 +78,7 @@ She is still very much part of the Tottenham family but unfortunately, less time
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [The Heritage Boat Association - 'Celebrating Ireland's Floating Heritage' (`vesselsCMCWp4050MOk.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp4050mok/index.md)
+- [Cool Metal Clear Water: M (`vesselsCMCWp4050MOk.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp4050mok/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 19`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001635/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=19&Itemid=64)*

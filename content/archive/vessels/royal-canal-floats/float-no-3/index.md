@@ -53,7 +53,7 @@ A program of work has been agreed with the Dept. of Marine which, when complete,
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vesselsFloatNumberOneRCC - HERITAGE BOAT ASSOCIATION (`vesselsFloatNumberOneRCC.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.md)
+- [Vessel FloatNumberOneRCC (`vesselsFloatNumberOneRCC.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 136`), last updated 2010-11-19. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002113/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=136&Itemid=64)*

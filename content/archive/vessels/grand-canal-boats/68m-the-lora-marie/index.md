@@ -132,7 +132,7 @@ Willy Anger, Tommy "Skranny" Kelly (Rathdangan) and Kit Moran (Robertstown) crew
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vessels68M - HERITAGE BOAT ASSOCIATION (`vessels68M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels68m/index.md)
+- [Vessel 68M (`vessels68M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels68m/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 94`), last updated 2011-04-05. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171101081300/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=94&Itemid=64&limit=1&limitstart=0)*

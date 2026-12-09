@@ -77,7 +77,7 @@ The following taken from the Freemans Journal in August 1877, mentions an order 
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [The Heritage Boat Association - 'Celebrating Ireland's Floating Heritage' (`HBASiteSpring2007__vesselsCMCW1Misneach.htm`)]({filename}/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw1misneach/index.md)
+- [Spring 2007: vesselsCMCW1Misneach (`HBASiteSpring2007__vesselsCMCW1Misneach.htm`)]({filename}/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw1misneach/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 111`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171101115224/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=111&Itemid=64&limit=1&limitstart=0)*

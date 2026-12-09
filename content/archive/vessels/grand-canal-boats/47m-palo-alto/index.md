@@ -55,7 +55,7 @@ Around 1948 she was with the Barrow men for a while before being tied up. After 
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [The Heritage Boat Association - 'Celebrating Ireland's Floating Heritage' (`vesselsCMCWp347MOk.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp347mok/index.md)
+- [Cool Metal Clear Water: M (`vesselsCMCWp347MOk.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp347mok/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 86`), last updated 2011-05-27. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031000950/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=86&Itemid=64)*

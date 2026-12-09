@@ -70,7 +70,7 @@ I had spotted 95B im Terryglass several times and always admired her fine lines 
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vessels95B - HERITAGE BOAT ASSOCIATION (`vessels95B.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels95b/index.md)
+- [Vessel 95B (`vessels95B.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels95b/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 104`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20160602151807/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=104&Itemid=64)*

@@ -65,8 +65,8 @@ Other crew members that were supposed to have worked on her were Mick Conroy, Bi
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vessels71M - HERITAGE BOAT ASSOCIATION (`vessels71M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels71m/index.md)
-- [New Page 1 (`vessels71Mlargephotos.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels71mlargephotos/index.md)
+- [Vessel 71M (`vessels71M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels71m/index.md)
+- [Vessel 71Mlargephotos (`vessels71Mlargephotos.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels71mlargephotos/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 96`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031000744/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=96&Itemid=64)*

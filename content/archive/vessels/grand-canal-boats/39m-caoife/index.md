@@ -57,7 +57,7 @@ Scotchman Connolly was her first skipper. Three men from Rhode, Joe Cox, John Du
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [The Heritage Boat Association - 'Celebrating Ireland's Floating Heritage' (`vesselsCMCWp2039Mok.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp2039mok/index.md)
+- [Cool Metal Clear Water: M (`vesselsCMCWp2039Mok.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp2039mok/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 33`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001525/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=33&Itemid=64)*

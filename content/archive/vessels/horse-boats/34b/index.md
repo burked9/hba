@@ -62,7 +62,7 @@ In the late 80's she had the dubious distinction of passing through Athlone with
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vessels34B - HERITAGE BOAT ASSOCIATION (`vessels34B.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels34b/index.md)
+- [Vessel 34B (`vessels34B.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels34b/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 102`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20200928020821/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=102&Itemid=64&fbclid=IwAR2EGZZfObVU_1x3C-ONUDouE4UoKid_w7BZnhpMNhgi_Y82Si2eP62iGHM)*

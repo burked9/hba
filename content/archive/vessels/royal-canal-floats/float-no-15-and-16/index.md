@@ -44,7 +44,7 @@ Read the recollections of Willie Leech in an interview in 2001 with Brian Goggin
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vesselsFloatNumberOneRCC - HERITAGE BOAT ASSOCIATION (`vesselsFloatNumberOneRCC.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.md)
+- [Vessel FloatNumberOneRCC (`vesselsFloatNumberOneRCC.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 143`), last updated 2009-04-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002110/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=143&Itemid=64)*

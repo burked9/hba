@@ -111,7 +111,7 @@ In August 2011 a longstanding wish came true when 4E travelled the Royal Canal f
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vessels4E - HERITAGE BOAT ASSOCIATION (`vessels4E.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels4e/index.md)
+- [Vessel 4E (`vessels4E.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels4e/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 125`), last updated 2016-12-07. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002947/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=125&Itemid=64)*

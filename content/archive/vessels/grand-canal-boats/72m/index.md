@@ -84,7 +84,7 @@ Johnny and Mick Donoghue and Anthony Kennedy were in 75M. Their engine bed was b
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vessels72M - HERITAGE BOAT ASSOCIATION (`vessels72M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels72m/index.md)
+- [Vessel 72M (`vessels72M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels72m/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 97`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031000713/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=97&Itemid=64)*

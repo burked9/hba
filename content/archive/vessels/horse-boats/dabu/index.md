@@ -94,7 +94,7 @@ A stern tube and No. 2's first engine, a Perkins 120hp S6M, were installed betwe
 ---
 
 ### Earlier Archived Editions (2004–2007 Static Website)
-- [vessels2Dabu - HERITAGE BOAT ASSOCIATION (`vessels2Dabu.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels2dabu/index.md)
+- [Vessel 2Dabu (`vessels2Dabu.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels2dabu/index.md)
 
 ---
 *Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 114`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031003112/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=114&Itemid=64)*
