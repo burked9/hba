@@ -4,34 +4,37 @@ Modified: 2010-09-29
 Slug: archive/vessels/grand-canal-boats/40m-sequoia
 Save_as: archive/vessels/grand-canal-boats/40m-sequoia/index.html
 URL: archive/vessels/grand-canal-boats/40m-sequoia/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 40M arriving with new owners in LeCarrow in 2009 Built in 1927, in the Liffey Dockyard, by Vickers and weighed on 24th February 1928 in Killaloe. She traded along...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 40M
 Built_By: Vickers
 Year_Built: 1927
+Construction: 
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder / Ailsa Craig
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/old-barges-regenerated-recent-photos-4-w-40m-arriving-lec-jul-22-2009.jpg
+Hero_Thumb: /images/thumbs/old-barges-regenerated-recent-photos-4-w-40m-arriving-lec-jul-22-2009.jpg
+Hero_Caption: 40M arriving with new owners in LeCarrow in 2009
+Article_ID: 70
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=70&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001509/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=70&Itemid=64
+Alternate_Editions: 
+Prev_Title: 39M - Caoife - GCC Canal Boat - Dublin 1927
+Prev_URL: /archive/vessels/grand-canal-boats/39m-caoife/index.html
+Next_Title: 41M - GCC Canal Boat - Dublin 1927
+Next_URL: /archive/vessels/grand-canal-boats/41m/index.html
 
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![40M arriving with new owners in LeCarrow in 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-40m-arriving-lec-jul-22-2009.jpg)
-*40M arriving with new owners in LeCarrow in 2009*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 40M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Vickers |
-| **Year Built** | 1927 |
-
----
-
-### Vessel History
-
-![40M arriving with new owners in LeCarrow in 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-40m-arriving-lec-jul-22-2009.jpg "40M arriving with new owners in LeCarrow in 2009")  
-*40M arriving with new owners in LeCarrow in 2009*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-40m-arriving-lec-jul-22-2009.jpg" data-lightbox="vessel-40m-sequoia" data-title="40M arriving with new owners in LeCarrow in 2009"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-40m-arriving-lec-jul-22-2009.jpg" alt="40M arriving with new owners in LeCarrow in 2009" loading="lazy" /></a><figcaption>40M arriving with new owners in LeCarrow in 2009</figcaption></figure>
+</div>
 
 Built in 1927, in the Liffey Dockyard, by Vickers and weighed on 24th February 1928 in Killaloe. She traded along the navigations carrying various goods for the Grand Canal Company but was also hired out as a Bye-Trader to a Patsy Gorman for a couple of years in the early 1940's. She transfered to CIE with the nationalisation of the State's transport companies in 1950.
 
@@ -44,6 +47,3 @@ Aideen sold the boat to Jim Dillon around 1997. 40M was then moved from her old 
 **Crew included** -
 
 Bill Melia was her first skipper in 1928. Sam and Jim Cox from Banagher along with Dinny Weir crewed her for a while after that. Jack and Cristy Holt with a nephew of theirs was another crew. In the latter 40's Jimmy Leason was in charge of her, Christy Blight was driving and Johnny McGrath was deck hand. The Canal was closed for almost a year 1953/54 which resulted in some crews being let go. After the canal re-opened in 1954 Matt, Abie and Andy Maloney took her out. Matt and Abie left and went to England in 1955. After that Andy went in charge with Tick Donelan and Peter "Gib" Kenny. Kenny left and Paddy Nolan came in his place. Tucker Ennis was also in her for a while. She was left in for repairs around 1956, after which Addy Danger and John Joe McDermott took her out. She was laid up in 1958 due to engine problems.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 70`), last updated 2010-09-29. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001509/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=70&Itemid=64)*

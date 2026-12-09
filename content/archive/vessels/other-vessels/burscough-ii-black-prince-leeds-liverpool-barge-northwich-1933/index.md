@@ -4,33 +4,37 @@ Modified: 2011-09-08
 Slug: archive/vessels/other-vessels/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933
 Save_as: archive/vessels/other-vessels/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html
 URL: archive/vessels/other-vessels/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html
-Template: page
-Category: Other Vessels
+Template: vessel_detail
+Summary: Burscough II on the Bridgewater Canal at Astley Green Colliery in 1972 by Mike Clarke Burscough II, also known in Ireland as ‘The Liverpool’, is a 72 foot Leeds and...
+Vessel_Category: Other Vessels
+Vessel_Category_Slug: other-vessels
 Reg_Number: Burscough II (Black Prince)
 Built_By: 
 Year_Built: 1933
+Construction: 
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Gardner
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg
+Hero_Thumb: /images/thumbs/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg
+Hero_Caption: Burscough II on the Bridgewater Canal at Astley Green Colliery in 1972 by Mike Clarke
+Article_ID: 393
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=393&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003342/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=393&Itemid=64
+Alternate_Editions: 2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html
+Prev_Title: 
+Prev_URL: 
+Next_Title: Countess Cadogan - Passenger Steam Boat - Scotland 1897 (scrapped)
+Next_URL: /archive/vessels/other-vessels/countess-cadogan-passenger-steam-boat-scotland-1897-scrapped/index.html
 
-[&larr; Back to Other Vessels]({filename}/archive/vessels/other-vessels/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Burscough II on the Bridgewater Canal at Astley Green Colliery in 1972 by Mike Clarke]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg)
-*Burscough II on the Bridgewater Canal at Astley Green Colliery in 1972 by Mike Clarke*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Burscough II (Black Prince) |
-| **Category** | Other Vessels |
-| **Year Built** | 1933 |
-
----
-
-### Vessel History
-
-![Burscough II on the Bridgewater Canal at Astley Green Colliery in 1972 by Mike Clarke]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg "Burscough II on the Bridgewater Canal at Astley Green Colliery in 1972 by Mike Clarke")  
-*Burscough II on the Bridgewater Canal at Astley Green Colliery in 1972 by Mike Clarke*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg" data-lightbox="vessel-burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933" data-title="Burscough II on the Bridgewater Canal at Astley Green Colliery in 1972 by Mike Clarke"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg" alt="Burscough II on the Bridgewater Canal at Astley Green Colliery in 1972 by Mike Clarke" loading="lazy" /></a><figcaption>Burscough II on the Bridgewater Canal at Astley Green Colliery in 1972 by Mike Clarke</figcaption></figure>
+</div>
 
 Burscough II, also known in Ireland as ‘The Liverpool’, is a 72 foot Leeds and Liverpool Barge.
 
@@ -38,8 +42,9 @@ She was originally named Black Prince and was built in 1934 with the official nu
 
 She was one of a fleet of four motorized and five dumb barges built of iron between 1933 and 1949 for H & R Ainscough, the Parbold and Burscough millers. [See list below]. Wheat for milling was imported into Liverpool by ship from North America, loaded onto barges and then transported to the mills. The Ainscoughs were proud owners of shire horses and are reputed to have named their boats after them.
 
-![Burscough II in 1972 when owned by Monks, passing Astley Green Colliery on the Bridgewater Canal by Mike Clarke]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-2.jpg "Burscough II in 1972 when owned by Monks, passing Astley Green Colliery on the Bridgewater Canal by Mike Clarke")  
-*Burscough II in 1972 when owned by Monks, passing Astley Green Colliery on the Bridgewater Canal by Mike Clarke*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-2.jpg" data-lightbox="vessel-burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933" data-title="Burscough II in 1972 when owned by Monks, passing Astley Green Colliery on the Bridgewater Canal by Mike Clarke"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-2.jpg" alt="Burscough II in 1972 when owned by Monks, passing Astley Green Colliery on the Bridgewater Canal by Mike Clarke" loading="lazy" /></a><figcaption>Burscough II in 1972 when owned by Monks, passing Astley Green Colliery on the Bridgewater Canal by Mike Clarke</figcaption></figure>
+</div>
 
 In 1941 the barge Burscough was destroyed by bombing in Liverpool and Black Prince was renamed Bursough II. The later working life of Burscough II was spent carrying coal for Monks and Apollo Canal Carriers Ltd of Shipley.
 
@@ -71,8 +76,6 @@ Parbold - Yarwoods 1936, 72ft horse boat
 
 Claymore - Yarwoods 1949, 72ft dumb boat
 
-![Ambush in 1958 outside the Ainscough Mill in Burscough photo by Edward Paget-Tomlinson]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-ambush-by-e-paget-tomlinson-1958-at-mill-in-burscough.jpg "Ambush in 1958 outside the Ainscough Mill in Burscough photo by Edward Paget-Tomlinson")  
-*Ambush in 1958 outside the Ainscough Mill in Burscough photo by Edward Paget-Tomlinson*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 393`), last updated 2011-09-08. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031003342/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=393&Itemid=64)*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-ambush-by-e-paget-tomlinson-1958-at-mill-in-burscough.jpg" data-lightbox="vessel-burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933" data-title="Ambush in 1958 outside the Ainscough Mill in Burscough photo by Edward Paget-Tomlinson"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-ambush-by-e-paget-tomlinson-1958-at-mill-in-burscough.jpg" alt="Ambush in 1958 outside the Ainscough Mill in Burscough photo by Edward Paget-Tomlinson" loading="lazy" /></a><figcaption>Ambush in 1958 outside the Ainscough Mill in Burscough photo by Edward Paget-Tomlinson</figcaption></figure>
+</div>

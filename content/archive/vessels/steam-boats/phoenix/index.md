@@ -4,36 +4,33 @@ Modified: 2009-07-03
 Slug: archive/vessels/steam-boats/phoenix
 Save_as: archive/vessels/steam-boats/phoenix/index.html
 URL: archive/vessels/steam-boats/phoenix/index.html
-Template: page
-Category: Steam Boats
+Template: vessel_detail
+Summary: The Phoenix was forty years old when the Titanic sank. She was built for Francis Spaight of Derry Castle on Lough Derg, possibly as a wedding present for his son,...
+Vessel_Category: Steam Boats
+Vessel_Category_Slug: steam-boats
 Reg_Number: Phoenix
 Built_By: 
-Year_Built: 1872
-Hero_Image: /images/vessels/b-barge-line-up-2003.jpg
+Year_Built: Neptune Iron Works, Waterford (Malcolmstown Bros.) in 1872 Yard number 45
+Construction: 
+Length: 58'6" O.A. x 54' W.L.
+Beam: 10'6"
+Payload: 
+Draft: 4'4"
+Weighed: 
+Engine: Perkins 56
+Former_Names: 
+Home_Base: 
+Hero_Image: 
+Hero_Thumb: /images/thumbs/b-barge-line-up-2003.jpg
+Hero_Caption: Phoenix - Steam Yacht - Waterford 1872
+Article_ID: 148
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=148&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002505/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=148&Itemid=64
-
-[&larr; Back to Steam Boats]({filename}/archive/vessels/steam-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Phoenix |
-| **Category** | Steam Boats |
-| **Year Built** | 1872 |
-
----
-
-### Vessel History
-
-|  |  |
-| --- | --- |
-| Length | 58'6" O.A. x 54' W.L. |
-| Beam | 10'6" |
-| Draught | 4'4" |
-| Material | 1/4 " Lowmoor iron plates on 2" steel angle-iron frames |
-| Built | Neptune Iron Works, Waterford (Malcolmstown Bros.) in 1872 Yard number 45 |
-| Designer | Andrew Horn |
+Alternate_Editions: 
+Prev_Title: Little Knocknagow - Steam Tug - Lanarkshire c1890
+Prev_URL: /archive/vessels/steam-boats/little-knocknagow/index.html
+Next_Title: The Bat - Steam Tug - Drogheda 1866
+Next_URL: /archive/vessels/steam-boats/the-bat/index.html
 
 ### 
 
@@ -52,6 +49,3 @@ I borrowed the Phoenix after Christmas 1963 for a trip up the Shannon: ten days 
 I was now employed with Emerald Star Line and was to move to Portumna. The Phoenix was certainly big enough for Sandra and me to live on, with Delilah the dog; we agreed to buy the boat and she moved to Carrick-on-Shannon for the fitting of new decks, wheelhouse (based on the original design), gearbox and galley. On 9 May 1971 we moved on board: not for the six months we expected, but for eighteen. During the seventies and eighties, the Phoenix was based in Portumna and used as a tug for grounded hire-boats, a flagship for many sailing events, a commentary vessel for rowing races and, of course, as a houseboat for the family during regattas and for trips up the Shannon. She transported President Childers from Banagher to Clonmacnois and back to Shannon bridge; she was ready to bring President Hillary from Scarriffto Mountshannon some years later, but for a gale of wind! Much work was carried out- new engine, new aft decks, new fit-out below - to try and bring her back towards her original style,
 
 When we left Portumna, it was back on board until we could find a house in Killaloe. Finally, we built one beside the old canal, with a harbour for the Phoenix at the back door. She is now a venerable 134 years old, and has seen a third century. How much has changed on the river - but again, in a way, how little. When I read the old log, dating from before the first World War, the cadences are all the same - regattas, rain, visitors on board, magic spring days, frostbite trips in winter, picnics in summer - and long may it all continue!
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 148`), last updated 2009-07-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002505/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=148&Itemid=64)*

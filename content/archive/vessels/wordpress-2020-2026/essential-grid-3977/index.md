@@ -1,13 +1,20 @@
-Title: Little Knocknagow – Steam Tug – Lanarkshire c1890 – Heritage Boat Association (2020–2026 WordPress Edition)
+Title: Little Knocknagow – Steam Tug – Lanarkshire c1890 (2020–2026 WordPress Edition)
 Date: 2026-05-12
 Slug: archive/vessels/wordpress-2020-2026/essential-grid-3977
 Save_as: archive/vessels/wordpress-2020-2026/essential-grid-3977/index.html
 URL: archive/vessels/wordpress-2020-2026/essential-grid-3977/index.html
 Template: page
+Summary: Little Knocknagow – Steam Tug – Lanarkshire c1890 Home Blog Little Knocknagow – Steam Tug – Lanarkshire c1890 + SEPTEMBER 20, 2017 + 0 COMMENTS Little...
 
-[&larr; Back to 2020–2026 WordPress Vessel Captures]({filename}/archive/vessels/wordpress-2020-2026/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
+</nav>
 
-> **Archival Note:** Preserved from the 2020–2026 WordPress edition of `heritageboatassociation.ie` (`essential_grid/3977`).
+<div class="archival-notice">
+  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/3977/</code>.
+</div>
 
 # Little Knocknagow – Steam Tug – Lanarkshire c1890
 
@@ -18,7 +25,11 @@ Template: page
 * + SEPTEMBER 20, 2017
   + [0 COMMENTS](http://www.heritageboatassociation.ie/essential_grid/3977/#respond "0 COMMENTS")
 
-  [![]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-in-Dromineer.jpg "Little Knocknagow – Steam Tug – Lanarkshire c1890")
+  [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg" data-lightbox="wp-essential-grid-3977" data-title=""><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-in-Dromineer.jpg "Little Knocknagow – Steam Tug – Lanarkshire c1890")
 
   ## [Little Knocknagow – Steam Tug – Lanarkshire c1890](http://www.heritageboatassociation.ie/essential_grid/3977/ "Little Knocknagow – Steam Tug – Lanarkshire c1890")
 
@@ -36,7 +47,11 @@ Template: page
 
   **Working for Dowleys**
 
-  [![]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-with-62m.jpg)](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-with-62M.jpg)
+  [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-with-62m.jpg" data-lightbox="wp-essential-grid-3977" data-title=""><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-with-62m.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-with-62M.jpg)
 
   Dr Patrick C Power says that the boat’s first skipper was J Healy and that the cost “was recouped quickly by towing sand-boats that collected river-sand for Waterford builders”. It could carry about 40 tons.
 
@@ -74,7 +89,11 @@ Template: page
 
   Roadstone Wexford took over a quarry at Brownswood on the River Slaney, two miles below Enniscorthy, from the County Council. Washed aggregates (gravel) were being bought in from a local supplier, but Roadstone felt it could get them from the bed of the river, already washed. Accordingly, in the mid-1960s it bought the Knocknagow, used it on the Suir for a while and then sailed it around the south-east coast to Brownswood Jetty.
 
-  [![]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-as-sand-barge-courtesy-roadstone.jpg)](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-as-sand-barge-courtesy-Roadstone.jpg)
+  [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-as-sand-barge-courtesy-roadstone.jpg" data-lightbox="wp-essential-grid-3977" data-title=""><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-as-sand-barge-courtesy-roadstone.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-as-sand-barge-courtesy-Roadstone.jpg)
 
   Nick O’Donnell, an inter-county hurler, managed the conversion from barge to dredger, placing a mechanical shovel on the bow; up to 100 tons were extracted daily and most Wexford concrete of the time used Knocknagow sand. The crew was John Myles and Willie Kavanagh.
 

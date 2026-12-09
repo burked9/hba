@@ -4,39 +4,37 @@ Modified: 2010-12-05
 Slug: archive/vessels/bye-trader-boats/107b
 Save_as: archive/vessels/bye-trader-boats/107b/index.html
 URL: archive/vessels/bye-trader-boats/107b/index.html
-Template: page
-Category: Bye-Trader Boats
+Template: vessel_detail
+Summary: Slow Architecture Exhibition on 107B arriving in Dublin 2010 107B was weighed in Killaloe on 21st January 1930. She is believed to have been built in Ringsend a...
+Vessel_Category: Bye-Trader Boats
+Vessel_Category_Slug: bye-trader-boats
 Reg_Number: 107B
 Built_By: Ringsend Dockyard Company
 Year_Built: 1929
+Construction: Riveted Steel
+Length: 62'
+Beam: 13' 4"
+Payload: 54 tons
+Draft: 
+Weighed: Killaloe 1936
+Engine: BMC
+Former_Names: 
+Home_Base: Grand Canal
 Hero_Image: /images/vessels/event-photos-2010-slow-architecture-w-slow-architecture-on-irish-barge-107b-in-dublin-pm-oct-2010-2.jpg
+Hero_Thumb: /images/thumbs/event-photos-2010-slow-architecture-w-slow-architecture-on-irish-barge-107b-in-dublin-pm-oct-2010-2.jpg
+Hero_Caption: Slow Architecture Exhibition on 107B arriving in Dublin 2010
+Article_ID: 117
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=117&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001852/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=117&Itemid=64
+Alternate_Editions: 
+Prev_Title: 103B - Snipe - Bye Trader - Dublin 1928
+Prev_URL: /archive/vessels/bye-trader-boats/103b-snipe/index.html
+Next_Title: 118B - Bye Trader - Dublin 1939
+Next_URL: /archive/vessels/bye-trader-boats/118b/index.html
 
-[&larr; Back to Bye-Trader Boats]({filename}/archive/vessels/bye-trader-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Slow Architecture Exhibition on 107B arriving in Dublin 2010]({static}/images/vessels/event-photos-2010-slow-architecture-w-slow-architecture-on-irish-barge-107b-in-dublin-pm-oct-2010-2.jpg)
-*Slow Architecture Exhibition on 107B arriving in Dublin 2010*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 107B |
-| **Category** | Bye-Trader Boats |
-| **Built By** | Ringsend Dockyard Company |
-| **Year Built** | 1929 |
-| **Construction** | Riveted Steel |
-| **Length** | 62' |
-| **Beam** | 13' 4" |
-| **Payload** | 54 tons |
-| **Weighed** | Killaloe 1936 |
-
----
-
-### Vessel History
-
-![Slow Architecture Exhibition on 107B arriving in Dublin 2010]({static}/images/vessels/event-photos-2010-slow-architecture-w-slow-architecture-on-irish-barge-107b-in-dublin-pm-oct-2010-2.jpg "Slow Architecture Exhibition on 107B arriving in Dublin 2010")  
-*Slow Architecture Exhibition on 107B arriving in Dublin 2010*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/event-photos-2010-slow-architecture-w-slow-architecture-on-irish-barge-107b-in-dublin-pm-oct-2010-2.jpg" data-lightbox="vessel-107b" data-title="Slow Architecture Exhibition on 107B arriving in Dublin 2010"><img src="{static}/images/vessels/event-photos-2010-slow-architecture-w-slow-architecture-on-irish-barge-107b-in-dublin-pm-oct-2010-2.jpg" alt="Slow Architecture Exhibition on 107B arriving in Dublin 2010" loading="lazy" /></a><figcaption>Slow Architecture Exhibition on 107B arriving in Dublin 2010</figcaption></figure>
+</div>
 
 107B was weighed in Killaloe on 21st January 1930. She is believed to have been built in Ringsend a short time before this, making her over eighty years old. She was operated by Michael Fennell who traded between Carlow and Dublin carrying general goods. She was subsequently owned by a Mr Power from Carrick on Suir, who in turn sold her on to Roadstone. She left the canal navigation on 7th March 1955 for the river Suir to engage in the dredging of sand from the river.
 
@@ -54,8 +52,9 @@ At Borris Lock a large sandbank blocked the navigation. This was dug clear by th
 
 In July 1971 Mrs Barbara Castle, a member of the British Government, launched the 107B re-naming her the Emily. For a decade the Emily successfully carried dignitaries, locals and tourists on trips along the Grand Canal. However by 1980 the glory days had passed and Emily was lying moored up and eventually became severely damaged by fire. In 1987 ownership of the Emily/107B passed to Dublin Eastern Regional Tourist Organisation (DERTO) and then to Midland and Eastern Regional Tourist Organisation (MERTO) in 1992.
 
-![Barge 107B on way to Tullamore 2004]({static}/images/vessels/old-barges-regenerated-recent-photos-5-b-107b.jpg "Barge 107B on way to Tullamore 2004")  
-*Barge 107B on way to Tullamore 2004*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-b-107b.jpg" data-lightbox="vessel-107b" data-title="Barge 107B on way to Tullamore 2004"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-b-107b.jpg" alt="Barge 107B on way to Tullamore 2004" loading="lazy" /></a><figcaption>Barge 107B on way to Tullamore 2004</figcaption></figure>
+</div>
 
 In 2004 MERTO offered 107B to a group of canal enthusiasts attached to the Offaly Branch of the IWAI for restoration, on condition that the the boat would be used to promote the Grand Canal throughout the inland navigations of Ireland. Out of this was born the "107B Project Group".
 
@@ -67,8 +66,9 @@ In Tullamore dry dock, when the full extent of the work required became clear, t
 
 On Sunday the 2nd April 2006 the original boat number was painted onto the bow of the boat and she was again canal boat 107B. To date her exterior and engines have been refurbished and more recently, the interior has been totally revamped as a space for exhibitions with accomodation for a skipper and crew.
 
-![107B returning from Lough Derg Rally July 2007]({static}/images/vessels/buttons-b-107b-re-jul-2007.jpg "107B returning from Lough Derg Rally July 2007")  
-*107B returning from Lough Derg Rally July 2007*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/buttons-b-107b-re-jul-2007.jpg" data-lightbox="vessel-107b" data-title="107B returning from Lough Derg Rally July 2007"><img src="{static}/images/vessels/buttons-b-107b-re-jul-2007.jpg" alt="107B returning from Lough Derg Rally July 2007" loading="lazy" /></a><figcaption>107B returning from Lough Derg Rally July 2007</figcaption></figure>
+</div>
 
 Since her relaunch in 2006, 107B has attended many gatherings on the waterways, including the annual Boatmen's Reunion, various events on the River Shannon, the Grand Canal and the River Barrow, and she was the star in 2009 of the 'Grand Crew' promotion from Kilbeggan to Dublin.
 
@@ -76,23 +76,11 @@ In 2010, she has been a floating exhibition at various events from the Shannon t
 
 <http://www.107bonline.com>
 
-![107B at Robertstown in 1972 photo by James Evans]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-107b-emily-at-robertstown-in-1972-by-james-evans-1.jpg "107B at Robertstown in 1972 photo by James Evans")  
-*107B at Robertstown in 1972 photo by James Evans*
-
-![107B at Roberstown in 1972 photo by James Evans]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-107b-emily-at-robertstown-in-1972-by-james-evans-2.jpg "107B at Roberstown in 1972 photo by James Evans")  
-*107B at Roberstown in 1972 photo by James Evans*
-
-![197B Outside Hotel in Robertstown in 1972 photo by James Evans]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-107b-emily-moored-outside-hotel-in-robertstown-in-1972-by-james-evans.jpg "197B Outside Hotel in Robertstown in 1972 photo by James Evans")  
-*197B Outside Hotel in Robertstown in 1972 photo by James Evans*
-
-![107B at Robertstown in 1980 - photo by Mike Clarke]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-107b-at-robertstown-1980-photo-by-mike-clarke.jpg "107B at Robertstown in 1980 - photo by Mike Clarke")  
-*107B at Robertstown in 1980 - photo by Mike Clarke*
-
-![107B on Grand Canal in 2007]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-107b-mar-05-cnv00040.jpg "107B on Grand Canal in 2007")  
-*107B on Grand Canal in 2007*
-
-![107B on the Grand Canal in 2007]({static}/images/vessels/old-barges-regenerated-recent-photos-w-107b-grand-canal-07-pm.jpg "107B on the Grand Canal in 2007")  
-*107B on the Grand Canal in 2007*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 117`), last updated 2010-12-05. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001852/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=117&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-107b-emily-at-robertstown-in-1972-by-james-evans-1.jpg" data-lightbox="vessel-107b" data-title="107B at Robertstown in 1972 photo by James Evans"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-107b-emily-at-robertstown-in-1972-by-james-evans-1.jpg" alt="107B at Robertstown in 1972 photo by James Evans" loading="lazy" /></a><figcaption>107B at Robertstown in 1972 photo by James Evans</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-107b-emily-at-robertstown-in-1972-by-james-evans-2.jpg" data-lightbox="vessel-107b" data-title="107B at Roberstown in 1972 photo by James Evans"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-107b-emily-at-robertstown-in-1972-by-james-evans-2.jpg" alt="107B at Roberstown in 1972 photo by James Evans" loading="lazy" /></a><figcaption>107B at Roberstown in 1972 photo by James Evans</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-107b-emily-moored-outside-hotel-in-robertstown-in-1972-by-james-evans.jpg" data-lightbox="vessel-107b" data-title="197B Outside Hotel in Robertstown in 1972 photo by James Evans"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-107b-emily-moored-outside-hotel-in-robertstown-in-1972-by-james-evans.jpg" alt="197B Outside Hotel in Robertstown in 1972 photo by James Evans" loading="lazy" /></a><figcaption>197B Outside Hotel in Robertstown in 1972 photo by James Evans</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-107b-at-robertstown-1980-photo-by-mike-clarke.jpg" data-lightbox="vessel-107b" data-title="107B at Robertstown in 1980 - photo by Mike Clarke"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-107b-at-robertstown-1980-photo-by-mike-clarke.jpg" alt="107B at Robertstown in 1980 - photo by Mike Clarke" loading="lazy" /></a><figcaption>107B at Robertstown in 1980 - photo by Mike Clarke</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-107b-mar-05-cnv00040.jpg" data-lightbox="vessel-107b" data-title="107B on Grand Canal in 2007"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-107b-mar-05-cnv00040.jpg" alt="107B on Grand Canal in 2007" loading="lazy" /></a><figcaption>107B on Grand Canal in 2007</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-107b-grand-canal-07-pm.jpg" data-lightbox="vessel-107b" data-title="107B on the Grand Canal in 2007"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-107b-grand-canal-07-pm.jpg" alt="107B on the Grand Canal in 2007" loading="lazy" /></a><figcaption>107B on the Grand Canal in 2007</figcaption></figure>
+</div>

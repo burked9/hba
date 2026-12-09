@@ -4,30 +4,33 @@ Modified: 2011-09-08
 Slug: archive/vessels/other-vessels/countess-cadogan-passenger-steam-boat-scotland-1897-scrapped
 Save_as: archive/vessels/other-vessels/countess-cadogan-passenger-steam-boat-scotland-1897-scrapped/index.html
 URL: archive/vessels/other-vessels/countess-cadogan-passenger-steam-boat-scotland-1897-scrapped/index.html
-Template: page
-Category: Other Vessels
+Template: vessel_detail
+Summary: Some of the most popular postcards depicting leisure time on the Shannon in the early 1900s showed the passenger steamer Countess Cadogan. In 1896 an agreement was...
+Vessel_Category: Other Vessels
+Vessel_Category_Slug: other-vessels
 Reg_Number: Countess Cadogan
 Built_By: 
 Year_Built: 1897
+Construction: 
+Length: 70 ft
+Beam: 14 ft
+Payload: 
+Draft: 
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-banagher-bridge-killaloe-heritage-centre.jpg
+Hero_Thumb: /images/thumbs/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-banagher-bridge-killaloe-heritage-centre.jpg
+Hero_Caption: Countess Cadogan at Banagher
+Article_ID: 218
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=218&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031041702/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=218&Itemid=64
-
-[&larr; Back to Other Vessels]({filename}/archive/vessels/other-vessels/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Countess Cadogan at Banagher]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-banagher-bridge-killaloe-heritage-centre.jpg)
-*Countess Cadogan at Banagher*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Countess Cadogan |
-| **Category** | Other Vessels |
-| **Year Built** | 1897 |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: Burscough II (Black Prince) - Leeds & Liverpool Barge - Northwich - 1933
+Prev_URL: /archive/vessels/other-vessels/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html
+Next_Title: Dukers - Northwich - 1948 to 1952
+Next_URL: /archive/vessels/other-vessels/dukers-northwich-1948-to-1952/index.html
 
 Some of the most popular postcards depicting leisure time on the Shannon in the early 1900s showed the passenger steamer Countess Cadogan.
 
@@ -43,29 +46,17 @@ EOL 2009
 
 These photos are courtesy of Clare County Library [Killaloe Heritage Centre Collection](http://foto.clarelibrary.ie/fotoweb/Grid.fwx?archiveId=5007) and the Orkney Island Image Library [Orkney Image Library](http://www.orkneycommunities.co.uk/imagelibrary/) with thanks.
 
-![Countess Cadogan at Banagher]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-banagher-bridge-killaloe-heritage-centre.jpg "Countess Cadogan at Banagher")  
-*Countess Cadogan at Banagher*
-
-![Countess Cadogan Sunset on Lough Derg]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-sunset-on-derg-killaloe-heritage-centre-collection-00004567.jpg "Countess Cadogan Sunset on Lough Derg")  
-*Countess Cadogan Sunset on Lough Derg*
-
-![Countess Cadogan at Meelick]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-meelick-lock-killaloe-heritage-centre-collection-00004574.jpg "Countess Cadogan at Meelick")  
-*Countess Cadogan at Meelick*
-
-![Countess Cadogan on the Shannon]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-killaloe-heritage-centre-00004572.jpg "Countess Cadogan on the Shannon")  
-*Countess Cadogan on the Shannon*
-
-![Countess Cadogan at Long Hope, Orkney]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-on-orkney-islands.jpg "Countess Cadogan at Long Hope, Orkney")  
-*Countess Cadogan at Long Hope, Orkney*
-
-![Countess Cadogan at Orkney]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-orkney-islands-8603.jpg "Countess Cadogan at Orkney")  
-*Countess Cadogan at Orkney*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-banagher-bridge-killaloe-heritage-centre.jpg" data-lightbox="vessel-countess-cadogan-passenger-steam-boat-scotland-1897-scrapped" data-title="Countess Cadogan at Banagher"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-banagher-bridge-killaloe-heritage-centre.jpg" alt="Countess Cadogan at Banagher" loading="lazy" /></a><figcaption>Countess Cadogan at Banagher</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-sunset-on-derg-killaloe-heritage-centre-collection-00004567.jpg" data-lightbox="vessel-countess-cadogan-passenger-steam-boat-scotland-1897-scrapped" data-title="Countess Cadogan Sunset on Lough Derg"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-sunset-on-derg-killaloe-heritage-centre-collection-00004567.jpg" alt="Countess Cadogan Sunset on Lough Derg" loading="lazy" /></a><figcaption>Countess Cadogan Sunset on Lough Derg</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-meelick-lock-killaloe-heritage-centre-collection-00004574.jpg" data-lightbox="vessel-countess-cadogan-passenger-steam-boat-scotland-1897-scrapped" data-title="Countess Cadogan at Meelick"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-meelick-lock-killaloe-heritage-centre-collection-00004574.jpg" alt="Countess Cadogan at Meelick" loading="lazy" /></a><figcaption>Countess Cadogan at Meelick</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-killaloe-heritage-centre-00004572.jpg" data-lightbox="vessel-countess-cadogan-passenger-steam-boat-scotland-1897-scrapped" data-title="Countess Cadogan on the Shannon"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-killaloe-heritage-centre-00004572.jpg" alt="Countess Cadogan on the Shannon" loading="lazy" /></a><figcaption>Countess Cadogan on the Shannon</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-on-orkney-islands.jpg" data-lightbox="vessel-countess-cadogan-passenger-steam-boat-scotland-1897-scrapped" data-title="Countess Cadogan at Long Hope, Orkney"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-on-orkney-islands.jpg" alt="Countess Cadogan at Long Hope, Orkney" loading="lazy" /></a><figcaption>Countess Cadogan at Long Hope, Orkney</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-orkney-islands-8603.jpg" data-lightbox="vessel-countess-cadogan-passenger-steam-boat-scotland-1897-scrapped" data-title="Countess Cadogan at Orkney"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-countess-cadogan-orkney-islands-8603.jpg" alt="Countess Cadogan at Orkney" loading="lazy" /></a><figcaption>Countess Cadogan at Orkney</figcaption></figure>
+</div>
 
 The islanders had fond memories of her as may be depicted in the poem The Countess & the Hoyhead by James Hay
 
 |  |
 | --- |
 | The Countess an' the Hoyhead tae   Are right good ships I'm sure,   If ye tae Kirkwall want tae gang  They'll tak ye in an oor.  Capt. Sutherland's an islander  O'whome we are right prood,   A better chap ye widna fin'  Gin ye wid pick a crood.    On Jamie ye can aye depend,   He's sober, skilled an a',   He'll tak' the Countess ower the flow  Through spindrift, sleet an' snaw.  Storm, wind, and hail, an a that's bad  That fairly mak's ye reel  Is naething, ne'er mind, a' is right  If Jamie's at the wheel.    An' Swanson o' the Hoyhead, troth  He's a' there right enough,   A gallant worthy sailorman  Wha smiles when seas are rough.  Twa steamers, aye, God bless them baith,   They're handy sure as sure,   Lang may their lums reek is our prayer,   Though skies be bright or dour. |
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 218`), last updated 2011-09-08. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031041702/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=218&Itemid=64)*

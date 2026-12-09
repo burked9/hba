@@ -4,38 +4,33 @@ Modified: 2010-12-03
 Slug: archive/vessels/grand-canal-boats/48m-cluaine-uaine-bheag
 Save_as: archive/vessels/grand-canal-boats/48m-cluaine-uaine-bheag/index.html
 URL: archive/vessels/grand-canal-boats/48m-cluaine-uaine-bheag/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 48M was built by Vickers (Ireland) Ltd in 1928 for the Grand Canal Company as a general motorised trade boat. She would have carried general cargo including...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 48M
 Built_By: Vickers (Ireland) Ltd
 Year_Built: 1928
+Construction: Riveted Steel
+Length: 61' 6"
+Beam: 13' 2"
+Payload: 60 tons
+Draft: 4' 5.5"
+Weighed: Killaloe 1928
+Engine: Bolinder E Type, 15 HP Ford Mermaid Melody II 4 Cyl Diesel
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/48mb.jpg
+Hero_Thumb: /images/thumbs/48mb.jpg
+Hero_Caption: 48M with her new name
+Article_ID: 85
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=85&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001009/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=85&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![48M with her new name]({static}/images/vessels/48mb.jpg)
-*48M with her new name*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 48M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Vickers (Ireland) Ltd |
-| **Year Built** | 1928 |
-| **Construction** | Riveted Steel |
-| **Length** | 61' 6" |
-| **Beam** | 13' 2" |
-| **Payload** | 60 tons |
-| **Draft** | 4' 5.5" |
-| **Weighed** | Killaloe 1928 |
-| **Engine** | Bolinder E Type, 15 HP Ford Mermaid Melody II 4 Cyl Diesel |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: 47M - Palo Alto - GCC Canal Boat - Dublin 1928
+Prev_URL: /archive/vessels/grand-canal-boats/47m-palo-alto/index.html
+Next_Title: 49M - Ye Iron Lung - GCC Canal Boat - Dublin 1928
+Next_URL: /archive/vessels/grand-canal-boats/49m-ye-iron-lung/index.html
 
 48M was built by Vickers (Ireland) Ltd in 1928 for the Grand Canal Company as a general motorised trade boat. She would have carried general cargo including Guinness to all parts of the navigation until the closure of the Grand Canal in 1959. She was subsequently sold off to the Malahide Dockyard as a general construction platform where she lay abandoned until she was found by George Spiers in the early 1967.
 
@@ -49,11 +44,7 @@ Joe Connolly (Shannon Harbour) replaced Tony Dunne as a Greaser on September 20t
 
 In the early 1940's "Joney" Judge was in charge for a while with Joe Connolly Shannon Harbour as driver and Tommy Nutt as deckman. Tom and Mick Donlon and Jimmy Reynolds all from Banagher along with Tom Doyle worked on her at one time as did Jimmy Regan, Tom Flynn and Jim Gill In February 1946 Joe Connolly (Shannon Harbour) returned as a driver joining his brother Paddy who was the Skipper. Jim Reynolds was deckman and Joe Manning was greaser. Reynolds left the following August and Joe Manning went as deckman Billy Colton later replaced Joe Manning. In March 1947 Paddy left and Jim Nevin went in charge. Last working crew recorded in CIE records are John Dunne ( Master) John Bracken ( Engineman (Tpy)) and Conleth Lenihan ( Deckman).
 
-![48M in 2001]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-48m-in-2001-p4160856.jpg "48M in 2001")  
-*48M in 2001*
-
-![48M]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-48m-b-w.jpg "48M")  
-*48M*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 85`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001009/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=85&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-48m-in-2001-p4160856.jpg" data-lightbox="vessel-48m-cluaine-uaine-bheag" data-title="48M in 2001"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-48m-in-2001-p4160856.jpg" alt="48M in 2001" loading="lazy" /></a><figcaption>48M in 2001</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-48m-b-w.jpg" data-lightbox="vessel-48m-cluaine-uaine-bheag" data-title="48M"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-48m-b-w.jpg" alt="48M" loading="lazy" /></a><figcaption>48M</figcaption></figure>
+</div>

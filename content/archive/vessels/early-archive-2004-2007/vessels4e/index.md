@@ -1,16 +1,24 @@
-Title: Vessel 4E (2004–2007 Early Archive)
+Title: Vessel 4E (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vessels4e
 Save_as: archive/vessels/early-archive-2004-2007/vessels4e/index.html
 URL: archive/vessels/early-archive-2004-2007/vessels4e/index.html
 Template: page
+Summary: Canal Boat 4E 4Edublinmay2004 4E at Mespil Road, Grand Canal, Dublin 2004 The Canal Boat which presently carries the number 4E, has in its life so far carried...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vessels4E.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels4E.htm</code>).
+</div>
 
 **Canal Boat 4E**
-![4Edublinmay2004]({static}/images/vessels/4edublinmay2004.gif)
+
+<figure class="archive-figure"><a href="{static}/images/vessels/4edublinmay2004.gif" data-lightbox="early-vessels4e" data-title="4Edublinmay2004"><img src="{static}/images/vessels/4edublinmay2004.gif" alt="4Edublinmay2004" loading="lazy" /></a><figcaption>4Edublinmay2004</figcaption></figure>
 
 **4E at Mespil Road, Grand Canal, Dublin 2004**
 

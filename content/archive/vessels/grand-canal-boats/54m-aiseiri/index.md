@@ -4,33 +4,37 @@ Modified: 2010-12-03
 Slug: archive/vessels/grand-canal-boats/54m-aiseiri
 Save_as: archive/vessels/grand-canal-boats/54m-aiseiri/index.html
 URL: archive/vessels/grand-canal-boats/54m-aiseiri/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 54M after conversion on the River Barrow At that time Johnny Dunne and Paddy Doyle were both working aboard the engineering boat 91E which was originally built in...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 54M
 Built_By: 
 Year_Built: 1928
+Construction: 
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/54m.jpg
+Hero_Thumb: /images/thumbs/54m.jpg
+Hero_Caption: 54M after conversion on the River Barrow
+Article_ID: 80
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=80&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001234/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=80&Itemid=64
+Alternate_Editions: 
+Prev_Title: 52M - The Eustace - GCC Canal Boat - Dublin 1928
+Prev_URL: /archive/vessels/grand-canal-boats/52m-the-eustace/index.html
+Next_Title: 56M - GCC Canal Boat - Dublin 1928
+Next_URL: /archive/vessels/grand-canal-boats/56m/index.html
 
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![54M after conversion on the River Barrow]({static}/images/vessels/54m.jpg)
-*54M after conversion on the River Barrow*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 54M |
-| **Category** | Grand Canal Boats |
-| **Year Built** | 1928 |
-
----
-
-### Vessel History
-
-![54M after conversion on the River Barrow]({static}/images/vessels/54m.jpg "54M after conversion on the River Barrow")  
-*54M after conversion on the River Barrow*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/54m.jpg" data-lightbox="vessel-54m-aiseiri" data-title="54M after conversion on the River Barrow"><img src="{static}/images/vessels/54m.jpg" alt="54M after conversion on the River Barrow" loading="lazy" /></a><figcaption>54M after conversion on the River Barrow</figcaption></figure>
+</div>
 
 At that time Johnny Dunne and Paddy Doyle were both working aboard the engineering boat 91E which was originally built in 1903 as Horse Boat 21, and became 1M with the installation of a Bolinder in 1912. The lads knew that the newer 54M had recently had her cabin refurbished and a new engine installed. This work was done shortly before the canal closure, so 91E was left in harbour and they took out 54M in its place.   
   
@@ -43,8 +47,6 @@ The barge was operated under the Athy Community Council who ran day and evening 
 **Crew included-**   
 It is alleged that Dick Kearney with his uncle Martin and Jim Nevin managed to go under Portumna Bridge, going down river with a load of porter, while the bridge was closed. Dick's brother Todd Kearney also worked on 54M. In 1947 both Joe and Jack Daly from Banagher worked her after which Joe Connolly took over as skipper and Billy Colton was engineman, Joe Manning was deckman. When Billy left Joe Manning went as engineman and Pee Judge joined as deckman. Around November ofthat year PeeJudge left, Joe Manning went back as deckman and Tom Connolly went as engineman. Her last recorded crew were Tom Nolan (Master) Mick Nolan ( Engineman) and Pat rick Nolan (Deckman).
 
-![96E & 54M in Tullamore 1980 - photo by Mike Clarke]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-enterprise-54m-tullamore-1980-photo-by-mike-clarke.jpg "96E & 54M in Tullamore 1980 - photo by Mike Clarke")  
-*96E & 54M in Tullamore 1980 - photo by Mike Clarke*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 80`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001234/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=80&Itemid=64)*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-enterprise-54m-tullamore-1980-photo-by-mike-clarke.jpg" data-lightbox="vessel-54m-aiseiri" data-title="96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-enterprise-54m-tullamore-1980-photo-by-mike-clarke.jpg" alt="96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke" loading="lazy" /></a><figcaption>96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke</figcaption></figure>
+</div>

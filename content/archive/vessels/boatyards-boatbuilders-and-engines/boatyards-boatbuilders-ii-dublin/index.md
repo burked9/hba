@@ -4,30 +4,33 @@ Modified: 2013-01-30
 Slug: archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-ii-dublin
 Save_as: archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-ii-dublin/index.html
 URL: archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-ii-dublin/index.html
-Template: page
-Category: Boatyards, Boatbuilders and Engines
+Template: vessel_detail
+Summary: Finding information on the various boat, barge and ship builders in Dublin over the past 150 years is not straightforward. It has been gleaned from many sources,...
+Vessel_Category: Boatyards, Boatbuilders and Engines
+Vessel_Category_Slug: boatyards-boatbuilders-and-engines
 Reg_Number: Boatyards & Boatbuilders II
 Built_By: Ringsend Dockyard Company
 Year_Built: 
+Construction: Steel
+Length: 
+Beam: 70 ft
+Payload: 
+Draft: 
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/engines-dry-docks-tlc-w-dublin-no-1-graving-dock-built-1860-alexandra-basin-img060se7.jpg
+Hero_Thumb: /images/thumbs/engines-dry-docks-tlc-w-dublin-no-1-graving-dock-built-1860-alexandra-basin-img060se7.jpg
+Hero_Caption: Graving Dock built 1860
+Article_ID: 198
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=198&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031042109/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=198&Itemid=64
-
-[&larr; Back to Boatyards, Boatbuilders and Engines]({filename}/archive/vessels/boatyards-boatbuilders-and-engines/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Graving Dock built 1860]({static}/images/vessels/engines-dry-docks-tlc-w-dublin-no-1-graving-dock-built-1860-alexandra-basin-img060se7.jpg)
-*Graving Dock built 1860*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Boatyards & Boatbuilders II |
-| **Category** | Boatyards, Boatbuilders and Engines |
-| **Built By** | Ringsend Dockyard Company |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: Boatyards & Boatbuilders I - Norfolk & Suffolk Broads
+Prev_URL: /archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-i-norfolk-suffolk-broads/index.html
+Next_Title: Boatyards & Boatbuilders III - Cork, Drogheda, Portadown & Waterford
+Next_URL: /archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-iii-cork-drogheda-portadown-waterford/index.html
 
 Finding information on the various boat, barge and ship builders in Dublin over the past 150 years is not straightforward. It has been gleaned from many sources, including the book Cool Metal Clear Water, the Miramar Index, engineering documents and from some of the Wise Ones. [For those of you who are not HBA members, the Wise Ones are those who are the font of all knowledge on our waterway’s floating heritage].
 
@@ -45,16 +48,16 @@ By the mid 1860’s, there were two areas devoted to the building of iron vessel
 
 **Yards on the North side**
 
-![Graving Dock built 1860]({static}/images/vessels/engines-dry-docks-tlc-w-dublin-no-1-graving-dock-built-1860-alexandra-basin-img060se7.jpg "Graving Dock built 1860")  
-*Graving Dock built 1860*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/engines-dry-docks-tlc-w-dublin-no-1-graving-dock-built-1860-alexandra-basin-img060se7.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Graving Dock built 1860"><img src="{static}/images/vessels/engines-dry-docks-tlc-w-dublin-no-1-graving-dock-built-1860-alexandra-basin-img060se7.jpg" alt="Graving Dock built 1860" loading="lazy" /></a><figcaption>Graving Dock built 1860</figcaption></figure>
+</div>
 
 The Graving Dock on the North Wall, completed in 1860, measured 412 ft (125m) by 70 ft (21m), and could accommodate the Holyhead Paddle Steamer. This dock was in use almost continuously until 1989 when it was filled in but in the late 1990s was fitted with new lock gates and re-opened, but filled in again in 2008. Another Dock of 630 ft (202m) by 80 ft (25m) was built and became operational in 1957. (Ships Monthly Volume 37 and [Dublin IWAI Dry Dock Opening 1957](http://dublin.iwai.ie/download/Dublin_dry_dock_1957.pdf)). It was filled in 2009.
 
-![Bing aerial photo of Northside Dry Docks when small one was filled in]({static}/images/vessels/engines-dry-docks-tlc-w-north-wall-graving-docks-smaller-one-filled.jpg "Bing aerial photo of Northside Dry Docks when small one was filled in")  
-*Bing aerial photo of Northside Dry Docks when small one was filled in*
-
-![Bing aerial view of Northside Dry Docks today]({static}/images/vessels/engines-dry-docks-tlc-w-north-wall-graving-docks-present.jpg "Bing aerial view of Northside Dry Docks today")  
-*Bing aerial view of Northside Dry Docks today*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/engines-dry-docks-tlc-w-north-wall-graving-docks-smaller-one-filled.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Bing aerial photo of Northside Dry Docks when small one was filled in"><img src="{static}/images/vessels/engines-dry-docks-tlc-w-north-wall-graving-docks-smaller-one-filled.jpg" alt="Bing aerial photo of Northside Dry Docks when small one was filled in" loading="lazy" /></a><figcaption>Bing aerial photo of Northside Dry Docks when small one was filled in</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/engines-dry-docks-tlc-w-north-wall-graving-docks-present.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Bing aerial view of Northside Dry Docks today"><img src="{static}/images/vessels/engines-dry-docks-tlc-w-north-wall-graving-docks-present.jpg" alt="Bing aerial view of Northside Dry Docks today" loading="lazy" /></a><figcaption>Bing aerial view of Northside Dry Docks today</figcaption></figure>
+</div>
 
 In extrapolating information from the Miramar Ship Index and the information available on Guinness barges, the following companies were building ships and large barges on the north side of the Liffey from the mid 1800’s to the mid 1900’s.
 
@@ -78,16 +81,16 @@ Ross & Walpole built most of the second fleet of barges for Guinness, numbers 12
 
 The Dublin Dockyard Company Ltd, North Wall, was established in 1902 with yards covering an area of 11 acres and employing over 1000 people. The Dublin Dockyard Company was owned by Vickers (Ireland) and built Guinness' third fleet of 80 foot barges from 1927 to 1931.
 
-![Dublin Dockyards advert 1929 courtesy of Michael Slevin]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-ad-dublindockyards-illustration-1929-from-michael-slevin-feb-2011.jpg "Dublin Dockyards advert 1929 courtesy of Michael Slevin")  
-*Dublin Dockyards advert 1929 courtesy of Michael Slevin*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-ad-dublindockyards-illustration-1929-from-michael-slevin-feb-2011.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Dublin Dockyards advert 1929 courtesy of Michael Slevin"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-ad-dublindockyards-illustration-1929-from-michael-slevin-feb-2011.jpg" alt="Dublin Dockyards advert 1929 courtesy of Michael Slevin" loading="lazy" /></a><figcaption>Dublin Dockyards advert 1929 courtesy of Michael Slevin</figcaption></figure>
+</div>
 
 In 1920, Dublin Shipbuilders Ltd had 11 acres at Alexandra Basin, North Wall. They also took over repairing works at Ringsend Dockyard Company, as a going concern. According to a contemporary description “this is a new yard on the most up to date lines”. *[Question: There are no ships listed under this name so did they launch their ships under the Dublin Vickers name?]*
 
-![Last Guinness Barge on Liffey towed home 1961]({static}/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-4-the-last-barge-is-towed-home-sep-1961.jpg "Last Guinness Barge on Liffey towed home 1961")  
-*Last Guinness Barge on Liffey towed home 1961*
-
-![Killiney at Custom House]({static}/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-killiney-at-custom-house-barge.jpg "Killiney at Custom House")  
-*Killiney at Custom House*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-4-the-last-barge-is-towed-home-sep-1961.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Last Guinness Barge on Liffey towed home 1961"><img src="{static}/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-4-the-last-barge-is-towed-home-sep-1961.jpg" alt="Last Guinness Barge on Liffey towed home 1961" loading="lazy" /></a><figcaption>Last Guinness Barge on Liffey towed home 1961</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-killiney-at-custom-house-barge.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Killiney at Custom House"><img src="{static}/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-killiney-at-custom-house-barge.jpg" alt="Killiney at Custom House" loading="lazy" /></a><figcaption>Killiney at Custom House</figcaption></figure>
+</div>
 
 **Yards on the South Side**
 
@@ -107,23 +110,18 @@ Vickers (Ireland) was a subsidiary of Vickers-Armstrong Ltd, but according to Mi
 
 Ringsend Dockyard (Dublin) Limited in the Grand Canal Basin was identified as McMillan’s by many and the boats built here were known as McMillan boats, after the company's main director and chief builder - a Scot who arrived in Ireland, from Paisley, in 1903. This company built all kinds of floating craft in steel and wood and were also ship repairers and manufacturers of steel for constructions. In their advert they point out that they have two private dry docks, one 150 feet long the other 90 feet long. They also refer to the public graving dock north of the Liffey.
 
-![Ringsend Dockyard Company advert 1929 courtesy of Michael Slevin]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-ad-ringsenddockyard-illustration-1929-from-michael-slevin-feb-2011.jpg "Ringsend Dockyard Company advert 1929 courtesy of Michael Slevin")  
-*Ringsend Dockyard Company advert 1929 courtesy of Michael Slevin*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-ad-ringsenddockyard-illustration-1929-from-michael-slevin-feb-2011.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Ringsend Dockyard Company advert 1929 courtesy of Michael Slevin"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-ad-ringsenddockyard-illustration-1929-from-michael-slevin-feb-2011.jpg" alt="Ringsend Dockyard Company advert 1929 courtesy of Michael Slevin" loading="lazy" /></a><figcaption>Ringsend Dockyard Company advert 1929 courtesy of Michael Slevin</figcaption></figure>
+</div>
 
 *[In 1920, Dublin Shipbuilders Ltd were said to have taken over repairing works at Ringsend Dockyard Company, as a going concern. Who are they and what did they build or repair? Note: Pat Sweeney in* Liffey Ships pubnlished in 2010 *states Dublin Shipbuilders was placed in liquidation in 1920 but did not cease to exist until 1929. The Ringsend Dockyard Company took over the lease of the three dry docks from them in 1928.]*
 
-![37M on the Suir in Waterford]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-37m.jpg "37M on the Suir in Waterford")  
-*37M on the Suir in Waterford*
-
-![61M and 64M Athlone]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-61m-64m-with-load-for-athlone-wool-mills10003.jpg "61M and 64M Athlone")  
-*61M and 64M Athlone*
-
-![Aerial view of Graving Docks 1 & 2 in GCD - 2009]({static}/images/vessels/grand-canal-docks-in-dublin-w-gcd-graving-docks-google.jpg "Aerial view of Graving Docks 1 & 2 in GCD - 2009")  
-*Aerial view of Graving Docks 1 & 2 in GCD - 2009*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-37m.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="37M on the Suir in Waterford"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-37m.jpg" alt="37M on the Suir in Waterford" loading="lazy" /></a><figcaption>37M on the Suir in Waterford</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-61m-64m-with-load-for-athlone-wool-mills10003.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="61M and 64M Athlone"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-61m-64m-with-load-for-athlone-wool-mills10003.jpg" alt="61M and 64M Athlone" loading="lazy" /></a><figcaption>61M and 64M Athlone</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/grand-canal-docks-in-dublin-w-gcd-graving-docks-google.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Aerial view of Graving Docks 1 &amp; 2 in GCD - 2009"><img src="{static}/images/thumbs/grand-canal-docks-in-dublin-w-gcd-graving-docks-google.jpg" alt="Aerial view of Graving Docks 1 &amp; 2 in GCD - 2009" loading="lazy" /></a><figcaption>Aerial view of Graving Docks 1 &amp; 2 in GCD - 2009</figcaption></figure>
+</div>
 
 EOL 2009
 
 Thanks to Michael Slevin for additional information on the Dublin Graving Docks, added in Feb 2011. Liffey Ships and Shipbuilding by Pat Sweeney, published in 2010, gives in-depth information on the building of all types of vessels in Dublin. See Publication and Reference section on how to order this book.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 198`), last updated 2013-01-30. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031042109/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=198&Itemid=64)*

@@ -4,32 +4,33 @@ Modified: 2009-04-04
 Slug: archive/vessels/bye-trader-boats/42b-the-snark
 Save_as: archive/vessels/bye-trader-boats/42b-the-snark/index.html
 URL: archive/vessels/bye-trader-boats/42b-the-snark/index.html
-Template: page
-Category: Bye-Trader Boats
+Template: vessel_detail
+Summary: 42B The Snark 42B was built in Portadown in 1913 for P & H. Egan Ltd., Tullamore who had her weighed in Killaloe in 1913. She was used as a general cargo boat doing...
+Vessel_Category: Bye-Trader Boats
+Vessel_Category_Slug: bye-trader-boats
 Reg_Number: 42B
 Built_By: 
 Year_Built: 1913
+Construction: Steel
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Leyland
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/42b.jpg
+Hero_Thumb: /images/thumbs/42b.jpg
+Hero_Caption: The Snark
+Article_ID: 103
+Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=103&Itemid=64
 Wayback_URL: https://web.archive.org/web/20090817181501/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=103&Itemid=64
-
-[&larr; Back to Bye-Trader Boats]({filename}/archive/vessels/bye-trader-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![The Snark]({static}/images/vessels/42b.jpg)
-*The Snark*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 42B |
-| **Category** | Bye-Trader Boats |
-| **Year Built** | 1913 |
-
----
-
-### Vessel History
-
-![The Snark]({static}/images/vessels/42b.jpg)
+Alternate_Editions: 
+Prev_Title: 31B - Williams & Woods - Bye-Trader - Portadown 1910
+Prev_URL: /archive/vessels/bye-trader-boats/31b-williams-woods/index.html
+Next_Title: 95B - Bye Trader - Portadown 1919
+Next_URL: /archive/vessels/bye-trader-boats/95b/index.html
 
 42B The Snark
 
@@ -45,8 +46,6 @@ The interior layout has been changed very little since the 1970's, but everythin
 
 "Snark" was based in Athlone for years, spent some time in the 1980's in Hazelhatch but is now based in Shannon Harbour. It is used as a family boat cruising the Shannon and the Erne and with a family of six kids she gets a lot of use all year round.
 
-![42B Snark 2005]({static}/images/vessels/buttons-b-snark.jpg "42B Snark 2005")  
-*42B Snark 2005*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 103`), last updated 2009-04-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20090817181501/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=103&Itemid=64)*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/buttons-b-snark.jpg" data-lightbox="vessel-42b-the-snark" data-title="42B Snark 2005"><img src="{static}/images/vessels/buttons-b-snark.jpg" alt="42B Snark 2005" loading="lazy" /></a><figcaption>42B Snark 2005</figcaption></figure>
+</div>

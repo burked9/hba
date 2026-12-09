@@ -1,21 +1,24 @@
 {% extends "base.html" %}
 
-{% block title %}{{ article.title }} - {{ SITENAME }}{% endblock %}
+{% block title %}{{ article.title }} — {{ SITENAME }}{% endblock %}
+{% block meta_description %}{{ article.summary | striptags if article.summary else SITENAME }}{% endblock %}
+{% block og_type %}article{% endblock %}
+{% block og_title %}{{ article.title }} — {{ SITENAME }}{% endblock %}
+{% block og_description %}{{ article.summary | striptags if article.summary else SITENAME }}{% endblock %}
 
 {% block content %}
-<div class="l-container" style="padding-top: 40px; padding-bottom: 66px;">
+<div class="l-container page-shell">
     <article class="article l-measure">
-        <header>
-            <h1 class="h1">{{ article.title }}</h1>
-            <div class="post-meta" style="color: #666; margin-bottom: 20px;">
+        <header class="page-header">
+            <h1 class="page-h1">{{ article.title }}</h1>
+            <div class="post-meta">
                 <time datetime="{{ article.date }}">{{ article.date|strftime('%d %B %Y') }}</time>
                 {% if article.category %}
-                <span class="category">in <a href="{{ SITEURL }}/{{ article.category.url }}">{{ article.category
-                        }}</a></span>
+                <span class="category">&middot; <a href="{{ SITEURL }}/{{ article.category.url }}">{{ article.category }}</a></span>
                 {% endif %}
             </div>
         </header>
-        <div class="entry-content l-stack">
+        <div class="entry-content">
             {{ article.content }}
         </div>
     </article>

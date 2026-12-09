@@ -4,38 +4,33 @@ Modified: 2010-12-04
 Slug: archive/vessels/horse-boats/53m-shruleen
 Save_as: archive/vessels/horse-boats/53m-shruleen/index.html
 URL: archive/vessels/horse-boats/53m-shruleen/index.html
-Template: page
-Category: Horse Boats
+Template: vessel_detail
+Summary: There were two 53M's and distinguishing their sometimes merged histories has been a real puzzle for years. To really confuse things neither boat had the traditional...
+Vessel_Category: Horse Boats
+Vessel_Category_Slug: horse-boats
 Reg_Number: 53M
 Built_By: Portadown
 Year_Built: 1893
+Construction: Riveted Steel
+Length: 60'
+Beam: 12' 9"
+Payload: 46 tons
+Draft: 4'
+Weighed: Killaloe 1894 & 1913
+Engine: Horse drawn up to 1928 Bolinder E Type, 15 HP BMC Sea Lord 6 Cyl Diesel
+Former_Names: 
+Home_Base: Athy
 Hero_Image: /images/vessels/53m.jpg
+Hero_Thumb: /images/thumbs/53m.jpg
+Hero_Caption: 53M in Tullamore 2005
+Article_ID: 82
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=82&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003216/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=82&Itemid=64
-
-[&larr; Back to Horse Boats]({filename}/archive/vessels/horse-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![53M in Tullamore 2005]({static}/images/vessels/53m.jpg)
-*53M in Tullamore 2005*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 53M |
-| **Category** | Horse Boats |
-| **Built By** | Portadown |
-| **Year Built** | 1893 |
-| **Construction** | Riveted Steel |
-| **Length** | 60' |
-| **Beam** | 12' 9" |
-| **Payload** | 46 tons |
-| **Draft** | 4' |
-| **Weighed** | Killaloe 1894 & 1913 |
-| **Engine** | Horse drawn up to 1928 Bolinder E Type, 15 HP BMC Sea Lord 6 Cyl Diesel |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: 34B - Horse Boat - Shannon Harbour 1896
+Prev_URL: /archive/vessels/horse-boats/34b/index.html
+Next_Title: 92E - Horse Boat 66 - Dublin 1905
+Next_URL: /archive/vessels/horse-boats/92e/index.html
 
 There were two 53M's and distinguishing their sometimes merged histories has been a real puzzle for years. To really confuse things neither boat had the traditional M Boat hull i.e. round bow and stern. From the records that are available, and information forthcoming from former crew, we can now separate, with a fair degree of accuracy, the two boats.   
   
@@ -51,14 +46,8 @@ In 2004 Charlie and Bernie Mackey purchased her from Rexie who had retired and d
   
 Tom Connolly, Matt Smullen, Bonny McGrath both were supposed to have worked on her at one time. At another time Waxer Dunne was in charge with Jack "Porter" Farrell as engine man Paddy McNamee from Killina was deckman and Jim Press was greaser. In July 1942 Joe Connolly Shannon Harbour went to work on 53M to take up "Yank" Dunne's place. At that time Patsy Gordon from Harold's Cross was in charge with young Mick Lawlor. Tom Lawlor took over as skipper in 1954 with John Conroy as his engineman.
 
-![53M Shruleen Athy 2002]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-53m-shruleen-athy-2002-gb.jpg "53M Shruleen Athy 2002")  
-*53M Shruleen Athy 2002*
-
-![53M entering Tullamore Dry Dock]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-53m-shruleen-entering-tullamore-dry-dock-aug-05.jpg "53M entering Tullamore Dry Dock")  
-*53M entering Tullamore Dry Dock*
-
-![53M leaving dry dock Tullamore 2006]({static}/images/vessels/old-barges-regenerated-recent-photos-w-53m-shruleen-leaving-dry-dock-tullamore-mar-06.jpg "53M leaving dry dock Tullamore 2006")  
-*53M leaving dry dock Tullamore 2006*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 82`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031003216/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=82&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-53m-shruleen-athy-2002-gb.jpg" data-lightbox="vessel-53m-shruleen" data-title="53M Shruleen Athy 2002"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-53m-shruleen-athy-2002-gb.jpg" alt="53M Shruleen Athy 2002" loading="lazy" /></a><figcaption>53M Shruleen Athy 2002</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-53m-shruleen-entering-tullamore-dry-dock-aug-05.jpg" data-lightbox="vessel-53m-shruleen" data-title="53M entering Tullamore Dry Dock"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-53m-shruleen-entering-tullamore-dry-dock-aug-05.jpg" alt="53M entering Tullamore Dry Dock" loading="lazy" /></a><figcaption>53M entering Tullamore Dry Dock</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-53m-shruleen-leaving-dry-dock-tullamore-mar-06.jpg" data-lightbox="vessel-53m-shruleen" data-title="53M leaving dry dock Tullamore 2006"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-53m-shruleen-leaving-dry-dock-tullamore-mar-06.jpg" alt="53M leaving dry dock Tullamore 2006" loading="lazy" /></a><figcaption>53M leaving dry dock Tullamore 2006</figcaption></figure>
+</div>

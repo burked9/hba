@@ -1,13 +1,20 @@
-Title: Burscough II (Black Prince) – Leeds & Liverpool Barge – Northwich – 1933 – Heritage Boat Association (2020–2026 WordPress Edition)
+Title: Burscough II (Black Prince) – Leeds & Liverpool Barge – Northwich – 1933 (2020–2026 WordPress Edition)
 Date: 2026-05-12
 Slug: archive/vessels/wordpress-2020-2026/essential-grid-burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933
 Save_as: archive/vessels/wordpress-2020-2026/essential-grid-burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html
 URL: archive/vessels/wordpress-2020-2026/essential-grid-burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html
 Template: page
+Summary: Burscough II (Black Prince) – Leeds & Liverpool Barge – Northwich – 1933 Home Blog Burscough II (Black Prince) – Leeds & Liverpool Barge – Northwich – 1933 +...
 
-[&larr; Back to 2020–2026 WordPress Vessel Captures]({filename}/archive/vessels/wordpress-2020-2026/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
+</nav>
 
-> **Archival Note:** Preserved from the 2020–2026 WordPress edition of `heritageboatassociation.ie` (`essential_grid/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933`).
+<div class="archival-notice">
+  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/</code>.
+</div>
 
 # Burscough II (Black Prince) – Leeds & Liverpool Barge – Northwich – 1933
 
@@ -18,7 +25,11 @@ Template: page
 * + SEPTEMBER 20, 2017
   + [0 COMMENTS](http://www.heritageboatassociation.ie/essential_grid/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/#respond "0 COMMENTS")
 
-  [![]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Burscough-II-on-Bridgewater-Canal-at-Astley-Green-Colliery-1972-by-Mike-Clarke-1.jpg "Burscough II (Black Prince) – Leeds & Liverpool Barge – Northwich – 1933")
+  [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg" data-lightbox="wp-essential-grid-burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933" data-title=""><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Burscough-II-on-Bridgewater-Canal-at-Astley-Green-Colliery-1972-by-Mike-Clarke-1.jpg "Burscough II (Black Prince) – Leeds & Liverpool Barge – Northwich – 1933")
 
   ## [Burscough II (Black Prince) – Leeds & Liverpool Barge – Northwich – 1933](http://www.heritageboatassociation.ie/essential_grid/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/ "Burscough II (Black Prince) – Leeds & Liverpool Barge – Northwich – 1933")
 
@@ -30,7 +41,15 @@ Template: page
 
   In 1941 the barge Burscough was destroyed by bombing in Liverpool and Black Prince was renamed Bursough II. The later working life of Burscough II was spent carrying coal for Monks and Apollo Canal Carriers Ltd of Shipley.
 
-  [![]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-ambush-by-e-paget-tomlinson-1958-at-mill-in-burscough.jpg)](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Ambush-by-E-Paget-Tomlinson-1958-at-Mill-in-Burscough.jpg)[![]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-2.jpg)](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Burscough-II-on-Bridgewater-Canal-at-Astley-Green-Colliery-1972-by-Mike-Clarke-2.jpg)
+  [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-ambush-by-e-paget-tomlinson-1958-at-mill-in-burscough.jpg" data-lightbox="wp-essential-grid-burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933" data-title=""><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-ambush-by-e-paget-tomlinson-1958-at-mill-in-burscough.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Ambush-by-E-Paget-Tomlinson-1958-at-Mill-in-Burscough.jpg)[
+
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-2.jpg" data-lightbox="wp-essential-grid-burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933" data-title=""><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-2.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Burscough-II-on-Bridgewater-Canal-at-Astley-Green-Colliery-1972-by-Mike-Clarke-2.jpg)
 
   In 1976 she was brought to Ireland by sea under her own steam. Her engine at this time was a six cylinder 120 hp Gardner proving well up to the job.
 

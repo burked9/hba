@@ -1,13 +1,20 @@
-Title: Cool Metal Clear Water: M (2004–2007 Early Archive)
+Title: Cool Metal Clear Water: 35M (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vesselscmcwp1635mok
 Save_as: archive/vessels/early-archive-2004-2007/vesselscmcwp1635mok/index.html
 URL: archive/vessels/early-archive-2004-2007/vesselscmcwp1635mok/index.html
 Template: page
+Summary: The HBA membership includes a range of heritage boats of Irish and other nationalities. The craft age spans includes vessels over 100 years old to more recent...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vesselsCMCWp1635Mok.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp1635Mok.htm</code>).
+</div>
 
 The HBA
 membership includes a range of heritage boats of Irish and other
@@ -30,7 +37,7 @@ Member Services
 at Killaloe Co. Clare and her payload at the time was recorded at 61
 tons. During the first phase of her life 35M carried cargo from Dublin
 down the Grand Canal and delivered along the way to the Shannon and
-down the Barrow. One sad note in 35Ms history was that a young man
+down the Barrow. One sad note in 35M’s history was that a young man
 named Roche, coincidently the same surname as the current skipper,
 drowned off her in Lowtown Lock. Not much is known about the incident
 other than he fell overboard when trying to load his bicycle onto her
@@ -39,11 +46,11 @@ at night and was not discovered until the following morning.
 When
 cargo deliveries by canal barge ceased 35M retired from that life in
 June 1960 and was converted to a dredger by the Office of Public
-Works. She worked away in that role until some time in the late 1960s
+Works. She worked away in that role until some time in the late 1960’s
 when she was re decked and sold to Ballyteague GAA club in Co.
 Kildare. The club added a steel superstructure over the original hold
 area and used her as their club bar for many years. She was sold on by
-Ballyteague Club in the late 1980s and rested on blocks in Verolme
+Ballyteague Club in the late 1980’s and rested on blocks in Verolme
 Dockyard in Cobh, Co. Cork from where her present owners, Andy and
 Cathy Roche, bought her in October 1992. They brought her by
 "trombone" low loader from Cork to the Shannon and subsequently to
@@ -66,9 +73,9 @@ heritage boats to the Shannon-Erne waterway and on to the end of
 navigation in Belleek in summer 2003. She travelled the Barrow to
 Carlow in the summer of 2005.
 
-Like all of the old barges that worked the navigation 35Ms
+Like all of the old barges that worked the navigation 35M’s
 heritage is so much interlinked with the men who worked on her. Pat
-Pender from Graiguenamanagh was 35Ms first skipper after she was
+Pender from Graiguenamanagh was 35M’s first skipper after she was
 commissioned in 1927. Ned Pender was the next skipper with his cousin
 Dick as engine driver until 1947. Ned remained as skipper until then,
 the same year the locks in Shannon Harbour were extended and he then
@@ -78,7 +85,7 @@ with Jack Gaffney, a Kerryman known as "Sullivan" Gaffney, as engine
 driver and with Paddy Sullivan from Allenwood as deckman from 1948 to
 1949. Paddy Sullivan was replaced by Joe Duggan as deckman for a short
 time and Jack Gaffney was replaced by a new engine driver, Butcher
-Cross  a Robertstown man and one of a number of the men who married
+Cross – a Robertstown man and one of a number of the men who married
 in Killaloe. Other deckmen on 35M were Jackie Addley, Nanny Lyons and
 Paddy Nolan who worked on her for a short time from October 1955 to
 1956. Bert Conroy, another man married in Killaloe, was later an
@@ -116,8 +123,8 @@ Home base
 
 McMillans for Grand Canal Company
 1926
-61  6 "
-13 3"
+61 ’ 6 "
+13 ’3"
 1ft 6ins unladen, 4ft 6ins full load, 3ft 3ins
 currently
 61 tons full laden, 50 tons currently

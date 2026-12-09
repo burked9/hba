@@ -1,16 +1,24 @@
-Title: Vessel Anchor (2004–2007 Early Archive)
+Title: Vessel Anchor (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vesselsanchor
 Save_as: archive/vessels/early-archive-2004-2007/vesselsanchor/index.html
 URL: archive/vessels/early-archive-2004-2007/vesselsanchor/index.html
 Template: page
+Summary: History Of 'Motorwestlander 41’ - "Anchor" Vesselsimages Anchorsummer2005Tallships Length: 12.6m (41’) Beam: 2.85m (8’ 6") Draft: 66cm (2’ 3") Year Built: Pre...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vesselsAnchor.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsAnchor.htm</code>).
+</div>
 
 **History Of 'Motorwestlander 41’** - **"Anchor"**
-![Vesselsimages Anchorsummer2005Tallships]({static}/images/vessels/vesselsimages-anchorsummer2005tallships.gif)
+
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-anchorsummer2005tallships.gif" data-lightbox="early-vesselsanchor" data-title="Vesselsimages Anchorsummer2005Tallships"><img src="{static}/images/vessels/vesselsimages-anchorsummer2005tallships.gif" alt="Vesselsimages Anchorsummer2005Tallships" loading="lazy" /></a><figcaption>Vesselsimages Anchorsummer2005Tallships</figcaption></figure>
 
 **Length: 12.6m (41’)**
 

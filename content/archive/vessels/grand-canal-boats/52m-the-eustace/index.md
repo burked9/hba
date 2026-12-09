@@ -4,38 +4,33 @@ Modified: 2010-12-03
 Slug: archive/vessels/grand-canal-boats/52m-the-eustace
 Save_as: archive/vessels/grand-canal-boats/52m-the-eustace/index.html
 URL: archive/vessels/grand-canal-boats/52m-the-eustace/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 52M was built for the Grand Canal Company in 1928 by Vickers in Dublin. Company boats had different crews on and off but we know that Michael and John Connolly from...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 52M
 Built_By: Vickers (Ireland) Ltd.
 Year_Built: 1928
+Construction: Riveted Steel
+Length: 61' 6"
+Beam: 13' 2"
+Payload: 60 tons
+Draft: 4' 5.5"
+Weighed: Killaloe 1928
+Engine: Bolinder E Type, 15 HP Ford 5000 Diesel 1991
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/52m.jpg
+Hero_Thumb: /images/thumbs/52m.jpg
+Hero_Caption: The unique painted bow of the Eustace
+Article_ID: 83
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=83&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001129/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=83&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![The unique painted bow of the Eustace]({static}/images/vessels/52m.jpg)
-*The unique painted bow of the Eustace*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 52M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Vickers (Ireland) Ltd. |
-| **Year Built** | 1928 |
-| **Construction** | Riveted Steel |
-| **Length** | 61' 6" |
-| **Beam** | 13' 2" |
-| **Payload** | 60 tons |
-| **Draft** | 4' 5.5" |
-| **Weighed** | Killaloe 1928 |
-| **Engine** | Bolinder E Type, 15 HP Ford 5000 Diesel 1991 |
-
----
-
-### Vessel History
+Alternate_Editions: 2006 Book Draft|/archive/vessels/early-archive-2004-2007/vesselscmcwp4452m/index.html
+Prev_Title: 51M - Carpenters Boat - GCC Canal Boat - Dublin 1928
+Prev_URL: /archive/vessels/grand-canal-boats/51m-carpenters-boat/index.html
+Next_Title: 54M - Aiseiri - GCC Canal Boat - Dublin 1928
+Next_URL: /archive/vessels/grand-canal-boats/54m-aiseiri/index.html
 
 52M was built for the Grand Canal Company in 1928 by Vickers in Dublin. Company boats had different crews on and off but we know that Michael and John Connolly from Graiguenamagh with Matt Duggan worked on her at one time. In February 1942 after the strike 52M was taken out by Paddy Connolly Shannon Harbour as skipper with his brother's, Tom as engineman, Joe as deckhand and Jim Nevin as greaser. Another crew were Mick McDonnagh with Bert Conroy and Tim Lehanin from Robertstown.
 
@@ -53,11 +48,3 @@ Sadly the level of business wasn't sufficient to keep the operation going so the
 
 **Crew Included-**   
 We know Michael and John Connolly from Graiguenamagh, with Matt Duggan, worked on her at one time. In February 1942 52M was taken out by Paddy Connolly Shannon Harbour as skipper with his brothers, Tom as engine man, Joe as deckhand and Jim Nevin as greaser. Another crew were Mick McDonnagh with Bert Conroy and Tim Lehanin from Robertstown.
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Cool Metal Clear Water: M (`vesselsCMCWp4452M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp4452m/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 83`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001129/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=83&Itemid=64)*

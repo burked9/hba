@@ -4,194 +4,91 @@ Modified: 2010-12-02
 Slug: archive/vessels/boat-photos/barge-lines
 Save_as: archive/vessels/boat-photos/barge-lines/index.html
 URL: archive/vessels/boat-photos/barge-lines/index.html
-Template: page
-Category: Boat Photos
+Template: vessel_detail
+Summary: Schollevaer at Killinure St Patrick at Kilgarvan 2009 New Forge at Shannonbridge 2003 Nieuwe Zorgen on Lake Garadice 2009 41M &amp; 76M Lough Key 2008 72M &amp;...
+Vessel_Category: Boat Photos
+Vessel_Category_Slug: boat-photos
 Reg_Number: Barge Lines
 Built_By: 
 Year_Built: 
+Construction: 
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/old-barges-regenerated-recent-photos-5-w-schollevaer-at-killinure.jpg
+Hero_Thumb: /images/thumbs/old-barges-regenerated-recent-photos-5-w-schollevaer-at-killinure.jpg
+Hero_Caption: Schollevaer at Killinure
+Article_ID: 138
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=138&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171030235752/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=138&Itemid=64
+Alternate_Editions: 
+Prev_Title: 
+Prev_URL: 
+Next_Title: Barges & Boats Regenerated - Before & After Photographs
+Next_URL: /archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.html
 
-[&larr; Back to Boat Photos]({filename}/archive/vessels/boat-photos/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-schollevaer-at-killinure.jpg" data-lightbox="vessel-barge-lines" data-title="Schollevaer at Killinure"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-schollevaer-at-killinure.jpg" alt="Schollevaer at Killinure" loading="lazy" /></a><figcaption>Schollevaer at Killinure</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-st-patrick-at-kilgarvan-2009.jpg" data-lightbox="vessel-barge-lines" data-title="St Patrick at Kilgarvan 2009"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-st-patrick-at-kilgarvan-2009.jpg" alt="St Patrick at Kilgarvan 2009" loading="lazy" /></a><figcaption>St Patrick at Kilgarvan 2009</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-new-forge-in-shannonbridge-2003.jpg" data-lightbox="vessel-barge-lines" data-title="New Forge at Shannonbridge 2003"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-new-forge-in-shannonbridge-2003.jpg" alt="New Forge at Shannonbridge 2003" loading="lazy" /></a><figcaption>New Forge at Shannonbridge 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-nieuwe-zorgen-on-lake-garadice-summer-2009-by-giles-byford-sta70858.jpg" data-lightbox="vessel-barge-lines" data-title="Nieuwe Zorgen on Lake Garadice 2009"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w9-nieuwe-zorgen-on-lake-garadice-summer-2009-by-giles-byford-sta70858.jpg" alt="Nieuwe Zorgen on Lake Garadice 2009" loading="lazy" /></a><figcaption>Nieuwe Zorgen on Lake Garadice 2009</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-41m-76m-lough-key-2008-ls-img-0089.jpg" data-lightbox="vessel-barge-lines" data-title="41M &amp; 76M Lough Key 2008"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-41m-76m-lough-key-2008-ls-img-0089.jpg" alt="41M &amp; 76M Lough Key 2008" loading="lazy" /></a><figcaption>41M &amp; 76M Lough Key 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-72m-sin-e-lighthouse-jul-08-gb.jpg" data-lightbox="vessel-barge-lines" data-title="72M &amp; SinE Shannon Estuary 2008"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-72m-sin-e-lighthouse-jul-08-gb.jpg" alt="72M &amp; SinE Shannon Estuary 2008" loading="lazy" /></a><figcaption>72M &amp; SinE Shannon Estuary 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-35m-at-sos-dec-2008-mk-dsc-1599.jpg" data-lightbox="vessel-barge-lines" data-title="35M in Castle Harbour Portumna Christmas 2008"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w9-35m-at-sos-dec-2008-mk-dsc-1599.jpg" alt="35M in Castle Harbour Portumna Christmas 2008" loading="lazy" /></a><figcaption>35M in Castle Harbour Portumna Christmas 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-72m-68m-aug-2009-cn.jpg" data-lightbox="vessel-barge-lines" data-title="72M and 68M Aug 2009"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w9-72m-68m-aug-2009-cn.jpg" alt="72M and 68M Aug 2009" loading="lazy" /></a><figcaption>72M and 68M Aug 2009</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-76m-eos-sos-mk.jpg" data-lightbox="vessel-barge-lines" data-title="76M Christmas 2008"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w9-76m-eos-sos-mk.jpg" alt="76M Christmas 2008" loading="lazy" /></a><figcaption>76M Christmas 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-108b-lryc-aug-2009-cn.jpg" data-lightbox="vessel-barge-lines" data-title="108B at LRYC Aug 2009"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w9-108b-lryc-aug-2009-cn.jpg" alt="108B at LRYC Aug 2009" loading="lazy" /></a><figcaption>108B at LRYC Aug 2009</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-bona-spes-rindoon-aug-2009-cn-08-500.jpg" data-lightbox="vessel-barge-lines" data-title="Bona Spes at Rindoon Aug 2009"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w9-bona-spes-rindoon-aug-2009-cn-08-500.jpg" alt="Bona Spes at Rindoon Aug 2009" loading="lazy" /></a><figcaption>Bona Spes at Rindoon Aug 2009</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-45m-rocking-and-rolling-dscf1521.jpg" data-lightbox="vessel-barge-lines" data-title="45M thru Naas Locks 2009"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w9-45m-rocking-and-rolling-dscf1521.jpg" alt="45M thru Naas Locks 2009" loading="lazy" /></a><figcaption>45M thru Naas Locks 2009</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-rud-eile-lryc-aug-2009-cn.jpg" data-lightbox="vessel-barge-lines" data-title="Rud Eile at LRYC Aug 2009"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w9-rud-eile-lryc-aug-2009-cn.jpg" alt="Rud Eile at LRYC Aug 2009" loading="lazy" /></a><figcaption>Rud Eile at LRYC Aug 2009</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-magnet-at-coosan-cut-aug-2009-cn.jpg" data-lightbox="vessel-barge-lines" data-title="Magnet at Coosan Aug 2009"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w9-magnet-at-coosan-cut-aug-2009-cn.jpg" alt="Magnet at Coosan Aug 2009" loading="lazy" /></a><figcaption>Magnet at Coosan Aug 2009</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-linquenda-lryc-aug-2009-cn.jpg" data-lightbox="vessel-barge-lines" data-title="Linquenda at LRYC Aug 2009"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w9-linquenda-lryc-aug-2009-cn.jpg" alt="Linquenda at LRYC Aug 2009" loading="lazy" /></a><figcaption>Linquenda at LRYC Aug 2009</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-4e-35m-03-ls.jpg" data-lightbox="vessel-barge-lines" data-title="4E &amp; 35M 2003"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-4e-35m-03-ls.jpg" alt="4E &amp; 35M 2003" loading="lazy" /></a><figcaption>4E &amp; 35M 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-40m-41m-aug-2009-cn.jpg" data-lightbox="vessel-barge-lines" data-title="40M and 41M on Lough Ree Aug 2009"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w9-40m-41m-aug-2009-cn.jpg" alt="40M and 41M on Lough Ree Aug 2009" loading="lazy" /></a><figcaption>40M and 41M on Lough Ree Aug 2009</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-31b-williams-woods-may-2005-bg.jpg" data-lightbox="vessel-barge-lines" data-title="31B Williams &amp; Woods on the Barrow 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-31b-williams-woods-may-2005-bg.jpg" alt="31B Williams &amp; Woods on the Barrow 2005" loading="lazy" /></a><figcaption>31B Williams &amp; Woods on the Barrow 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-31m-sep-06-dscf0118a.jpg" data-lightbox="vessel-barge-lines" data-title="31M Grand Canal 2006"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-31m-sep-06-dscf0118a.jpg" alt="31M Grand Canal 2006" loading="lazy" /></a><figcaption>31M Grand Canal 2006</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-36m-jun-03.jpg" data-lightbox="vessel-barge-lines" data-title="36M Grand Canal 2003"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-36m-jun-03.jpg" alt="36M Grand Canal 2003" loading="lazy" /></a><figcaption>36M Grand Canal 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-42b-snark-near-quivvy-01.jpg" data-lightbox="vessel-barge-lines" data-title="42B Snark near Quivvy 2001"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-42b-snark-near-quivvy-01.jpg" alt="42B Snark near Quivvy 2001" loading="lazy" /></a><figcaption>42B Snark near Quivvy 2001</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-42m-oct-05.jpg" data-lightbox="vessel-barge-lines" data-title="42M 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-42m-oct-05.jpg" alt="42M 2005" loading="lazy" /></a><figcaption>42M 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-49m-at-ballycommon-aug-08.jpg" data-lightbox="vessel-barge-lines" data-title="49M Ye Iron Lung at Ballycommon Aug 2008"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-49m-at-ballycommon-aug-08.jpg" alt="49M Ye Iron Lung at Ballycommon Aug 2008" loading="lazy" /></a><figcaption>49M Ye Iron Lung at Ballycommon Aug 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/goggin-collection-knocknagow-other-photos-w-knocknagow-on-sew-2006-bg-73711710-dhhlku0a.jpg" data-lightbox="vessel-barge-lines" data-title="Knocknagow on SEW 2006"><img src="{static}/images/thumbs/goggin-collection-knocknagow-other-photos-w-knocknagow-on-sew-2006-bg-73711710-dhhlku0a.jpg" alt="Knocknagow on SEW 2006" loading="lazy" /></a><figcaption>Knocknagow on SEW 2006</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-4b-on-river-suck-jun-07.jpg" data-lightbox="vessel-barge-lines" data-title="4B on River Suck 2007"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-4b-on-river-suck-jun-07.jpg" alt="4B on River Suck 2007" loading="lazy" /></a><figcaption>4B on River Suck 2007</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-trust-me-scout-athlone-06-rl.jpg" data-lightbox="vessel-barge-lines" data-title="Trust Me Scout Athlone 2006"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-trust-me-scout-athlone-06-rl.jpg" alt="Trust Me Scout Athlone 2006" loading="lazy" /></a><figcaption>Trust Me Scout Athlone 2006</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-fox-chang-sha-74m-athlone-06-rl.jpg" data-lightbox="vessel-barge-lines" data-title="The Fox, Chang Sha &amp; 74M Athlone 2006"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-fox-chang-sha-74m-athlone-06-rl.jpg" alt="The Fox, Chang Sha &amp; 74M Athlone 2006" loading="lazy" /></a><figcaption>The Fox, Chang Sha &amp; 74M Athlone 2006</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-107b-grand-canal-07-pm.jpg" data-lightbox="vessel-barge-lines" data-title="107B Grand Canal 2007"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-107b-grand-canal-07-pm.jpg" alt="107B Grand Canal 2007" loading="lazy" /></a><figcaption>107B Grand Canal 2007</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-54m-aiseiri-may-03.jpg" data-lightbox="vessel-barge-lines" data-title="54M Aiseiri 2003"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-54m-aiseiri-may-03.jpg" alt="54M Aiseiri 2003" loading="lazy" /></a><figcaption>54M Aiseiri 2003</figcaption></figure>
+</div>
 
-![Schollevaer at Killinure]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-schollevaer-at-killinure.jpg)
-*Schollevaer at Killinure*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Barge Lines |
-| **Category** | Boat Photos |
-
----
-
-### Vessel History
-
-![Schollevaer at Killinure]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-schollevaer-at-killinure.jpg "Schollevaer at Killinure")  
-*Schollevaer at Killinure*
-
-![St Patrick at Kilgarvan 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-st-patrick-at-kilgarvan-2009.jpg "St Patrick at Kilgarvan 2009")  
-*St Patrick at Kilgarvan 2009*
-
-![New Forge at Shannonbridge 2003]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-new-forge-in-shannonbridge-2003.jpg "New Forge at Shannonbridge 2003")  
-*New Forge at Shannonbridge 2003*
-
-![Nieuwe Zorgen on Lake Garadice 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-nieuwe-zorgen-on-lake-garadice-summer-2009-by-giles-byford-sta70858.jpg "Nieuwe Zorgen on Lake Garadice 2009")  
-*Nieuwe Zorgen on Lake Garadice 2009*
-
-![41M & 76M Lough Key 2008]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-41m-76m-lough-key-2008-ls-img-0089.jpg "41M & 76M Lough Key 2008")  
-*41M & 76M Lough Key 2008*
-
-![72M & SinE Shannon Estuary 2008]({static}/images/vessels/old-barges-regenerated-recent-photos-w-72m-sin-e-lighthouse-jul-08-gb.jpg "72M & SinE Shannon Estuary 2008")  
-*72M & SinE Shannon Estuary 2008*
-
-![35M in Castle Harbour Portumna Christmas 2008]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-35m-at-sos-dec-2008-mk-dsc-1599.jpg "35M in Castle Harbour Portumna Christmas 2008")  
-*35M in Castle Harbour Portumna Christmas 2008*
-
-![72M and 68M Aug 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-72m-68m-aug-2009-cn.jpg "72M and 68M Aug 2009")  
-*72M and 68M Aug 2009*
-
-![76M Christmas 2008]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-76m-eos-sos-mk.jpg "76M Christmas 2008")  
-*76M Christmas 2008*
-
-![108B at LRYC Aug 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-108b-lryc-aug-2009-cn.jpg "108B at LRYC Aug 2009")  
-*108B at LRYC Aug 2009*
-
-![Bona Spes at Rindoon Aug 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-bona-spes-rindoon-aug-2009-cn-08-500.jpg "Bona Spes at Rindoon Aug 2009")  
-*Bona Spes at Rindoon Aug 2009*
-
-![45M thru Naas Locks 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-45m-rocking-and-rolling-dscf1521.jpg "45M thru Naas Locks 2009")  
-*45M thru Naas Locks 2009*
-
-![Rud Eile at LRYC Aug 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-rud-eile-lryc-aug-2009-cn.jpg "Rud Eile at LRYC Aug 2009")  
-*Rud Eile at LRYC Aug 2009*
-
-![Magnet at Coosan Aug 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-magnet-at-coosan-cut-aug-2009-cn.jpg "Magnet at Coosan Aug 2009")  
-*Magnet at Coosan Aug 2009*
-
-![Linquenda at LRYC Aug 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-linquenda-lryc-aug-2009-cn.jpg "Linquenda at LRYC Aug 2009")  
-*Linquenda at LRYC Aug 2009*
-
-![4E & 35M 2003]({static}/images/vessels/old-barges-regenerated-recent-photos-w-4e-35m-03-ls.jpg "4E & 35M 2003")  
-*4E & 35M 2003*
-
-![40M and 41M on Lough Ree Aug 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-40m-41m-aug-2009-cn.jpg "40M and 41M on Lough Ree Aug 2009")  
-*40M and 41M on Lough Ree Aug 2009*
-
-![31B Williams & Woods on the Barrow 2005]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-31b-williams-woods-may-2005-bg.jpg "31B Williams & Woods on the Barrow 2005")  
-*31B Williams & Woods on the Barrow 2005*
-
-![31M Grand Canal 2006]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-31m-sep-06-dscf0118a.jpg "31M Grand Canal 2006")  
-*31M Grand Canal 2006*
-
-![36M Grand Canal 2003]({static}/images/vessels/old-barges-regenerated-recent-photos-w-36m-jun-03.jpg "36M Grand Canal 2003")  
-*36M Grand Canal 2003*
-
-![42B Snark near Quivvy 2001]({static}/images/vessels/old-barges-regenerated-recent-photos-w-42b-snark-near-quivvy-01.jpg "42B Snark near Quivvy 2001")  
-*42B Snark near Quivvy 2001*
-
-![42M 2005]({static}/images/vessels/old-barges-regenerated-recent-photos-w-42m-oct-05.jpg "42M 2005")  
-*42M 2005*
-
-![49M Ye Iron Lung at Ballycommon Aug 2008]({static}/images/vessels/old-barges-regenerated-recent-photos-w-49m-at-ballycommon-aug-08.jpg "49M Ye Iron Lung at Ballycommon Aug 2008")  
-*49M Ye Iron Lung at Ballycommon Aug 2008*
-
-![Knocknagow on SEW 2006]({static}/images/vessels/goggin-collection-knocknagow-other-photos-w-knocknagow-on-sew-2006-bg-73711710-dhhlku0a.jpg "Knocknagow on SEW 2006")  
-*Knocknagow on SEW 2006*
-
-![4B on River Suck 2007]({static}/images/vessels/old-barges-regenerated-recent-photos-w-4b-on-river-suck-jun-07.jpg "4B on River Suck 2007")  
-*4B on River Suck 2007*
-
-![Trust Me Scout Athlone 2006]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-trust-me-scout-athlone-06-rl.jpg "Trust Me Scout Athlone 2006")  
-*Trust Me Scout Athlone 2006*
-
-![The Fox, Chang Sha & 74M Athlone 2006]({static}/images/vessels/old-barges-regenerated-recent-photos-w-fox-chang-sha-74m-athlone-06-rl.jpg "The Fox, Chang Sha & 74M Athlone 2006")  
-*The Fox, Chang Sha & 74M Athlone 2006*
-
-![107B Grand Canal 2007]({static}/images/vessels/old-barges-regenerated-recent-photos-w-107b-grand-canal-07-pm.jpg "107B Grand Canal 2007")  
-*107B Grand Canal 2007*
-
-![54M Aiseiri 2003]({static}/images/vessels/old-barges-regenerated-recent-photos-w-54m-aiseiri-may-03.jpg "54M Aiseiri 2003")  
-*54M Aiseiri 2003*
-
-![52M Eustace Robertstown 2002]({static}/images/vessels/old-barges-regenerated-recent-photos-w-52m-eustace-at-robertstown-apr-02.jpg "52M Eustace Robertstown 2002")  
-*52M Eustace Robertstown 2002*
-
-![112B Terrapin exhibited at Bolands Lock]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-112b-terrapin-at-bolands-lock-08-2.jpg "112B Terrapin exhibited at Bolands Lock")  
-*112B Terrapin exhibited at Bolands Lock*
-
-![68M on the Barrow 205]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-68m-on-the-barrow-barrow-2-2005.jpg "68M on the Barrow 205")  
-*68M on the Barrow 205*
-
-![HB2 Dabu on the Barrow 2005]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-dabu-2005-barrow-bagw.jpg "HB2 Dabu on the Barrow 2005")  
-*HB2 Dabu on the Barrow 2005*
-
-![JD McFail - Parcastle - Shannon Harbour 2008]({static}/images/vessels/old-barges-regenerated-recent-photos-w-g-jd-mc-fail-on-way-to-ballinasloe-may-08.jpg "JD McFail - Parcastle - Shannon Harbour 2008")  
-*JD McFail - Parcastle - Shannon Harbour 2008*
-
-![The Bat 2002]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg "The Bat 2002")  
-*The Bat 2002*
-
-![St Ciaran on Barrow 2004]({static}/images/vessels/old-barges-regenerated-recent-photos-w-g-st-ciaran-on-the-barrow-jun-04.jpg "St Ciaran on Barrow 2004")  
-*St Ciaran on Barrow 2004*
-
-![76M Carrick on Shannon 2002]({static}/images/vessels/old-barges-regenerated-recent-photos-w-76m-carrick-02-ls.jpg "76M Carrick on Shannon 2002")  
-*76M Carrick on Shannon 2002*
-
-![Anchor on the Barrow 2005]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-anchor-2005-barrow-2-bagw.jpg "Anchor on the Barrow 2005")  
-*Anchor on the Barrow 2005*
-
-![53M Shruleen Grand Canal 2005]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-53m-shruleen-aug-05.jpg "53M Shruleen Grand Canal 2005")  
-*53M Shruleen Grand Canal 2005*
-
-![78M Graiguenamanagh 2006]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg "78M Graiguenamanagh 2006")  
-*78M Graiguenamanagh 2006*
-
-![45M heading to Scariff July 2004]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-45m-heading-to-scarriff-july-04-gb.jpg "45M heading to Scariff July 2004")  
-*45M heading to Scariff July 2004*
-
-![De Eems Lough Derg 2008]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-de-eems-jun-08-ej.jpg "De Eems Lough Derg 2008")  
-*De Eems Lough Derg 2008*
-
-![Paradijsvogel Lough Derg Jul 2007]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-paradisevoegel-hba-derg-mystery-tour-07.jpg "Paradijsvogel Lough Derg Jul 2007")  
-*Paradijsvogel Lough Derg Jul 2007*
-
-![61M]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-61m-scan10001.jpg "61M")  
-*61M*
-
-![34B Carrick 2002]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-34b-carrick-02-010.jpg "34B Carrick 2002")  
-*34B Carrick 2002*
-
-![74M & 68M Dromaan 2008]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-74m-68m-dromaan-apr-08.jpg "74M & 68M Dromaan 2008")  
-*74M & 68M Dromaan 2008*
-
-![Johanna on Lough Derg 2008]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-johanna-derg-aug-08.jpg "Johanna on Lough Derg 2008")  
-*Johanna on Lough Derg 2008*
-
-![62M ESB Boat 2006]({static}/images/vessels/old-barges-regenerated-recent-photos-w-62m-esb-boat-may-06.jpg "62M ESB Boat 2006")  
-*62M ESB Boat 2006*
-
-![112B Terrapin exhibited at Bolands Lock 2006]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-112b-terrapin-at-bolands-lock-06-3.jpg "112B Terrapin exhibited at Bolands Lock 2006")  
-*112B Terrapin exhibited at Bolands Lock 2006*
-
-![Chang Sha Lough Derg 2001]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-chang-sha-derg-01-cd.jpg "Chang Sha Lough Derg 2001")  
-*Chang Sha Lough Derg 2001*
-
-![70M The Lady Avalon 2002]({static}/images/vessels/old-barges-regenerated-recent-photos-w-70m-nov-02.jpg "70M The Lady Avalon 2002")  
-*70M The Lady Avalon 2002*
-
-![41M 2003]({static}/images/vessels/old-barges-regenerated-recent-photos-3-w-41m-limerick-2003-flour-pickup-020.jpg "41M 2003")  
-*41M 2003*
-
-![Jarra on the Shannon]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-jarra-for-web-page.jpg "Jarra on the Shannon")  
-*Jarra on the Shannon*
-
-![Fermate & Double Dutch Athlone 2006]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-fermate-double-dutch-athlone-jul-06-rl.jpg "Fermate & Double Dutch Athlone 2006")  
-*Fermate & Double Dutch Athlone 2006*
-
-![4E on the Barrow 2005]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-4e-thru-a-lock-barrow-2005.jpg "4E on the Barrow 2005")  
-*4E on the Barrow 2005*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 138`), last updated 2010-12-02. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171030235752/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=138&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-52m-eustace-at-robertstown-apr-02.jpg" data-lightbox="vessel-barge-lines" data-title="52M Eustace Robertstown 2002"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-52m-eustace-at-robertstown-apr-02.jpg" alt="52M Eustace Robertstown 2002" loading="lazy" /></a><figcaption>52M Eustace Robertstown 2002</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-112b-terrapin-at-bolands-lock-08-2.jpg" data-lightbox="vessel-barge-lines" data-title="112B Terrapin exhibited at Bolands Lock"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-112b-terrapin-at-bolands-lock-08-2.jpg" alt="112B Terrapin exhibited at Bolands Lock" loading="lazy" /></a><figcaption>112B Terrapin exhibited at Bolands Lock</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-68m-on-the-barrow-barrow-2-2005.jpg" data-lightbox="vessel-barge-lines" data-title="68M on the Barrow 205"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-68m-on-the-barrow-barrow-2-2005.jpg" alt="68M on the Barrow 205" loading="lazy" /></a><figcaption>68M on the Barrow 205</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-dabu-2005-barrow-bagw.jpg" data-lightbox="vessel-barge-lines" data-title="HB2 Dabu on the Barrow 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-dabu-2005-barrow-bagw.jpg" alt="HB2 Dabu on the Barrow 2005" loading="lazy" /></a><figcaption>HB2 Dabu on the Barrow 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-g-jd-mc-fail-on-way-to-ballinasloe-may-08.jpg" data-lightbox="vessel-barge-lines" data-title="JD McFail - Parcastle - Shannon Harbour 2008"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-g-jd-mc-fail-on-way-to-ballinasloe-may-08.jpg" alt="JD McFail - Parcastle - Shannon Harbour 2008" loading="lazy" /></a><figcaption>JD McFail - Parcastle - Shannon Harbour 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg" data-lightbox="vessel-barge-lines" data-title="The Bat 2002"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg" alt="The Bat 2002" loading="lazy" /></a><figcaption>The Bat 2002</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-g-st-ciaran-on-the-barrow-jun-04.jpg" data-lightbox="vessel-barge-lines" data-title="St Ciaran on Barrow 2004"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-g-st-ciaran-on-the-barrow-jun-04.jpg" alt="St Ciaran on Barrow 2004" loading="lazy" /></a><figcaption>St Ciaran on Barrow 2004</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-76m-carrick-02-ls.jpg" data-lightbox="vessel-barge-lines" data-title="76M Carrick on Shannon 2002"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-76m-carrick-02-ls.jpg" alt="76M Carrick on Shannon 2002" loading="lazy" /></a><figcaption>76M Carrick on Shannon 2002</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-anchor-2005-barrow-2-bagw.jpg" data-lightbox="vessel-barge-lines" data-title="Anchor on the Barrow 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-anchor-2005-barrow-2-bagw.jpg" alt="Anchor on the Barrow 2005" loading="lazy" /></a><figcaption>Anchor on the Barrow 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-53m-shruleen-aug-05.jpg" data-lightbox="vessel-barge-lines" data-title="53M Shruleen Grand Canal 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-53m-shruleen-aug-05.jpg" alt="53M Shruleen Grand Canal 2005" loading="lazy" /></a><figcaption>53M Shruleen Grand Canal 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg" data-lightbox="vessel-barge-lines" data-title="78M Graiguenamanagh 2006"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg" alt="78M Graiguenamanagh 2006" loading="lazy" /></a><figcaption>78M Graiguenamanagh 2006</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-45m-heading-to-scarriff-july-04-gb.jpg" data-lightbox="vessel-barge-lines" data-title="45M heading to Scariff July 2004"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-45m-heading-to-scarriff-july-04-gb.jpg" alt="45M heading to Scariff July 2004" loading="lazy" /></a><figcaption>45M heading to Scariff July 2004</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-de-eems-jun-08-ej.jpg" data-lightbox="vessel-barge-lines" data-title="De Eems Lough Derg 2008"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-de-eems-jun-08-ej.jpg" alt="De Eems Lough Derg 2008" loading="lazy" /></a><figcaption>De Eems Lough Derg 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-paradisevoegel-hba-derg-mystery-tour-07.jpg" data-lightbox="vessel-barge-lines" data-title="Paradijsvogel Lough Derg Jul 2007"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-paradisevoegel-hba-derg-mystery-tour-07.jpg" alt="Paradijsvogel Lough Derg Jul 2007" loading="lazy" /></a><figcaption>Paradijsvogel Lough Derg Jul 2007</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-61m-scan10001.jpg" data-lightbox="vessel-barge-lines" data-title="61M"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-61m-scan10001.jpg" alt="61M" loading="lazy" /></a><figcaption>61M</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-34b-carrick-02-010.jpg" data-lightbox="vessel-barge-lines" data-title="34B Carrick 2002"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-34b-carrick-02-010.jpg" alt="34B Carrick 2002" loading="lazy" /></a><figcaption>34B Carrick 2002</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-74m-68m-dromaan-apr-08.jpg" data-lightbox="vessel-barge-lines" data-title="74M &amp; 68M Dromaan 2008"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-74m-68m-dromaan-apr-08.jpg" alt="74M &amp; 68M Dromaan 2008" loading="lazy" /></a><figcaption>74M &amp; 68M Dromaan 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-johanna-derg-aug-08.jpg" data-lightbox="vessel-barge-lines" data-title="Johanna on Lough Derg 2008"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-johanna-derg-aug-08.jpg" alt="Johanna on Lough Derg 2008" loading="lazy" /></a><figcaption>Johanna on Lough Derg 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-62m-esb-boat-may-06.jpg" data-lightbox="vessel-barge-lines" data-title="62M ESB Boat 2006"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-62m-esb-boat-may-06.jpg" alt="62M ESB Boat 2006" loading="lazy" /></a><figcaption>62M ESB Boat 2006</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-112b-terrapin-at-bolands-lock-06-3.jpg" data-lightbox="vessel-barge-lines" data-title="112B Terrapin exhibited at Bolands Lock 2006"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-112b-terrapin-at-bolands-lock-06-3.jpg" alt="112B Terrapin exhibited at Bolands Lock 2006" loading="lazy" /></a><figcaption>112B Terrapin exhibited at Bolands Lock 2006</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-chang-sha-derg-01-cd.jpg" data-lightbox="vessel-barge-lines" data-title="Chang Sha Lough Derg 2001"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-chang-sha-derg-01-cd.jpg" alt="Chang Sha Lough Derg 2001" loading="lazy" /></a><figcaption>Chang Sha Lough Derg 2001</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-70m-nov-02.jpg" data-lightbox="vessel-barge-lines" data-title="70M The Lady Avalon 2002"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-70m-nov-02.jpg" alt="70M The Lady Avalon 2002" loading="lazy" /></a><figcaption>70M The Lady Avalon 2002</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-3-w-41m-limerick-2003-flour-pickup-020.jpg" data-lightbox="vessel-barge-lines" data-title="41M 2003"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-3-w-41m-limerick-2003-flour-pickup-020.jpg" alt="41M 2003" loading="lazy" /></a><figcaption>41M 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-jarra-for-web-page.jpg" data-lightbox="vessel-barge-lines" data-title="Jarra on the Shannon"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-jarra-for-web-page.jpg" alt="Jarra on the Shannon" loading="lazy" /></a><figcaption>Jarra on the Shannon</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-fermate-double-dutch-athlone-jul-06-rl.jpg" data-lightbox="vessel-barge-lines" data-title="Fermate &amp; Double Dutch Athlone 2006"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-fermate-double-dutch-athlone-jul-06-rl.jpg" alt="Fermate &amp; Double Dutch Athlone 2006" loading="lazy" /></a><figcaption>Fermate &amp; Double Dutch Athlone 2006</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-4e-thru-a-lock-barrow-2005.jpg" data-lightbox="vessel-barge-lines" data-title="4E on the Barrow 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-4e-thru-a-lock-barrow-2005.jpg" alt="4E on the Barrow 2005" loading="lazy" /></a><figcaption>4E on the Barrow 2005</figcaption></figure>
+</div>

@@ -1,13 +1,20 @@
-Title: 41M – GCC Canal Boat – Dublin 1927 – Heritage Boat Association (2020–2026 WordPress Edition)
+Title: 41M – GCC Canal Boat – Dublin 1927 (2020–2026 WordPress Edition)
 Date: 2026-05-12
 Slug: archive/vessels/wordpress-2020-2026/essential-grid-41m-gcc-canal-boat-dublin-1927
 Save_as: archive/vessels/wordpress-2020-2026/essential-grid-41m-gcc-canal-boat-dublin-1927/index.html
 URL: archive/vessels/wordpress-2020-2026/essential-grid-41m-gcc-canal-boat-dublin-1927/index.html
 Template: page
+Summary: 41M – GCC Canal Boat – Dublin 1927 Home Blog 41M – GCC Canal Boat – Dublin 1927 + SEPTEMBER 20, 2017 + 0 COMMENTS 41M – GCC Canal Boat – Dublin 1927 41M was...
 
-[&larr; Back to 2020–2026 WordPress Vessel Captures]({filename}/archive/vessels/wordpress-2020-2026/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
+</nav>
 
-> **Archival Note:** Preserved from the 2020–2026 WordPress edition of `heritageboatassociation.ie` (`essential_grid/41m-gcc-canal-boat-dublin-1927`).
+<div class="archival-notice">
+  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/41m-gcc-canal-boat-dublin-1927/</code>.
+</div>
 
 # 41M – GCC Canal Boat – Dublin 1927
 
@@ -18,7 +25,11 @@ Template: page
 * + SEPTEMBER 20, 2017
   + [0 COMMENTS](http://www.heritageboatassociation.ie/essential_grid/41m-gcc-canal-boat-dublin-1927/#respond "0 COMMENTS")
 
-  [![]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-41m-tn.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-41M-tn.jpg "41M – GCC Canal Boat – Dublin 1927")
+  [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-41m-tn.jpg" data-lightbox="wp-essential-grid-41m-gcc-canal-boat-dublin-1927" data-title=""><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-41m-tn.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-41M-tn.jpg "41M – GCC Canal Boat – Dublin 1927")
 
   ## [41M – GCC Canal Boat – Dublin 1927](http://www.heritageboatassociation.ie/essential_grid/41m-gcc-canal-boat-dublin-1927/ "41M – GCC Canal Boat – Dublin 1927")
 

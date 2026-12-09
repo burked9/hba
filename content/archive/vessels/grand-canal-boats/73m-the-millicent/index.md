@@ -4,37 +4,33 @@ Modified: 2010-12-03
 Slug: archive/vessels/grand-canal-boats/73m-the-millicent
 Save_as: archive/vessels/grand-canal-boats/73m-the-millicent/index.html
 URL: archive/vessels/grand-canal-boats/73m-the-millicent/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 73M was built in Dublin for the Grand Canal Company by Vickers in 1936. She worked on the Grand Canal, Shannon and Barrow carrying general cargo which included...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 73M
 Built_By: Vickers (Ireland) Ltd
 Year_Built: 1936
+Construction: Steel
+Length: 61' 6"
+Beam: 13' 1.5"
+Payload: 61 tons
+Draft: 4' 5"
+Weighed: Killaloe 1936
+Engine: Bolinder E Type Diesel Engine
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/73m.jpg
+Hero_Thumb: /images/thumbs/73m.jpg
+Hero_Caption: 73M
+Article_ID: 98
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=98&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000706/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=98&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![73M]({static}/images/vessels/73m.jpg)
-*73M*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 73M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Vickers (Ireland) Ltd |
-| **Year Built** | 1936 |
-| **Length** | 61' 6" |
-| **Beam** | 13' 1.5" |
-| **Payload** | 61 tons |
-| **Draft** | 4' 5" |
-| **Weighed** | Killaloe 1936 |
-| **Engine** | Bolinder E Type Diesel Engine |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: 72M - GCC Canal Boat - Dublin 1936
+Prev_URL: /archive/vessels/grand-canal-boats/72m/index.html
+Next_Title: 74M - GCC Canal Boat - Dublin 1936
+Next_URL: /archive/vessels/grand-canal-boats/74m/index.html
 
 73M was built in Dublin for the Grand Canal Company by Vickers in 1936. She worked on the Grand Canal, Shannon and Barrow carrying general cargo which included porter. It's the porter connection which leads to these boats being incorrectly referenced as Guinness Boats.
 
@@ -45,6 +41,3 @@ John Weaving's barge, 'The Talisman' also known as 'The Peter Farrell' had a pil
 He brought her up the Grand Canal to Dublin around 1976 and purchased a bar licence for her. He then took people on short trips along the canal in the Baggot Street and Mespil Road area. He had to give up this venture after a year as Dublin was just too dangerous to keep a boat so he took it back to the quay wall in Athlone.
 
 Gerry lived on her there while he converted 56M and then 29B. He travelled all over the Shannon with 73M for holidays and often took in a rally or two along the way. In the late eighties he sold her to Ronnie Gallagher who eventually brought it to Hazlehatch. In the mid 1990's Ronny sold it to Paul McCormack who lived on it for a few years. The current owner has her since around 2000.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 98`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031000706/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=98&Itemid=64)*

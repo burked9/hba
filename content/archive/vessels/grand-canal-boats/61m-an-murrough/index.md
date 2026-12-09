@@ -4,38 +4,33 @@ Modified: 2010-12-03
 Slug: archive/vessels/grand-canal-boats/61m-an-murrough
 Save_as: archive/vessels/grand-canal-boats/61m-an-murrough/index.html
 URL: archive/vessels/grand-canal-boats/61m-an-murrough/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: William Macmillan of the Ringsend Dockyard Company built the 61M in 1929. She was then delivered to Killaloe by Harry Moran to be measured and weighed by Dennis...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 61M
 Built_By: Ringsend Dockyard Company
 Year_Built: 1929
+Construction: Riveted Steel
+Length: 61' 9"
+Beam: 13' 2"
+Payload: 60 tons
+Draft: 4' 5.75"
+Weighed: Killaloe 1929
+Engine: Bolinder E Type, 15 HP / Perkins 6354
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/61m.jpg
+Hero_Thumb: /images/thumbs/61m.jpg
+Hero_Caption: 61M on the Nore
+Article_ID: 13
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=13&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001650/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=13&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![61M on the Nore]({static}/images/vessels/61m.jpg)
-*61M on the Nore*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 61M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Ringsend Dockyard Company |
-| **Year Built** | 1929 |
-| **Construction** | Riveted Steel |
-| **Length** | 61' 9" |
-| **Beam** | 13' 2" |
-| **Payload** | 60 tons |
-| **Draft** | 4' 5.75" |
-| **Weighed** | Killaloe 1929 |
-| **Engine** | Bolinder E Type, 15 HP / Perkins 6354 |
-
----
-
-### Vessel History
+Alternate_Editions: Spring 2007 Draft|/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw61manmurrough/index.html
+Prev_Title: 60M - Eureka - GCC Canal Boat - Dublin 1929
+Prev_URL: /archive/vessels/grand-canal-boats/60m-eureka/index.html
+Next_Title: 62M - GCC Canal Boat - Dublin 1929
+Next_URL: /archive/vessels/grand-canal-boats/62m/index.html
 
 William Macmillan of the Ringsend Dockyard Company built the 61M in 1929. She was then delivered to Killaloe by Harry Moran to be measured and weighed by Dennis Crowe on the 5th of September 1929. She measured 61’ 6", Beam 13’ 2", the height of her stem and stern was 6’ 5". Her draft unloaded and without ballast was 1’ 5 ¾ " and 4’ 6" loaded with 62 tonnes of cargo. The 61M was designed slightly differently from the standard ‘M’ barge as an experiment. The Grand Canal Company (GCC) in an effort to boost freight profits decided to attempt to carry an extra layer of firkins of Guinness in the hold. Her freeboard is approximately 9" higher than the standard M Boat. Obviously the experiment was not successful, as they did not continue with the alteration to the boats that followed her.
 
@@ -109,16 +104,7 @@ An Murrough has no electrical lighting, we have used gas lights and candles for 
 
 An Murrough’s Home Port is Salmon Harbour situated in Dromineer Bay and since September 1995 we have spent our time based from there simply "messing about on the river". [61M's Site](http://murrough.org/index.html)
 
-![61M & 64M with a load for the Athlone Woollen Mills]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-61m-64m-athlone-wool-mills-working-scan100003.jpg "61M & 64M with a load for the Athlone Woollen Mills")  
-*61M & 64M with a load for the Athlone Woollen Mills*
-
-![61M approaching Lady Craigavon Bridge 2006]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-61-m-approaching-lady-c-bridge-2005-jl.jpg "61M approaching Lady Craigavon Bridge 2006")  
-*61M approaching Lady Craigavon Bridge 2006*
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Spring 2007: vesselsCMCW61MAnMurrough (`HBASiteSpring2007__vesselsCMCW61MAnMurrough.htm`)]({filename}/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw61manmurrough/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 13`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001650/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=13&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-61m-64m-athlone-wool-mills-working-scan100003.jpg" data-lightbox="vessel-61m-an-murrough" data-title="61M &amp; 64M with a load for the Athlone Woollen Mills"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-61m-64m-athlone-wool-mills-working-scan100003.jpg" alt="61M &amp; 64M with a load for the Athlone Woollen Mills" loading="lazy" /></a><figcaption>61M &amp; 64M with a load for the Athlone Woollen Mills</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-61-m-approaching-lady-c-bridge-2005-jl.jpg" data-lightbox="vessel-61m-an-murrough" data-title="61M approaching Lady Craigavon Bridge 2006"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-61-m-approaching-lady-c-bridge-2005-jl.jpg" alt="61M approaching Lady Craigavon Bridge 2006" loading="lazy" /></a><figcaption>61M approaching Lady Craigavon Bridge 2006</figcaption></figure>
+</div>

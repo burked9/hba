@@ -4,33 +4,37 @@ Modified: 2011-04-22
 Slug: archive/vessels/wooden-barges-and-boats/snocat-shamrock-catamaran-hamble-southampton-1960
 Save_as: archive/vessels/wooden-barges-and-boats/snocat-shamrock-catamaran-hamble-southampton-1960/index.html
 URL: archive/vessels/wooden-barges-and-boats/snocat-shamrock-catamaran-hamble-southampton-1960/index.html
-Template: page
-Category: Wooden Barges and Boats
+Template: vessel_detail
+Summary: Lough Erne 2006 Snocat’s Pedigree Snocat (pronounced snow-cat) was designed by Bill O’Brien who was famous for many ocean going, racing and pleasurecraft,...
+Vessel_Category: Wooden Barges and Boats
+Vessel_Category_Slug: wooden-barges-and-boats
 Reg_Number: Snocat
-Built_By: 
+Built_By: Hawker Siddeley
 Year_Built: 1960
+Construction: Steel
+Length: 22 ft
+Beam: 13 ft
+Payload: 
+Draft: 1.5 ft
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/boats-regenerated-recent-photos-w-snocat-lough-erne.jpg
+Hero_Thumb: /images/thumbs/boats-regenerated-recent-photos-w-snocat-lough-erne.jpg
+Hero_Caption: Lough Erne 2006
+Article_ID: 418
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=418&Itemid=64%20
 Wayback_URL: https://web.archive.org/web/20171101011028/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=418&Itemid=64%20
+Alternate_Editions: 
+Prev_Title: Santa Cristina - Pleasure Yacht - Suffolk Broads 1961
+Prev_URL: /archive/vessels/wooden-barges-and-boats/santa-cristina-pleasure-yacht-suffolk-broads-1961/index.html
+Next_Title: Vicki May - Gentleman's Motor Cruiser - Norfolk Broads 1930
+Next_URL: /archive/vessels/wooden-barges-and-boats/vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930/index.html
 
-[&larr; Back to Wooden Barges and Boats]({filename}/archive/vessels/wooden-barges-and-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Lough Erne 2006]({static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lough-erne.jpg)
-*Lough Erne 2006*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Snocat |
-| **Category** | Wooden Barges and Boats |
-| **Year Built** | 1960 |
-
----
-
-### Vessel History
-
-![Lough Erne 2006]({static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lough-erne.jpg "Lough Erne 2006")  
-*Lough Erne 2006*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lough-erne.jpg" data-lightbox="vessel-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="Lough Erne 2006"><img src="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lough-erne.jpg" alt="Lough Erne 2006" loading="lazy" /></a><figcaption>Lough Erne 2006</figcaption></figure>
+</div>
 
 Snocat’s Pedigree
 
@@ -46,11 +50,10 @@ My History with Snocat
 
 I had been out for a walk in Lowtown where I came across Snocat in the back of the boatyard. She was in a very sorry state, having been left sitting in the back of the yard for four years. She had about two feet of rain water in each hull.
 
-![Lowtown 1991]({static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lowtown-1.jpg "Lowtown 1991")  
-*Lowtown 1991*
-
-![WIP Lowtown 1992]({static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lowtown-2.jpg "WIP Lowtown 1992")  
-*WIP Lowtown 1992*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lowtown-1.jpg" data-lightbox="vessel-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="Lowtown 1991"><img src="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lowtown-1.jpg" alt="Lowtown 1991" loading="lazy" /></a><figcaption>Lowtown 1991</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lowtown-2.jpg" data-lightbox="vessel-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="WIP Lowtown 1992"><img src="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lowtown-2.jpg" alt="WIP Lowtown 1992" loading="lazy" /></a><figcaption>WIP Lowtown 1992</figcaption></figure>
+</div>
 
 I bought her two weeks later, it was September 1991. Snocat is built of marine ply glued and screwed together. The hull sides are ¼ inch ply, below the water is ⅜ inch ply. The decks and cabin top are all ⅜ inch ply. That winter I started what seemed a daunting task of getting her ready for the water again. I replaced half of one side, the opposite side deck, the soles in the two hull and the cockpit sole. I redesigned the cockpit lockers to cover the steering system. She was also completely repainted outside and most of the interior. There was a lot of help from friends and family. She was launched in early June of 1992 and we motored down the Grand Canal to Shannon Harbour in time for the rally, then later to the Lough Derg rally.
 
@@ -58,11 +61,10 @@ Nearly every winter I tackle a different area. I replaced the wing between the b
 
 steel tillers in 1993 as the previous timber ones I’d made were too bulky and would not allow enough steering. I also arranged for the outboard to steer for better manoeuvrability. The ply at the front of the cabin sole that curves up to meet the foredeck I re-sheeted in 1996. The galley was redesigned in 1997 and a new stock made for the port rudder. During the spring of 2007 I finally got around to replacing her roof with all new marine ply and coated with West System. I was quite amazed how rotten it was, it all came off in little bits. I had often jumped down from the top of locks on to it; I was lucky I never went through! Each year there are always ongoing repairs and painting to be done.
 
-![Lough Derg]({static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lough-derg.jpg "Lough Derg")  
-*Lough Derg*
-
-![Crom 2010]({static}/images/vessels/boats-regenerated-recent-photos-w-50-snocat-by-tb.jpg "Crom 2010")  
-*Crom 2010*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lough-derg.jpg" data-lightbox="vessel-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="Lough Derg"><img src="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lough-derg.jpg" alt="Lough Derg" loading="lazy" /></a><figcaption>Lough Derg</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-50-snocat-by-tb.jpg" data-lightbox="vessel-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="Crom 2010"><img src="{static}/images/vessels/boats-regenerated-recent-photos-w-50-snocat-by-tb.jpg" alt="Crom 2010" loading="lazy" /></a><figcaption>Crom 2010</figcaption></figure>
+</div>
 
 When summer comes around she has always been ready to go. Most summers I have sailed her around Lough Ree and Lough Derg. I have also sailed her on Lough Allen a number of times. Two summers have been spent on the Erne Lakes and up as far as Beleek. Because of her shallow draught she can sneak into a lot of quiet, sheltered places and is no problem along the canals either.
 
@@ -72,35 +74,10 @@ In the summer 0f 2008 I finally got to bring her down to Limerick and Foynes. Th
 
 © Owner and Skipper: Victor Henry.
 
-|  |  |
-| --- | --- |
-| Year of Build | 1960 |
-| Designed by | Bill O'Brien |
-| Built by | Hawker Siddeley |
-| Class | Shamrock Catamaran |
-| Place of Origin | Hamble, Southampton |
-| LOA | 22 ft |
-| Beam | 13 ft |
-| Depth | 1.5 ft |
-| Weight | 1 ton |
-| Mast height from deck | 27 ft |
-| Sail area (Jib & Main) | 300 sq ft |
-| Spinnaker | 200 sq ft |
-
-![Snocat and 68M on River Nore]({static}/images/vessels/boats-regenerated-recent-photos-w-snocat-68m-on-river-nore-2005-pm.jpg "Snocat and 68M on River Nore")  
-*Snocat and 68M on River Nore*
-
-![Shannon Estuary]({static}/images/vessels/boats-regenerated-recent-photos-w-sno-cat-shannon-estuary-jul-08.jpg "Shannon Estuary")  
-*Shannon Estuary*
-
-![Locking down at St Mullins with help from some friends]({static}/images/vessels/boats-regenerated-recent-photos-w-snocat-locking-down-at-st-mullins-2005.jpg "Locking down at St Mullins with help from some friends")  
-*Locking down at St Mullins with help from some friends*
-
-![Lough Key]({static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lough-key.jpg "Lough Key")  
-*Lough Key*
-
-![Monasterevin]({static}/images/vessels/boats-regenerated-recent-photos-w-snocat-2005-monasterevan-bagw.jpg "Monasterevin")  
-*Monasterevin*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 418`), last updated 2011-04-22. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171101011028/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=418&Itemid=64%20)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-68m-on-river-nore-2005-pm.jpg" data-lightbox="vessel-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="Snocat and 68M on River Nore"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-snocat-68m-on-river-nore-2005-pm.jpg" alt="Snocat and 68M on River Nore" loading="lazy" /></a><figcaption>Snocat and 68M on River Nore</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-sno-cat-shannon-estuary-jul-08.jpg" data-lightbox="vessel-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="Shannon Estuary"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-sno-cat-shannon-estuary-jul-08.jpg" alt="Shannon Estuary" loading="lazy" /></a><figcaption>Shannon Estuary</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-locking-down-at-st-mullins-2005.jpg" data-lightbox="vessel-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="Locking down at St Mullins with help from some friends"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-snocat-locking-down-at-st-mullins-2005.jpg" alt="Locking down at St Mullins with help from some friends" loading="lazy" /></a><figcaption>Locking down at St Mullins with help from some friends</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lough-key.jpg" data-lightbox="vessel-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="Lough Key"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-snocat-lough-key.jpg" alt="Lough Key" loading="lazy" /></a><figcaption>Lough Key</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-2005-monasterevan-bagw.jpg" data-lightbox="vessel-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="Monasterevin"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-snocat-2005-monasterevan-bagw.jpg" alt="Monasterevin" loading="lazy" /></a><figcaption>Monasterevin</figcaption></figure>
+</div>

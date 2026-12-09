@@ -1,19 +1,29 @@
-Title: Vessel 34B (2004–2007 Early Archive)
+Title: Vessel 34B (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vessels34b
 Save_as: archive/vessels/early-archive-2004-2007/vessels34b/index.html
 URL: archive/vessels/early-archive-2004-2007/vessels34b/index.html
 Template: page
+Summary: History Of Canal Boat 34 B 34Bsallins1939Small 34B in Sallins, 1939 34Bbolandslockgc120604 34B near Bolands Lock, Grand Canal, June 2004 . Canal Boat 34 B was...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vessels34B.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels34B.htm</code>).
+</div>
 
 **History Of Canal Boat 34 B**
-![34Bsallins1939Small]({static}/images/vessels/34bsallins1939small.jpg)
+
+<figure class="archive-figure"><a href="{static}/images/vessels/34bsallins1939small.jpg" data-lightbox="early-vessels34b" data-title="34Bsallins1939Small"><img src="{static}/images/vessels/34bsallins1939small.jpg" alt="34Bsallins1939Small" loading="lazy" /></a><figcaption>34Bsallins1939Small</figcaption></figure>
+
 **34B in Sallins,  1939**
 
-![34Bbolandslockgc120604]({static}/images/vessels/34bbolandslockgc120604.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/34bbolandslockgc120604.gif" data-lightbox="early-vessels34b" data-title="34Bbolandslockgc120604"><img src="{static}/images/vessels/34bbolandslockgc120604.gif" alt="34Bbolandslockgc120604" loading="lazy" /></a><figcaption>34Bbolandslockgc120604</figcaption></figure>
+
 **34B near Bolands Lock, Grand
 Canal, June 2004**.
 

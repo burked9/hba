@@ -4,33 +4,37 @@ Modified: 2011-09-08
 Slug: archive/vessels/other-vessels/j-d-mcfaul-parcastle-duker-northwich-1952
 Save_as: archive/vessels/other-vessels/j-d-mcfaul-parcastle-duker-northwich-1952/index.html
 URL: archive/vessels/other-vessels/j-d-mcfaul-parcastle-duker-northwich-1952/index.html
-Template: page
-Category: Other Vessels
+Template: vessel_detail
+Summary: Parcastle at the Centenary Celebrations of the Bridgewater Canal in 1962 The J D McFaul, a Duker barge, originally named Parcastle was built in 1952 by Pimblotts in...
+Vessel_Category: Other Vessels
+Vessel_Category_Slug: other-vessels
 Reg_Number: J D McFaul (Parcastle)
 Built_By: 
 Year_Built: 1952
+Construction: 
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Gardner
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/old-barges-regenerated-recent-photos-5-w-j-d-parcastle-worsley-bridgewater-bicentenary-1962.jpg
+Hero_Thumb: /images/thumbs/old-barges-regenerated-recent-photos-5-w-j-d-parcastle-worsley-bridgewater-bicentenary-1962.jpg
+Hero_Caption: Parcastle at the Centenary Celebrations of the Bridgewater Canal in 1962
+Article_ID: 360
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=360&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003359/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=360&Itemid=64
+Alternate_Editions: 
+Prev_Title: Ferry King - Passenger Steam Boat - Gosport 1918
+Prev_URL: /archive/vessels/other-vessels/ferry-king-passenger-steam-boat-gosport-1918/index.html
+Next_Title: Lough Neagh - Sand Barges - Various
+Next_URL: /archive/vessels/other-vessels/lough-neagh-sand-barges-various/index.html
 
-[&larr; Back to Other Vessels]({filename}/archive/vessels/other-vessels/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Parcastle at the Centenary Celebrations of the Bridgewater Canal in 1962]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-j-d-parcastle-worsley-bridgewater-bicentenary-1962.jpg)
-*Parcastle at the Centenary Celebrations of the Bridgewater Canal in 1962*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | J D McFaul (Parcastle) |
-| **Category** | Other Vessels |
-| **Year Built** | 1952 |
-
----
-
-### Vessel History
-
-![Parcastle at the Centenary Celebrations of the Bridgewater Canal in 1962]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-j-d-parcastle-worsley-bridgewater-bicentenary-1962.jpg "Parcastle at the Centenary Celebrations of the Bridgewater Canal in 1962")  
-*Parcastle at the Centenary Celebrations of the Bridgewater Canal in 1962*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-j-d-parcastle-worsley-bridgewater-bicentenary-1962.jpg" data-lightbox="vessel-j-d-mcfaul-parcastle-duker-northwich-1952" data-title="Parcastle at the Centenary Celebrations of the Bridgewater Canal in 1962"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-j-d-parcastle-worsley-bridgewater-bicentenary-1962.jpg" alt="Parcastle at the Centenary Celebrations of the Bridgewater Canal in 1962" loading="lazy" /></a><figcaption>Parcastle at the Centenary Celebrations of the Bridgewater Canal in 1962</figcaption></figure>
+</div>
 
 The J D McFaul, a Duker barge, originally named Parcastle was built in 1952 by Pimblotts in Northwich for the Manchester Ship Canal Company. The specifications were length 70ft 10ins, width 14ft 10ins and keel to main deck 6ft 5 ins. She was fitted with a four cylinder Gardner diesel engine and a four bladed 36in diameter prop. She was designed to carry 80 tons and tow a dumb barge carrying 100 tons.
 
@@ -64,23 +68,11 @@ We unloaded the ballast in the next week or so, dry docked her and embarked on t
 
 © John Duffy
 
-![Parcastle trading in 1972]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-parcastle-1972.jpg "Parcastle trading in 1972")  
-*Parcastle trading in 1972*
-
-![Parcastle s trading account]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-parcastle-trading-account-over-20-days.jpg "Parcastle s trading account")  
-*Parcastle s trading account*
-
-![Parcastle and other Dukers on their last day of trading to Kellogs 1974]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-parcastle-and-other-dukers-last-day-of-trade-1974.jpg "Parcastle and other Dukers on their last day of trading to Kellogs 1974")  
-*Parcastle and other Dukers on their last day of trading to Kellogs 1974*
-
-![Dukers moored up in 1975]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-parcastle-and-other-dukers-at-frodsham-in-1975.jpg "Dukers moored up in 1975")  
-*Dukers moored up in 1975*
-
-![JD Mc Faul on Lough Erne in 2003]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-jd-mcfaul-parcastle-on-lough-erne.jpg "JD Mc Faul on Lough Erne in 2003")  
-*JD Mc Faul on Lough Erne in 2003*
-
-![JD McFaul moored in Shannon Harbour]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-jd-mcfaul-parcastle-shannon-harbour.jpg "JD McFaul moored in Shannon Harbour")  
-*JD McFaul moored in Shannon Harbour*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 360`), last updated 2011-09-08. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031003359/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=360&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-parcastle-1972.jpg" data-lightbox="vessel-j-d-mcfaul-parcastle-duker-northwich-1952" data-title="Parcastle trading in 1972"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-parcastle-1972.jpg" alt="Parcastle trading in 1972" loading="lazy" /></a><figcaption>Parcastle trading in 1972</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-parcastle-trading-account-over-20-days.jpg" data-lightbox="vessel-j-d-mcfaul-parcastle-duker-northwich-1952" data-title="Parcastle s trading account"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-parcastle-trading-account-over-20-days.jpg" alt="Parcastle s trading account" loading="lazy" /></a><figcaption>Parcastle s trading account</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-parcastle-and-other-dukers-last-day-of-trade-1974.jpg" data-lightbox="vessel-j-d-mcfaul-parcastle-duker-northwich-1952" data-title="Parcastle and other Dukers on their last day of trading to Kellogs 1974"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-parcastle-and-other-dukers-last-day-of-trade-1974.jpg" alt="Parcastle and other Dukers on their last day of trading to Kellogs 1974" loading="lazy" /></a><figcaption>Parcastle and other Dukers on their last day of trading to Kellogs 1974</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-parcastle-and-other-dukers-at-frodsham-in-1975.jpg" data-lightbox="vessel-j-d-mcfaul-parcastle-duker-northwich-1952" data-title="Dukers moored up in 1975"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-parcastle-and-other-dukers-at-frodsham-in-1975.jpg" alt="Dukers moored up in 1975" loading="lazy" /></a><figcaption>Dukers moored up in 1975</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-jd-mcfaul-parcastle-on-lough-erne.jpg" data-lightbox="vessel-j-d-mcfaul-parcastle-duker-northwich-1952" data-title="JD Mc Faul on Lough Erne in 2003"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-jd-mcfaul-parcastle-on-lough-erne.jpg" alt="JD Mc Faul on Lough Erne in 2003" loading="lazy" /></a><figcaption>JD Mc Faul on Lough Erne in 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-jd-mcfaul-parcastle-shannon-harbour.jpg" data-lightbox="vessel-j-d-mcfaul-parcastle-duker-northwich-1952" data-title="JD McFaul moored in Shannon Harbour"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-jd-mcfaul-parcastle-shannon-harbour.jpg" alt="JD McFaul moored in Shannon Harbour" loading="lazy" /></a><figcaption>JD McFaul moored in Shannon Harbour</figcaption></figure>
+</div>

@@ -4,38 +4,33 @@ Modified: 2010-12-03
 Slug: archive/vessels/grand-canal-boats/71m
 Save_as: archive/vessels/grand-canal-boats/71m/index.html
 URL: archive/vessels/grand-canal-boats/71m/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: Built by Vickers 71M was one ofthe last batch of M barges delivered to the Grand Canal Company in 1937. She, like the other M barges, carried general cargo...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 71M
 Built_By: Vickers (Ireland) Ltd
 Year_Built: 1936
+Construction: Riveted Steel
+Length: 61' 6"
+Beam: 13' 1.5"
+Payload: 61 tons
+Draft: 4' 5.25"
+Weighed: Killaloe 1936
+Engine: Bolinder E Type, 15 HP Ford Thornycroft 6.251t
+Former_Names: 
+Home_Base: Lough Derg
 Hero_Image: /images/vessels/71m.jpg
+Hero_Thumb: /images/thumbs/71m.jpg
+Hero_Caption: 71M
+Article_ID: 96
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=96&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000744/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=96&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![71M]({static}/images/vessels/71m.jpg)
-*71M*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 71M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Vickers (Ireland) Ltd |
-| **Year Built** | 1936 |
-| **Construction** | Riveted Steel |
-| **Length** | 61' 6" |
-| **Beam** | 13' 1.5" |
-| **Payload** | 61 tons |
-| **Draft** | 4' 5.25" |
-| **Weighed** | Killaloe 1936 |
-| **Engine** | Bolinder E Type, 15 HP Ford Thornycroft 6.251t |
-
----
-
-### Vessel History
+Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vessels71m/index.html;;2004 Static Edition|/archive/vessels/early-archive-2004-2007/vessels71mlargephotos/index.html
+Prev_Title: 70M - Lady Avalon - GCC Canal Boat - Dublin 1936
+Prev_URL: /archive/vessels/grand-canal-boats/70m-lady-avalon/index.html
+Next_Title: 72M - GCC Canal Boat - Dublin 1936
+Next_URL: /archive/vessels/grand-canal-boats/72m/index.html
 
 Built by Vickers 71M was one ofthe last batch of M barges delivered to the Grand Canal Company in 1937. She, like the other M barges, carried general cargo throughout the navigation but had the had the distinction of taking the shortcut over Bestfield Weir on the Barrow when the river was in flood. Tom Connolly was the skipper accompanied by his brother John ("Squaw") and brother in law Dick "Nessan" Redmond.
 
@@ -56,17 +51,7 @@ After that were Pat Doyle (Skipper). Mick Tierney (Engineman) and John Doyle (De
 
 Other crew members that were supposed to have worked on her were Mick Conroy, Billy Clinton and Joe Connolly. Christy "Gent" McDermott was supposed to have been skipper on her for a while and Paddy McDermott was a greaser at one stage.
 
-![70M & 71M at Lowtown]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg "70M & 71M at Lowtown")  
-*70M & 71M at Lowtown*
-
-![71M in James Street Harbour]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-71m-guinness9-1.jpg "71M in James Street Harbour")  
-*71M in James Street Harbour*
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Vessel 71M (`vessels71M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels71m/index.md)
-- [Vessel 71Mlargephotos (`vessels71Mlargephotos.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels71mlargephotos/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 96`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031000744/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=96&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg" data-lightbox="vessel-71m" data-title="70M &amp; 71M at Lowtown"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg" alt="70M &amp; 71M at Lowtown" loading="lazy" /></a><figcaption>70M &amp; 71M at Lowtown</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-71m-guinness9-1.jpg" data-lightbox="vessel-71m" data-title="71M in James Street Harbour"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-71m-guinness9-1.jpg" alt="71M in James Street Harbour" loading="lazy" /></a><figcaption>71M in James Street Harbour</figcaption></figure>
+</div>

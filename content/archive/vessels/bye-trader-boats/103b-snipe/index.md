@@ -4,32 +4,33 @@ Modified: 2011-02-10
 Slug: archive/vessels/bye-trader-boats/103b-snipe
 Save_as: archive/vessels/bye-trader-boats/103b-snipe/index.html
 URL: archive/vessels/bye-trader-boats/103b-snipe/index.html
-Template: page
-Category: Bye-Trader Boats
+Template: vessel_detail
+Summary: 103B was built in 1928 for the Grand Canal Company but the order was cancelled. It was subsequently sold to Thomas McDermott of Ticknevin in 1930. 103B and 118B are...
+Vessel_Category: Bye-Trader Boats
+Vessel_Category_Slug: bye-trader-boats
 Reg_Number: 103B
 Built_By: 
 Year_Built: 1928
+Construction: 
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/103b.jpg
+Hero_Thumb: /images/thumbs/103b.jpg
+Hero_Caption: 103B
+Article_ID: 105
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=105&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001924/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=105&Itemid=64
-
-[&larr; Back to Bye-Trader Boats]({filename}/archive/vessels/bye-trader-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![103B]({static}/images/vessels/103b.jpg)
-*103B*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 103B |
-| **Category** | Bye-Trader Boats |
-| **Year Built** | 1928 |
-
----
-
-### Vessel History
-
-![103B]({static}/images/vessels/103b.jpg "103B")
+Alternate_Editions: 
+Prev_Title: 96E - The Enterprise - Bye Trader - Dublin 1922
+Prev_URL: /archive/vessels/bye-trader-boats/96e-the-enterprise/index.html
+Next_Title: 107B - Bye Trader - Dublin 1929
+Next_URL: /archive/vessels/bye-trader-boats/107b/index.html
 
 103B was built in 1928 for the Grand Canal Company but the order was cancelled.  It was subsequently sold to Thomas McDermott of Ticknevin in 1930. 103B and 118B are the two M style barges that went straight into private ownership, rather than the GCC.
 
@@ -42,6 +43,3 @@ In April 1975 a P Taylor sold her to Alan Algeo, who in September 1975 sold her 
 Mike and Ruth went boating further afield and sold 103B to Jim Reddy in September 2001. Jim got her towed down to Shannon Harbour in 2005 where he got some hull work done. She was towed back to Athlone and plans are currently afoot to get her moving under her own power in the not too distant future.
 
 As an aside, Jim is a well known pallette knife painter, and teaches regularly in Athlone College. His paintings of river scenes and indeed individual barges are well known, so if you are passing through Athlone, or would like a painting of your barge or boat give him a call.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 105`), last updated 2011-02-10. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001924/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=105&Itemid=64)*

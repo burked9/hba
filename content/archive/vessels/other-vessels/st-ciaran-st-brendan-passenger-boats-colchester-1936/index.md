@@ -4,30 +4,33 @@ Modified: 2010-12-04
 Slug: archive/vessels/other-vessels/st-ciaran-st-brendan-passenger-boats-colchester-1936
 Save_as: archive/vessels/other-vessels/st-ciaran-st-brendan-passenger-boats-colchester-1936/index.html
 URL: archive/vessels/other-vessels/st-ciaran-st-brendan-passenger-boats-colchester-1936/index.html
-Template: page
-Category: Other Vessels
+Template: vessel_detail
+Summary: In 1954 a group of VIPs were brought for a trip along the Shannon, aboard the St. Clare, and they became convinced of the river’s potential. In 1956 CIE was charged...
+Vessel_Category: Other Vessels
+Vessel_Category_Slug: other-vessels
 Reg_Number: St Ciaran & St Brendan- Passenger Boats
 Built_By: 
 Year_Built: 1936
+Construction: 
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Gardner
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/then-b-w-photos-taken-in-the-1900s-w-wroxhambelle-near-surbiton-on-thames-1946-1956-01-b.jpg
+Hero_Thumb: /images/thumbs/then-b-w-photos-taken-in-the-1900s-w-wroxhambelle-near-surbiton-on-thames-1946-1956-01-b.jpg
+Hero_Caption: Wroxham Belle near Surbiton 1950s
+Article_ID: 180
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=180&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031041812/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=180&Itemid=64
-
-[&larr; Back to Other Vessels]({filename}/archive/vessels/other-vessels/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Wroxham Belle near Surbiton 1950s]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-wroxhambelle-near-surbiton-on-thames-1946-1956-01-b.jpg)
-*Wroxham Belle near Surbiton 1950s*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | St Ciaran & St Brendan- Passenger Boats |
-| **Category** | Other Vessels |
-| **Year Built** | 1936 |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: Shannon Princess I - Cruise Boat - Netherlands 1923
+Prev_URL: /archive/vessels/other-vessels/shannon-princess-i-cruise-boat-netherlands-1923/index.html
+Next_Title: 
+Next_URL: 
 
 In 1954 a group of VIPs were brought for a trip along the Shannon, aboard the St. Clare, and they became convinced of the river’s potential. In 1956 CIE was charged by the government to develop boating on the Shannon. CIE sourced and acquired two boats in England, subsequently renamed the St Ciaran and the St Brendan.
 
@@ -59,20 +62,10 @@ Dick made substantial changes to both vessels, putting the helms aft, adding ext
 
 Both have been involved in The Galley business since 1974 bringing passengers on cruises up the Nore, Suir and the Barrow. The business now runs under the ownership of the Minihan family. While the St. Ciaran is still in operation with lunch, afternoon tea and dinner cruises, the St Brendan is currently lying idle.
 
-![Wroxham Belle near Surbiton 1950s]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-wroxhambelle-near-surbiton-on-thames-1946-1956-01-b.jpg "Wroxham Belle near Surbiton 1950s")  
-*Wroxham Belle near Surbiton 1950s*
-
-![St Ciaran on the Barrow 2005]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-st-ciaran-2005-dscf0009-2005.jpg "St Ciaran on the Barrow 2005")  
-*St Ciaran on the Barrow 2005*
-
-![St Ciaran on the Barrow 2004]({static}/images/vessels/old-barges-regenerated-recent-photos-w-g-st-ciaran-on-the-barrow-jun-04.jpg "St Ciaran on the Barrow 2004")  
-*St Ciaran on the Barrow 2004*
-
-![St Brendan arriving at Athlone from Killaloe 1950s from Clare Library Collection]({static}/images/vessels/clare-library-collection-w-st-brendan-arriving-at-athlone-from-killaloe-khc-cl-00004579.jpg "St Brendan arriving at Athlone from Killaloe 1950s from Clare Library Collection")  
-*St Brendan arriving at Athlone from Killaloe 1950s from Clare Library Collection*
-
-![St Brendan (Cardinal Wolsley)]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-st-ciaran-wroxham-belle-1.jpg "St Brendan (Cardinal Wolsley)")  
-*St Brendan (Cardinal Wolsley)*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 180`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031041812/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=180&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-wroxhambelle-near-surbiton-on-thames-1946-1956-01-b.jpg" data-lightbox="vessel-st-ciaran-st-brendan-passenger-boats-colchester-1936" data-title="Wroxham Belle near Surbiton 1950s"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-wroxhambelle-near-surbiton-on-thames-1946-1956-01-b.jpg" alt="Wroxham Belle near Surbiton 1950s" loading="lazy" /></a><figcaption>Wroxham Belle near Surbiton 1950s</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-st-ciaran-2005-dscf0009-2005.jpg" data-lightbox="vessel-st-ciaran-st-brendan-passenger-boats-colchester-1936" data-title="St Ciaran on the Barrow 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-st-ciaran-2005-dscf0009-2005.jpg" alt="St Ciaran on the Barrow 2005" loading="lazy" /></a><figcaption>St Ciaran on the Barrow 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-g-st-ciaran-on-the-barrow-jun-04.jpg" data-lightbox="vessel-st-ciaran-st-brendan-passenger-boats-colchester-1936" data-title="St Ciaran on the Barrow 2004"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-g-st-ciaran-on-the-barrow-jun-04.jpg" alt="St Ciaran on the Barrow 2004" loading="lazy" /></a><figcaption>St Ciaran on the Barrow 2004</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/clare-library-collection-w-st-brendan-arriving-at-athlone-from-killaloe-khc-cl-00004579.jpg" data-lightbox="vessel-st-ciaran-st-brendan-passenger-boats-colchester-1936" data-title="St Brendan arriving at Athlone from Killaloe 1950s from Clare Library Collection"><img src="{static}/images/thumbs/clare-library-collection-w-st-brendan-arriving-at-athlone-from-killaloe-khc-cl-00004579.jpg" alt="St Brendan arriving at Athlone from Killaloe 1950s from Clare Library Collection" loading="lazy" /></a><figcaption>St Brendan arriving at Athlone from Killaloe 1950s from Clare Library Collection</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-st-ciaran-wroxham-belle-1.jpg" data-lightbox="vessel-st-ciaran-st-brendan-passenger-boats-colchester-1936" data-title="St Brendan (Cardinal Wolsley)"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-st-ciaran-wroxham-belle-1.jpg" alt="St Brendan (Cardinal Wolsley)" loading="lazy" /></a><figcaption>St Brendan (Cardinal Wolsley)</figcaption></figure>
+</div>

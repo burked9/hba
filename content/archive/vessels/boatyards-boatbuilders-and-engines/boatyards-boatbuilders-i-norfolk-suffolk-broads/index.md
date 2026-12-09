@@ -4,36 +4,41 @@ Modified: 2011-09-08
 Slug: archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-i-norfolk-suffolk-broads
 Save_as: archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-i-norfolk-suffolk-broads/index.html
 URL: archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-i-norfolk-suffolk-broads/index.html
-Template: page
-Category: Boatyards, Boatbuilders and Engines
+Template: vessel_detail
+Summary: This information will evolve over time, as we continue to catalogue the various twentieth century wooden boats from the Broads that have ended up on Irish inland...
+Vessel_Category: Boatyards, Boatbuilders and Engines
+Vessel_Category_Slug: boatyards-boatbuilders-and-engines
 Reg_Number: Boatyards & Boatbuilders I
-Built_By: 
+Built_By: C.J. Broom
 Year_Built: 
+Construction: Wooden
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/boats-regenerated-old-photos-w-norfolk-wherry-1891-0035.jpg
+Hero_Thumb: /images/thumbs/boats-regenerated-old-photos-w-norfolk-wherry-1891-0035.jpg
+Hero_Caption: Norfolk Wherry in the 1890s
+Article_ID: 189
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=189&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031042206/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=189&Itemid=64
-
-[&larr; Back to Boatyards, Boatbuilders and Engines]({filename}/archive/vessels/boatyards-boatbuilders-and-engines/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Norfolk Wherry in the 1890s]({static}/images/vessels/boats-regenerated-old-photos-w-norfolk-wherry-1891-0035.jpg)
-*Norfolk Wherry in the 1890s*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Boatyards & Boatbuilders I |
-| **Category** | Boatyards, Boatbuilders and Engines |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: 
+Prev_URL: 
+Next_Title: Boatyards & Boatbuilders II - Dublin
+Next_URL: /archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-ii-dublin/index.html
 
 This information will evolve over time, as we continue to catalogue the various twentieth century wooden boats from the Broads that have ended up on Irish inland waters.
 
 Note: if you can add anything to this topic or can submit information on the boatyards and boatbuilders where our boats began, we would appreciate hearing from you.
 
-![Norfolk Wherry in the 1890s]({static}/images/vessels/boats-regenerated-old-photos-w-norfolk-wherry-1891-0035.jpg "Norfolk Wherry in the 1890s")  
-*Norfolk Wherry in the 1890s*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-norfolk-wherry-1891-0035.jpg" data-lightbox="vessel-boatyards-boatbuilders-i-norfolk-suffolk-broads" data-title="Norfolk Wherry in the 1890s"><img src="{static}/images/vessels/boats-regenerated-old-photos-w-norfolk-wherry-1891-0035.jpg" alt="Norfolk Wherry in the 1890s" loading="lazy" /></a><figcaption>Norfolk Wherry in the 1890s</figcaption></figure>
+</div>
 
 For a description of boating on the Broads in 1800s, see <http://www.archive.org/stream/handbooktorivers00davirich>
 
@@ -61,33 +66,20 @@ EOL 2009
 
 Alfred G Ward, based in Thorpe St Andrew near Norwich, Norfolk on the Yare River established the business in 1929. The boatyard produced a series of cruisers with the prefix Sea between the years 1929 and 1951. Among them were Sea Hawk in 1929, Sea King in 1930, Sea Prince Y78 in 1946, Sea Queen in 1946, Sea Heron Y44 in 1950 and Sea Curlew Y538 in 1951, Sea Duke, Sea Earl, Sea Wolf and Sea Rover.
 
-![Broads Cruisers lined up outside A.G.Wards in the 1940s]({static}/images/vessels/boats-regenerated-old-photos-w-a-g-ward-boat-yard-in-late-1940s.jpg "Broads Cruisers lined up outside A.G.Wards in the 1940s")  
-*Broads Cruisers lined up outside A.G.Wards in the 1940s*
-
-![Sea King 2007]({static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-sea-king-2007.jpg "Sea King 2007")  
-*Sea King 2007*
-
-![A.G.Ward Boatyard at Thorpe St Andrews in th 1940s]({static}/images/vessels/boats-regenerated-old-photos-w-boat-house-agward-44k.jpg "A.G.Ward Boatyard at Thorpe St Andrews in th 1940s")  
-*A.G.Ward Boatyard at Thorpe St Andrews in th 1940s*
-
-![Building a Sea class cruiser at A.G. Ward's]({static}/images/vessels/boats-regenerated-old-photos-w-frame-lay-up-of-another-a-g-ward-boat.jpg "Building a Sea class cruiser at A.G. Ward's")  
-*Building a Sea class cruiser at A.G. Ward's*
-
-![Sea Rover in 1946 (The Beverley Sisters are crewing, a group popular in the 1940s!)]({static}/images/vessels/boats-regenerated-old-photos-w-sea-rover-built-by-a-g-ward-in-1946.jpg "Sea Rover in 1946 (The Beverley Sisters are crewing, a group popular in the 1940s!)")  
-*Sea Rover in 1946 (The Beverley Sisters are crewing, a group popular in the 1940s!)*
-
-![A.G.Ward pictured with Sea Rover in 1946]({static}/images/vessels/boats-regenerated-old-photos-w-a-g-ward-with-sea-rover-in-1946.jpg "A.G.Ward pictured with Sea Rover in 1946")  
-*A.G.Ward pictured with Sea Rover in 1946*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-a-g-ward-boat-yard-in-late-1940s.jpg" data-lightbox="vessel-boatyards-boatbuilders-i-norfolk-suffolk-broads" data-title="Broads Cruisers lined up outside A.G.Wards in the 1940s"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-a-g-ward-boat-yard-in-late-1940s.jpg" alt="Broads Cruisers lined up outside A.G.Wards in the 1940s" loading="lazy" /></a><figcaption>Broads Cruisers lined up outside A.G.Wards in the 1940s</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-sea-king-2007.jpg" data-lightbox="vessel-boatyards-boatbuilders-i-norfolk-suffolk-broads" data-title="Sea King 2007"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-vicki-may-sea-king-2007.jpg" alt="Sea King 2007" loading="lazy" /></a><figcaption>Sea King 2007</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-boat-house-agward-44k.jpg" data-lightbox="vessel-boatyards-boatbuilders-i-norfolk-suffolk-broads" data-title="A.G.Ward Boatyard at Thorpe St Andrews in th 1940s"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-boat-house-agward-44k.jpg" alt="A.G.Ward Boatyard at Thorpe St Andrews in th 1940s" loading="lazy" /></a><figcaption>A.G.Ward Boatyard at Thorpe St Andrews in th 1940s</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-frame-lay-up-of-another-a-g-ward-boat.jpg" data-lightbox="vessel-boatyards-boatbuilders-i-norfolk-suffolk-broads" data-title="Building a Sea class cruiser at A.G. Ward&#x27;s"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-frame-lay-up-of-another-a-g-ward-boat.jpg" alt="Building a Sea class cruiser at A.G. Ward&#x27;s" loading="lazy" /></a><figcaption>Building a Sea class cruiser at A.G. Ward&#x27;s</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-sea-rover-built-by-a-g-ward-in-1946.jpg" data-lightbox="vessel-boatyards-boatbuilders-i-norfolk-suffolk-broads" data-title="Sea Rover in 1946 (The Beverley Sisters are crewing, a group popular in the 1940s!)"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-sea-rover-built-by-a-g-ward-in-1946.jpg" alt="Sea Rover in 1946 (The Beverley Sisters are crewing, a group popular in the 1940s!)" loading="lazy" /></a><figcaption>Sea Rover in 1946 (The Beverley Sisters are crewing, a group popular in the 1940s!)</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-a-g-ward-with-sea-rover-in-1946.jpg" data-lightbox="vessel-boatyards-boatbuilders-i-norfolk-suffolk-broads" data-title="A.G.Ward pictured with Sea Rover in 1946"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-a-g-ward-with-sea-rover-in-1946.jpg" alt="A.G.Ward pictured with Sea Rover in 1946" loading="lazy" /></a><figcaption>A.G.Ward pictured with Sea Rover in 1946</figcaption></figure>
+</div>
 
 **L.A.Robinson**
 
 Robinsons, based in Oulton Broad near Lowestoft, Suffolk was established prior to the 1930s. The yard produced the Riviera class of cruisers.
 
-![Oulton Broad in 1957]({static}/images/vessels/boats-regenerated-old-photos-w-oulton-broad-yachting-station-postcard-1957.jpg "Oulton Broad in 1957")  
-*Oulton Broad in 1957*
-
-![L.A. Robinson Boatyard in the 1960s]({static}/images/vessels/boats-regenerated-old-photos-w-b-w-santa-cristina-recama.jpg "L.A. Robinson Boatyard in the 1960s")  
-*L.A. Robinson Boatyard in the 1960s*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 189`), last updated 2011-09-08. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031042206/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=189&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-oulton-broad-yachting-station-postcard-1957.jpg" data-lightbox="vessel-boatyards-boatbuilders-i-norfolk-suffolk-broads" data-title="Oulton Broad in 1957"><img src="{static}/images/vessels/boats-regenerated-old-photos-w-oulton-broad-yachting-station-postcard-1957.jpg" alt="Oulton Broad in 1957" loading="lazy" /></a><figcaption>Oulton Broad in 1957</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-b-w-santa-cristina-recama.jpg" data-lightbox="vessel-boatyards-boatbuilders-i-norfolk-suffolk-broads" data-title="L.A. Robinson Boatyard in the 1960s"><img src="{static}/images/vessels/boats-regenerated-old-photos-w-b-w-santa-cristina-recama.jpg" alt="L.A. Robinson Boatyard in the 1960s" loading="lazy" /></a><figcaption>L.A. Robinson Boatyard in the 1960s</figcaption></figure>
+</div>

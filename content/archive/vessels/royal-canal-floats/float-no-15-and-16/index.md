@@ -4,31 +4,34 @@ Modified: 2009-04-04
 Slug: archive/vessels/royal-canal-floats/float-no-15-and-16
 Save_as: archive/vessels/royal-canal-floats/float-no-15-and-16/index.html
 URL: archive/vessels/royal-canal-floats/float-no-15-and-16/index.html
-Template: page
-Category: Royal Canal Floats
+Template: vessel_detail
+Summary: Royal Canal Float No. 15 and 16 Two canal boats lie at Darcy's Bridge on the Royal Canal. They look old and damaged, and more than likely incite many a comment from...
+Vessel_Category: Royal Canal Floats
+Vessel_Category_Slug: royal-canal-floats
 Reg_Number: Float No. 15 and 16
 Built_By: 
 Year_Built: 
+Construction: 
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/15and16.jpg
+Hero_Thumb: /images/thumbs/15and16.jpg
+Hero_Caption: Royal Canal Float 15 and 16
+Article_ID: 143
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=143&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002110/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=143&Itemid=64
+Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.html;;2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-float-no-15-and-16-royal-canal-late-1800s-remains/index.html
+Prev_Title: Float No. 3 - Royal Canal - late 1800's
+Prev_URL: /archive/vessels/royal-canal-floats/float-no-3/index.html
+Next_Title: Float No 53 - Royal Canal - Longford 53 - 1890's (remains)
+Next_URL: /archive/vessels/royal-canal-floats/float-no-53/index.html
 
-[&larr; Back to Royal Canal Floats]({filename}/archive/vessels/royal-canal-floats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Royal Canal Float 15 and 16]({static}/images/vessels/15and16.jpg)
-*Royal Canal Float 15 and 16*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Float No. 15 and 16 |
-| **Category** | Royal Canal Floats |
-
----
-
-### Vessel History
-
-![Royal Canal Float 15 and 16]({static}/images/vessels/15and16.jpg)  
 Royal Canal Float No. 15 and 16
 
 Two canal boats lie at Darcy's Bridge on the Royal Canal. They look old and damaged, and more than likely incite many a comment from canal walkers not native to the area, or from other visitors who may not know the history of trading boats on that element of the inland waterways system. For those that do, there are many fascinating stories, linked to other tales and families both in and from the surrounding area. One of these who can chronicle the story of these two craft quite well is Mr. Willie Leech. Willie's dad James was the last trader on the Royal Canal. These two boats are the last remnants of what was once a thriving business. The vessels are known as No. 15 and No. 16. Like the other elements of the inland waterways system, boats on the Royal were numbered. These were horse drawn boats so never had the M (Motor) suffix like those of the Grand Canal and River Barrow navigations. Both were private boats, No. 15 having been handed down to James Leech from his own father, and James then purchased No. 16 during the war from the Kelly's of Kilcock, another trading family on the Royal Canal.
@@ -40,11 +43,3 @@ A trip to the city (known as a '3 day trick') needed regular stops to rest the h
 As the canal fell into more and more disrepair, the boats needed more regular visits to the dry docks, in both Spencer Dock and Mullingar, to keep them afloat. In the end they were tied up at Darcy's Bridge with the closure of the canal and act as a vivid reminder of the Royals commercial past.   
   
 Read the recollections of Willie Leech in an interview in 2001 with Brian Goggin in "The Last of the Horse Drawn Boats".
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Vessel FloatNumberOneRCC (`vesselsFloatNumberOneRCC.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 143`), last updated 2009-04-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002110/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=143&Itemid=64)*

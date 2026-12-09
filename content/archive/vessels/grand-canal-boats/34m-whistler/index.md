@@ -4,37 +4,33 @@ Modified: 2009-04-04
 Slug: archive/vessels/grand-canal-boats/34m-whistler
 Save_as: archive/vessels/grand-canal-boats/34m-whistler/index.html
 URL: archive/vessels/grand-canal-boats/34m-whistler/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 34M was built by the Ringsend Dockyard Company in 1927 and weighed in Killaloe on the 22nd of February 1928. In the 1930's and the early 40's Paddy Pender...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 34M
 Built_By: Ringsend Dockyard Company
 Year_Built: 1926
+Construction: Riveted Steel
+Length: 61' 6"
+Beam: 13' 2"
+Payload: 62 tons
+Draft: 
+Weighed: Killaloe 1927
+Engine: Bolinder E Type 15HP
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/34m.jpg
+Hero_Thumb: /images/thumbs/34m.jpg
+Hero_Caption: 34M in Shannon Harbour May 2006
+Article_ID: 116
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=116&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000547/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=116&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![34M in Shannon Harbour May 2006]({static}/images/vessels/34m.jpg)
-*34M in Shannon Harbour May 2006*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 34M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Ringsend Dockyard Company |
-| **Year Built** | 1926 |
-| **Construction** | Riveted Steel |
-| **Length** | 61' 6" |
-| **Beam** | 13' 2" |
-| **Payload** | 62 tons |
-| **Weighed** | Killaloe 1927 |
-| **Engine** | Bolinder E Type 15HP |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: 32E - GCC Canal Boat - Dublin 1926
+Prev_URL: /archive/vessels/grand-canal-boats/32e/index.html
+Next_Title: 35M - GCC Canal Boat - Dublin 1926
+Next_URL: /archive/vessels/grand-canal-boats/35m/index.html
 
 34M was built by the Ringsend Dockyard Company in 1927 and weighed in Killaloe on the 22nd of February 1928.
 
@@ -45,6 +41,3 @@ Some of the cargos that were mentioned were bulk wheat, sugar and sugar beet, su
 34M was later sold off at auction by CIE. She was used by Martin Winston as a ferry craft to Illaunmore on Lough Derg for a number of years, Martin Winston sold her to David Coote around 1975. In 1976 David swapped 34M with Donnacha Kennedy for 45M. Donnacha had previously converted a number of boats known as "Weaver Boats" (40M, 42M & 47M) and converted 34M to similar specifications with felt roofs, and ship lapped superstructures.
 
 It is believed that she was used for a short while as a hire boat before being sold to Louis Smith. Louis used her on the Shannon as a pleasure boat for a while before selling her to Michael Hodgins who after a few years sold her around 1999 to her present owner. 34M currently lies in Shannon Harbour.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 116`), last updated 2009-04-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031000547/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=116&Itemid=64)*

@@ -4,32 +4,35 @@ Modified: 2010-12-04
 Slug: archive/vessels/steam-boats/the-fox
 Save_as: archive/vessels/steam-boats/the-fox/index.html
 URL: archive/vessels/steam-boats/the-fox/index.html
-Template: page
-Category: Steam Boats
+Template: vessel_detail
+Summary: Passing Fox today, snugly secured alongside in Athlone, it's difficult to believe that she is over 140 years old. Yet she was built in 1865, by Grendons of...
+Vessel_Category: Steam Boats
+Vessel_Category_Slug: steam-boats
 Reg_Number: The Fox
 Built_By: 
 Year_Built: 1865
+Construction: Timber
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Perkins R6115h / Kelvin
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/thefox.jpg
+Hero_Thumb: /images/thumbs/thefox.jpg
+Hero_Caption: the Fox
+Article_ID: 146
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=146&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002520/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=146&Itemid=64
+Alternate_Editions: 
+Prev_Title: The Bat - Steam Tug - Drogheda 1866
+Prev_URL: /archive/vessels/steam-boats/the-bat/index.html
+Next_Title: The Rambler - Steam Yacht - Stony Stratford 1878
+Next_URL: /archive/vessels/steam-boats/the-rambler/index.html
 
-[&larr; Back to Steam Boats]({filename}/archive/vessels/steam-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![the Fox]({static}/images/vessels/thefox.jpg)
-*the Fox*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | The Fox |
-| **Category** | Steam Boats |
-| **Year Built** | 1865 |
-
----
-
-### Vessel History
-
-![the Fox]({static}/images/vessels/thefox.jpg "the Fox") Passing Fox today, snugly secured alongside in Athlone, it's difficult to believe that she is over 140 years old. Yet she was built in 1865, by Grendons of Drogheda, and joined the Grand Canal Company as one of a number of steam tugs, along with the Bat, the Bee and the Fly.
+Passing Fox today, snugly secured alongside in Athlone, it's difficult to believe that she is over 140 years old. Yet she was built in 1865, by Grendons of Drogheda, and joined the Grand Canal Company as one of a number of steam tugs, along with the Bat, the Bee and the Fly.
 
 In 1910, she transferred to the Board of Works as the Shannon Navigation maintenance boat, equipped with a Crab Winch crane. In 1923 her steam engine was replaced by a Kelvin four-cylinder petrol/paraffin engine and she was reclassified as a motor barge; the measurement certificate of 12 November 1923 gives 61', 13', 4' 2.25", 42 tons.
 
@@ -53,8 +56,6 @@ In *By Shannon Shores* (Gill and Macmillan, 1987) Ruth Heard wrote-
 *Syd [ ... ] has over the years been responsible for introducing many young people to the river, always keeping 'open boat' for those who wanted to join him. Many of these people now have their own boats to bring their families on the river and I am sure they will never forget the debt they owe to Syd.*   
 There's not much one can add to that - except to say that if Dinny is looking down from on high, he'll be pleased at how well Syd Shine, gentleman of the waterways, is continuing to look after his boat.
 
-![The Fox, Chang Sha & 74M Athlone 2006]({static}/images/vessels/old-barges-regenerated-recent-photos-w-fox-chang-sha-74m-athlone-06-rl.jpg "The Fox, Chang Sha & 74M Athlone 2006")  
-*The Fox, Chang Sha & 74M Athlone 2006*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 146`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002520/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=146&Itemid=64)*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-fox-chang-sha-74m-athlone-06-rl.jpg" data-lightbox="vessel-the-fox" data-title="The Fox, Chang Sha &amp; 74M Athlone 2006"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-w-fox-chang-sha-74m-athlone-06-rl.jpg" alt="The Fox, Chang Sha &amp; 74M Athlone 2006" loading="lazy" /></a><figcaption>The Fox, Chang Sha &amp; 74M Athlone 2006</figcaption></figure>
+</div>

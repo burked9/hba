@@ -4,37 +4,33 @@ Modified: 2010-12-04
 Slug: archive/vessels/horse-boats/misneach
 Save_as: archive/vessels/horse-boats/misneach/index.html
 URL: archive/vessels/horse-boats/misneach/index.html
-Template: page
-Category: Horse Boats
+Template: vessel_detail
+Summary: The Chairman of the Grand Canal Company, William Digges La Touche announced the order of two new iron trading boats on August 10th 1877.These boats were delivered...
+Vessel_Category: Horse Boats
+Vessel_Category_Slug: horse-boats
 Reg_Number: No. 1
 Built_By: Vickers (Ireland) Ltd
 Year_Built: 1877
+Construction: Riveted Iron
+Length: 60' 8"
+Beam: 13'
+Payload: 48 tons
+Draft: 4' 6"
+Weighed: Killaloe 1900
+Engine: Allis Chalmers 6 cylinder BUDA
+Former_Names: 
+Home_Base: Hazelhatch
 Hero_Image: /images/vessels/misneach.gif
+Hero_Thumb: /images/thumbs/misneach.jpg
+Hero_Caption: No. 1 Misneach at Banagher
+Article_ID: 111
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=111&Itemid=64&limit=1&limitstart=0
 Wayback_URL: https://web.archive.org/web/20171101115224/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=111&Itemid=64&limit=1&limitstart=0
-
-[&larr; Back to Horse Boats]({filename}/archive/vessels/horse-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![No. 1 Misneach at Banagher]({static}/images/vessels/misneach.gif)
-*No. 1 Misneach at Banagher*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | No. 1 |
-| **Category** | Horse Boats |
-| **Built By** | Vickers (Ireland) Ltd |
-| **Year Built** | 1877 |
-| **Construction** | Riveted Iron |
-| **Length** | 60' 8" |
-| **Beam** | 13' |
-| **Payload** | 48 tons |
-| **Weighed** | Killaloe 1900 |
-| **Engine** | Allis Chalmers 6 cylinder BUDA |
-
----
-
-### Vessel History
+Alternate_Editions: Spring 2007 Draft|/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw1misneach/index.html
+Prev_Title: Enterprize - Lagan Lighter - Portadown c1890
+Prev_URL: /archive/vessels/horse-boats/enterprize-lagan-lighter-portadown-c1890/index.html
+Next_Title: 
+Next_URL: 
 
 The Chairman of the Grand Canal Company, William Digges La Touche announced the order of two new iron trading boats on August 10th 1877.These boats were delivered in 1878 at a cost of £820. More iron boats were then ordered to take advantage of the then low cost of iron.
 
@@ -56,28 +52,13 @@ In the early 80 ’s the boat got its first engine installed. It was an Allis Ch
 
 The antique Oak and Scots Pine used for the interior of the boat saw previous incarnations in the old Jameson Distillery, Dublin. On a warm day, the spirits from the old oak casks are known to give off the vapours.
 
-![Horse Drawn Funeral Cortege 1960s]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-1-horse-drawn-funeral-late-60-s.jpg "Horse Drawn Funeral Cortege 1960s")  
-*Horse Drawn Funeral Cortege 1960s*
-
-![Stern of Horse Boat No 1 before regeneration]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-1-misneach-stem.jpg "Stern of Horse Boat No 1 before regeneration")  
-*Stern of Horse Boat No 1 before regeneration*
-
-![Misneach in 1980 - photo taken by Mike Clarke]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-misneach-in-1980-photo-by-mike-clarke.jpg "Misneach in 1980 - photo taken by Mike Clarke")  
-*Misneach in 1980 - photo taken by Mike Clarke*
-
-![Misneach in 1980 - photo taken by Mike Clarke]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-misneach-photo-taken-by-mike-clarke-in-1980-2.jpg "Misneach in 1980 - photo taken by Mike Clarke")  
-*Misneach in 1980 - photo taken by Mike Clarke*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-1-horse-drawn-funeral-late-60-s.jpg" data-lightbox="vessel-misneach" data-title="Horse Drawn Funeral Cortege 1960s"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-1-horse-drawn-funeral-late-60-s.jpg" alt="Horse Drawn Funeral Cortege 1960s" loading="lazy" /></a><figcaption>Horse Drawn Funeral Cortege 1960s</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-1-misneach-stem.jpg" data-lightbox="vessel-misneach" data-title="Stern of Horse Boat No 1 before regeneration"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-1-misneach-stem.jpg" alt="Stern of Horse Boat No 1 before regeneration" loading="lazy" /></a><figcaption>Stern of Horse Boat No 1 before regeneration</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-misneach-in-1980-photo-by-mike-clarke.jpg" data-lightbox="vessel-misneach" data-title="Misneach in 1980 - photo taken by Mike Clarke"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-misneach-in-1980-photo-by-mike-clarke.jpg" alt="Misneach in 1980 - photo taken by Mike Clarke" loading="lazy" /></a><figcaption>Misneach in 1980 - photo taken by Mike Clarke</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-misneach-photo-taken-by-mike-clarke-in-1980-2.jpg" data-lightbox="vessel-misneach" data-title="Misneach in 1980 - photo taken by Mike Clarke"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-misneach-photo-taken-by-mike-clarke-in-1980-2.jpg" alt="Misneach in 1980 - photo taken by Mike Clarke" loading="lazy" /></a><figcaption>Misneach in 1980 - photo taken by Mike Clarke</figcaption></figure>
+</div>
 
 ---
 
 The following taken from the Freemans Journal in August 1877, mentions an order for two new boats for the Grand Canal Company.
-
-![]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-1-misneach-gcc-report-of-two-new-boats-freemans-journal-1877.jpg)
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Spring 2007: vesselsCMCW1Misneach (`HBASiteSpring2007__vesselsCMCW1Misneach.htm`)]({filename}/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw1misneach/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 111`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171101115224/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=111&Itemid=64&limit=1&limitstart=0)*

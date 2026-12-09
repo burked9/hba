@@ -1,13 +1,20 @@
-Title: shaneanderson (2004–2007 Early Archive)
+Title: shaneanderson (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/shaneanderson
 Save_as: archive/vessels/early-archive-2004-2007/shaneanderson/index.html
 URL: archive/vessels/early-archive-2004-2007/shaneanderson/index.html
 Template: page
+Summary: New Assistant Inspector Waterways Ireland Lieutenant Commander (NS) Retd. Shane ANDERSON has recently taken up the post of Assistant Inspector of Navigation...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `shaneanderson.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>shaneanderson.htm</code>).
+</div>
 
 **New Assistant Inspector Waterways Ireland**
 

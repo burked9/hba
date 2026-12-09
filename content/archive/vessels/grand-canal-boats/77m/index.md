@@ -4,28 +4,33 @@ Modified: 2009-04-04
 Slug: archive/vessels/grand-canal-boats/77m
 Save_as: archive/vessels/grand-canal-boats/77m/index.html
 URL: archive/vessels/grand-canal-boats/77m/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 77M was built in 1937 by the Ringsend Dockyard Company and known as a McMillen boat after the boat builder. Together with 78M and 79M she was built slightly longer...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 77M
 Built_By: Ringsend Dockyard Company
 Year_Built: 1937
-Hero_Image: /images/vessels/b-barge-line-up-2003.jpg
+Construction: 
+Length: 61 ft 9 ins
+Beam: 13 ft 3 ins
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder / Lister
+Former_Names: 
+Home_Base: 
+Hero_Image: 
+Hero_Thumb: /images/thumbs/b-barge-line-up-2003.jpg
+Hero_Caption: 77M - GCC Canal Boat - Dublin 1937
+Article_ID: 185
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=185&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000454/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=185&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 77M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Ringsend Dockyard Company |
-| **Year Built** | 1937 |
-
----
-
-### Vessel History
+Alternate_Editions: 2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-77m-gcc-canal-boat-dublin-1937/index.html
+Prev_Title: 76M - GCC Canal Boat - Dublin 1937
+Prev_URL: /archive/vessels/grand-canal-boats/76m/index.html
+Next_Title: 78M - GCC Canal Boat - Dublin 1939
+Next_URL: /archive/vessels/grand-canal-boats/78m/index.html
 
 77M was built in 1937 by the Ringsend Dockyard Company and known as a McMillen boat after the boat builder. Together with 78M and 79M she was built slightly longer and wider than the standard M boat, so she measured 61 ft 9 ins by 13 ft 3 ins.
 
@@ -38,6 +43,3 @@ At another time Robert Mahon was skipper with Paddy Mahon and Paddy Delaney. Her
 77M was not sold off by CIE but was converted to a dredger. Her bow was cut down to the waterline and a Priestman dredger fitted. Her Bolinder engine was replaced with a 59hp air cooled Lister diesel engine. Tommy Doyle and Christy Daly were her first crew. John Doherty, John Whelan of Graiguenamanagh and Joe Logan also worked on her. In 1986/7 Kit Moran and Ger Nolan was the crew when she worked on the Circular Line in Dublin. She moved to the Barrow around 1995 and was retired from service on 1997.
 
 She still belongs to Waterways Ireland and is currently lying in the canal outside the WI Maintenance Depot at Fenniscourt Lock.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 185`), last updated 2009-04-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031000454/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=185&Itemid=64)*

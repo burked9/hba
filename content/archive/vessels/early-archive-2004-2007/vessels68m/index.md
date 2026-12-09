@@ -1,27 +1,38 @@
-Title: Vessel 68M (2004–2007 Early Archive)
+Title: Vessel 68M (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vessels68m
 Save_as: archive/vessels/early-archive-2004-2007/vessels68m/index.html
 URL: archive/vessels/early-archive-2004-2007/vessels68m/index.html
 Template: page
+Summary: Vessels 68Minternalcorridorview 68M Bar/Entrance/Sitting view towards the stern Vessels 68Minternalkitchena 68M Kitchen/Dining/Sitting View towards the Bow...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vessels68M.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels68M.htm</code>).
+</div>
 
-![Vessels 68Minternalcorridorview]({static}/images/vessels/vessels-68minternalcorridorview.jpg)
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-68minternalcorridorview.jpg" data-lightbox="early-vessels68m" data-title="Vessels 68Minternalcorridorview"><img src="{static}/images/vessels/vessels-68minternalcorridorview.jpg" alt="Vessels 68Minternalcorridorview" loading="lazy" /></a><figcaption>Vessels 68Minternalcorridorview</figcaption></figure>
+
 68M Bar/Entrance/Sitting view towards
 the stern
 
-![Vessels 68Minternalkitchena]({static}/images/vessels/vessels-68minternalkitchena.jpg)
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-68minternalkitchena.jpg" data-lightbox="early-vessels68m" data-title="Vessels 68Minternalkitchena"><img src="{static}/images/vessels/vessels-68minternalkitchena.jpg" alt="Vessels 68Minternalkitchena" loading="lazy" /></a><figcaption>Vessels 68Minternalkitchena</figcaption></figure>
 
 68M Kitchen/Dining/Sitting View towards the Bow
 
 **History Of Canal Boat  68M**
-![68Old Ballycommongc1980]({static}/images/vessels/68old-ballycommongc1980.jpg)
+
+<figure class="archive-figure"><a href="{static}/images/vessels/68old-ballycommongc1980.jpg" data-lightbox="early-vessels68m" data-title="68Old Ballycommongc1980"><img src="{static}/images/vessels/68old-ballycommongc1980.jpg" alt="68Old Ballycommongc1980" loading="lazy" /></a><figcaption>68Old Ballycommongc1980</figcaption></figure>
+
 **68M, Ballycommon c. 1980**
 
-![Vessels 68Mballycmmlockapr2004]({static}/images/vessels/vessels-68mballycmmlockapr2004.jpg)
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-68mballycmmlockapr2004.jpg" data-lightbox="early-vessels68m" data-title="Vessels 68Mballycmmlockapr2004"><img src="{static}/images/vessels/vessels-68mballycmmlockapr2004.jpg" alt="Vessels 68Mballycmmlockapr2004" loading="lazy" /></a><figcaption>Vessels 68Mballycmmlockapr2004</figcaption></figure>
+
 **68M, Ballycommon Lock 2004**
 
 **Built by : Vickers (Ireland) Ltd.
@@ -53,13 +64,13 @@ When the canal finally closed in 1960, CIE sold most of the boats
 off at auction for as little as 100 Pounds, but they kept 68M.
 
 68M however had a second lease of life as a canal maintenance
-gravel boat when she operated as such from the early 1960s to the
-late 1970s. Technically when she worked as a gravel boat on
+gravel boat when she operated as such from the early 1960’s to the
+late 1970’s. Technically when she worked as a gravel boat on
 maintenance of the canal she should have been re numbered to an "E"
-(Engineering) boat, we presume this didnt happen as all commercial
+(Engineering) boat, we presume this didn’t happen as all commercial
 activity had ceased on the canals by then. Willy Anger, Tommy "Skranny"
 Kelly (Rathdangan) and Kit Moran (Robertstown) were the crew that
-worked her during the 1970s. Its believed that sometime before she
+worked her during the 1970’s. Its believed that sometime before she
 finished as a work boat the original fifteen-horse power Bollinder
 engine was replaced by a sixty-horse power Lister air-cooled diesel
 engine. The Bollinder was subsequently sold and ended up in the
@@ -110,22 +121,22 @@ interior fitting out.
 Over the past few years 68M has been to Dublin twice, the first
 time was to attend the World Canal Conference and the
 [official launch of the HBA](HBAformationIWAIAUTUMN01.pdf).
-Its been to Limerick a number of times, as well as the Erne, Boyle
+It’s been to Limerick a number of times, as well as the Erne, Boyle
 & Lough Allen just to mention a few destinations.
 
 The M Boats are often incorrectly referred to as Guinness boats,
 but having a like for the stuff myself the interior is full of
 Guinness memorabilia. A keg of draught is kept aboard a few times a
-year and if that wasnt enough a few years ago we painted her Black
+year and if that wasn’t enough a few years ago we painted her Black
 and Cream.
 
-**Whats Living Heritage?
+**What’s Living Heritage?
 
 "Taking something that is finished its useful working life,
-something thats destined for the scrap heap and giving it a new
+something that’s destined for the scrap heap and giving it a new
 life while recognising its initial importance to our heritage"**
 
-This work couldnt have been completed without the thorough
+This work couldn’t have been completed without the thorough
 dedication of family, neighbours and friends, so I hope you (and
 history) will judge that is was a job well done by all concerned.
 
@@ -143,20 +154,20 @@ later. Dick Kearney moved on to 68M as a greaser in 1939, at that
 time the crew were Paddy Connolly (Killina), Tom Hilbert (Ballyteague)
 and Gannon Melia (Ticknevin). Later on Dick moved to 35M and the
 next time he was back on 68M Amby Dwyer (Newcastle), Tom Doonican (Pollagh)
-and Banagher Tom (Tom Carroll) were the crew. Banagher Jack (Toms
+and Banagher Tom (Tom Carroll) were the crew. Banagher Jack (Tom’s
 brother) also worked on 68M for a while, as did Jack Kearney (Dicks
 brother). "Baker" Sheridan (Littletown) was Skipper in the early
-40ts after that Gannon Melia was skipper from circ 1943-44 to
+40’ts after that Gannon Melia was skipper from circ 1943-44 to
 1946-47. Paddy Kearney (Dicks brother) and Bill Cox worked on her
 after that circ 1947. Anthony Donoghue (Allenwood/Killaloe) was
 skipper when Tom Nolan took over from him around 1948. At that time
-Peter Brien was engine man (driver) and Toms brother Paddy was deck
+Peter Brien was engine man (driver) and Tom’s brother Paddy was deck
 hand. Tom stayed in charge of her until circ 1953 when he went to
 skipper 54M. When Tom left his brother Paddy took over as skipper
 and his other brother Jack joined as deckhand. Peter Brien left in
 late 54 and Tommy Anderson (Allenwood/Carlow) replaced him as engine
 man. Paddy Nolan was skipper for about eighteen months until he left
-and was replaced by "Gurkyman" (Peter) Anderson (Tommys brother).
+and was replaced by "Gurkyman" (Peter) Anderson (Tommy’s brother).
 Around 1955 Paddy Doherty (Graiguenamagh) and his two sons John &
 Paddy took 68M and they crewed her until she was laid up with all
 the other CIE boats when Canal operations were halted in Christmas

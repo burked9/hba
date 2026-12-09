@@ -1,13 +1,20 @@
-Title: Coill an Eo – Maintenance Barge – Dublin 1969 – Heritage Boat Association (2020–2026 WordPress Edition)
+Title: Coill an Eo – Maintenance Barge – Dublin 1969 (2020–2026 WordPress Edition)
 Date: 2026-05-12
 Slug: archive/vessels/wordpress-2020-2026/essential-grid-3982
 Save_as: archive/vessels/wordpress-2020-2026/essential-grid-3982/index.html
 URL: archive/vessels/wordpress-2020-2026/essential-grid-3982/index.html
 Template: page
+Summary: Coill an Eo – Maintenance Barge – Dublin 1969 Home Blog Coill an Eo – Maintenance Barge – Dublin 1969 + SEPTEMBER 20, 2017 + 0 COMMENTS Coill an Eo –...
 
-[&larr; Back to 2020–2026 WordPress Vessel Captures]({filename}/archive/vessels/wordpress-2020-2026/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
+</nav>
 
-> **Archival Note:** Preserved from the 2020–2026 WordPress edition of `heritageboatassociation.ie` (`essential_grid/3982`).
+<div class="archival-notice">
+  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/3982/</code>.
+</div>
 
 # Coill an Eo – Maintenance Barge – Dublin 1969
 

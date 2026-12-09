@@ -1,13 +1,20 @@
-Title: Spring 2007: vesselsCMCW1Misneach (2004–2007 Early Archive)
+Title: Spring 2007: vesselsCMCW1Misneach (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw1misneach
 Save_as: archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw1misneach/index.html
 URL: archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw1misneach/index.html
 Template: page
+Summary: The HBA membership includes a range of heritage boats of Irish and other nationalities. The craft age spans includes vessels over 100 years old to more recent...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `HBASiteSpring2007__vesselsCMCW1Misneach.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>HBASiteSpring2007__vesselsCMCW1Misneach.htm</code>).
+</div>
 
 The HBA
 membership includes a range of heritage boats of Irish and other
@@ -29,9 +36,9 @@ Member Services
 
 **Heritage Horse Boat No.1**
 
-![Vessels Cmcw1Misneachpic1]({static}/images/vessels/vessels-cmcw1misneachpic1.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-cmcw1misneachpic1.gif" data-lightbox="early-spring2007-vesselscmcw1misneach" data-title="Vessels Cmcw1Misneachpic1"><img src="{static}/images/vessels/vessels-cmcw1misneachpic1.gif" alt="Vessels Cmcw1Misneachpic1" loading="lazy" /></a><figcaption>Vessels Cmcw1Misneachpic1</figcaption></figure>
 
-![Vessels Cmcw1Misneachpic2]({static}/images/vessels/vessels-cmcw1misneachpic2.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-cmcw1misneachpic2.gif" data-lightbox="early-spring2007-vesselscmcw1misneach" data-title="Vessels Cmcw1Misneachpic2"><img src="{static}/images/vessels/vessels-cmcw1misneachpic2.gif" alt="Vessels Cmcw1Misneachpic2" loading="lazy" /></a><figcaption>Vessels Cmcw1Misneachpic2</figcaption></figure>
 
 The Chairman of the Grand Canal Company,
 William Digges La
@@ -60,7 +67,7 @@ water.
 On board when
 weighed were 1 anchor chain,4 covers,5 ropes,2 tiller handles,3 skids,
 10 rumors, 8 hatches,3 trippers,1 cork fender,1 rope fender,2 poles,
-and 1 boat hook. While this boat is numbered No.1 it wasnt the first
+and 1 boat hook. While this boat is numbered No.1 it wasn’t the first
 boat on the Canal,
 but the start of a new numbering system and the first of a new set of
 iron boats purchased by the
@@ -88,10 +95,10 @@ used to seal watertight the bottom and sides of the canal,
 thereby reducing the loss of
 water so essential for year round navigation of the system.
 
-In the early sixty s Fr.
+In the early sixty ’s Fr.
 P.J.
 Murphy (1935-1975) of Robertstown swapped an M Boat for the No.1 as it
-was being brought to Jamess St. Harbour for decommissioning.
+was being brought to James’s St. Harbour for decommissioning.
 Fr.Murphy inspired the reawakening of interest in the Grand Canal and
 was involved in restoring a number of Canal Boats.
 
@@ -111,10 +118,10 @@ stern and hull had to have the plating replaced.
 The conversion design and most of the work were done by the new owners
 and No.1 was renamed Misneach which is the Gaelic for 'Courage'.
 
-In the early 80 s the boat got its first engine installed.
+In the early 80 ’s the boat got its first engine installed.
 It was an Allis Chalmers 6 cylinder BUDA that previously saw service
 driving
-an air moving unit at a Roadstone gypsum mine in the 1950 s.Also
+an air moving unit at a Roadstone gypsum mine in the 1950 ’s.Also
 added was a 2 inch diameter stainless steel propeller shaft and 24 x
 32 inch propeller which were liberated from the Clondalkin Paper Mill
 on its
@@ -152,13 +159,13 @@ No.1
 Vickers (Ireland)Ltd
 1877
 Riveted Iron
-60  8 "
-13 
+60 ’ 8 "
+13 ’
 48 Tons
-4  6 "
+4 ’ 6 "
 Killaloe 1900
-3  3 "
-9  3 "
+3 ’ 3 "
+9 ’ 3 "
 Allis Chalmers 6 Cyl BUDA24 " x 32"
 Hazelhatch
 

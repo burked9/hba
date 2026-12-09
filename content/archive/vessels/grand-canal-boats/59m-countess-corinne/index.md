@@ -4,38 +4,33 @@ Modified: 2009-04-04
 Slug: archive/vessels/grand-canal-boats/59m-countess-corinne
 Save_as: archive/vessels/grand-canal-boats/59m-countess-corinne/index.html
 URL: archive/vessels/grand-canal-boats/59m-countess-corinne/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: In May 1960, 59M left James's St. Harbour for the last time with a cargo of Guinness for the depot in Athy. She was sold off by CIE in the 1960's but wasn't...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 59M
 Built_By: Vickers (Ireland)
 Year_Built: 1929
+Construction: Riveted Steel
+Length: 61' 9"
+Beam: 13' 2"
+Payload: 60 tons
+Draft: 4' 5.75"
+Weighed: Killaloe 1929
+Engine: Bolinder E Type, 15 HP Ford D series 120hp 6 Cyl Diesel
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/59m.jpg
+Hero_Thumb: /images/thumbs/59m.jpg
+Hero_Caption: 59M at Clondra 2005
+Article_ID: 89
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=89&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000925/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=89&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![59M at Clondra 2005]({static}/images/vessels/59m.jpg)
-*59M at Clondra 2005*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 59M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Vickers (Ireland) |
-| **Year Built** | 1929 |
-| **Construction** | Riveted Steel |
-| **Length** | 61' 9" |
-| **Beam** | 13' 2" |
-| **Payload** | 60 tons |
-| **Draft** | 4' 5.75" |
-| **Weighed** | Killaloe 1929 |
-| **Engine** | Bolinder E Type, 15 HP Ford D series 120hp 6 Cyl Diesel |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: 58M - GCC Canal Boat - Dublin 1929
+Prev_URL: /archive/vessels/grand-canal-boats/58m/index.html
+Next_Title: 60M - Eureka - GCC Canal Boat - Dublin 1929
+Next_URL: /archive/vessels/grand-canal-boats/60m-eureka/index.html
 
 In May 1960, 59M left James's St. Harbour for the last time with a cargo of Guinness for the depot in Athy. She was sold off by CIE in the 1960's but wasn't converted until sometime in the 1970's. Her owners included D. O'Leary, Mr. Wilson, Dr. O'Callaghan and Dr. Oliver Connolly. She still had the original Bolinder Engine in 1993 when her current owner Phelim Nevin bought her.
 
@@ -47,6 +42,3 @@ The original conversion was made of timber and felt and was in a pretty bad stat
 
 **Crew Included -**   
 Her first skipper was Ned Pender. Tom Connolly, Shannon Harbour, who was a greaser on board during the 1936 greaser's strike Jim "Chiny" Thompson, Johnny Press, Paddy Adley and Amby Dwyer were in her together for a while. Chiny stayed the longest while the rest changed back and forth to other boats. Johnny Codd from New Ross did a spell with Chiny around the mid 40's. Joe Connolly, Mick "Yank" Dunne with Paddy "Waxer" and Paddy Brien did a term in her also in the 1940's. Jack Moore and Sean Donoghue were in her in 1948, Sean left and Willie Pender came in his place as Skipper. Willy was in her until 1951-52 when he got sick and went home for a while. Around 1953 Pat and Tommy Donoghue were on her as was Jack Gaffney for a while. They left and the Conroy's Mick and Todd (Bert) went to her in 1954. The last crew was John Coyne (Skipper), Peter "Gurkyman" Anderson (engineman) and Sean Anderson (deckhand).
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 89`), last updated 2009-04-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031000925/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=89&Itemid=64)*

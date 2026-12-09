@@ -4,38 +4,33 @@ Modified: 2009-04-04
 Slug: archive/vessels/grand-canal-boats/60m-eureka
 Save_as: archive/vessels/grand-canal-boats/60m-eureka/index.html
 URL: archive/vessels/grand-canal-boats/60m-eureka/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: Operated as a cargo boat on the Grand Canal from its launch in 1929 until the end of commercial traffic in 1959. She carried a range of cargos a lot of which were...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 60M
 Built_By: Vickers (Ireland) Ltd
 Year_Built: 1929
+Construction: Riveted Steel
+Length: 61' 9"
+Beam: 13' 2"
+Payload: 62 tons
+Draft: 4' 6"
+Weighed: Killaloe 1929
+Engine: Bolinder E Type, 15 HP
+Former_Names: 
+Home_Base: Ferryhaven, Portumna
 Hero_Image: /images/vessels/60m.jpg
+Hero_Thumb: /images/thumbs/60m.jpg
+Hero_Caption: 60M
+Article_ID: 90
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=90&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000911/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=90&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![60M]({static}/images/vessels/60m.jpg)
-*60M*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 60M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Vickers (Ireland) Ltd |
-| **Year Built** | 1929 |
-| **Construction** | Riveted Steel |
-| **Length** | 61' 9" |
-| **Beam** | 13' 2" |
-| **Payload** | 62 tons |
-| **Draft** | 4' 6" |
-| **Weighed** | Killaloe 1929 |
-| **Engine** | Bolinder E Type, 15 HP |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: 59M - Countess Corinne - GCC Canal Boat - Dublin 1929
+Prev_URL: /archive/vessels/grand-canal-boats/59m-countess-corinne/index.html
+Next_Title: 61M - An Murrough - GCC Canal Boat - Dublin 1929
+Next_URL: /archive/vessels/grand-canal-boats/61m-an-murrough/index.html
 
 Operated as a cargo boat on the Grand Canal from its launch in 1929 until the end of commercial traffic in 1959. She carried a range of cargos a lot of which were seasonal, such as grain, sugar beet, turf, and of course Guinness all year round.
 
@@ -53,6 +48,3 @@ Artie and Oonagh enjoyed a nomadic lifestyle on 60M for a number of years in the
 Scotsman Connolly was her first Skipper. In the early 40's her crew was Martin and Paddy Connolly, Jim Flynn and Paddy McCormack. Tragically Paddy fell in to the canal one night between Daingean and Ballycommon and was drowned. Paddy Sullivan, Tom Nolan, Hairy Loonan and Paddy Sullivan were in her in the late 40's and tied up in 1948. Jim Maloney, originally from Kildare but married in Banagher, worked on 60M as did six of his sons at different times. They were Tom, Matt, Larry, Abie, Andy and Martin. Martin was known as "Tim" and also known as Sonny.
 
 From 1948 to 1953 Matt Maloney, Andy Maloney and Jim Cox were her crew. She was tied up for about two years and when she came back after that her crew were Boney McGrath with his brother-in-law Jimmy Roche and Matt Duggan. About two years after Tony Dunne, Larry "Sleepy" Brien took her out. Tom Connolly of Shannon Harbour, Jimmy Nolan and "Capetown" Maher from Rathangan spent a while after that. Tom left to 56M. The last crew were Andy Maloney skipper, Tick Donelan engineman and Abie Maloney was deckhand.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 90`), last updated 2009-04-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031000911/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=90&Itemid=64)*

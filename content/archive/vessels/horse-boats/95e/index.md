@@ -4,30 +4,33 @@ Modified: 2010-12-08
 Slug: archive/vessels/horse-boats/95e
 Save_as: archive/vessels/horse-boats/95e/index.html
 URL: archive/vessels/horse-boats/95e/index.html
-Template: page
-Category: Horse Boats
+Template: vessel_detail
+Summary: 95E was built by Cummings and Ellis of Inverkeithing, Scotland in 1895. She was purchased by the Grand Canal Company (GCC) and operated under the name Old Grey. On...
+Vessel_Category: Horse Boats
+Vessel_Category_Slug: horse-boats
 Reg_Number: 95E
-Built_By: 
+Built_By: Passage Dock Company
 Year_Built: 1895
+Construction: Timber
+Length: 62ft
+Beam: 12ft 10ins
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg
+Hero_Thumb: /images/thumbs/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg
+Hero_Caption: 95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009
+Article_ID: 367
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=367&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002944/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=367&Itemid=64
-
-[&larr; Back to Horse Boats]({filename}/archive/vessels/horse-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg)
-*95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 95E |
-| **Category** | Horse Boats |
-| **Year Built** | 1895 |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: 92E - Horse Boat 66 - Dublin 1905
+Prev_URL: /archive/vessels/horse-boats/92e/index.html
+Next_Title: 108B - Bowler - Horse Boat 17 - Cork 1898
+Next_URL: /archive/vessels/horse-boats/108b-bowler/index.html
 
 95E was built by Cummings and Ellis of Inverkeithing, Scotland in 1895. She was purchased by the Grand Canal Company (GCC) and operated under the name Old Grey. On another GCC list she is listed as SS Jay.
 
@@ -49,8 +52,6 @@ It is believed that 95E like 77E did not have an engine when operating as a clay
 
 We are hopeful that she can be saved and Old Grey given a new lease of life and once again travel the waterways she first encountered on her arrival from Scotland 115 years ago.
 
-![95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg "95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009")  
-*95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 367`), last updated 2010-12-08. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002944/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=367&Itemid=64)*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" data-lightbox="vessel-95e" data-title="95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" alt="95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009" loading="lazy" /></a><figcaption>95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009</figcaption></figure>
+</div>

@@ -4,33 +4,37 @@ Modified: 2009-04-04
 Slug: archive/vessels/wooden-barges-and-boats/vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930
 Save_as: archive/vessels/wooden-barges-and-boats/vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930/index.html
 URL: archive/vessels/wooden-barges-and-boats/vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930/index.html
-Template: page
-Category: Wooden Barges and Boats
+Template: vessel_detail
+Summary: Vicki May on Erne Vicki May was built in Thorpe St. Andrew on the Norfolk Broads in England in 1930 by A.G.Ward. She was originally called Sea King and is of a...
+Vessel_Category: Wooden Barges and Boats
+Vessel_Category_Slug: wooden-barges-and-boats
 Reg_Number: Vicki May
-Built_By: 
+Built_By: A.G.Ward, Thorpe St., Andrew, Norfolk, England
 Year_Built: 1930
+Construction: Carvel
+Length: 34 feet
+Beam: 11 feet
+Payload: 
+Draft: 2 feet 9 inches
+Weighed: 
+Engine: Perkins 4108
+Former_Names: Sea King 1930-1950
+Home_Base: Lough Ree
 Hero_Image: /images/vessels/boats-regenerated-recent-photos-w-vicki-may-pm-dscf0704a.jpg
+Hero_Thumb: /images/thumbs/boats-regenerated-recent-photos-w-vicki-may-pm-dscf0704a.jpg
+Hero_Caption: Vicki May on Erne
+Article_ID: 178
+Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=178&Itemid=64
 Wayback_URL: https://web.archive.org/web/20100301143558/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=178&Itemid=64
+Alternate_Editions: 
+Prev_Title: Snocat - Shamrock Catamaran - Hamble, Southampton 1960
+Prev_URL: /archive/vessels/wooden-barges-and-boats/snocat-shamrock-catamaran-hamble-southampton-1960/index.html
+Next_Title: 
+Next_URL: 
 
-[&larr; Back to Wooden Barges and Boats]({filename}/archive/vessels/wooden-barges-and-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Vicki May on Erne]({static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-pm-dscf0704a.jpg)
-*Vicki May on Erne*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Vicki May |
-| **Category** | Wooden Barges and Boats |
-| **Year Built** | 1930 |
-
----
-
-### Vessel History
-
-![Vicki May on Erne]({static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-pm-dscf0704a.jpg "Vicki May on Erne")  
-*Vicki May on Erne*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-pm-dscf0704a.jpg" data-lightbox="vessel-vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930" data-title="Vicki May on Erne"><img src="{static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-pm-dscf0704a.jpg" alt="Vicki May on Erne" loading="lazy" /></a><figcaption>Vicki May on Erne</figcaption></figure>
+</div>
 
 Vicki May was built in Thorpe St. Andrew on the Norfolk Broads in England in 1930 by A.G.Ward. She was originally called Sea King and is of a typical Broads design built for pleasure cruising on inland lakes and rivers.
 
@@ -48,50 +52,17 @@ We purchased her in 1999 when she was on the Thames at Henley and brought her ba
 
 She has sailed to the limits of all the navigations currently accessible from the Shannon, including Dublin on the Grand Canal, Waterford via the Grand Canal and the River Barrow, Carrick-on-Suir, Inistioge on the River Nore, Belleek on Lough Erne and Limerick via the Abbey River.
 
-|  |  |
-| --- | --- |
-| Names: | Sea King 1930-1950 |
-|  | Rona 1950-1989 |
-|  | Vicki May 1989 to date |
-| Built by: | A.G.Ward, Thorpe St., Andrew, Norfolk, England |
-| Year: | 1930 |
-| Construction: | Carvel |
-| Length: | 34 feet |
-| Beam: | 11 feet |
-| Draft: | 2 feet 9 inches |
-| Engine: | Perkins 4108 |
-| Home Base: | Lough Ree |
-
 **Photographs:**
 
-![Blakes Brochure showing layout of Sea King in the 1930's]({static}/images/vessels/boats-regenerated-old-photos-w-vicki-may-1936-aka-sea-king-pm.jpg "Blakes Brochure showing layout of Sea King in the 1930's")  
-*Blakes Brochure showing layout of Sea King in the 1930's*
-
-![]({static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-barrow-pm-negative0-36-37-2.jpg)
-
-![Vicki May & HBA Fleet at Bagnelstown, River Barrow 2007]({static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-bagnelstown-07-cnv00004.jpg "Vicki May & HBA Fleet at Bagnelstown, River Barrow 2007")  
-*Vicki May & HBA Fleet at Bagnelstown, River Barrow 2007*
-
-![Vicki May]({static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-pm.jpg "Vicki May")  
-*Vicki May*
-
-![Vicki May & Winter Solstice Park West, Dublin 2004]({static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-winter-solstice-park-west-2004-pm.jpg "Vicki May & Winter Solstice Park West, Dublin 2004")  
-*Vicki May & Winter Solstice Park West, Dublin 2004*
-
-![Vicki May at Belmont Lock on Grand Canal]({static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-at-belmont-lock-on-grand-canal-pm-dscf2301a.jpg "Vicki May at Belmont Lock on Grand Canal")  
-*Vicki May at Belmont Lock on Grand Canal*
-
-![Vicki May New Ross 2005]({static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-new-ross-2005-pm-12-1.jpg "Vicki May New Ross 2005")  
-*Vicki May New Ross 2005*
-
-![Vicki May below Carrick-on-Shannon 2006]({static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-below-carrick-on-shannon-2006-pm-lake-1.jpg "Vicki May below Carrick-on-Shannon 2006")  
-*Vicki May below Carrick-on-Shannon 2006*
-
-![Vicki May drying out at Inistioge, River Nore 2005]({static}/images/vessels/boats-regenerated-recent-photos-w-hba-lean-on-me-inistioge-2005-pm-f1010028.jpg "Vicki May drying out at Inistioge, River Nore 2005")  
-*Vicki May drying out at Inistioge, River Nore 2005*
-
-![Vicki May on course crossing Lough Derg 2007]({static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-derg-jul-07.jpg "Vicki May on course crossing Lough Derg 2007")  
-*Vicki May on course crossing Lough Derg 2007*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 178`), last updated 2009-04-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20100301143558/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=178&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-vicki-may-1936-aka-sea-king-pm.jpg" data-lightbox="vessel-vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930" data-title="Blakes Brochure showing layout of Sea King in the 1930&#x27;s"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-vicki-may-1936-aka-sea-king-pm.jpg" alt="Blakes Brochure showing layout of Sea King in the 1930&#x27;s" loading="lazy" /></a><figcaption>Blakes Brochure showing layout of Sea King in the 1930&#x27;s</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-barrow-pm-negative0-36-37-2.jpg" data-lightbox="vessel-vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930" data-title=""><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-vicki-may-barrow-pm-negative0-36-37-2.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-bagnelstown-07-cnv00004.jpg" data-lightbox="vessel-vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930" data-title="Vicki May &amp; HBA Fleet at Bagnelstown, River Barrow 2007"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-vicki-may-bagnelstown-07-cnv00004.jpg" alt="Vicki May &amp; HBA Fleet at Bagnelstown, River Barrow 2007" loading="lazy" /></a><figcaption>Vicki May &amp; HBA Fleet at Bagnelstown, River Barrow 2007</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-pm.jpg" data-lightbox="vessel-vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930" data-title="Vicki May"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-vicki-may-pm.jpg" alt="Vicki May" loading="lazy" /></a><figcaption>Vicki May</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-winter-solstice-park-west-2004-pm.jpg" data-lightbox="vessel-vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930" data-title="Vicki May &amp; Winter Solstice Park West, Dublin 2004"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-vicki-may-winter-solstice-park-west-2004-pm.jpg" alt="Vicki May &amp; Winter Solstice Park West, Dublin 2004" loading="lazy" /></a><figcaption>Vicki May &amp; Winter Solstice Park West, Dublin 2004</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-at-belmont-lock-on-grand-canal-pm-dscf2301a.jpg" data-lightbox="vessel-vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930" data-title="Vicki May at Belmont Lock on Grand Canal"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-vicki-may-at-belmont-lock-on-grand-canal-pm-dscf2301a.jpg" alt="Vicki May at Belmont Lock on Grand Canal" loading="lazy" /></a><figcaption>Vicki May at Belmont Lock on Grand Canal</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-new-ross-2005-pm-12-1.jpg" data-lightbox="vessel-vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930" data-title="Vicki May New Ross 2005"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-vicki-may-new-ross-2005-pm-12-1.jpg" alt="Vicki May New Ross 2005" loading="lazy" /></a><figcaption>Vicki May New Ross 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-below-carrick-on-shannon-2006-pm-lake-1.jpg" data-lightbox="vessel-vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930" data-title="Vicki May below Carrick-on-Shannon 2006"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-vicki-may-below-carrick-on-shannon-2006-pm-lake-1.jpg" alt="Vicki May below Carrick-on-Shannon 2006" loading="lazy" /></a><figcaption>Vicki May below Carrick-on-Shannon 2006</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-hba-lean-on-me-inistioge-2005-pm-f1010028.jpg" data-lightbox="vessel-vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930" data-title="Vicki May drying out at Inistioge, River Nore 2005"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-hba-lean-on-me-inistioge-2005-pm-f1010028.jpg" alt="Vicki May drying out at Inistioge, River Nore 2005" loading="lazy" /></a><figcaption>Vicki May drying out at Inistioge, River Nore 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-vicki-may-derg-jul-07.jpg" data-lightbox="vessel-vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930" data-title="Vicki May on course crossing Lough Derg 2007"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-vicki-may-derg-jul-07.jpg" alt="Vicki May on course crossing Lough Derg 2007" loading="lazy" /></a><figcaption>Vicki May on course crossing Lough Derg 2007</figcaption></figure>
+</div>

@@ -4,32 +4,37 @@ Modified: 2010-12-03
 Slug: archive/vessels/grand-canal-boats/58m
 Save_as: archive/vessels/grand-canal-boats/58m/index.html
 URL: archive/vessels/grand-canal-boats/58m/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 58M was built in 1929 at Ringsend Dockyard, Dublin, for the Grand Canal Company(GCC) and, like a lot of the McMillan boats, was used for the most part on the Barrow...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 58M
 Built_By: 
 Year_Built: 1929
+Construction: Steel
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: BMC 5.1
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/then-b-w-photos-taken-in-the-1900s-w-58m.jpg
+Hero_Thumb: /images/thumbs/then-b-w-photos-taken-in-the-1900s-w-58m.jpg
+Hero_Caption: 58M - GCC Canal Boat - Dublin 1929
+Article_ID: 78
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=78&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001400/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=78&Itemid=64
+Alternate_Editions: 
+Prev_Title: 57M - Maid of Allen - GCC Canal Boat - Dublin 1928
+Prev_URL: /archive/vessels/grand-canal-boats/57m-maid-of-allen/index.html
+Next_Title: 59M - Countess Corinne - GCC Canal Boat - Dublin 1929
+Next_URL: /archive/vessels/grand-canal-boats/59m-countess-corinne/index.html
 
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![58M - GCC Canal Boat - Dublin 1929]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-58m.jpg)
-*58M - GCC Canal Boat - Dublin 1929*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 58M |
-| **Category** | Grand Canal Boats |
-| **Year Built** | 1929 |
-
----
-
-### Vessel History
-
-![]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-58m.jpg)
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-58m.jpg" data-lightbox="vessel-58m" data-title=""><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-58m.jpg" alt="" loading="lazy" /></a></figure>
+</div>
 
 58M was built in 1929 at Ringsend Dockyard, Dublin, for the Grand Canal Company(GCC) and, like a lot of the McMillan boats, was used for the most part on the Barrow Navigation. She would have carried cargo from Dublin to Waterford with occasional ventures to the Shannon. As with all cargo boats she was calibrated for payload in Killaloe, on the 17th July 1929. This exercise involved the recording of boat draft at 2 ton intervals until she reached 4"6'. This information could be used to identify the payload carried by each barge at various locks and calculate tolls, etc.
 
@@ -41,6 +46,3 @@ She is still in the McGrath Family who use 58M for family cruising on the Canal,
 
 **Crew included-**   
 As a young 16 year old deckhand Denis Rowan received the sum of 2 shillings and six pence to bring 58M from Ringsend to James's St. Harbour. Piery Bolger of Graiguenamagh, started work on 58M as a Greaser with his father in 1942 and with the exception of three weeks when he worked on 70M, he spent all his 18 years on the canal on 58M, until she was retired in 1960. Billy and Christy Bolger also worked on her. When Piery was the skipper he was known for always being in a hurry. He was continually last to leave but first to get there. Skipper Tom McGrath from Allenwood and his two sons Larry the driver/engine man and Paddy the deckhand were the last recorded crew members employed by CIE in January 1961.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 78`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001400/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=78&Itemid=64)*

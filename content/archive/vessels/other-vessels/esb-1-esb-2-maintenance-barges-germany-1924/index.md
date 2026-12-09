@@ -4,30 +4,33 @@ Modified: 2010-12-04
 Slug: archive/vessels/other-vessels/esb-1-esb-2-maintenance-barges-germany-1924
 Save_as: archive/vessels/other-vessels/esb-1-esb-2-maintenance-barges-germany-1924/index.html
 URL: archive/vessels/other-vessels/esb-1-esb-2-maintenance-barges-germany-1924/index.html
-Template: page
-Category: Other Vessels
+Template: vessel_detail
+Summary: Both ESB 1 and ESB 2 were built in Germany by Ziegret Boizenbarg in 1924. They were purchased new and brought to Ireland by the Siemens Company, when they were...
+Vessel_Category: Other Vessels
+Vessel_Category_Slug: other-vessels
 Reg_Number: ESB 1 & ESB 2
 Built_By: 
 Year_Built: 1924
+Construction: Steel
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/old-barges-regenerated-recent-photos-3-w-esb-no1-may-06.jpg
+Hero_Thumb: /images/thumbs/old-barges-regenerated-recent-photos-3-w-esb-no1-may-06.jpg
+Hero_Caption: ESB 1
+Article_ID: 184
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=184&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031041830/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=184&Itemid=64
-
-[&larr; Back to Other Vessels]({filename}/archive/vessels/other-vessels/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![ESB 1]({static}/images/vessels/old-barges-regenerated-recent-photos-3-w-esb-no1-may-06.jpg)
-*ESB 1*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | ESB 1 & ESB 2 |
-| **Category** | Other Vessels |
-| **Year Built** | 1924 |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: Dukers - Northwich - 1948 to 1952
+Prev_URL: /archive/vessels/other-vessels/dukers-northwich-1948-to-1952/index.html
+Next_Title: Ferry King - Passenger Steam Boat - Gosport 1918
+Next_URL: /archive/vessels/other-vessels/ferry-king-passenger-steam-boat-gosport-1918/index.html
 
 Both ESB 1 and ESB 2 were built in Germany by Ziegret Boizenbarg in 1924. They were purchased new and brought to Ireland by the Siemens Company, when they were contracted by the Irish government to build the Hydro Electric Station at Ardnacrusha.
 
@@ -49,11 +52,7 @@ ESB 2 was craned out at the pier head in Killaloe in the early 90s as her timber
 
 In September 2004, to celebrate Water Heritage Day, the Burke gang took ESB 2 to Dromineer with 68M to collect 1000 bales of barley straw, which was then brought across the lake to Dromaan. ESB 2 is now patiently awaiting a spurt of energy from her owner to start its conversion, which is due any day soon.
 
-![ESB 1]({static}/images/vessels/old-barges-regenerated-recent-photos-3-w-esb-no1-may-06.jpg "ESB 1")  
-*ESB 1*
-
-![ESB 2]({static}/images/vessels/old-barges-regenerated-recent-photos-3-w-esb-no2-may-06-100-0649.jpg "ESB 2")  
-*ESB 2*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 184`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031041830/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=184&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-3-w-esb-no1-may-06.jpg" data-lightbox="vessel-esb-1-esb-2-maintenance-barges-germany-1924" data-title="ESB 1"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-3-w-esb-no1-may-06.jpg" alt="ESB 1" loading="lazy" /></a><figcaption>ESB 1</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-3-w-esb-no2-may-06-100-0649.jpg" data-lightbox="vessel-esb-1-esb-2-maintenance-barges-germany-1924" data-title="ESB 2"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-3-w-esb-no2-may-06-100-0649.jpg" alt="ESB 2" loading="lazy" /></a><figcaption>ESB 2</figcaption></figure>
+</div>

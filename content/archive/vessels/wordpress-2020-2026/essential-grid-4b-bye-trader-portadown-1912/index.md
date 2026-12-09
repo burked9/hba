@@ -1,13 +1,20 @@
-Title: 4B – Bye Trader – Portadown 1912 – Heritage Boat Association (2020–2026 WordPress Edition)
+Title: 4B – Bye Trader – Portadown 1912 (2020–2026 WordPress Edition)
 Date: 2026-05-12
 Slug: archive/vessels/wordpress-2020-2026/essential-grid-4b-bye-trader-portadown-1912
 Save_as: archive/vessels/wordpress-2020-2026/essential-grid-4b-bye-trader-portadown-1912/index.html
 URL: archive/vessels/wordpress-2020-2026/essential-grid-4b-bye-trader-portadown-1912/index.html
 Template: page
+Summary: 4B – Bye Trader – Portadown 1912 Home Blog 4B – Bye Trader – Portadown 1912 + SEPTEMBER 20, 2017 + 0 COMMENTS 4B – Bye Trader – Portadown 1912 + + + + [...
 
-[&larr; Back to 2020–2026 WordPress Vessel Captures]({filename}/archive/vessels/wordpress-2020-2026/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
+</nav>
 
-> **Archival Note:** Preserved from the 2020–2026 WordPress edition of `heritageboatassociation.ie` (`essential_grid/4b-bye-trader-portadown-1912`).
+<div class="archival-notice">
+  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/4b-bye-trader-portadown-1912/</code>.
+</div>
 
 # 4B – Bye Trader – Portadown 1912
 
@@ -20,23 +27,83 @@ Template: page
 
   ## [4B – Bye Trader – Portadown 1912](http://www.heritageboatassociation.ie/essential_grid/4b-bye-trader-portadown-1912/ "4B – Bye Trader – Portadown 1912")
 
-  + [![]({static}/images/vessels/ej-s-pictures-of-4b-4b-lough-derg-2007.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/4B-Lough-Derg-2007.jpg)
-  + [![]({static}/images/vessels/ej-s-pictures-of-4b-4b-at-the-start-of-her-conversion-in-1972.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/4B-at-the-start-of-her-conversion-in-1972.jpg)
-  + [![]({static}/images/vessels/ej-s-pictures-of-4b-4b-1972-shannon-harbour.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/4B-1972-Shannon-Harbour.jpg)
-  + [*[WordPress image not yet archived locally: 4B-in-her-home-harbour-Turraun-1920s-300x186.jpg]*](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/4B-in-her-home-harbour-Turraun-1920s.jpg)
-  + [![]({static}/images/vessels/ej-s-pictures-of-4b-4b-with-dolphins-kilrush-july-08.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/4B-with-Dolphins-Kilrush-July-08.jpg)
-  + [![]({static}/images/vessels/ej-s-pictures-of-4b-derg-sunflower-raft-2007.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/Derg-Sunflower-Raft-2007.jpg)
-  + [![]({static}/images/vessels/ej-s-pictures-of-4b-doyles-turf-boat-carrying-a-similar-cargo-to-4b.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/Doyles-Turf-Boat-carrying-a-similar-cargo-to-4B.jpg)
-  + [![]({static}/images/vessels/ej-s-pictures-of-4b-james-harbour-dublin-prior-to-closure-of-grand-canal.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/James-Harbour-Dublin-prior-to-closure-of-Grand-Canal.jpg)
-  + [*[WordPress image not yet archived locally: W-4B-2007-DSCF00241-300x225.jpg]*](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-4B-2007-DSCF00241.jpg)
-  + [![]({static}/images/vessels/ej-s-pictures-of-4b-w-4b-at-triathelon-in-athy-ej-jun-2010.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-4B-at-Triathelon-in-Athy-EJ-Jun-2010.jpg)
-  + [![]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-4b-hba-2010-cic-jt-003.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-4B-HBA-2010-CIC-JT-003.jpg)
-  + [![]({static}/images/vessels/old-barges-regenerated-recent-photos-w-4b-on-river-suck-jun-07.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-4B-on-River-Suck-Jun-07.jpg)
-  + [![]({static}/images/vessels/w-ardnacrusha-limerick-2008-w1-4b-at-railway-bridge-img-0392.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W1-4B-at-Railway-Bridge-IMG_0392.jpg)
-  + [![]({static}/images/vessels/w-ardnacrusha-limerick-2008-w2-4b-arriving-limerick-dscf6976.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W2-4B-arriving-Limerick-DSCF6976.jpg)
-  + [![]({static}/images/vessels/w-limerick-to-loop-head-and-back-w4-4b-approaching-foynes-dscf7045.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W4-4B-approaching-Foynes-DSCF7045.jpg)
-  + [![]({static}/images/vessels/w-limerick-to-loop-head-and-back-w5-4b-reflection-off-kilrush.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W5-4B-Reflection-off-Kilrush.jpg)
-  + [![]({static}/images/vessels/w-limerick-to-loop-head-and-back-w5-68m-4b-elroi-off-scattery-island-2008-bild3631.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W5-68M-4B-ElRoi-off-Scattery-Island-2008-BILD3631.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-4b-lough-derg-2007.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/ej-s-pictures-of-4b-4b-lough-derg-2007.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/4B-Lough-Derg-2007.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-4b-at-the-start-of-her-conversion-in-1972.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/ej-s-pictures-of-4b-4b-at-the-start-of-her-conversion-in-1972.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/4B-at-the-start-of-her-conversion-in-1972.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-4b-1972-shannon-harbour.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/ej-s-pictures-of-4b-4b-1972-shannon-harbour.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/4B-1972-Shannon-Harbour.jpg)
+  + [*[WordPress image not captured in archive: 4B-in-her-home-harbour-Turraun-1920s-300x186.jpg]*](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/4B-in-her-home-harbour-Turraun-1920s.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-4b-with-dolphins-kilrush-july-08.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/ej-s-pictures-of-4b-4b-with-dolphins-kilrush-july-08.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/4B-with-Dolphins-Kilrush-July-08.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-derg-sunflower-raft-2007.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/ej-s-pictures-of-4b-derg-sunflower-raft-2007.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/Derg-Sunflower-Raft-2007.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-doyles-turf-boat-carrying-a-similar-cargo-to-4b.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/ej-s-pictures-of-4b-doyles-turf-boat-carrying-a-similar-cargo-to-4b.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/Doyles-Turf-Boat-carrying-a-similar-cargo-to-4B.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-james-harbour-dublin-prior-to-closure-of-grand-canal.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/ej-s-pictures-of-4b-james-harbour-dublin-prior-to-closure-of-grand-canal.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/James-Harbour-Dublin-prior-to-closure-of-Grand-Canal.jpg)
+  + [*[WordPress image not captured in archive: W-4B-2007-DSCF00241-300x225.jpg]*](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-4B-2007-DSCF00241.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-w-4b-at-triathelon-in-athy-ej-jun-2010.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/ej-s-pictures-of-4b-w-4b-at-triathelon-in-athy-ej-jun-2010.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-4B-at-Triathelon-in-Athy-EJ-Jun-2010.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-4b-hba-2010-cic-jt-003.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-4b-hba-2010-cic-jt-003.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-4B-HBA-2010-CIC-JT-003.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-4b-on-river-suck-jun-07.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-w-4b-on-river-suck-jun-07.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-4B-on-River-Suck-Jun-07.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/w-ardnacrusha-limerick-2008-w1-4b-at-railway-bridge-img-0392.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/w-ardnacrusha-limerick-2008-w1-4b-at-railway-bridge-img-0392.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W1-4B-at-Railway-Bridge-IMG_0392.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/w-ardnacrusha-limerick-2008-w2-4b-arriving-limerick-dscf6976.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/w-ardnacrusha-limerick-2008-w2-4b-arriving-limerick-dscf6976.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W2-4B-arriving-Limerick-DSCF6976.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/w-limerick-to-loop-head-and-back-w4-4b-approaching-foynes-dscf7045.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/w-limerick-to-loop-head-and-back-w4-4b-approaching-foynes-dscf7045.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W4-4B-approaching-Foynes-DSCF7045.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/w-limerick-to-loop-head-and-back-w5-4b-reflection-off-kilrush.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/w-limerick-to-loop-head-and-back-w5-4b-reflection-off-kilrush.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W5-4B-Reflection-off-Kilrush.jpg)
+  + [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/w-limerick-to-loop-head-and-back-w5-68m-4b-elroi-off-scattery-island-2008-bild3631.jpg" data-lightbox="wp-essential-grid-4b-bye-trader-portadown-1912" data-title=""><img src="{static}/images/vessels/w-limerick-to-loop-head-and-back-w5-68m-4b-elroi-off-scattery-island-2008-bild3631.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W5-68M-4B-ElRoi-off-Scattery-Island-2008-BILD3631.jpg)
 
   4B was built in Portadown for Sir John Purser Griffith of the Leinster Carbonising Turf Company in Turraun, Co. Offaly and was first weighed at Killaloe in August 1912. She was built as a motorised boat and fitted with a 15hp Bolinder engine.
 

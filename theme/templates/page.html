@@ -1,12 +1,15 @@
 {% extends "base.html" %}
 
-{% block title %}{{ page.title }} - {{ SITENAME }}{% endblock %}
+{% block title %}{{ page.title }} — {{ SITENAME }}{% endblock %}
+{% block meta_description %}{{ page.summary | striptags if page.summary else SITENAME }}{% endblock %}
+{% block og_title %}{{ page.title }} — {{ SITENAME }}{% endblock %}
+{% block og_description %}{{ page.summary | striptags if page.summary else SITENAME }}{% endblock %}
 
 {% block content %}
-<div class="l-container" style="padding-top: 20px; padding-bottom: 66px;">
+<div class="l-container page-shell">
     <article class="page">
-        <header>
-            <h1 class="h1" style="font-size: 2.3rem; margin-bottom: 18px;">{{ page.title }}</h1>
+        <header class="page-header">
+            <h1 class="page-h1">{{ page.title }}</h1>
         </header>
         <div class="entry-content">
             {{ page.content }}

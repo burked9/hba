@@ -4,33 +4,33 @@ Modified: 2010-12-03
 Slug: archive/vessels/grand-canal-boats/36m
 Save_as: archive/vessels/grand-canal-boats/36m/index.html
 URL: archive/vessels/grand-canal-boats/36m/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 36M was built in 1927 at Ringsend Dockyard Company for the Grand Canal Company. Her Engine was a Bolinder like many others and she plied the Grand Canal and river...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 36M
 Built_By: Ringsend Dockyard Company
 Year_Built: 1927
+Construction: 
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder / Ford D
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/36m.jpg
+Hero_Thumb: /images/thumbs/36m.jpg
+Hero_Caption: 36M on the Grand Canal
+Article_ID: 101
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=101&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000616/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=101&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![36M on the Grand Canal]({static}/images/vessels/36m.jpg)
-*36M on the Grand Canal*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 36M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Ringsend Dockyard Company |
-| **Year Built** | 1927 |
-
----
-
-### Vessel History
-
-![36M on the Grand Canal]({static}/images/vessels/36m.jpg "36M on the Grand Canal")
+Alternate_Editions: 
+Prev_Title: 35M - GCC Canal Boat - Dublin 1926
+Prev_URL: /archive/vessels/grand-canal-boats/35m/index.html
+Next_Title: 39M - Caoife - GCC Canal Boat - Dublin 1927
+Next_URL: /archive/vessels/grand-canal-boats/39m-caoife/index.html
 
 36M was built in 1927 at Ringsend Dockyard Company for the Grand Canal Company. Her Engine was a Bolinder like many others and she plied the Grand Canal and river Barrow due to her shallow draught. She was known by the boat men as a McMillan boat.
 
@@ -51,14 +51,8 @@ Johnny Conroy who was the greaser in 1936 when the greasers went on strike. In N
 
 In 1947 Paddy Connolly (Martin's brother) was in the St. James and he swapped onto 36M, Paddy went in charge and Martin stayed on as deckman. Paddy left the Canal around 1953 and went to America. Tommy Anderson also left at that time. Joe Mannion came in charge of her then and Paddy Farrell (brother of Peter), was with him. Joe Mannion left in 1957 and Tony O'Brien, (who survived the sinking of 45M) went in charge still with Paddy Farrell. Tod Kearney and Peter Boland also were supposed to have worked on 36M at one time or
 
-![36M in 1952 [courtesy of Through the Locks]]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-36m-1957-courtesy-of-through-the-locks.jpg "36M in 1952 [courtesy of Through the Locks]")  
-*36M in 1952 [courtesy of Through the Locks]*
-
-![36M in Dublin 1980 photo taken by Mike Clarke]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-36m-dublin-1980-taken-by-mike-clarke.jpg "36M in Dublin 1980 photo taken by Mike Clarke")  
-*36M in Dublin 1980 photo taken by Mike Clarke*
-
-![36M in Vicarstown on the Barrow Line of the Grand Canal in 1981]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-36m-1981-vicarstown.jpg "36M in Vicarstown on the Barrow Line of the Grand Canal in 1981")  
-*36M in Vicarstown on the Barrow Line of the Grand Canal in 1981*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 101`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031000616/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=101&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-36m-1957-courtesy-of-through-the-locks.jpg" data-lightbox="vessel-36m" data-title="36M in 1952 [courtesy of Through the Locks]"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-36m-1957-courtesy-of-through-the-locks.jpg" alt="36M in 1952 [courtesy of Through the Locks]" loading="lazy" /></a><figcaption>36M in 1952 [courtesy of Through the Locks]</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-36m-dublin-1980-taken-by-mike-clarke.jpg" data-lightbox="vessel-36m" data-title="36M in Dublin 1980 photo taken by Mike Clarke"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-36m-dublin-1980-taken-by-mike-clarke.jpg" alt="36M in Dublin 1980 photo taken by Mike Clarke" loading="lazy" /></a><figcaption>36M in Dublin 1980 photo taken by Mike Clarke</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-36m-1981-vicarstown.jpg" data-lightbox="vessel-36m" data-title="36M in Vicarstown on the Barrow Line of the Grand Canal in 1981"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-36m-1981-vicarstown.jpg" alt="36M in Vicarstown on the Barrow Line of the Grand Canal in 1981" loading="lazy" /></a><figcaption>36M in Vicarstown on the Barrow Line of the Grand Canal in 1981</figcaption></figure>
+</div>

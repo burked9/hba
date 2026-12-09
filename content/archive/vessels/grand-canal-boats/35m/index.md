@@ -4,38 +4,33 @@ Modified: 2010-12-03
 Slug: archive/vessels/grand-canal-boats/35m
 Save_as: archive/vessels/grand-canal-boats/35m/index.html
 URL: archive/vessels/grand-canal-boats/35m/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 35M was commissioned in March 1927 at Killaloe Co. Clare and her payload at the time was recorded at 61 tons. During the first phase of her life 35M carried cargo...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 35M
 Built_By: McMillans for Grand Canal Company
 Year_Built: 1926
+Construction: Steel
+Length: 61' 6"
+Beam: 13' 3"
+Payload: 61 tons full laden, 50 tons currently
+Draft: 1ft 6ins unladen, 4ft 6ins full load, 3ft 3ins currently
+Weighed: Killaloe, 15 March 1927
+Engine: Originally fitted with a Bolinder Current engine purchased from a fisheries boat in Killybegs and rebuilt in 1993 - Ford 120hp K Series 6 cylinder diesel.
+Former_Names: 
+Home_Base: Cloondavaun Bay, Lough Derg
 Hero_Image: /images/vessels/hba-members-barges-boats-w-35m-nears-quivvy-2-ulster-erne-2003-bg-109134296-ops91mnk.jpg
+Hero_Thumb: /images/thumbs/hba-members-barges-boats-w-35m-nears-quivvy-2-ulster-erne-2003-bg-109134296-ops91mnk.jpg
+Hero_Caption: 35M on Quivvy Waters 2003
+Article_ID: 32
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=32&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001539/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=32&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![35M on Quivvy Waters 2003]({static}/images/vessels/hba-members-barges-boats-w-35m-nears-quivvy-2-ulster-erne-2003-bg-109134296-ops91mnk.jpg)
-*35M on Quivvy Waters 2003*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 35M |
-| **Category** | Grand Canal Boats |
-| **Built By** | McMillans for Grand Canal Company |
-| **Year Built** | 1926 |
-| **Construction** | Steel |
-| **Length** | 61' 6" |
-| **Beam** | 13' 3" |
-| **Payload** | 61 tons full laden, 50 tons currently |
-| **Draft** | 1ft 6ins unladen, 4ft 6ins full load, 3ft 3ins currently |
-| **Weighed** | Killaloe, 15 March 1927 |
-| **Engine** | Originally fitted with a Bolinder Current engine purchased from a fisheries boat in Killybegs and rebuilt in 1993 - Ford 120hp K Series 6 cylinder diesel. |
-
----
-
-### Vessel History
+Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vessels35m/index.html;;2006 Book Draft|/archive/vessels/early-archive-2004-2007/vesselscmcwp1635mok/index.html
+Prev_Title: 34M - Whistler - GCC Canal Boat - Dublin 1926
+Prev_URL: /archive/vessels/grand-canal-boats/34m-whistler/index.html
+Next_Title: 36M - GCC Canal Boat - Dublin 1927
+Next_URL: /archive/vessels/grand-canal-boats/36m/index.html
 
 35M was commissioned in March 1927 at Killaloe Co. Clare and her payload at the time was recorded at 61 tons. During the first phase of her life 35M carried cargo from Dublin down the Grand Canal and delivered along the way to the Shannon and down the Barrow. One sad note in 35M’s history was that a young man named Roche, coincidently the same surname as the current skipper, drowned off her in Lowtown Lock. Not much is known about the incident other than he fell overboard when trying to load his bicycle onto her at night and was not discovered until the following morning.
 
@@ -47,13 +42,6 @@ Her "maiden voyage" with Cathy and Andy was in spring 1993 on the Grand Canal an
   
 Like all of the old barges that worked the navigation 35M’s heritage is so much interlinked with the men who worked on her. Pat Pender from Graiguenamanagh was 35M’s first skipper after she was commissioned in 1927. Ned Pender was the next skipper with his cousin Dick as engine driver until 1947. Ned remained as skipper until then, the same year the locks in Shannon Harbour were extended and he then went to the larger St. Brigid. Paddy Hoare (Athy) was Greaser during the Greasers strike in 1936.Tom Bowers took over as skipper from Ned with Jack Gaffney, a Kerryman known as "Sullivan" Gaffney, as engine driver and with Paddy Sullivan from Allenwood as deckman from 1948 to 1949. Paddy Sullivan was replaced by Joe Duggan as deckman for a short time and Jack Gaffney was replaced by a new engine driver, Butcher Cross, a Robertstown man and one of a number of the men who married in Killaloe. Other deckmen on 35M were Jackie Addley, Nanny Lyons and Paddy Nolan who worked on her for a short time from October 1955 to 1956. Bert Conroy, another man married in Killaloe, was later an engine driver and after him the engine man was Paddy Bagnall from Allenwood. Long Pat Pender, a brother of Ned Pender, took over as skipper from Tom Bowers and his son Tim was deckhand for a short time up to Christmas 1959. The last skipper of 35M during her active service as a cargo vessel was Mick Conroy for the short period from Christmas 1959 until she retired from cargo service in June 1960, Simon "Hairy" Noonan (Robertstown/Killaloe) was Driver/Engineman.
 
-![]({static}/images/vessels/buttons-b-35m.jpg)
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Vessel 35M (`vessels35M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels35m/index.md)
-- [Cool Metal Clear Water: M (`vesselsCMCWp1635Mok.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp1635mok/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 32`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001539/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=32&Itemid=64)*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/buttons-b-35m.jpg" data-lightbox="vessel-35m" data-title=""><img src="{static}/images/vessels/buttons-b-35m.jpg" alt="" loading="lazy" /></a></figure>
+</div>

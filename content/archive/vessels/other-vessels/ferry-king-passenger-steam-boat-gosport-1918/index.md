@@ -4,33 +4,33 @@ Modified: 2010-10-29
 Slug: archive/vessels/other-vessels/ferry-king-passenger-steam-boat-gosport-1918
 Save_as: archive/vessels/other-vessels/ferry-king-passenger-steam-boat-gosport-1918/index.html
 URL: archive/vessels/other-vessels/ferry-king-passenger-steam-boat-gosport-1918/index.html
-Template: page
-Category: Other Vessels
+Template: vessel_detail
+Summary: Ferry King is not a well known name on Irish waters. But if you ask any Waterford person in their mid-forties about the Clonmel Bar on board the Crystal Rose, you...
+Vessel_Category: Other Vessels
+Vessel_Category_Slug: other-vessels
 Reg_Number: Ferry King
 Built_By: 
 Year_Built: 1918
+Construction: Steel
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Gardner 6lx
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/boats-regenerated-old-photos-w-solent-queen-08.jpg
+Hero_Thumb: /images/thumbs/boats-regenerated-old-photos-w-solent-queen-08.jpg
+Hero_Caption: Ferry King aka Solent Queen 
+Article_ID: 338
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=338&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003426/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=338&Itemid=64
-
-[&larr; Back to Other Vessels]({filename}/archive/vessels/other-vessels/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Ferry King aka Solent Queen]({static}/images/vessels/boats-regenerated-old-photos-w-solent-queen-08.jpg)
-*Ferry King aka Solent Queen*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Ferry King |
-| **Category** | Other Vessels |
-| **Year Built** | 1918 |
-
----
-
-### Vessel History
-
-![Ferry King aka Solent Queen]({static}/images/vessels/boats-regenerated-old-photos-w-solent-queen-08.jpg "Ferry King aka Solent Queen")  
-*Ferry King aka Solent Queen*
+Alternate_Editions: 
+Prev_Title: ESB 1 & ESB 2 - Maintenance Barges - Germany 1924
+Prev_URL: /archive/vessels/other-vessels/esb-1-esb-2-maintenance-barges-germany-1924/index.html
+Next_Title: J D McFaul (Parcastle) - Duker - Northwich - 1952
+Next_URL: /archive/vessels/other-vessels/j-d-mcfaul-parcastle-duker-northwich-1952/index.html
 
 Ferry King is not a well known name on Irish waters. But if you ask any Waterford person in their mid-forties about the Clonmel Bar on board the Crystal Rose, you will get a response! The Crystal Rose was the last barge to be brought onto the Irish river system. However she didn’t have the stamina to stay working for very long and as a result she lay hidden from the public view for nearly twenty years.
 
@@ -66,31 +66,14 @@ Solent and Wight Line Cruises - Vessels 1952 to 1973 [History of Blue Funnel Cru
 
 Old Ship Picture Gallery at [Ferry King 01](http://www.photoship.co.uk/JAlbum%20Ships/Old%20Ships%20F/slides/Ferry%20King-01.html)
 
-![Ferry King operating in Gosport]({static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-operating-in-gosport-from-ian-boyle.jpg "Ferry King operating in Gosport")  
-*Ferry King operating in Gosport*
-
-![]({static}/images/vessels/boats-regenerated-old-photos-w-gosport-to-portsmouth.jpg)
-
-![Ferry King]({static}/images/vessels/boats-regenerated-old-photos-w-ferry-king.jpg "Ferry King")  
-*Ferry King*
-
-![Ferry King aka Solent Queen and Verda at Ryde in 1977 - photo by Ian Boyle]({static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-aka-solent-queen-and-verda-at-ryde-in-1977-photo-by-ian-boyle.jpg "Ferry King aka Solent Queen and Verda at Ryde in 1977 - photo by Ian Boyle")  
-*Ferry King aka Solent Queen and Verda at Ryde in 1977 - photo by Ian Boyle*
-
-![Ferry King aka Solent Queen in Southampton 1982 - photo by Ian Boyle]({static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-aka-solent-queen-in-southampton-in-1982-photo-by-ian-boyle.jpg "Ferry King aka Solent Queen in Southampton 1982 - photo by Ian Boyle")  
-*Ferry King aka Solent Queen in Southampton 1982 - photo by Ian Boyle*
-
-![Ferry King aka Solent Queen in Southampton in 1982 - photo by Ian Boyle]({static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-aka-solent-queen-at-southampton-in-1982-photo-by-ian-boyle.jpg "Ferry King aka Solent Queen in Southampton in 1982 - photo by Ian Boyle")  
-*Ferry King aka Solent Queen in Southampton in 1982 - photo by Ian Boyle*
-
-![Ferry King aka Crystal Rose in Waterford mid 1980s]({static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-aka-crystal-rose-in-waterford.jpg "Ferry King aka Crystal Rose in Waterford mid 1980s")  
-*Ferry King aka Crystal Rose in Waterford mid 1980s*
-
-![Ferry King in 2005]({static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-in-2005-mb.jpg "Ferry King in 2005")  
-*Ferry King in 2005*
-
-![Ferry King in 2006]({static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-floating-in-2006-mb.jpg "Ferry King in 2006")  
-*Ferry King in 2006*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 338`), last updated 2010-10-29. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031003426/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=338&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-operating-in-gosport-from-ian-boyle.jpg" data-lightbox="vessel-ferry-king-passenger-steam-boat-gosport-1918" data-title="Ferry King operating in Gosport"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-ferry-king-operating-in-gosport-from-ian-boyle.jpg" alt="Ferry King operating in Gosport" loading="lazy" /></a><figcaption>Ferry King operating in Gosport</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-gosport-to-portsmouth.jpg" data-lightbox="vessel-ferry-king-passenger-steam-boat-gosport-1918" data-title=""><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-gosport-to-portsmouth.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-ferry-king.jpg" data-lightbox="vessel-ferry-king-passenger-steam-boat-gosport-1918" data-title="Ferry King"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-ferry-king.jpg" alt="Ferry King" loading="lazy" /></a><figcaption>Ferry King</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-aka-solent-queen-and-verda-at-ryde-in-1977-photo-by-ian-boyle.jpg" data-lightbox="vessel-ferry-king-passenger-steam-boat-gosport-1918" data-title="Ferry King aka Solent Queen and Verda at Ryde in 1977 - photo by Ian Boyle"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-ferry-king-aka-solent-queen-and-verda-at-ryde-in-1977-photo-by-ian-boyle.jpg" alt="Ferry King aka Solent Queen and Verda at Ryde in 1977 - photo by Ian Boyle" loading="lazy" /></a><figcaption>Ferry King aka Solent Queen and Verda at Ryde in 1977 - photo by Ian Boyle</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-aka-solent-queen-in-southampton-in-1982-photo-by-ian-boyle.jpg" data-lightbox="vessel-ferry-king-passenger-steam-boat-gosport-1918" data-title="Ferry King aka Solent Queen in Southampton 1982 - photo by Ian Boyle"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-ferry-king-aka-solent-queen-in-southampton-in-1982-photo-by-ian-boyle.jpg" alt="Ferry King aka Solent Queen in Southampton 1982 - photo by Ian Boyle" loading="lazy" /></a><figcaption>Ferry King aka Solent Queen in Southampton 1982 - photo by Ian Boyle</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-aka-solent-queen-at-southampton-in-1982-photo-by-ian-boyle.jpg" data-lightbox="vessel-ferry-king-passenger-steam-boat-gosport-1918" data-title="Ferry King aka Solent Queen in Southampton in 1982 - photo by Ian Boyle"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-ferry-king-aka-solent-queen-at-southampton-in-1982-photo-by-ian-boyle.jpg" alt="Ferry King aka Solent Queen in Southampton in 1982 - photo by Ian Boyle" loading="lazy" /></a><figcaption>Ferry King aka Solent Queen in Southampton in 1982 - photo by Ian Boyle</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-aka-crystal-rose-in-waterford.jpg" data-lightbox="vessel-ferry-king-passenger-steam-boat-gosport-1918" data-title="Ferry King aka Crystal Rose in Waterford mid 1980s"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-ferry-king-aka-crystal-rose-in-waterford.jpg" alt="Ferry King aka Crystal Rose in Waterford mid 1980s" loading="lazy" /></a><figcaption>Ferry King aka Crystal Rose in Waterford mid 1980s</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-in-2005-mb.jpg" data-lightbox="vessel-ferry-king-passenger-steam-boat-gosport-1918" data-title="Ferry King in 2005"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-ferry-king-in-2005-mb.jpg" alt="Ferry King in 2005" loading="lazy" /></a><figcaption>Ferry King in 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-floating-in-2006-mb.jpg" data-lightbox="vessel-ferry-king-passenger-steam-boat-gosport-1918" data-title="Ferry King in 2006"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-ferry-king-floating-in-2006-mb.jpg" alt="Ferry King in 2006" loading="lazy" /></a><figcaption>Ferry King in 2006</figcaption></figure>
+</div>

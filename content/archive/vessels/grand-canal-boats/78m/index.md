@@ -4,34 +4,37 @@ Modified: 2010-12-03
 Slug: archive/vessels/grand-canal-boats/78m
 Save_as: archive/vessels/grand-canal-boats/78m/index.html
 URL: archive/vessels/grand-canal-boats/78m/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 78M in Graiguenamanagh 78M was built as part of the Grand Canal Company's new motorised fleet in 1939 by Ringsend Dockyard Company. Ringsend boats were fondly...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 78M
 Built_By: Ringsend Dockyard Company
 Year_Built: 1939
+Construction: 
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder semi diesel
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg
+Hero_Thumb: /images/thumbs/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg
+Hero_Caption: 78M in Graiguenamanagh
+Article_ID: 74
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=74&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001411/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=74&Itemid=64
+Alternate_Editions: 
+Prev_Title: 77M - GCC Canal Boat - Dublin 1937
+Prev_URL: /archive/vessels/grand-canal-boats/77m/index.html
+Next_Title: 79M - GCC Canal Boat - Dublin 1939
+Next_URL: /archive/vessels/grand-canal-boats/79m/index.html
 
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![78M in Graiguenamanagh]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg)
-*78M in Graiguenamanagh*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 78M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Ringsend Dockyard Company |
-| **Year Built** | 1939 |
-
----
-
-### Vessel History
-
-![78M in Graiguenamanagh]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg "78M in Graiguenamanagh")  
-*78M in Graiguenamanagh*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg" data-lightbox="vessel-78m" data-title="78M in Graiguenamanagh"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg" alt="78M in Graiguenamanagh" loading="lazy" /></a><figcaption>78M in Graiguenamanagh</figcaption></figure>
+</div>
 
 78M was built as part of the Grand Canal Company's new motorised fleet in 1939 by Ringsend Dockyard Company. Ringsend boats were fondly remembered as McMillen boats after the builder and were allegedly faster and lighter to handle than Vicker's boats. Like the boats in the new fleet she was powered by a 15hp Bolinder semi diesel and capable of carrying over 50 ton payload.
 
@@ -49,11 +52,7 @@ Paddy brought 78M to Graiguenamanagh where he has kept the original Bolinder and
 
 1949 to 1954 - Tom Lawlor (Deckman), Jack Betson (Deckman), Paddy Cross (Deckman), "Ninety" Blythe (Deckman & Engineman Tpy), Christy Blythe (Deckman & Engineman)
 
-![Tommy Lawlor 1950s from Clare Library Collection]({static}/images/vessels/clare-library-collection-w-tommy-lawlor-w-barge-1950s-khc-cl-00004593-1.jpg "Tommy Lawlor 1950s from Clare Library Collection")  
-*Tommy Lawlor 1950s from Clare Library Collection*
-
-![Tommy Lawlor & Another 1950s from Clare Library Collection]({static}/images/vessels/clare-library-collection-w-tommy-lawlor-friend-w-barge-1950s-khc-cl-00004594.jpg "Tommy Lawlor & Another 1950s from Clare Library Collection")  
-*Tommy Lawlor & Another 1950s from Clare Library Collection*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 74`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001411/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=74&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/clare-library-collection-w-tommy-lawlor-w-barge-1950s-khc-cl-00004593-1.jpg" data-lightbox="vessel-78m" data-title="Tommy Lawlor 1950s from Clare Library Collection"><img src="{static}/images/vessels/clare-library-collection-w-tommy-lawlor-w-barge-1950s-khc-cl-00004593-1.jpg" alt="Tommy Lawlor 1950s from Clare Library Collection" loading="lazy" /></a><figcaption>Tommy Lawlor 1950s from Clare Library Collection</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/clare-library-collection-w-tommy-lawlor-friend-w-barge-1950s-khc-cl-00004594.jpg" data-lightbox="vessel-78m" data-title="Tommy Lawlor &amp; Another 1950s from Clare Library Collection"><img src="{static}/images/vessels/clare-library-collection-w-tommy-lawlor-friend-w-barge-1950s-khc-cl-00004594.jpg" alt="Tommy Lawlor &amp; Another 1950s from Clare Library Collection" loading="lazy" /></a><figcaption>Tommy Lawlor &amp; Another 1950s from Clare Library Collection</figcaption></figure>
+</div>

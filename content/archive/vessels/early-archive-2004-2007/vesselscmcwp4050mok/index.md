@@ -1,13 +1,20 @@
-Title: Cool Metal Clear Water: M (2004–2007 Early Archive)
+Title: Cool Metal Clear Water: 50M (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vesselscmcwp4050mok
 Save_as: archive/vessels/early-archive-2004-2007/vesselscmcwp4050mok/index.html
 URL: archive/vessels/early-archive-2004-2007/vesselscmcwp4050mok/index.html
 Template: page
+Summary: The HBA membership includes a range of heritage boats of Irish and other nationalities. The craft age spans includes vessels over 100 years old to more recent...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vesselsCMCWp4050MOk.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp4050MOk.htm</code>).
+</div>
 
 The HBA
 membership includes a range of heritage boats of Irish and other
@@ -32,7 +39,7 @@ at the CIE auction on 8 June 1960 by Charles Tottenham, on behalf of
 himself and his brothers Robert, Geoffrey and Richard. The price was
 £89.5s.0d. She was christened the Venus. They enlisted the help of
 Jimmy Dean, a former bargee, and brought her from the harbour at St
-Jamess Street to Williamstown, Co Clare, between 14-16 June and then
+James’s Street to Williamstown, Co Clare, between 14-16 June and then
 to Scarriff dock. Dinny Weir, another former bargee, looked after her
 in Scarriff. Conversion started with 18 tones of hand-mixed concrete
 being poured into the hull for ballast. Over the next two years, the
@@ -42,11 +49,11 @@ the roof. In 1971, Geoffrey, his wife Ann Louise and his son John
 lived on the Venus while they were waiting for their house in
 Whitegate, Co Clare, to be renovated. During this time, the familiar
 marble busts were placed on the marks at Benjamin Rock and Horse Rock.
-The busts were of the owners ancestors ("Lofty" and "Charlie") and
+The busts were of the owners’ ancestors ("Lofty" and "Charlie") and
 were surplus to family requirements. They were put in place on a dark
 and foggy night departing from and returning to Scarriff. In 1966, the
 Venus was probably the last boat to be hauled onto the slip at
-Killaloe, and almost didnt survive the experience. It took four
+Killaloe, and almost didn’t survive the experience. It took four
 people "from breakfast to lunch" to winch her onto dry land. While she
 was there, a fire broke out in the galley. By an odd stroke of luck,
 Davy Columbey, the head of the Killaloe fire service, was drinking tea
@@ -70,7 +77,7 @@ flywheel manually. The engine gives a very distinctive noise when
 moving, moves slowly and is very difficult to put into reverse. Since
 the Venus was bought a log has been dutifully kept by the owners of
 all family holidays and fishing expeditions. Events in the log include
-the lifting out of the water in Kilgarvan of Dave Fogartys tractor
+the lifting out of the water in Kilgarvan of Dave Fogarty’s tractor
 when it was driven by accident into the Shannon in 1961. In 1975 she
 assisted in the lifting of the 45M at Parkers Point.
 
@@ -100,10 +107,10 @@ Home Base
 Vickers (Ireland)Ltd
 1928
 Riveted Steel
-61  6 "
-13  2"
+61 ’ 6 "
+13 ’ 2"
 62Tons
-4  6"
+4 ’ 6"
 Killaloe 1928
 Bolinder EType 15Hp
 Tiller

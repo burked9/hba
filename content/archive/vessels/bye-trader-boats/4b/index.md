@@ -4,33 +4,37 @@ Modified: 2010-12-03
 Slug: archive/vessels/bye-trader-boats/4b
 Save_as: archive/vessels/bye-trader-boats/4b/index.html
 URL: archive/vessels/bye-trader-boats/4b/index.html
-Template: page
-Category: Bye-Trader Boats
+Template: vessel_detail
+Summary: 4B on Lough Derg 2007 4B was built in Portadown for Sir John Purser Griffith of the Leinster Carbonising Turf Company in Turraun, Co. Offaly and was first weighed...
+Vessel_Category: Bye-Trader Boats
+Vessel_Category_Slug: bye-trader-boats
 Reg_Number: 4B
 Built_By: 
 Year_Built: 1912
+Construction: Timber
+Length: 
+Beam: 4’
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder / Perkins
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/ej-s-pictures-of-4b-4b-lough-derg-2007.jpg
+Hero_Thumb: /images/thumbs/ej-s-pictures-of-4b-4b-lough-derg-2007.jpg
+Hero_Caption: 4B on Lough Derg 2007
+Article_ID: 202
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=202&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001657/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=202&Itemid=64
+Alternate_Editions: 2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-4b-bye-trader-portadown-1912/index.html
+Prev_Title: 
+Prev_URL: 
+Next_Title: 31B - Williams & Woods - Bye-Trader - Portadown 1910
+Next_URL: /archive/vessels/bye-trader-boats/31b-williams-woods/index.html
 
-[&larr; Back to Bye-Trader Boats]({filename}/archive/vessels/bye-trader-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![4B on Lough Derg 2007]({static}/images/vessels/ej-s-pictures-of-4b-4b-lough-derg-2007.jpg)
-*4B on Lough Derg 2007*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 4B |
-| **Category** | Bye-Trader Boats |
-| **Year Built** | 1912 |
-
----
-
-### Vessel History
-
-![4B on Lough Derg 2007]({static}/images/vessels/ej-s-pictures-of-4b-4b-lough-derg-2007.jpg "4B on Lough Derg 2007")  
-*4B on Lough Derg 2007*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-4b-lough-derg-2007.jpg" data-lightbox="vessel-4b" data-title="4B on Lough Derg 2007"><img src="{static}/images/vessels/ej-s-pictures-of-4b-4b-lough-derg-2007.jpg" alt="4B on Lough Derg 2007" loading="lazy" /></a><figcaption>4B on Lough Derg 2007</figcaption></figure>
+</div>
 
 **4B** was built in Portadown for Sir John Purser Griffith of the Leinster Carbonising Turf Company in Turraun, Co. Offaly and was first weighed at Killaloe in August 1912. She was built as a motorised boat and fitted with a 15hp Bolinder engine.
 
@@ -46,53 +50,21 @@ Ian Johnson purchased her in 1972 and brought her back up the river Barrow and a
 
 4B is now based in Athy at the junction of the Grand Canal and the River Barrow. She continues to travel the Inland Waterways system. She had a new 6 cylinder Perkins engine fitted in 2008 which hopefully will last a similar length of time to her previous two. She is currently undergoing some renovations and we are looking forward to celebrating her centenary in 2012.
 
-![4B in Turraun 1920]({static}/images/vessels/ej-s-pictures-of-4b-4b-in-her-home-harbour-turraun-1920-s.jpg "4B in Turraun 1920")  
-*4B in Turraun 1920*
-
-![James Harbour Dublin]({static}/images/vessels/ej-s-pictures-of-4b-james-harbour-dublin-prior-to-closure-of-grand-canal.jpg "James Harbour Dublin")  
-*James Harbour Dublin*
-
-![Loaded with turf - 4B - John Doyle of Allenwood]({static}/images/vessels/ej-s-pictures-of-4b-doyles-turf-boat-carrying-a-similar-cargo-to-4b.jpg "Loaded with turf - 4B - John Doyle of Allenwood")  
-*Loaded with turf - 4B - John Doyle of Allenwood*
-
-![Start of her Conversion]({static}/images/vessels/ej-s-pictures-of-4b-4b-at-the-start-of-her-conversion-in-1972.jpg "Start of her Conversion")  
-*Start of her Conversion*
-
-![Shannon Harbour Dry Dock 1972]({static}/images/vessels/ej-s-pictures-of-4b-4b-1972-shannon-harbour.jpg "Shannon Harbour Dry Dock 1972")  
-*Shannon Harbour Dry Dock 1972*
-
-![4B on Lough Derg]({static}/images/vessels/ej-s-pictures-of-4b-derg-sunflower-raft-2007.jpg "4B on Lough Derg")  
-*4B on Lough Derg*
-
-![Kilrush with the Dolphins 2008]({static}/images/vessels/ej-s-pictures-of-4b-4b-with-dolphins-kilrush-july-08.jpg "Kilrush with the Dolphins 2008")  
-*Kilrush with the Dolphins 2008*
-
-![4B on River Suck June 2007]({static}/images/vessels/old-barges-regenerated-recent-photos-w-4b-on-river-suck-jun-07.jpg "4B on River Suck June 2007")  
-*4B on River Suck June 2007*
-
-![4B at Railway Bridge above Limerick 2008]({static}/images/vessels/w-ardnacrusha-limerick-2008-w1-4b-at-railway-bridge-img-0392.jpg "4B at Railway Bridge above Limerick 2008")  
-*4B at Railway Bridge above Limerick 2008*
-
-![4B on Shannon in 2007]({static}/images/vessels/old-barges-regenerated-recent-photos-3-w-4b-2007-dscf0024-1.jpg "4B on Shannon in 2007")  
-*4B on Shannon in 2007*
-
-![4B arriving in Limerick 2008]({static}/images/vessels/w-ardnacrusha-limerick-2008-w2-4b-arriving-limerick-dscf6976.jpg "4B arriving in Limerick 2008")  
-*4B arriving in Limerick 2008*
-
-![4B & Reflection off Kilrush 2008]({static}/images/vessels/w-limerick-to-loop-head-and-back-w5-4b-reflection-off-kilrush.jpg "4B & Reflection off Kilrush 2008")  
-*4B & Reflection off Kilrush 2008*
-
-![4B approaching Foynes 2008]({static}/images/vessels/w-limerick-to-loop-head-and-back-w4-4b-approaching-foynes-dscf7045.jpg "4B approaching Foynes 2008")  
-*4B approaching Foynes 2008*
-
-![68M 4B El Roi off Scattery Island 2008]({static}/images/vessels/w-limerick-to-loop-head-and-back-w5-68m-4b-elroi-off-scattery-island-2008-bild3631.jpg "68M 4B El Roi off Scattery Island 2008")  
-*68M 4B El Roi off Scattery Island 2008*
-
-![4B at Tri-Athy 2010]({static}/images/vessels/ej-s-pictures-of-4b-w-4b-at-triathelon-in-athy-ej-jun-2010.jpg "4B at Tri-Athy 2010")  
-*4B at Tri-Athy 2010*
-
-![4B HBA CIC 2010]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-4b-hba-2010-cic-jt-003.jpg "4B HBA CIC 2010")  
-*4B HBA CIC 2010*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 202`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001657/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=202&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-4b-in-her-home-harbour-turraun-1920-s.jpg" data-lightbox="vessel-4b" data-title="4B in Turraun 1920"><img src="{static}/images/thumbs/ej-s-pictures-of-4b-4b-in-her-home-harbour-turraun-1920-s.jpg" alt="4B in Turraun 1920" loading="lazy" /></a><figcaption>4B in Turraun 1920</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-james-harbour-dublin-prior-to-closure-of-grand-canal.jpg" data-lightbox="vessel-4b" data-title="James Harbour Dublin"><img src="{static}/images/thumbs/ej-s-pictures-of-4b-james-harbour-dublin-prior-to-closure-of-grand-canal.jpg" alt="James Harbour Dublin" loading="lazy" /></a><figcaption>James Harbour Dublin</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-doyles-turf-boat-carrying-a-similar-cargo-to-4b.jpg" data-lightbox="vessel-4b" data-title="Loaded with turf - 4B - John Doyle of Allenwood"><img src="{static}/images/thumbs/ej-s-pictures-of-4b-doyles-turf-boat-carrying-a-similar-cargo-to-4b.jpg" alt="Loaded with turf - 4B - John Doyle of Allenwood" loading="lazy" /></a><figcaption>Loaded with turf - 4B - John Doyle of Allenwood</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-4b-at-the-start-of-her-conversion-in-1972.jpg" data-lightbox="vessel-4b" data-title="Start of her Conversion"><img src="{static}/images/thumbs/ej-s-pictures-of-4b-4b-at-the-start-of-her-conversion-in-1972.jpg" alt="Start of her Conversion" loading="lazy" /></a><figcaption>Start of her Conversion</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-4b-1972-shannon-harbour.jpg" data-lightbox="vessel-4b" data-title="Shannon Harbour Dry Dock 1972"><img src="{static}/images/thumbs/ej-s-pictures-of-4b-4b-1972-shannon-harbour.jpg" alt="Shannon Harbour Dry Dock 1972" loading="lazy" /></a><figcaption>Shannon Harbour Dry Dock 1972</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-derg-sunflower-raft-2007.jpg" data-lightbox="vessel-4b" data-title="4B on Lough Derg"><img src="{static}/images/thumbs/ej-s-pictures-of-4b-derg-sunflower-raft-2007.jpg" alt="4B on Lough Derg" loading="lazy" /></a><figcaption>4B on Lough Derg</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-4b-with-dolphins-kilrush-july-08.jpg" data-lightbox="vessel-4b" data-title="Kilrush with the Dolphins 2008"><img src="{static}/images/thumbs/ej-s-pictures-of-4b-4b-with-dolphins-kilrush-july-08.jpg" alt="Kilrush with the Dolphins 2008" loading="lazy" /></a><figcaption>Kilrush with the Dolphins 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-4b-on-river-suck-jun-07.jpg" data-lightbox="vessel-4b" data-title="4B on River Suck June 2007"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-4b-on-river-suck-jun-07.jpg" alt="4B on River Suck June 2007" loading="lazy" /></a><figcaption>4B on River Suck June 2007</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/w-ardnacrusha-limerick-2008-w1-4b-at-railway-bridge-img-0392.jpg" data-lightbox="vessel-4b" data-title="4B at Railway Bridge above Limerick 2008"><img src="{static}/images/thumbs/w-ardnacrusha-limerick-2008-w1-4b-at-railway-bridge-img-0392.jpg" alt="4B at Railway Bridge above Limerick 2008" loading="lazy" /></a><figcaption>4B at Railway Bridge above Limerick 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-3-w-4b-2007-dscf0024-1.jpg" data-lightbox="vessel-4b" data-title="4B on Shannon in 2007"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-3-w-4b-2007-dscf0024-1.jpg" alt="4B on Shannon in 2007" loading="lazy" /></a><figcaption>4B on Shannon in 2007</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/w-ardnacrusha-limerick-2008-w2-4b-arriving-limerick-dscf6976.jpg" data-lightbox="vessel-4b" data-title="4B arriving in Limerick 2008"><img src="{static}/images/thumbs/w-ardnacrusha-limerick-2008-w2-4b-arriving-limerick-dscf6976.jpg" alt="4B arriving in Limerick 2008" loading="lazy" /></a><figcaption>4B arriving in Limerick 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/w-limerick-to-loop-head-and-back-w5-4b-reflection-off-kilrush.jpg" data-lightbox="vessel-4b" data-title="4B &amp; Reflection off Kilrush 2008"><img src="{static}/images/thumbs/w-limerick-to-loop-head-and-back-w5-4b-reflection-off-kilrush.jpg" alt="4B &amp; Reflection off Kilrush 2008" loading="lazy" /></a><figcaption>4B &amp; Reflection off Kilrush 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/w-limerick-to-loop-head-and-back-w4-4b-approaching-foynes-dscf7045.jpg" data-lightbox="vessel-4b" data-title="4B approaching Foynes 2008"><img src="{static}/images/thumbs/w-limerick-to-loop-head-and-back-w4-4b-approaching-foynes-dscf7045.jpg" alt="4B approaching Foynes 2008" loading="lazy" /></a><figcaption>4B approaching Foynes 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/w-limerick-to-loop-head-and-back-w5-68m-4b-elroi-off-scattery-island-2008-bild3631.jpg" data-lightbox="vessel-4b" data-title="68M 4B El Roi off Scattery Island 2008"><img src="{static}/images/thumbs/w-limerick-to-loop-head-and-back-w5-68m-4b-elroi-off-scattery-island-2008-bild3631.jpg" alt="68M 4B El Roi off Scattery Island 2008" loading="lazy" /></a><figcaption>68M 4B El Roi off Scattery Island 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-w-4b-at-triathelon-in-athy-ej-jun-2010.jpg" data-lightbox="vessel-4b" data-title="4B at Tri-Athy 2010"><img src="{static}/images/thumbs/ej-s-pictures-of-4b-w-4b-at-triathelon-in-athy-ej-jun-2010.jpg" alt="4B at Tri-Athy 2010" loading="lazy" /></a><figcaption>4B at Tri-Athy 2010</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-4b-hba-2010-cic-jt-003.jpg" data-lightbox="vessel-4b" data-title="4B HBA CIC 2010"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-4b-hba-2010-cic-jt-003.jpg" alt="4B HBA CIC 2010" loading="lazy" /></a><figcaption>4B HBA CIC 2010</figcaption></figure>
+</div>

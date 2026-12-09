@@ -4,32 +4,37 @@ Modified: 2011-11-16
 Slug: archive/vessels/steam-boats/little-knocknagow
 Save_as: archive/vessels/steam-boats/little-knocknagow/index.html
 URL: archive/vessels/steam-boats/little-knocknagow/index.html
-Template: page
-Category: Steam Boats
+Template: vessel_detail
+Summary: Knocknagow in Dromineer 2008 There is no record of where or when the Little Knocknagow (Knocknagow II, the Little Knock or the Little Tug) was built. But there may...
+Vessel_Category: Steam Boats
+Vessel_Category_Slug: steam-boats
 Reg_Number: Little Knocknagow
 Built_By: 
 Year_Built: 
+Construction: Steel
+Length: 67' 6"
+Beam: 12' 6"
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder / Lister
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg
+Hero_Thumb: /images/thumbs/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg
+Hero_Caption: Knocknagow in Dromineer 2008
+Article_ID: 410
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=410&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002335/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=410&Itemid=64
+Alternate_Editions: Spring 2007 Draft|/archive/vessels/early-archive-2004-2007/spring2007-vesselslittleknockknocknagow/index.html
+Prev_Title: Jarra - Steamer - Chepstow 1895
+Prev_URL: /archive/vessels/steam-boats/jarra/index.html
+Next_Title: Phoenix - Steam Yacht - Waterford 1872
+Next_URL: /archive/vessels/steam-boats/phoenix/index.html
 
-[&larr; Back to Steam Boats]({filename}/archive/vessels/steam-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Knocknagow in Dromineer 2008]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg)
-*Knocknagow in Dromineer 2008*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Little Knocknagow |
-| **Category** | Steam Boats |
-
----
-
-### Vessel History
-
-![Knocknagow in Dromineer 2008]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg "Knocknagow in Dromineer 2008")  
-*Knocknagow in Dromineer 2008*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg" data-lightbox="vessel-little-knocknagow" data-title="Knocknagow in Dromineer 2008"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg" alt="Knocknagow in Dromineer 2008" loading="lazy" /></a><figcaption>Knocknagow in Dromineer 2008</figcaption></figure>
+</div>
 
 There is no record of where or when the Little Knocknagow (Knocknagow II, the Little Knock or the Little Tug) was built. But there may be a clue in the boat's dimensions.
 
@@ -45,8 +50,9 @@ The opening of the Waterford to Rosslare Railway in 1906 provided competition fo
 
 **Working for Dowleys**
 
-![Knocknagow with 62M]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-with-62m.jpg "Knocknagow with 62M")  
-*Knocknagow with 62M*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-with-62m.jpg" data-lightbox="vessel-little-knocknagow" data-title="Knocknagow with 62M"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-with-62m.jpg" alt="Knocknagow with 62M" loading="lazy" /></a><figcaption>Knocknagow with 62M</figcaption></figure>
+</div>
 
 Dr Patrick C Power says that the boat's first skipper was J Healy and that the cost "was recouped quickly by towing sand-boats that collected river-sand for Waterford builders". It could carry about 40 tons.
 
@@ -79,8 +85,9 @@ Dowleys sold the boat to O'Keeffes of Mooncoin, who put a crane (described as a 
 
 Roadstone Wexford took over a quarry at Brownswood on the River Slaney, two miles below Enniscorthy, from the County Council. Washed aggregates (gravel) were being bought in from a local supplier, but Roadstone felt it could get them from the bed of the river, already washed. Accordingly, in the mid-1960s it bought the Knocknagow, used it on the Suir for a while and then sailed it around the south-east coast to Brownswood Jetty.
 
-![Knocknagow as a sand barge - photo courtesy of Roadstone]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-as-sand-barge-courtesy-roadstone.jpg "Knocknagow as a sand barge - photo courtesy of Roadstone")  
-*Knocknagow as a sand barge - photo courtesy of Roadstone*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-as-sand-barge-courtesy-roadstone.jpg" data-lightbox="vessel-little-knocknagow" data-title="Knocknagow as a sand barge - photo courtesy of Roadstone"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-as-sand-barge-courtesy-roadstone.jpg" alt="Knocknagow as a sand barge - photo courtesy of Roadstone" loading="lazy" /></a><figcaption>Knocknagow as a sand barge - photo courtesy of Roadstone</figcaption></figure>
+</div>
 
 Nick O'Donnell, an inter-county hurler, managed the conversion from barge to dredger, placing a mechanical shovel on the bow; up to 100 tons were extracted daily and most Wexford concrete of the time used Knocknagow sand. The crew was John Myles and Willie Kavanagh.
 
@@ -117,11 +124,3 @@ Because Knocknagow draws more water than the Barrow provides, Richard reduced th
 The boat is now based at Dromineer on Lough Derg. A new JCB 84hp engine was fitted in 2009 and work on other systems is continuing.
 
 Michael Coady wrote in The Nationalist of August, 22, 1998: "I recall still summer evenings when you'd hear the distinctive knock-knock-knock of the Knocknagow's engine before she'd appear through the navigation cut down river and sail up under the New Bridge, into the Town Pond to her berth beside the quay at the foot of Oven Lane." The boat is still fondly remembered by many Carrick people, some of whom have been surprised to meet it on the canal or the Shannon.
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Spring 2007: vesselsLittleKnockKnocknagow (`HBASiteSpring2007__vesselsLittleKnockKnocknagow.htm`)]({filename}/archive/vessels/early-archive-2004-2007/spring2007-vesselslittleknockknocknagow/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 410`), last updated 2011-11-16. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002335/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=410&Itemid=64)*

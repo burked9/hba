@@ -1,16 +1,24 @@
-Title: Vessel ChangSha (2004–2007 Early Archive)
+Title: Vessel ChangSha (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vesselschangsha
 Save_as: archive/vessels/early-archive-2004-2007/vesselschangsha/index.html
 URL: archive/vessels/early-archive-2004-2007/vesselschangsha/index.html
 Template: page
+Summary: Canal Boat Chang Sha Changsha Tn2 Chang Sha at the Ballycommon Rally, Grand Canal, Offaly. June 2004 Brief History: 1846 Built for Mr. Sankey, said to be a...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vesselsChangSha.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsChangSha.htm</code>).
+</div>
 
 **Canal Boat Chang Sha**
-![Changsha Tn2]({static}/images/vessels/changsha-tn2.jpg)
+
+<figure class="archive-figure"><a href="{static}/images/vessels/changsha-tn2.jpg" data-lightbox="early-vesselschangsha" data-title="Changsha Tn2"><img src="{static}/images/vessels/changsha-tn2.jpg" alt="Changsha Tn2" loading="lazy" /></a><figcaption>Changsha Tn2</figcaption></figure>
 
 Chang Sha
 at the Ballycommon Rally, Grand Canal, Offaly.
@@ -49,7 +57,7 @@ And finally, she may be a canal boat, but Chang-Sha is not a barge.
 She was never used as a trading boat and prefers to be referred to
 as a Gentleman's Steam Yacht
 
-![Changsha Tn]({static}/images/vessels/changsha-tn.jpg)
+<figure class="archive-figure"><a href="{static}/images/vessels/changsha-tn.jpg" data-lightbox="early-vesselschangsha" data-title="Changsha Tn"><img src="{static}/images/vessels/changsha-tn.jpg" alt="Changsha Tn" loading="lazy" /></a><figcaption>Changsha Tn</figcaption></figure>
 
 Contact Details:
 Colin Becker 087 2426249. E-Mail:

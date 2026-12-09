@@ -4,35 +4,39 @@ Modified: 2011-06-05
 Slug: archive/vessels/dutch-barges/paradijs-vogel-dutch-hevelaak-netherlands-1911
 Save_as: archive/vessels/dutch-barges/paradijs-vogel-dutch-hevelaak-netherlands-1911/index.html
 URL: archive/vessels/dutch-barges/paradijs-vogel-dutch-hevelaak-netherlands-1911/index.html
-Template: page
-Category: Dutch Motor and Sailing Barges
+Template: vessel_detail
+Summary: Built in 1911 as a steel "hevelaak" sailing barge. Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010 Previous Names: "Acht Gebroeders" 1911-1926...
+Vessel_Category: Dutch Motor and Sailing Barges
+Vessel_Category_Slug: dutch-barges
 Reg_Number: Paradijs Vogel
 Built_By: 
 Year_Built: 1911
-Hero_Image: /images/vessels/event-photos-2010-hba-in-dublin-apr-may-2010-w07-paradijs-arriving-at-gcd-may-2010.jpg
+Construction: Steel
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Mercedes OM352
+Former_Names: 
+Home_Base: 
+Hero_Image: /images/vessels/ga982n.jpg
+Hero_Thumb: /images/thumbs/ga982n.jpg
+Hero_Caption: Paradijs Vogel - Dutch Hevelaak - Netherlands 1911
+Article_ID: 287
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=287&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003256/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=287&Itemid=64
-
-[&larr; Back to Dutch Motor and Sailing Barges]({filename}/archive/vessels/dutch-barges/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010]({static}/images/vessels/event-photos-2010-hba-in-dublin-apr-may-2010-w07-paradijs-arriving-at-gcd-may-2010.jpg)
-*Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Paradijs Vogel |
-| **Category** | Dutch Motor and Sailing Barges |
-| **Year Built** | 1911 |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: Nieuwe Zorgen - Skutsje Tjalk - Netherlands - 1904
+Prev_URL: /archive/vessels/dutch-barges/nieuwe-zorgen-skutsje-tjalk-netherlands-1904/index.html
+Next_Title: 
+Next_URL: 
 
 Built in 1911 as a steel "hevelaak" sailing barge.
 
-![Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010]({static}/images/vessels/event-photos-2010-hba-in-dublin-apr-may-2010-w07-paradijs-arriving-at-gcd-may-2010.jpg "Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010")  
-*Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/event-photos-2010-hba-in-dublin-apr-may-2010-w07-paradijs-arriving-at-gcd-may-2010.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title="Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010"><img src="{static}/images/vessels/event-photos-2010-hba-in-dublin-apr-may-2010-w07-paradijs-arriving-at-gcd-may-2010.jpg" alt="Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010" loading="lazy" /></a><figcaption>Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010</figcaption></figure>
+</div>
 
 Previous Names:
 
@@ -48,15 +52,13 @@ Previous Names:
 
 Along the hull, just below the front of the wheel house, “GA982N” is stamped into the steel plate, together with loading marks. With this number the Maritiem Museum in Rotterdam and the Kadaster (Dutch Land Registry) were able to unlock the earliest history of the barge.
 
-![]({static}/images/vessels/ga982n.jpg)
-
 The Tonnage Certificate Register, courtesy of the Maritiem Museum, Rotterdam
 
 The Maritiem Museum used GA982N to identify the boat's first owner as Johannes Möllers who named it 'Acht Gebroeders' or “Eight Brothers”. Officially, its dimensions were 15,94m x 3,46 m (30,959 kg).
 
 From that basic information the Kadaster (Dutch Land Registry) records identified a barge of that name and owner registered in Leiden on the 8th of July 1911 as “749 Leiden 1911”. It was built by De Bock en Meijer in Leimuiden, a small village 30km from Gouda: they are still in business today building boats. GA982N is described as the "tonnage certificate number".
 
-![]({static}/images/vessels/800px-stevenaak.jpg)
+<figure class="archive-figure"><a href="{static}/images/vessels/800px-stevenaak.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="{static}/images/vessels/800px-stevenaak.jpg" alt="" loading="lazy" /></a></figure>
 
 Drawing of how the steel plates curve at the stern and bow on a typical hevelaak, courtesy of the Maritiem Museum, Rotterdam
 
@@ -76,31 +78,28 @@ However, there are clues to its life. The rolled corners of the steel superstruc
 
 In 1998 it passed to Mr & Mrs Kaminga who re-named it “Paradijs Vogel” and lived on it until it left the Netherlands and was de-registered in 2004.
 
-![]({static}/images/vessels/paradisevogel-003.jpg)
+<figure class="archive-figure"><a href="{static}/images/vessels/paradisevogel-003.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="{static}/images/vessels/paradisevogel-003.jpg" alt="" loading="lazy" /></a></figure>
 
 Paradijs Vogel in dry dock at Rooskey awaiting survey in 2004
 
 Since arriving in Ireland the superstructure has been extended to provide a new master cabin in the bow and the interior has been completely refurbished by Irish craftsmen for the Macfarlane family. A penknife with "Kaminga" carved on it was found in the bilge under the engine when it was removed for complete overhaul in 2008.
 
-![]({static}/images/vessels/dscn0951.jpg)
+<figure class="archive-figure"><a href="{static}/images/vessels/dscn0951.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="{static}/images/vessels/dscn0951.jpg" alt="" loading="lazy" /></a></figure>
 
 The extension to the superstructure
 
-![]({static}/images/vessels/dscn0976.jpg)
+<figure class="archive-figure"><a href="{static}/images/vessels/dscn0976.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="{static}/images/vessels/dscn0976.jpg" alt="" loading="lazy" /></a></figure>
 
 New portholes and roof hatch
 
-![]({static}/images/vessels/dscn1356.jpg)
+<figure class="archive-figure"><a href="{static}/images/vessels/dscn1356.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="{static}/images/vessels/dscn1356.jpg" alt="" loading="lazy" /></a></figure>
 
 The gutted interior for a major refit in 2007
 
 "Paradijs" is powered by a 1970s-vintage 6 cylinder 5.8ltr Mercedes OM352 diesel providing approx 120HP. Fuel capacity is 400ltrs of diesel for the engine, 80ltrs of kerosene for the central heating stove and drinking water capacity is 400ltrs. The hull has been over-plated wherever a century of wear required it.
 
-![]({static}/images/vessels/dscf0625-1.jpg)
+<figure class="archive-figure"><a href="{static}/images/vessels/dscf0625-1.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="{static}/images/vessels/dscf0625-1.jpg" alt="" loading="lazy" /></a></figure>
 
 Paradijs is 16m long by 3.5m wide by 0.8m, approx 29 tons with a max speed of 18kph.
 
 Today “Paradijs Vogel” (Bird of Paradise) is a leisure boat cruising the inland waterways of Ireland.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 287`), last updated 2011-06-05. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031003256/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=287&Itemid=64)*

@@ -4,34 +4,33 @@ Modified: 2009-05-13
 Slug: archive/vessels/grand-canal-boats/76m
 Save_as: archive/vessels/grand-canal-boats/76m/index.html
 URL: archive/vessels/grand-canal-boats/76m/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 76M has a website! - The Barge 76M was built for the Grand Canal Company in 1937 at the Ringsend Dockyard Company in Dublin. She is one of the last Barges built in...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 76M
 Built_By: Ringsend Dockyard Company for Grand Canal Company
 Year_Built: 1937
-Hero_Image: /images/vessels/b-barge-line-up-2003.jpg
+Construction: Steel
+Length: 60'
+Beam: 13' 2"
+Payload: 62 tons
+Draft: 3' 8"
+Weighed: 
+Engine: 120hp 6 cylinder Ford D series
+Former_Names: 
+Home_Base: 
+Hero_Image: /images/vessels/old-barges-regenerated-recent-photos-4-bb-76m-barrow-line-apr-2005-gg-10.jpg
+Hero_Thumb: /images/thumbs/old-barges-regenerated-recent-photos-4-bb-76m-barrow-line-apr-2005-gg-10.jpg
+Hero_Caption: 76M on the Barrow Line, April 2005 (Archival Photo)
+Article_ID: 34
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=34&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001517/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=34&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 76M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Ringsend Dockyard Company for Grand Canal Company |
-| **Year Built** | 1937 |
-| **Construction** | Steel |
-| **Length** | 60' |
-| **Beam** | 13' 2" |
-| **Payload** | 62 tons |
-| **Draft** | 3' 8" |
-| **Engine** | 120hp 6 cylinder Ford D series |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: 75M - GCC Canal Boat - Dublin 1937
+Prev_URL: /archive/vessels/grand-canal-boats/75m/index.html
+Next_Title: 77M - GCC Canal Boat - Dublin 1937
+Next_URL: /archive/vessels/grand-canal-boats/77m/index.html
 
 76M has a website! - <http://homepage.eircom.net/~barge76m/>
 
@@ -42,6 +41,3 @@ In the early 1940's the Barge was worked by the Cross-Family from Robertstown. O
 The Grand Canal's fate as a transport route was sealed in November 1959 with the announcement from CIE of its withdrawal from trading. It closed to trade on 1 January 1960 and according to Canal Records 76M was the last cargo boat to leave Edenderry Harbour.
 
 The Barge was purchased in the early 1980's by the previous owner Captain Jack Bagnall who very carefully converted her over a 14-year period to a beautiful cruising home. .. [for more up to date history visit the 76M Website!](http://homepage.eircom.net/~barge76m/)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 34`), last updated 2009-05-13. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001517/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=34&Itemid=64)*

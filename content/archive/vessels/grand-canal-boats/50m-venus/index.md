@@ -4,38 +4,33 @@ Modified: 2010-12-03
 Slug: archive/vessels/grand-canal-boats/50m-venus
 Save_as: archive/vessels/grand-canal-boats/50m-venus/index.html
 URL: archive/vessels/grand-canal-boats/50m-venus/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: The barge numbered 50M (formerly Grand Canal Company and CIE) was bought at the CIE auction on 8 June 1960 by Charles Tottenham, on behalf of himself and his...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 50M
 Built_By: Vickers (Ireland) Ltd.
 Year_Built: 1928
+Construction: Riveted Steel
+Length: 61' 6"
+Beam: 13' 2"
+Payload: 62 tons
+Draft: 4' 6"
+Weighed: Killaloe 1928
+Engine: Bolinder E Type, 15 HP
+Former_Names: 
+Home_Base: Church Bay, Lough Derg
 Hero_Image: /images/vessels/then-b-w-photos-taken-in-the-1900s-w-50m-venus-leaving-dromineer-1963-pic4.jpg
+Hero_Thumb: /images/thumbs/then-b-w-photos-taken-in-the-1900s-w-50m-venus-leaving-dromineer-1963-pic4.jpg
+Hero_Caption: 50M Venus leaving Dromineer 1963
+Article_ID: 19
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=19&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001635/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=19&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![50M Venus leaving Dromineer 1963]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-50m-venus-leaving-dromineer-1963-pic4.jpg)
-*50M Venus leaving Dromineer 1963*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 50M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Vickers (Ireland) Ltd. |
-| **Year Built** | 1928 |
-| **Construction** | Riveted Steel |
-| **Length** | 61' 6" |
-| **Beam** | 13' 2" |
-| **Payload** | 62 tons |
-| **Draft** | 4' 6" |
-| **Weighed** | Killaloe 1928 |
-| **Engine** | Bolinder E Type, 15 HP |
-
----
-
-### Vessel History
+Alternate_Editions: 2006 Book Draft|/archive/vessels/early-archive-2004-2007/vesselscmcwp4050mok/index.html
+Prev_Title: 49M - Ye Iron Lung - GCC Canal Boat - Dublin 1928
+Prev_URL: /archive/vessels/grand-canal-boats/49m-ye-iron-lung/index.html
+Next_Title: 51M - Carpenters Boat - GCC Canal Boat - Dublin 1928
+Next_URL: /archive/vessels/grand-canal-boats/51m-carpenters-boat/index.html
 
 The barge numbered 50M (formerly Grand Canal Company and CIE) was bought at the CIE auction on 8 June 1960 by Charles Tottenham, on behalf of himself and his brothers Robert, Geoffrey and Richard. The price was £89.5s.0d. She was christened The Venus. They enlisted the help of Jimmy Dean, a former bargee, and brought her from St James Harbour to Williamstown, Co Clare, between the 14th and 15th of June and then to Scarriff Dock. Dinny Weir, another former bargee, looked after her in Scarriff.
 
@@ -51,34 +46,13 @@ She is still very much part of the Tottenham family but unfortunately, less time
 
 [Note: serious renovation is currently taking place and we all look forward to seeing Venus once again on the water, in the not too distant future]
 
-![50M Venus leaving Dromineer 1963]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-50m-venus-leaving-dromineer-1963-pic4.jpg "50M Venus leaving Dromineer 1963")  
-*50M Venus leaving Dromineer 1963*
-
-![50M Venus]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-50m-venus-pic1.jpg "50M Venus")  
-*50M Venus*
-
-![50M Venus]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-50m-venus-pic3.jpg "50M Venus")  
-*50M Venus*
-
-![50M Venus]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-50m-venus-pic5.jpg "50M Venus")  
-*50M Venus*
-
-![50M Venus]({static}/images/vessels/w-photo-uploads-eol-w-50m-venus-pic2.jpg "50M Venus")  
-*50M Venus*
-
-![50M]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-50m-venus-gb.jpg "50M")  
-*50M*
-
-![50M Venus 2008 removal of Bolinder]({static}/images/vessels/w-photo-uploads-eol-w-50m-bollinder-removal-1.jpg "50M Venus 2008 removal of Bolinder")  
-*50M Venus 2008 removal of Bolinder*
-
-![50M Venus 2008 removal of Bolinder]({static}/images/vessels/w-photo-uploads-eol-w-50m-bolinder-removal-2.jpg "50M Venus 2008 removal of Bolinder")  
-*50M Venus 2008 removal of Bolinder*
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Cool Metal Clear Water: M (`vesselsCMCWp4050MOk.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp4050mok/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 19`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001635/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=19&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-50m-venus-leaving-dromineer-1963-pic4.jpg" data-lightbox="vessel-50m-venus" data-title="50M Venus leaving Dromineer 1963"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-50m-venus-leaving-dromineer-1963-pic4.jpg" alt="50M Venus leaving Dromineer 1963" loading="lazy" /></a><figcaption>50M Venus leaving Dromineer 1963</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-50m-venus-pic1.jpg" data-lightbox="vessel-50m-venus" data-title="50M Venus"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-50m-venus-pic1.jpg" alt="50M Venus" loading="lazy" /></a><figcaption>50M Venus</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-50m-venus-pic3.jpg" data-lightbox="vessel-50m-venus" data-title="50M Venus"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-50m-venus-pic3.jpg" alt="50M Venus" loading="lazy" /></a><figcaption>50M Venus</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-50m-venus-pic5.jpg" data-lightbox="vessel-50m-venus" data-title="50M Venus"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-50m-venus-pic5.jpg" alt="50M Venus" loading="lazy" /></a><figcaption>50M Venus</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/w-photo-uploads-eol-w-50m-venus-pic2.jpg" data-lightbox="vessel-50m-venus" data-title="50M Venus"><img src="{static}/images/thumbs/w-photo-uploads-eol-w-50m-venus-pic2.jpg" alt="50M Venus" loading="lazy" /></a><figcaption>50M Venus</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-50m-venus-gb.jpg" data-lightbox="vessel-50m-venus" data-title="50M"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-50m-venus-gb.jpg" alt="50M" loading="lazy" /></a><figcaption>50M</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/w-photo-uploads-eol-w-50m-bollinder-removal-1.jpg" data-lightbox="vessel-50m-venus" data-title="50M Venus 2008 removal of Bolinder"><img src="{static}/images/thumbs/w-photo-uploads-eol-w-50m-bollinder-removal-1.jpg" alt="50M Venus 2008 removal of Bolinder" loading="lazy" /></a><figcaption>50M Venus 2008 removal of Bolinder</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/w-photo-uploads-eol-w-50m-bolinder-removal-2.jpg" data-lightbox="vessel-50m-venus" data-title="50M Venus 2008 removal of Bolinder"><img src="{static}/images/thumbs/w-photo-uploads-eol-w-50m-bolinder-removal-2.jpg" alt="50M Venus 2008 removal of Bolinder" loading="lazy" /></a><figcaption>50M Venus 2008 removal of Bolinder</figcaption></figure>
+</div>

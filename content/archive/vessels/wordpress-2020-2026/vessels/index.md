@@ -1,13 +1,20 @@
-Title: Vessels – Heritage Boat Association (2020–2026 WordPress Edition)
+Title: Vessels (2020–2026 WordPress Edition)
 Date: 2026-05-12
 Slug: archive/vessels/wordpress-2020-2026/vessels
 Save_as: archive/vessels/wordpress-2020-2026/vessels/index.html
 URL: archive/vessels/wordpress-2020-2026/vessels/index.html
 Template: page
+Summary: Vessels Home Vessels The information on vessels was first gathered in 2006 for the book Cool Metal ‑ Clear Water. Vessels continue to be added and HBA Members...
 
-[&larr; Back to 2020–2026 WordPress Vessel Captures]({filename}/archive/vessels/wordpress-2020-2026/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
+</nav>
 
-> **Archival Note:** Preserved from the 2020–2026 WordPress edition of `heritageboatassociation.ie` (`vessels`).
+<div class="archival-notice">
+  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/vessels/</code>.
+</div>
 
 # Vessels
 
@@ -40,7 +47,9 @@ Royal Canal Floats
 
 Steam Boats
 
-* ![]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-68m-carlow-bridge-may-05-2.jpg)
+* 
+
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-68m-carlow-bridge-may-05-2.jpg" data-lightbox="wp-vessels" data-title=""><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-68m-carlow-bridge-may-05-2.jpg" alt="" loading="lazy" /></a></figure>
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/barges-boats-bridges/)
 
@@ -49,7 +58,9 @@ Steam Boats
   September 20, 2017
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/barges-boats-bridges/)
-* ![]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-68m-37m-79m-in-banagher.jpg)
+* 
+
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-68m-37m-79m-in-banagher.jpg" data-lightbox="wp-vessels" data-title=""><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-68m-37m-79m-in-banagher.jpg" alt="" loading="lazy" /></a></figure>
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/79m-gcc-canal-boat-dublin-1939/)
 
@@ -60,7 +71,9 @@ Steam Boats
   79M was the last boat built for the Grand Canal Company and went into service in 1939. She was built to maximum dimensions for...
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/79m-gcc-canal-boat-dublin-1939/)
-* ![]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-enterprize-mc-cutcheon.jpg)
+* 
+
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-enterprize-mc-cutcheon.jpg" data-lightbox="wp-vessels" data-title=""><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-enterprize-mc-cutcheon.jpg" alt="" loading="lazy" /></a></figure>
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/enterprize-lagan-lighter-portadown-c1890/)
 
@@ -71,7 +84,9 @@ Steam Boats
   It is believed that the Enterprize is the last floating example of a Lagan lighter; she has recently been purchased by Craigavon Museum Service...
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/enterprize-lagan-lighter-portadown-c1890/)
-* ![]({static}/images/vessels/15and16.jpg)
+* 
+
+<figure class="archive-figure"><a href="{static}/images/vessels/15and16.jpg" data-lightbox="wp-vessels" data-title=""><img src="{static}/images/vessels/15and16.jpg" alt="" loading="lazy" /></a></figure>
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/float-no-15-and-16-royal-canal-late-1800s-remains/)
 
@@ -82,7 +97,9 @@ Steam Boats
   Two canal boats lie at Darcy's Bridge on the Royal Canal. They look old and damaged, and more than likely incite many a comment...
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/float-no-15-and-16-royal-canal-late-1800s-remains/)
-* ![]({static}/images/vessels/event-photos-2011-summer-on-the-shannon-and-the-erne-8w-bona-spes-2011-ej-102.jpg)
+* 
+
+<figure class="archive-figure"><a href="{static}/images/vessels/event-photos-2011-summer-on-the-shannon-and-the-erne-8w-bona-spes-2011-ej-102.jpg" data-lightbox="wp-vessels" data-title=""><img src="{static}/images/vessels/event-photos-2011-summer-on-the-shannon-and-the-erne-8w-bona-spes-2011-ej-102.jpg" alt="" loading="lazy" /></a></figure>
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/bona-spes-sailing-tjalk-1908/)
 
@@ -102,7 +119,9 @@ Steam Boats
   77M was built in 1937 by the Ringsend Dockyard Company and known as a McMillen boat after the boat builder. Together with 78M and...
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/77m-gcc-canal-boat-dublin-1937/)
-* ![]({static}/images/vessels/no3float.jpg)
+* 
+
+<figure class="archive-figure"><a href="{static}/images/vessels/no3float.jpg" data-lightbox="wp-vessels" data-title=""><img src="{static}/images/vessels/no3float.jpg" alt="" loading="lazy" /></a></figure>
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/float-no-3-royal-canal-late-1800s/)
 
@@ -122,7 +141,9 @@ Steam Boats
   4B was built in Portadown for Sir John Purser Griffith of the Leinster Carbonising Turf Company in Turraun, Co. Offaly and was first weighed...
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/4b-bye-trader-portadown-1912/)
-* ![]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg)
+* 
+
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg" data-lightbox="wp-vessels" data-title=""><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg" alt="" loading="lazy" /></a></figure>
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/3977/)
 
@@ -133,7 +154,9 @@ Steam Boats
   There is no record of where or when the Little Knocknagow was built. But there may be a clue in the boat's dimensions.
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/3977/)
-* ![]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg)
+* 
+
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg" data-lightbox="wp-vessels" data-title=""><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg" alt="" loading="lazy" /></a></figure>
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/)
 
@@ -145,7 +168,9 @@ Steam Boats
   She was originally named Black Prince and was...
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/)
-* ![]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-41m-tn.jpg)
+* 
+
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-41m-tn.jpg" data-lightbox="wp-vessels" data-title=""><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-41m-tn.jpg" alt="" loading="lazy" /></a></figure>
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/41m-gcc-canal-boat-dublin-1927/)
 

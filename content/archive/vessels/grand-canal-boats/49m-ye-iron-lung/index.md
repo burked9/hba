@@ -4,38 +4,33 @@ Modified: 2010-12-03
 Slug: archive/vessels/grand-canal-boats/49m-ye-iron-lung
 Save_as: archive/vessels/grand-canal-boats/49m-ye-iron-lung/index.html
 URL: archive/vessels/grand-canal-boats/49m-ye-iron-lung/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: At the end of her working life she was bought at auction in Shannon Harbour by the Anchor Hotel at Ballyleague (Lanesboro). Converted as a houseboat she provided...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 49M
 Built_By: Vickers (Ireland) Ltd
 Year_Built: 1928
+Construction: Riveted Steel
+Length: 61' 6"
+Beam: 13' 2"
+Payload: 62 tons
+Draft: 4' 6.25"
+Weighed: Killaloe 1928
+Engine: Bolinder E Type, 15 HP Atlantic Marine Engine BMC 6Cyl Diesel
+Former_Names: 
+Home_Base: Athlone
 Hero_Image: /images/vessels/49m.jpg
+Hero_Thumb: /images/thumbs/49m.jpg
+Hero_Caption: 49M at Ballycommon in May 2006
+Article_ID: 84
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=84&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001029/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=84&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![49M at Ballycommon in May 2006]({static}/images/vessels/49m.jpg)
-*49M at Ballycommon in May 2006*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 49M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Vickers (Ireland) Ltd |
-| **Year Built** | 1928 |
-| **Construction** | Riveted Steel |
-| **Length** | 61' 6" |
-| **Beam** | 13' 2" |
-| **Payload** | 62 tons |
-| **Draft** | 4' 6.25" |
-| **Weighed** | Killaloe 1928 |
-| **Engine** | Bolinder E Type, 15 HP Atlantic Marine Engine BMC 6Cyl Diesel |
-
----
-
-### Vessel History
+Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vessels49m/index.html
+Prev_Title: 48M - Cluaine Uaine Bheag - GCC Canal Boat - Dublin 1928
+Prev_URL: /archive/vessels/grand-canal-boats/48m-cluaine-uaine-bheag/index.html
+Next_Title: 50M - Venus - GCC Canal Boat - Dublin 1928
+Next_URL: /archive/vessels/grand-canal-boats/50m-venus/index.html
 
 At the end of her working life she was bought at auction in Shannon Harbour by the Anchor Hotel at Ballyleague (Lanesboro). Converted as a houseboat she provided living accommodation for workers constructing Rinenna (Shannon Airport).  
   
@@ -53,25 +48,10 @@ Sean once bought a second hand double decker and stripped out any parts he could
   
 Having owned the barge for 40 years Sean found it was becoming too much without regular crew and decided to sell it in 2001. With his usual canniness he felt that by selling it to family he would have the best of both worlds, get rid of the responsibility but still enjoy use of the barge, hence he sold it to his nephew Andy Fitzsimons, the current owner.
 
-![49M towing the boat Inistiog with members of Synnott & McGarry family on board in Aug 1942]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-49m-towing-inistiog-aug-1942-from-meelick-to-portumna.jpg "49M towing the boat Inistiog with members of Synnott & McGarry family on board in Aug 1942")  
-*49M towing the boat Inistiog with members of Synnott & McGarry family on board in Aug 1942*
-
-![49M Ye Iron Lung self catering barge in 1960s]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-49m-self-catering-1960s.jpg "49M Ye Iron Lung self catering barge in 1960s")  
-*49M Ye Iron Lung self catering barge in 1960s*
-
-![49M Brochure for self catering holidays from 1960s]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-49m-brochure-for-ye-iron-lung-1960s.jpg "49M Brochure for self catering holidays from 1960s")  
-*49M Brochure for self catering holidays from 1960s*
-
-![49M & 68M below the bridge at Athy 2005]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-49m-68m-athy-05-pm.jpg "49M & 68M below the bridge at Athy 2005")  
-*49M & 68M below the bridge at Athy 2005*
-
-![50th Shannon Rally 2010]({static}/images/vessels/event-photos-2010-shannon-rally-50-w05-shannon-rally-ab-jul-2010-163.jpg "50th Shannon Rally 2010")  
-*50th Shannon Rally 2010*
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Vessel 49M (`vessels49M.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels49m/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 84`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001029/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=84&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-49m-towing-inistiog-aug-1942-from-meelick-to-portumna.jpg" data-lightbox="vessel-49m-ye-iron-lung" data-title="49M towing the boat Inistiog with members of Synnott &amp; McGarry family on board in Aug 1942"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-49m-towing-inistiog-aug-1942-from-meelick-to-portumna.jpg" alt="49M towing the boat Inistiog with members of Synnott &amp; McGarry family on board in Aug 1942" loading="lazy" /></a><figcaption>49M towing the boat Inistiog with members of Synnott &amp; McGarry family on board in Aug 1942</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-49m-self-catering-1960s.jpg" data-lightbox="vessel-49m-ye-iron-lung" data-title="49M Ye Iron Lung self catering barge in 1960s"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-49m-self-catering-1960s.jpg" alt="49M Ye Iron Lung self catering barge in 1960s" loading="lazy" /></a><figcaption>49M Ye Iron Lung self catering barge in 1960s</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-49m-brochure-for-ye-iron-lung-1960s.jpg" data-lightbox="vessel-49m-ye-iron-lung" data-title="49M Brochure for self catering holidays from 1960s"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-49m-brochure-for-ye-iron-lung-1960s.jpg" alt="49M Brochure for self catering holidays from 1960s" loading="lazy" /></a><figcaption>49M Brochure for self catering holidays from 1960s</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-49m-68m-athy-05-pm.jpg" data-lightbox="vessel-49m-ye-iron-lung" data-title="49M &amp; 68M below the bridge at Athy 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-49m-68m-athy-05-pm.jpg" alt="49M &amp; 68M below the bridge at Athy 2005" loading="lazy" /></a><figcaption>49M &amp; 68M below the bridge at Athy 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/event-photos-2010-shannon-rally-50-w05-shannon-rally-ab-jul-2010-163.jpg" data-lightbox="vessel-49m-ye-iron-lung" data-title="50th Shannon Rally 2010"><img src="{static}/images/thumbs/event-photos-2010-shannon-rally-50-w05-shannon-rally-ab-jul-2010-163.jpg" alt="50th Shannon Rally 2010" loading="lazy" /></a><figcaption>50th Shannon Rally 2010</figcaption></figure>
+</div>

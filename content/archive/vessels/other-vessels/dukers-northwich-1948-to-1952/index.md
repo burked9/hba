@@ -4,30 +4,33 @@ Modified: 2011-09-08
 Slug: archive/vessels/other-vessels/dukers-northwich-1948-to-1952
 Save_as: archive/vessels/other-vessels/dukers-northwich-1948-to-1952/index.html
 URL: archive/vessels/other-vessels/dukers-northwich-1948-to-1952/index.html
-Template: page
-Category: Other Vessels
+Template: vessel_detail
+Summary: The Battle Creek Toasted Corn Flakes Company, now known as Kellogg’s, was incorporated in the US in 1906. In 1938 the company set up a production plant in...
+Vessel_Category: Other Vessels
+Vessel_Category_Slug: other-vessels
 Reg_Number: Dukers
 Built_By: 
 Year_Built: 1948
+Construction: Steel
+Length: 70 ft
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Gardner
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/duker-barges-w-parbella-at-hulme-locks-1972-from-j-d.jpg
+Hero_Thumb: /images/thumbs/duker-barges-w-parbella-at-hulme-locks-1972-from-j-d.jpg
+Hero_Caption: Parbella at Hulme Docks 1972 - JD collection
+Article_ID: 246
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=246&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003513/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=246&Itemid=64
-
-[&larr; Back to Other Vessels]({filename}/archive/vessels/other-vessels/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Parbella at Hulme Docks 1972 - JD collection]({static}/images/vessels/duker-barges-w-parbella-at-hulme-locks-1972-from-j-d.jpg)
-*Parbella at Hulme Docks 1972 - JD collection*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Dukers |
-| **Category** | Other Vessels |
-| **Year Built** | 1948 |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: Countess Cadogan - Passenger Steam Boat - Scotland 1897 (scrapped)
+Prev_URL: /archive/vessels/other-vessels/countess-cadogan-passenger-steam-boat-scotland-1897-scrapped/index.html
+Next_Title: ESB 1 & ESB 2 - Maintenance Barges - Germany 1924
+Next_URL: /archive/vessels/other-vessels/esb-1-esb-2-maintenance-barges-germany-1924/index.html
 
 The Battle Creek Toasted Corn Flakes Company, now known as Kellogg’s, was incorporated in the US in 1906. In 1938 the company set up a production plant in Manchester and in 1952 those flakes were introduced to the Irish market. Today, people in Ireland are reputed to eat more breakfast cereal (8kg per head pa) than any other country in the world.
 
@@ -71,49 +74,21 @@ The HBA and Roger Lorenz would welcome any further information you can contribut
 
 EOL 2009
 
-![Parbella at Hulme Docks 1972 - JD collection]({static}/images/vessels/duker-barges-w-parbella-at-hulme-locks-1972-from-j-d.jpg "Parbella at Hulme Docks 1972 - JD collection")  
-*Parbella at Hulme Docks 1972 - JD collection*
-
-![Parcastle at Worsley 1962 - Bridgewater Bicentenary - JD collection]({static}/images/vessels/duker-barges-w-parcastle-worsley-bridgewater-bicentenary-1962-001.jpg "Parcastle at Worsley 1962 - Bridgewater Bicentenary - JD collection")  
-*Parcastle at Worsley 1962 - Bridgewater Bicentenary - JD collection*
-
-![Iris Abbott at work on the Manchester Ship Canal - J Butler-Barnes collection]({static}/images/vessels/duker-barges-w-iris-abbott-on-manchester-ship-canal.jpg "Iris Abbott at work on the Manchester Ship Canal - J Butler-Barnes collection")  
-*Iris Abbott at work on the Manchester Ship Canal - J Butler-Barnes collection*
-
-![The Duker Fleet on last day of trading 1974 - JD collection]({static}/images/vessels/duker-barges-w-parcastle-rest-of-duker-fleet-on-last-day-1974.jpg "The Duker Fleet on last day of trading 1974 - JD collection")  
-*The Duker Fleet on last day of trading 1974 - JD collection*
-
-![Paradine Parcastle & Charles William R Weaver 1981 by Peter Spilsbury]({static}/images/vessels/duker-barges-w-charles-william-paradine-parcastle-1981-peter-spilsbury.jpg "Paradine Parcastle & Charles William R Weaver 1981 by Peter Spilsbury")  
-*Paradine Parcastle & Charles William R Weaver 1981 by Peter Spilsbury*
-
-![Paradine, Parcastle & Another at Frodsham on R Weaver 1981 - photo by Peter Spilsbury]({static}/images/vessels/duker-barges-w-paradine-parcastle-and-another-frodsham-r-weaver-1981-photo-by-peter-spilsbury.jpg "Paradine, Parcastle & Another at Frodsham on R Weaver 1981 - photo by Peter Spilsbury")  
-*Paradine, Parcastle & Another at Frodsham on R Weaver 1981 - photo by Peter Spilsbury*
-
-![JD McFail (Parcastle) 2008 - photo by BJ Goggin]({static}/images/vessels/duker-barges-w-parcastle-jd-mcfaul-2008-jd-1.jpg "JD McFail (Parcastle) 2008 - photo by BJ Goggin")  
-*JD McFail (Parcastle) 2008 - photo by BJ Goggin*
-
-![Parfield on River Weaver - photo by Neil Arlidge]({static}/images/vessels/duker-barges-w-parfield-on-river-weaver-n-arlidge-tnc-dscn5875.jpg "Parfield on River Weaver - photo by Neil Arlidge")  
-*Parfield on River Weaver - photo by Neil Arlidge*
-
-![Parcastle on Lr Lough Erne - photo by BJ Goggin]({static}/images/vessels/duker-barges-w-parcastle-jd-mcfaul-lower-l-erne-bjg.jpg "Parcastle on Lr Lough Erne - photo by BJ Goggin")  
-*Parcastle on Lr Lough Erne - photo by BJ Goggin*
-
-![Iris Abbott in 2008 by J Butler-Barnes]({static}/images/vessels/duker-barges-w-iris-abbott-2009-2.jpg "Iris Abbott in 2008 by J Butler-Barnes")  
-*Iris Abbott in 2008 by J Butler-Barnes*
-
-![Iris Abbott in 2009 by J Butler-Barnes]({static}/images/vessels/duker-barges-w-iris-abbott-2009.jpg "Iris Abbott in 2009 by J Butler-Barnes")  
-*Iris Abbott in 2009 by J Butler-Barnes*
-
-![Parfield on River Weaver - photo by Neil Arlidge]({static}/images/vessels/duker-barges-w-parlfield-on-river-weaver-n-arlidge-tnc-dscn5869.jpg "Parfield on River Weaver - photo by Neil Arlidge")  
-*Parfield on River Weaver - photo by Neil Arlidge*
-
-![Pimblott dumb barge in Niger delta 2010 PM]({static}/images/vessels/duker-barges-w-pimblott-dumb-barge-nigeria-2010.jpg "Pimblott dumb barge in Niger delta 2010 PM")  
-*Pimblott dumb barge in Niger delta 2010 PM*
-
-![Pimblott dumb barge in Niger delta 2010 PM]({static}/images/vessels/duker-barges-w-pimblott-build-pm-2010.jpg "Pimblott dumb barge in Niger delta 2010 PM")  
-*Pimblott dumb barge in Niger delta 2010 PM*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/duker-barges-w-parbella-at-hulme-locks-1972-from-j-d.jpg" data-lightbox="vessel-dukers-northwich-1948-to-1952" data-title="Parbella at Hulme Docks 1972 - JD collection"><img src="{static}/images/thumbs/duker-barges-w-parbella-at-hulme-locks-1972-from-j-d.jpg" alt="Parbella at Hulme Docks 1972 - JD collection" loading="lazy" /></a><figcaption>Parbella at Hulme Docks 1972 - JD collection</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/duker-barges-w-parcastle-worsley-bridgewater-bicentenary-1962-001.jpg" data-lightbox="vessel-dukers-northwich-1948-to-1952" data-title="Parcastle at Worsley 1962 - Bridgewater Bicentenary - JD collection"><img src="{static}/images/thumbs/duker-barges-w-parcastle-worsley-bridgewater-bicentenary-1962-001.jpg" alt="Parcastle at Worsley 1962 - Bridgewater Bicentenary - JD collection" loading="lazy" /></a><figcaption>Parcastle at Worsley 1962 - Bridgewater Bicentenary - JD collection</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/duker-barges-w-iris-abbott-on-manchester-ship-canal.jpg" data-lightbox="vessel-dukers-northwich-1948-to-1952" data-title="Iris Abbott at work on the Manchester Ship Canal - J Butler-Barnes collection"><img src="{static}/images/thumbs/duker-barges-w-iris-abbott-on-manchester-ship-canal.jpg" alt="Iris Abbott at work on the Manchester Ship Canal - J Butler-Barnes collection" loading="lazy" /></a><figcaption>Iris Abbott at work on the Manchester Ship Canal - J Butler-Barnes collection</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/duker-barges-w-parcastle-rest-of-duker-fleet-on-last-day-1974.jpg" data-lightbox="vessel-dukers-northwich-1948-to-1952" data-title="The Duker Fleet on last day of trading 1974 - JD collection"><img src="{static}/images/thumbs/duker-barges-w-parcastle-rest-of-duker-fleet-on-last-day-1974.jpg" alt="The Duker Fleet on last day of trading 1974 - JD collection" loading="lazy" /></a><figcaption>The Duker Fleet on last day of trading 1974 - JD collection</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/duker-barges-w-charles-william-paradine-parcastle-1981-peter-spilsbury.jpg" data-lightbox="vessel-dukers-northwich-1948-to-1952" data-title="Paradine Parcastle &amp; Charles William R Weaver 1981 by Peter Spilsbury"><img src="{static}/images/thumbs/duker-barges-w-charles-william-paradine-parcastle-1981-peter-spilsbury.jpg" alt="Paradine Parcastle &amp; Charles William R Weaver 1981 by Peter Spilsbury" loading="lazy" /></a><figcaption>Paradine Parcastle &amp; Charles William R Weaver 1981 by Peter Spilsbury</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/duker-barges-w-paradine-parcastle-and-another-frodsham-r-weaver-1981-photo-by-peter-spilsbury.jpg" data-lightbox="vessel-dukers-northwich-1948-to-1952" data-title="Paradine, Parcastle &amp; Another at Frodsham on R Weaver 1981 - photo by Peter Spilsbury"><img src="{static}/images/thumbs/duker-barges-w-paradine-parcastle-and-another-frodsham-r-weaver-1981-photo-by-peter-spilsbury.jpg" alt="Paradine, Parcastle &amp; Another at Frodsham on R Weaver 1981 - photo by Peter Spilsbury" loading="lazy" /></a><figcaption>Paradine, Parcastle &amp; Another at Frodsham on R Weaver 1981 - photo by Peter Spilsbury</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/duker-barges-w-parcastle-jd-mcfaul-2008-jd-1.jpg" data-lightbox="vessel-dukers-northwich-1948-to-1952" data-title="JD McFail (Parcastle) 2008 - photo by BJ Goggin"><img src="{static}/images/thumbs/duker-barges-w-parcastle-jd-mcfaul-2008-jd-1.jpg" alt="JD McFail (Parcastle) 2008 - photo by BJ Goggin" loading="lazy" /></a><figcaption>JD McFail (Parcastle) 2008 - photo by BJ Goggin</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/duker-barges-w-parfield-on-river-weaver-n-arlidge-tnc-dscn5875.jpg" data-lightbox="vessel-dukers-northwich-1948-to-1952" data-title="Parfield on River Weaver - photo by Neil Arlidge"><img src="{static}/images/thumbs/duker-barges-w-parfield-on-river-weaver-n-arlidge-tnc-dscn5875.jpg" alt="Parfield on River Weaver - photo by Neil Arlidge" loading="lazy" /></a><figcaption>Parfield on River Weaver - photo by Neil Arlidge</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/duker-barges-w-parcastle-jd-mcfaul-lower-l-erne-bjg.jpg" data-lightbox="vessel-dukers-northwich-1948-to-1952" data-title="Parcastle on Lr Lough Erne - photo by BJ Goggin"><img src="{static}/images/thumbs/duker-barges-w-parcastle-jd-mcfaul-lower-l-erne-bjg.jpg" alt="Parcastle on Lr Lough Erne - photo by BJ Goggin" loading="lazy" /></a><figcaption>Parcastle on Lr Lough Erne - photo by BJ Goggin</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/duker-barges-w-iris-abbott-2009-2.jpg" data-lightbox="vessel-dukers-northwich-1948-to-1952" data-title="Iris Abbott in 2008 by J Butler-Barnes"><img src="{static}/images/thumbs/duker-barges-w-iris-abbott-2009-2.jpg" alt="Iris Abbott in 2008 by J Butler-Barnes" loading="lazy" /></a><figcaption>Iris Abbott in 2008 by J Butler-Barnes</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/duker-barges-w-iris-abbott-2009.jpg" data-lightbox="vessel-dukers-northwich-1948-to-1952" data-title="Iris Abbott in 2009 by J Butler-Barnes"><img src="{static}/images/thumbs/duker-barges-w-iris-abbott-2009.jpg" alt="Iris Abbott in 2009 by J Butler-Barnes" loading="lazy" /></a><figcaption>Iris Abbott in 2009 by J Butler-Barnes</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/duker-barges-w-parlfield-on-river-weaver-n-arlidge-tnc-dscn5869.jpg" data-lightbox="vessel-dukers-northwich-1948-to-1952" data-title="Parfield on River Weaver - photo by Neil Arlidge"><img src="{static}/images/thumbs/duker-barges-w-parlfield-on-river-weaver-n-arlidge-tnc-dscn5869.jpg" alt="Parfield on River Weaver - photo by Neil Arlidge" loading="lazy" /></a><figcaption>Parfield on River Weaver - photo by Neil Arlidge</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/duker-barges-w-pimblott-dumb-barge-nigeria-2010.jpg" data-lightbox="vessel-dukers-northwich-1948-to-1952" data-title="Pimblott dumb barge in Niger delta 2010 PM"><img src="{static}/images/thumbs/duker-barges-w-pimblott-dumb-barge-nigeria-2010.jpg" alt="Pimblott dumb barge in Niger delta 2010 PM" loading="lazy" /></a><figcaption>Pimblott dumb barge in Niger delta 2010 PM</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/duker-barges-w-pimblott-build-pm-2010.jpg" data-lightbox="vessel-dukers-northwich-1948-to-1952" data-title="Pimblott dumb barge in Niger delta 2010 PM"><img src="{static}/images/thumbs/duker-barges-w-pimblott-build-pm-2010.jpg" alt="Pimblott dumb barge in Niger delta 2010 PM" loading="lazy" /></a><figcaption>Pimblott dumb barge in Niger delta 2010 PM</figcaption></figure>
+</div>
 
 [Ship Canal photos Barmere 1](http://shipcanal.photos.me.uk/p60143651.html) [Ship Canal photos Barmere 2](http://shipcanal.photos.me.uk/p60143719.html) Hhere are two photos of Barmere, one of the 'Mere' class dumb barges towed by the Dukers. This was taken at Spike Island Widnes by J Eyres in 1948.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 246`), last updated 2011-09-08. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031003513/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=246&Itemid=64)*

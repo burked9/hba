@@ -18,14 +18,14 @@ TRANSLATION_FEED_ATOM = None
 AUTHOR_FEED_ATOM = None
 AUTHOR_FEED_RSS = None
 
-# Navigation
+# Navigation (zero 404 links; News will be added when Phase 4 is imported)
 DISPLAY_PAGES_ON_MENU = False
 MENUITEMS = (
     ('Home', '/'),
-    ('About', '/pages/about.html'),
     ('Vessels', '/archive/vessels/index.html'),
+    ('Search', '/pages/search.html'),
     ('Archive', '/pages/archive.html'),
-    ('News & Articles', '/category/news.html'),
+    ('About', '/pages/about.html'),
 )
 
 # Theme

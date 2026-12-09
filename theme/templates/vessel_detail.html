@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} — {{ SITENAME }}{% endblock %}
+{% block meta_description %}{{ page.summary | striptags }}{% endblock %}
+{% block og_type %}article{% endblock %}
+{% block og_title %}{{ page.title }} — {{ SITENAME }}{% endblock %}
+{% block og_description %}{{ page.summary | striptags }}{% endblock %}
+{% block og_image %}{{ SITEURL }}{{ page.hero_image if page.hero_image else '/images/vessels/b-barge-line-up-2003.jpg' }}{% endblock %}
+
+{% block content %}
+<div class="l-container page-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="{{ SITEURL }}/">Home</a> &rsaquo;
+        <a href="{{ SITEURL }}/archive/vessels/index.html">Vessels Register</a> &rsaquo;
+        {% if page.vessel_category_slug %}
+        <a href="{{ SITEURL }}/archive/vessels/{{ page.vessel_category_slug }}/index.html">{{ page.vessel_category }}</a> &rsaquo;
+        {% endif %}
+        <span>{{ page.reg_number or page.title }}</span>
+    </nav>
+
+    <header class="vessel-page-header">
+        <div class="vessel-title-row">
+            <h1 class="vessel-h1">{{ page.title }}</h1>
+            <div class="vessel-badges">
+                {% if page.vessel_category %}<span class="pill-navy">{{ page.vessel_category }}</span>{% endif %}
+                {% if page.year_built %}<span class="pill-slate">Built {{ page.year_built }}</span>{% endif %}
+                {% if page.built_by %}<span class="pill-slate">{{ page.built_by }}</span>{% endif %}
+            </div>
+        </div>
+
+        {% if page.alternate_editions %}
+        <div class="edition-switcher" role="navigation" aria-label="Archived editions">
+            <span class="edition-label">Archived Editions:</span>
+            <span class="edition-pill is-active">Canonical (2008–2017)</span>
+            {% for pair in page.alternate_editions.split(';;') %}
+                {% if '|' in pair %}
+                    {% set parts = pair.split('|') %}
+                    <a href="{{ SITEURL }}{{ parts[1] }}" class="edition-pill">{{ parts[0] }}</a>
+                {% endif %}
+            {% endfor %}
+        </div>
+        {% endif %}
+    </header>
+
+    {% set is_photo_gallery = (page.vessel_category_slug == 'boat-photos') %}
+    {% set has_specs = (page.former_names or page.built_by or page.year_built or page.construction or page.length or page.beam or page.draft or page.payload or page.weighed or page.engine or page.home_base) %}
+
+    <div class="vessel-detail-layout{% if is_photo_gallery %} is-full-gallery{% endif %}">
+        {% if not is_photo_gallery %}
+        <aside class="vessel-infobox">
+            {% if page.hero_image %}
+            <figure class="infobox-hero">
+                <a href="{{ SITEURL }}{{ page.hero_image }}" data-lightbox="vessel-{{ page.reg_number | lower | replace(' ', '-') }}" data-title="{{ page.hero_caption or page.title }}">
+                    <img src="{{ SITEURL }}{{ page.hero_thumb or page.hero_image }}" alt="{{ page.hero_caption or page.title }}" />
+                </a>
+                {% if page.hero_caption %}<figcaption>{{ page.hero_caption }}</figcaption>{% endif %}
+            </figure>
+            {% endif %}
+
+            {% if has_specs %}
+            <div class="infobox-section">
+                <h2 class="infobox-heading">Technical Specifications</h2>
+                <dl class="specs-dl">
+                    {% if page.reg_number %}<dt>Registration</dt><dd>{{ page.reg_number }}</dd>{% endif %}
+                    {% if page.former_names %}<dt>Former Names</dt><dd>{{ page.former_names }}</dd>{% endif %}
+                    {% if page.built_by %}<dt>Built By</dt><dd>{{ page.built_by }}</dd>{% endif %}
+                    {% if page.year_built %}<dt>Year Built</dt><dd>{{ page.year_built }}</dd>{% endif %}
+                    {% if page.construction %}<dt>Construction</dt><dd>{{ page.construction }}</dd>{% endif %}
+                    {% if page.length %}<dt>Length</dt><dd>{{ page.length }}</dd>{% endif %}
+                    {% if page.beam %}<dt>Beam</dt><dd>{{ page.beam }}</dd>{% endif %}
+                    {% if page.draft %}<dt>Draft</dt><dd>{{ page.draft }}</dd>{% endif %}
+                    {% if page.payload %}<dt>Payload</dt><dd>{{ page.payload }}</dd>{% endif %}
+                    {% if page.weighed %}<dt>Weighed</dt><dd>{{ page.weighed }}</dd>{% endif %}
+                    {% if page.engine %}<dt>Engine</dt><dd>{{ page.engine }}</dd>{% endif %}
+                    {% if page.home_base %}<dt>Home Base</dt><dd>{{ page.home_base }}</dd>{% endif %}
+                </dl>
+            </div>
+            {% endif %}
+
+            <div class="infobox-provenance">
+                <h3>Archival Provenance</h3>
+                <p>Recorded: <strong>{{ page.date | strftime('%d %b %Y') }}</strong>{% if page.modified %}<br>Last Updated: <strong>{{ page.modified | strftime('%d %b %Y') }}</strong>{% endif %}</p>
+                {% if page.wayback_url %}
+                <p><a href="{{ page.wayback_url }}" target="_blank" rel="noopener">View Wayback Snapshot &nearr;</a></p>
+                {% endif %}
+            </div>
+        </aside>
+        {% endif %}
+
+        <div class="vessel-narrative entry-content">
+            {% if is_photo_gallery %}
+            <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
+            {% endif %}
+            {{ page.content }}
+
+            <div class="citation-box">
+                <div class="citation-header">
+                    <strong>Cite This Archival Record</strong>
+                    <button type="button" class="btn-copy" onclick="copyCitation()">Copy Citation</button>
+                </div>
+                <p id="citationText">Heritage Boat Association Archive, "{{ page.title }}" (CMS Record #{{ page.article_id }}, last updated {{ page.modified | strftime('%d %B %Y') if page.modified else page.date | strftime('%d %B %Y') }}), preserved from heritageboatassociation.ie via the Internet Archive.</p>
+            </div>
+        </div>
+    </div>
+
+    {% if page.prev_url or page.next_url %}
+    <nav class="prev-next-nav" aria-label="Adjacent vessels">
+        <div class="prev-link">
+            {% if page.prev_url %}
+            <a href="{{ SITEURL }}{{ page.prev_url }}">
+                <span class="pn-dir">&larr; Previous Vessel</span>
+                <span class="pn-title">{{ page.prev_title }}</span>
+            </a>
+            {% endif %}
+        </div>
+        <div class="next-link">
+            {% if page.next_url %}
+            <a href="{{ SITEURL }}{{ page.next_url }}">
+                <span class="pn-dir">Next Vessel &rarr;</span>
+                <span class="pn-title">{{ page.next_title }}</span>
+            </a>
+            {% endif %}
+        </div>
+    </nav>
+    {% endif %}
+</div>
+
+<script>
+function copyCitation() {
+    var txt = document.getElementById('citationText').innerText;
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).then(function() {
+            var btn = document.querySelector('.btn-copy');
+            btn.textContent = 'Copied!';
+            setTimeout(function() { btn.textContent = 'Copy Citation'; }, 1800);
+        });
+    }
+}
+</script>
+{% endblock %}

@@ -1,17 +1,26 @@
-Title: Vessel 2Dabu (2004–2007 Early Archive)
+Title: Vessel 2Dabu (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vessels2dabu
 Save_as: archive/vessels/early-archive-2004-2007/vessels2dabu/index.html
 URL: archive/vessels/early-archive-2004-2007/vessels2dabu/index.html
 Template: page
+Summary: History Of Canal Boat No 2. Dabu Vesselsimages 2Dabu Image13 Dabu south of Carrick No.2 DABU Built in 1878, Canal Boat No.2 is the second iron boat ever built...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vessels2Dabu.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels2Dabu.htm</code>).
+</div>
 
 **History Of Canal Boat**
 **No 2. Dabu**
-![Vesselsimages 2Dabu Image13]({static}/images/vessels/vesselsimages-2dabu-image13.gif)
+
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image13.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image13"><img src="{static}/images/vessels/vesselsimages-2dabu-image13.gif" alt="Vesselsimages 2Dabu Image13" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image13</figcaption></figure>
+
 *Dabu south of Carrick*
 
 No.2 DABU
@@ -19,9 +28,9 @@ No.2 DABU
 Built in 1878, Canal Boat No.2 is the second iron boat ever built
 for the Grand Canal Company. Probably built by Bewley & Webb, Dublin
 who built most of the early iron trade boats, she would have cost in
-the region of £300. 613" in length and 133" wide, she is built of
+the region of £300. 61’3" in length and 13’3" wide, she is built of
 3/8inch Swedish iron, and her ribs, which are 21/2" x 21/2" angle
-iron are at 2 centres. Everything is held together with "hot
+iron are at 2’ centres. Everything is held together with "hot
 rivets" which are 2" apart. She was built in the traditional style
 of all ships, laid from her keel upwards.
 
@@ -31,7 +40,7 @@ in the trading days.
 
 Registered in 1907 as No.2 in Killaloe, she would have travelled the canal
 system extensively in her early years. Including the Ballinasloe Canal and the
-River Barrow which were the motorways of Ireland at that time. As with todays
+River Barrow which were the motorways of Ireland at that time. As with today’s
 lorries she would have carried all types of cargo, from manure, turf, coal and
 gravel to flour, wheat, Guinness and other general groceries.
 
@@ -41,15 +50,16 @@ were at the stern of the boat and contained one bed and a closed fire. The crews
 quarters were at the bow and this room had 2 beds and a stove, which was more
 than likely a pot-bellied stove.
 
-She ended her working days as a dumb barge carrying muck and dirt etc. on
+She ended her working days as a ‘dumb barge’ carrying muck and dirt etc. on
 the building of Ardnacrusha power station in the 1940s and early 50s.
 Construction completed, she lay abandoned to a watery grave opposite the hotel
 in Killaloe after approximately 75 years of service.
 
-![Vesselsimages 2Dabu Image6]({static}/images/vessels/vesselsimages-2dabu-image6.gif) *P**ic 1*
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image6.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image6"><img src="{static}/images/vessels/vesselsimages-2dabu-image6.gif" alt="Vesselsimages 2Dabu Image6" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image6</figcaption></figure>
 
-***THE REVIVAL***
+ *P**ic 1*
 
+#### The Revival
 My late father, Sean Bayly & my mother Brigid Bayly, in the early 60s, used
 to sail from Port Oriel, Clogher Head to the Ringsend Docks. From there they
 would travel the length of the Grand Canal to the Shannon for the annual summer
@@ -67,22 +77,21 @@ Immediately they inquired of the owner.
 
 The owner was the late John Weaving, who at that time worked for Emerald Star
 in Carrick-on-Shannon at the weekends. With haste they turned their twin masted,
-gaff rigged sailing yacht, Barracuda for Carrick-on-Shannon to see John
+gaff rigged sailing yacht, ‘Barracuda’ for Carrick-on-Shannon to see John
 Weaving.
 
 A price of £80 for No.2 with the condition that she was delivered to Shannon
 Harbour (see picture below), and No.2 became a trusted member of the Bayly
 family in August of 1966. You now had one very proud and happy couple, and some
-might say stupid as their pride and joy Barracuda and a holiday home in
+might say stupid as their pride and joy ‘Barracuda’ and a holiday home in
 Clogher Head had now to be sold to finance a very large pile of iron!
 
-![Vesselsimages 2Dabu Image7]({static}/images/vessels/vesselsimages-2dabu-image7.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image7.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image7"><img src="{static}/images/vessels/vesselsimages-2dabu-image7.gif" alt="Vesselsimages 2Dabu Image7" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image7</figcaption></figure>
 
-***SHANNON HARBOUR TO 9TH LOCK CLONDALKIN***
-
+#### Shannon Harbour To 9Th Lock Clondalkin
 Since No.2 never had an engine, and all her horses had long since retired! A
 5hp long shaft Seagull outboard was fixed to her rudder, which my father
-nicknamed "a barn door" (as it was made of 9" oak and approx 4 wide by 5 deep)
+nicknamed "a barn door" (as it was made of 9" oak and approx 4’ wide by 5’ deep)
 and he and his young family headed for Belmont in the winter of 1966.
 
 Weeds, weeds and more weeds! Progress was, however, pathetically slow as the
@@ -107,10 +116,9 @@ as a greaser on the old bolinder engine. It was extremely hard work for a young
 lad of 10 years old. 4 weeks later No.2 reached Clondalkin where she was to be
 transformed.
 
-![Vesselsimages 2Dabu Image8]({static}/images/vessels/vesselsimages-2dabu-image8.jpg)
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image8.jpg" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image8"><img src="{static}/images/vessels/vesselsimages-2dabu-image8.jpg" alt="Vesselsimages 2Dabu Image8" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image8</figcaption></figure>
 
-***CONVERSION***
-
+#### Conversion
 All hands on deck! Every person we knew was conscripted to help out with the
 conversion from open iron hull to 12 berth cruiser and an engine was sought.
 
@@ -123,19 +131,18 @@ ribs to take battens.
 The new look No.2, with superstructure and engine was heading west for the
 Shannon, on her maiden voyage within 8 months.
 
-![Vesselsimages 2Dabu Image9]({static}/images/vessels/vesselsimages-2dabu-image9.jpg)
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image9.jpg" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image9"><img src="{static}/images/vessels/vesselsimages-2dabu-image9.jpg" alt="Vesselsimages 2Dabu Image9" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image9</figcaption></figure>
 
-***THE NAME***
-
+#### The Name
 No.2 needed a name, "a short name" my father stated. Owing to the yearly
-laborious task of sign writing *Marline* and *Barracuda* on his
+laborious task of sign writing *‘Marline’* and *‘Barracuda’* on his
 previous vessels, a short name would minimise the problems.
 
 This was a few weeks before his birthday and in writing him a birthday card,
 my youngest sister spelt daddy as DABU, and so the name was found!
 
 Interestingly, the word Dabu was found, in later years, to be a dutch word
-with the translation meaning standing upright Very appropriate!
+with the translation meaning ‘standing upright’ Very appropriate!
 
 ***THE 70s***
 
@@ -147,7 +154,9 @@ Irish breakfast, morning coffee, 4 course lunch, afternoon tea, 4 course dinner
 & supper while she cruised the waterways, and all this for the paltry sum of
 £12.50 for a weekend. (see pic 3)
 
-![Vesselsimages 2Dabu Image10]({static}/images/vessels/vesselsimages-2dabu-image10.gif)![Vesselsimages 2Dabu Image11]({static}/images/vessels/vesselsimages-2dabu-image11.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image10.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image10"><img src="{static}/images/vessels/vesselsimages-2dabu-image10.gif" alt="Vesselsimages 2Dabu Image10" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image10</figcaption></figure>
+
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image11.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image11"><img src="{static}/images/vessels/vesselsimages-2dabu-image11.gif" alt="Vesselsimages 2Dabu Image11" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image11</figcaption></figure>
 
 *Pic 3****THE 80s***
 
@@ -161,11 +170,11 @@ My father, Sean Bayly died in 1984 at the dry-dock in Shannon Harbour as Dabu
 was in for her yearly maintenance work. As a result Dabu sat lonely in Shannon
 Harbour for the next few years, falling into a state of disrepair.
 
-![Vesselsimages 2Dabu Image12]({static}/images/vessels/vesselsimages-2dabu-image12.gif)
- *Dabus visit to IWAI harbour Carrick on Shannon*
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image12.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image12"><img src="{static}/images/vessels/vesselsimages-2dabu-image12.gif" alt="Vesselsimages 2Dabu Image12" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image12</figcaption></figure>
 
-**1988  A NEW ERA**
+ *Dabu’s visit to IWAI harbour Carrick on Shannon*
 
+#### 1988 – A New Era
 I purchased Dabu from my mother, Bridie Bayly, and a major overhaul ensued.
 Friends and relatives were again conscripted to help and the old timber
 superstructure was totally replaced with steel over the winter months.

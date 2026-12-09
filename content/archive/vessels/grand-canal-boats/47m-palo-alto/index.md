@@ -4,42 +4,39 @@ Modified: 2011-05-27
 Slug: archive/vessels/grand-canal-boats/47m-palo-alto
 Save_as: archive/vessels/grand-canal-boats/47m-palo-alto/index.html
 URL: archive/vessels/grand-canal-boats/47m-palo-alto/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: After a long and productive life as a commercial barge she was sold by CIE to the Dalkey Sea Scouts who had hoped to convert her to a clubhouse. However, this was...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 47M
 Built_By: Vickers (Ireland) Ltd
 Year_Built: 1928
+Construction: Riveted Steel
+Length: 61' 6"
+Beam: 13' 2"
+Payload: 62 tons
+Draft: 4' 6"
+Weighed: Killaloe 1928
+Engine: Bolinder E Type, 15 HP Ford 80hp 6Cyl Water Cooled
+Former_Names: 
+Home_Base: Gortmore Boat Club, Lough Derg
 Hero_Image: /images/vessels/47m.jpg
+Hero_Thumb: /images/thumbs/47m.jpg
+Hero_Caption: 47M at Liberty on the Liffey in 1997!
+Article_ID: 86
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=86&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000950/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=86&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![47M at Liberty on the Liffey in 1997!]({static}/images/vessels/47m.jpg)
-*47M at Liberty on the Liffey in 1997!*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 47M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Vickers (Ireland) Ltd |
-| **Year Built** | 1928 |
-| **Construction** | Riveted Steel |
-| **Length** | 61' 6" |
-| **Beam** | 13' 2" |
-| **Payload** | 62 tons |
-| **Draft** | 4' 6" |
-| **Weighed** | Killaloe 1928 |
-| **Engine** | Bolinder E Type, 15 HP Ford 80hp 6Cyl Water Cooled |
-
----
-
-### Vessel History
+Alternate_Editions: 2006 Book Draft|/archive/vessels/early-archive-2004-2007/vesselscmcwp347mok/index.html
+Prev_Title: 45M - GCC Canal Boat - Dublin 1928
+Prev_URL: /archive/vessels/grand-canal-boats/45m/index.html
+Next_Title: 48M - Cluaine Uaine Bheag - GCC Canal Boat - Dublin 1928
+Next_URL: /archive/vessels/grand-canal-boats/48m-cluaine-uaine-bheag/index.html
 
 After a long and productive life as a commercial barge she was sold by CIE to the Dalkey Sea Scouts who had hoped to convert her to a clubhouse. However, this was not to come to pass, and after an idle year or two, she was bought by Donncha Kennedy in the 1960's, who installed a Ford 80HP six cylinder diesel engine internally cooled from water in the ballast tank. He also named her Palo Alto, teaming her up 40M - Sequoia, and 42M -Jacaranda as part of the charter fleet known as Weaver Boats. All these barges were to a similar specifications with felt roofs, and shiplapped superstructures. The original beams which were used to cover the hold, were used to support the roof, and the GCC stamp can still be seen on many of them today. A small wheel house which had only three sides was mounted astern and access to the main cabin was by a stairway forward of the wheel house.
 
-![]({static}/images/vessels/47mb.jpg)
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/47mb.jpg" data-lightbox="vessel-47m-palo-alto" data-title=""><img src="{static}/images/vessels/47mb.jpg" alt="" loading="lazy" /></a></figure>
+</div>
 
 The wheelhouse described above is not the original. Donncha added this to the Palo Alto after he had sold 40M and 42M In the 80's. The open stairwell was covered and access to below was through the wheel house. He also cut the tiller and fitted a chain driven, universal jointed, steering mechanism. The steering wheel itself is made of iron and was originally used on Kilmainham weir! Donncha never wasted anything!   
   
@@ -51,11 +48,3 @@ She was one of the original boats involved in the building of the Gortmore Boat 
 Crews on the companies boats swapped and changed all the time, what we do know about 47M is that in the early 40's John "Pim" Donoghue was in charge (Skipper) with Tony Dunn driving (engineman), Larry Maloney was deckhand and Johnny Codd was greaser.   
   
 Around 1948 she was with the Barrow men for a while before being tied up. After that two guys called Bruton and Morin had her for one winter. The crew at one time were Tony and Peter Brien and Peter (Peadarl Boland. At another time it was Paddy Day from Athy with Peter Boland and Paddy Addley. Her last Crew were Thomas McGrath with his two sons Larry and Paddy.
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Cool Metal Clear Water: M (`vesselsCMCWp347MOk.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselscmcwp347mok/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 86`), last updated 2011-05-27. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031000950/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=86&Itemid=64)*

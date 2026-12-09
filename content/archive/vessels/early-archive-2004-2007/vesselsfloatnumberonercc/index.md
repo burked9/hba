@@ -1,21 +1,29 @@
-Title: Vessel FloatNumberOneRCC (2004–2007 Early Archive)
+Title: Vessel FloatNumberOneRCC (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc
 Save_as: archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.html
 URL: archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.html
 Template: page
+Summary: Floatno1Ribs Float Number 1 original internal ribs with additional angle iron spanning and triangular inserts to support the hull during lift and transport in...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vesselsFloatNumberOneRCC.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsFloatNumberOneRCC.htm</code>).
+</div>
 
-![Floatno1Ribs]({static}/images/vessels/floatno1ribs.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/floatno1ribs.gif" data-lightbox="early-vesselsfloatnumberonercc" data-title="Floatno1Ribs"><img src="{static}/images/vessels/floatno1ribs.gif" alt="Floatno1Ribs" loading="lazy" /></a><figcaption>Floatno1Ribs</figcaption></figure>
+
 Float Number 1 original
 internal ribs with additional angle iron spanning and triangular inserts
 to support the hull during lift and transport in Sept 2004 from Celbridge
 to Shannon Harbour
 
-![Floatno1Ontheroad4Sept2004]({static}/images/vessels/floatno1ontheroad4sept2004.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/floatno1ontheroad4sept2004.gif" data-lightbox="early-vesselsfloatnumberonercc" data-title="Floatno1Ontheroad4Sept2004"><img src="{static}/images/vessels/floatno1ontheroad4sept2004.gif" alt="Floatno1Ontheroad4Sept2004" loading="lazy" /></a><figcaption>Floatno1Ontheroad4Sept2004</figcaption></figure>
 
 Float Number 1 on the
 move again...04 Sept 2004
@@ -35,7 +43,8 @@ brother and sister to the Float.
 ©April 2005
 
 **Canal Boat "Float Number 1", Royal Canal**
-![Floatno1Royalcanal1960S]({static}/images/vessels/floatno1royalcanal1960s.gif)
+
+<figure class="archive-figure"><a href="{static}/images/vessels/floatno1royalcanal1960s.gif" data-lightbox="early-vesselsfloatnumberonercc" data-title="Floatno1Royalcanal1960S"><img src="{static}/images/vessels/floatno1royalcanal1960s.gif" alt="Floatno1Royalcanal1960S" loading="lazy" /></a><figcaption>Floatno1Royalcanal1960S</figcaption></figure>
 
 Above: Float Number 1
 on the Royal Canal, old Liffey Junction near Cabra from approx 1960s
@@ -43,7 +52,7 @@ on the Royal Canal, old Liffey Junction near Cabra from approx 1960s
 Below: Float Number 1
 lift from Royal Canal approx early 1970s
 
-![Floatno1Lift1970S]({static}/images/vessels/floatno1lift1970s.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/floatno1lift1970s.gif" data-lightbox="early-vesselsfloatnumberonercc" data-title="Floatno1Lift1970S"><img src="{static}/images/vessels/floatno1lift1970s.gif" alt="Floatno1Lift1970S" loading="lazy" /></a><figcaption>Floatno1Lift1970S</figcaption></figure>
 
 "Float Number 1" is a former Royal Canal horse-drawn barge. Float Number 1 may
 have had a previous name as a working canal boat on the Royal Canal and only
@@ -103,7 +112,7 @@ locks which are shorter than those on the Royal. She is now 60 foot long, 10.5
 feet wide and the crane weighed her at 15 tonne on the day of the lift
 from Celbridge to Shannon Harbour 04 Sept 2004.
 
-![Floatno1Indrydockshrbr]({static}/images/vessels/floatno1indrydockshrbr.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/floatno1indrydockshrbr.gif" data-lightbox="early-vesselsfloatnumberonercc" data-title="Floatno1Indrydockshrbr"><img src="{static}/images/vessels/floatno1indrydockshrbr.gif" alt="Floatno1Indrydockshrbr" loading="lazy" /></a><figcaption>Floatno1Indrydockshrbr</figcaption></figure>
 
 Settling the Float Number 1
 into the dry dock in Shannon Harbour ready for some initial refurbishment work

@@ -1,13 +1,20 @@
-Title: Bolinder Engine and the Grand Canal Company – Heritage Boat Association (2020–2026 WordPress Edition)
+Title: Bolinder Engine and the Grand Canal Company (2020–2026 WordPress Edition)
 Date: 2026-05-12
 Slug: archive/vessels/wordpress-2020-2026/bolinder-engine-and-the-grand-canal-company
 Save_as: archive/vessels/wordpress-2020-2026/bolinder-engine-and-the-grand-canal-company/index.html
 URL: archive/vessels/wordpress-2020-2026/bolinder-engine-and-the-grand-canal-company/index.html
 Template: page
+Summary: Bolinder Engine and the Grand Canal Company Home Blog Bolinder Engine and the Grand Canal Company + DECEMBER 16, 2020 + 0 COMMENTS Bolinder Engine and the...
 
-[&larr; Back to 2020–2026 WordPress Vessel Captures]({filename}/archive/vessels/wordpress-2020-2026/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
+</nav>
 
-> **Archival Note:** Preserved from the 2020–2026 WordPress edition of `heritageboatassociation.ie` (`bolinder-engine-and-the-grand-canal-company`).
+<div class="archival-notice">
+  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/bolinder-engine-and-the-grand-canal-company/</code>.
+</div>
 
 # Bolinder Engine and the Grand Canal Company
 
@@ -22,7 +29,9 @@ Template: page
 
   The Grand Canal Company had long been aware of the problems of transportation on a mixed navigation of canal, river and lake. The existing fleet was mainly horse-drawn boats with a number of steam tugs which towed them across lakes and along the Shannon, with some attempts to tow trains of barges over long sections of canal. When internal combustion oil engines became available, the GCC bought a 4 cylinder Scott Sterling engine in 1910 which they installed in a barge in May, but it was not a success. The following year they purchased and installed four Bolinder engines. A trial trip was carried out in July 1911 and was reported to be “very satisfactory”. More engines were ordered and by 1914 twentyeight former horse barges/steamers had been converted.
 
-  ![]({static}/images/vessels/bollinderengine.jpg "Bolinder engine")
+  
+
+<figure class="archive-figure"><a href="{static}/images/vessels/bollinderengine.jpg" data-lightbox="wp-bolinder-engine-and-the-grand-canal-company" data-title="Bolinder engine"><img src="{static}/images/vessels/bollinderengine.jpg" alt="Bolinder engine" loading="lazy" /></a><figcaption>Bolinder engine</figcaption></figure>
 
   Bolinder engine on 45M – Photo thanks to Brendan Davis
 
@@ -66,7 +75,7 @@ Template: page
 
   ##### E Type
 
-  [*[WordPress image not yet archived locally: 96267657\_3180382798661271\_3471570001763237888\_o-300x290.jpg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/96267657_3180382798661271_3471570001763237888_o.jpg)
+  [*[WordPress image not captured in archive: 96267657\_3180382798661271\_3471570001763237888\_o-300x290.jpg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/96267657_3180382798661271_3471570001763237888_o.jpg)
 
   E Type Bolinder which was used in 69.M
 
@@ -78,13 +87,13 @@ Template: page
 
   <https://youtu.be/KLEDDWe0pQo>
 
-  [*[WordPress image not yet archived locally: 803167-219x300.jpg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/803167.jpg)
+  [*[WordPress image not captured in archive: 803167-219x300.jpg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/803167.jpg)
 
   cross section
 
-  [*[WordPress image not yet archived locally: unnamed-7-268x300.jpg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/unnamed-7.jpg)
+  [*[WordPress image not captured in archive: unnamed-7-268x300.jpg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/unnamed-7.jpg)
 
-  [*[WordPress image not yet archived locally: Bolinder\_semi-diesel\_engine\_8371428412-300x225.jpg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/Bolinder_semi-diesel_engine_8371428412.jpg)
+  [*[WordPress image not captured in archive: Bolinder\_semi-diesel\_engine\_8371428412-300x225.jpg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/Bolinder_semi-diesel_engine_8371428412.jpg)
 
   9hp B Type – London Canal Museum
 
@@ -94,15 +103,15 @@ Template: page
 
   <https://youtu.be/H39drBmwxL8>
 
-  [*[WordPress image not yet archived locally: unnamed-8-212x300.jpg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/unnamed-8.jpg)[*[WordPress image not yet archived locally: 803166-233x300.jpg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/803166.jpg)
+  [*[WordPress image not captured in archive: unnamed-8-212x300.jpg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/unnamed-8.jpg)[*[WordPress image not captured in archive: 803166-233x300.jpg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/803166.jpg)
 
-  W Type Bolinder[*[WordPress image not yet archived locally: Screenshot-2020-12-05-at-18.09.24-224x300.png]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/Screenshot-2020-12-05-at-18.09.24.png)
+  W Type Bolinder[*[WordPress image not captured in archive: Screenshot-2020-12-05-at-18.09.24-224x300.png]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/Screenshot-2020-12-05-at-18.09.24.png)
 
   The W type engine is a more compact engine with a governor type fuel system compared to the Hit and Miss type fuel systems on the E & B Type. The St Brigid & The St Patrick which were bought by C.I.E. in the 50’s for river transportation in the Shannon came from the UK with Twin Cylinder W7 Type engines. These engines had the option of a side injector like the E type or a top injector like the B type.
 
   <https://youtu.be/rusRiaZSeWc>
 
-  [*[WordPress image not yet archived locally: Screenshot-2020-12-05-at-18.09.57-300x173.png]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/Screenshot-2020-12-05-at-18.09.57.png) [*[WordPress image not yet archived locally: maxresdefault-300x169.jpg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/maxresdefault.jpg)
+  [*[WordPress image not captured in archive: Screenshot-2020-12-05-at-18.09.57-300x173.png]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/Screenshot-2020-12-05-at-18.09.57.png) [*[WordPress image not captured in archive: maxresdefault-300x169.jpg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2020/12/maxresdefault.jpg)
 
   © 2006 by the Heritage Boat Association
 

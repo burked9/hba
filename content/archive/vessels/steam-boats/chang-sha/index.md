@@ -4,32 +4,33 @@ Modified: 2010-12-04
 Slug: archive/vessels/steam-boats/chang-sha
 Save_as: archive/vessels/steam-boats/chang-sha/index.html
 URL: archive/vessels/steam-boats/chang-sha/index.html
-Template: page
-Category: Steam Boats
+Template: vessel_detail
+Summary: Chang-Sha was built in 1846, possibly on the Clyde in Scotland, of Lowmore iron plates riveted to iron frames. She was built for one of the directors of the Grand...
+Vessel_Category: Steam Boats
+Vessel_Category_Slug: steam-boats
 Reg_Number: Chang Sha
 Built_By: 
 Year_Built: 1846
+Construction: Steel
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Perkins / Gardner
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/changsha.jpg
+Hero_Thumb: /images/thumbs/changsha.jpg
+Hero_Caption: Chang Sha at Carrick 2003
+Article_ID: 144
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=144&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002536/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=144&Itemid=64
-
-[&larr; Back to Steam Boats]({filename}/archive/vessels/steam-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Chang Sha at Carrick 2003]({static}/images/vessels/changsha.jpg)
-*Chang Sha at Carrick 2003*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Chang Sha |
-| **Category** | Steam Boats |
-| **Year Built** | 1846 |
-
----
-
-### Vessel History
-
-![Chang Sha at Carrick 2003]({static}/images/vessels/changsha.jpg "Chang Sha at Carrick 2003")
+Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vesselschangsha/index.html
+Prev_Title: 
+Prev_URL: 
+Next_Title: Coolawn - Steamer - Portadown 1898 (remains)
+Next_URL: /archive/vessels/steam-boats/coolawn/index.html
 
 Chang-Sha was built in 1846, possibly on the Clyde in Scotland, of Lowmore iron plates riveted to iron frames. She was built for one of the directors of the Grand Canal, a gentleman by the name of Sankey as his personal launch, and was known for many years as "Sankey's Steamer': When originally built she was steam powered, and from the dimensions of the propeller opening and the shaft, we can guess that it was a very slow revving engine turning a massive propeller. When we re-plated the bilges in 1989, we found that one of weakest areas was under the current wheelhouse, which apparently coincided with the location ofthe coal bunkers. The iron having been attacked by the chemicals given off by the coal.
 
@@ -47,34 +48,13 @@ Ken Simmonds bought her some time thereafter, basically to get the gearbox and s
 
 She was bought by the present owners in February 1988 and they carried out extensive re-plating of the hull that year. A major re-fit of the interior took place in 2002 with an engine upgrade to a Perkins 6354 in 2006.  And finally, she may be a canal boat, but Chang-Sha is no barge. She was never used as a trading boat and prefers to be referred to as a Gentleman's Steam Yacht. A lady of leisure for most of her life, she merits inclusion in the book 'Cool Metal - Clear Water', because of her short period with the Dept. of Agriculture!
 
-![Carrick on Shannon 2003]({static}/images/vessels/old-barges-regenerated-recent-photos-w-chang-sha-03-ls.jpg "Carrick on Shannon 2003")  
-*Carrick on Shannon 2003*
-
-![Chang Sha leaving Dromineer 2006]({static}/images/vessels/old-barges-regenerated-recent-photos-w-chang-sha-dromineer-jul-08-eol.jpg "Chang Sha leaving Dromineer 2006")  
-*Chang Sha leaving Dromineer 2006*
-
-![2002]({static}/images/vessels/hba-events-w-hba-carrick-2002-2.jpg "2002")  
-*2002*
-
-![Chang Sha on Lough Derg 2001]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-chang-sha-derg-01-cd.jpg "Chang Sha on Lough Derg 2001")  
-*Chang Sha on Lough Derg 2001*
-
-![The Fox, Chang Sha & 74M Athlone 2006]({static}/images/vessels/old-barges-regenerated-recent-photos-w-fox-chang-sha-74m-athlone-06-rl.jpg "The Fox, Chang Sha & 74M Athlone 2006")  
-*The Fox, Chang Sha & 74M Athlone 2006*
-
-![Ballinasloe 2008]({static}/images/vessels/old-barges-regenerated-recent-photos-w-hba-ballinasloe-johanna-68m-41m-chang-sha-blinasloe-may-08-eol.jpg "Ballinasloe 2008")  
-*Ballinasloe 2008*
-
-![Richmond Harbour 1929 - Delany Fleet]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-chang-sha-richmond-c-1929-delany-fleet.jpg "Richmond Harbour 1929 - Delany Fleet")  
-*Richmond Harbour 1929 - Delany Fleet*
-
-![Ulster Canal 2003]({static}/images/vessels/old-barges-regenerated-recent-photos-w-hba-ulster-canal-03-gg.jpg "Ulster Canal 2003")  
-*Ulster Canal 2003*
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Vessel ChangSha (`vesselsChangSha.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselschangsha/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 144`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002536/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=144&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-chang-sha-03-ls.jpg" data-lightbox="vessel-chang-sha" data-title="Carrick on Shannon 2003"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-chang-sha-03-ls.jpg" alt="Carrick on Shannon 2003" loading="lazy" /></a><figcaption>Carrick on Shannon 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-chang-sha-dromineer-jul-08-eol.jpg" data-lightbox="vessel-chang-sha" data-title="Chang Sha leaving Dromineer 2006"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-chang-sha-dromineer-jul-08-eol.jpg" alt="Chang Sha leaving Dromineer 2006" loading="lazy" /></a><figcaption>Chang Sha leaving Dromineer 2006</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/hba-events-w-hba-carrick-2002-2.jpg" data-lightbox="vessel-chang-sha" data-title="2002"><img src="{static}/images/thumbs/hba-events-w-hba-carrick-2002-2.jpg" alt="2002" loading="lazy" /></a><figcaption>2002</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-chang-sha-derg-01-cd.jpg" data-lightbox="vessel-chang-sha" data-title="Chang Sha on Lough Derg 2001"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-chang-sha-derg-01-cd.jpg" alt="Chang Sha on Lough Derg 2001" loading="lazy" /></a><figcaption>Chang Sha on Lough Derg 2001</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-fox-chang-sha-74m-athlone-06-rl.jpg" data-lightbox="vessel-chang-sha" data-title="The Fox, Chang Sha &amp; 74M Athlone 2006"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-fox-chang-sha-74m-athlone-06-rl.jpg" alt="The Fox, Chang Sha &amp; 74M Athlone 2006" loading="lazy" /></a><figcaption>The Fox, Chang Sha &amp; 74M Athlone 2006</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-hba-ballinasloe-johanna-68m-41m-chang-sha-blinasloe-may-08-eol.jpg" data-lightbox="vessel-chang-sha" data-title="Ballinasloe 2008"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-hba-ballinasloe-johanna-68m-41m-chang-sha-blinasloe-may-08-eol.jpg" alt="Ballinasloe 2008" loading="lazy" /></a><figcaption>Ballinasloe 2008</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-chang-sha-richmond-c-1929-delany-fleet.jpg" data-lightbox="vessel-chang-sha" data-title="Richmond Harbour 1929 - Delany Fleet"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-chang-sha-richmond-c-1929-delany-fleet.jpg" alt="Richmond Harbour 1929 - Delany Fleet" loading="lazy" /></a><figcaption>Richmond Harbour 1929 - Delany Fleet</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-hba-ulster-canal-03-gg.jpg" data-lightbox="vessel-chang-sha" data-title="Ulster Canal 2003"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-hba-ulster-canal-03-gg.jpg" alt="Ulster Canal 2003" loading="lazy" /></a><figcaption>Ulster Canal 2003</figcaption></figure>
+</div>

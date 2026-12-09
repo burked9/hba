@@ -1,17 +1,25 @@
-Title: Vessel 35M (2004–2007 Early Archive)
+Title: Vessel 35M (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vessels35m
 Save_as: archive/vessels/early-archive-2004-2007/vessels35m/index.html
 URL: archive/vessels/early-archive-2004-2007/vessels35m/index.html
 Template: page
+Summary: History Of Canal Boat 35M 34Bsallins1939Small 35M on Grand Canal c.1950 (Photo © Offaly Historical Society kindly provided to Andy Roche for use) In common...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vessels35M.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels35M.htm</code>).
+</div>
 
 **History Of Canal Boat**
 **35M**
-![34Bsallins1939Small]({static}/images/vessels/34bsallins1939small.jpg)
+
+<figure class="archive-figure"><a href="{static}/images/vessels/34bsallins1939small.jpg" data-lightbox="early-vessels35m" data-title="34Bsallins1939Small"><img src="{static}/images/vessels/34bsallins1939small.jpg" alt="34Bsallins1939Small" loading="lazy" /></a><figcaption>34Bsallins1939Small</figcaption></figure>
 
 **35M on Grand Canal c.1950
 
@@ -32,13 +40,13 @@ of their travels and married and settled down there.
 
 When cargo deliveries by canal barge ceased 35M retired from that life and
 was converted to a dredger by the Office of Public Works. She worked away in
-that role until some time in the 1960s when she was redecked and sold to
+that role until some time in the 1960’s when she was redecked and sold to
 Ballyteague GAA club in Co. Kildare. The Club added a superstructure over the
 original hold area and used her as their club bar for many years.
 
 ## 35M Gets a New Life
 
-35M was sold on in the late 1980s and rested on blocks in Verolme Dockyard
+35M was sold on in the late 1980’s and rested on blocks in Verolme Dockyard
 in Cobh, Co. Cork from where her present owners, Andy and Cathy Roche, bought
 her in October 1992 and brought her by low loader to the Shannon and
 subsequently to Shannon Harbour to start her current conversion.
@@ -69,7 +77,7 @@ to the Shannon Erne waterway and on to the end of navigation in Beleek in summer
 **Payload:** 61 tons fully laden, 50tons currently **Weighed:** Killaloe, Co. Clare 15 March 1927
 **Engine:** Originally fitted with a Bolinder
 Current engine purchased from a fisheries boat in Killybegs
-and rebuilt in 1993  Ford 120hp K Series 6 cylinder diesel
+and rebuilt in 1993 – Ford 120hp K Series 6 cylinder diesel
 **Steering:** Originally tiller replaced by Hydraulic Pump and Ram system
 **Home base:** Cloondavaun Bay, Lough Derg
 

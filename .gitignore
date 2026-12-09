@@ -1,11 +1,12 @@
+# Pelican build output & Python caches
 output/
 __pycache__/
-venv/
-.DS_Store
 *.pyc
-cache/
-*.pid
-raw_brochures/
-output_public/
-handover.html
+.DS_Store
+Thumbs.db
 
+# Future heavy hard-drive dumps (keep originals backed up in OneDrive/external drive;
+# only parsed markdown, manifests, and web-optimized assets are tracked in Git)
+raw_archive/hdd_dump/*
+!raw_archive/hdd_dump/README.md
+raw_archive/media_originals/

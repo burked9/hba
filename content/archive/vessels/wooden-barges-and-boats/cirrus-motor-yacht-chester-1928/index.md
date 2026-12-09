@@ -4,32 +4,33 @@ Modified: 2010-12-04
 Slug: archive/vessels/wooden-barges-and-boats/cirrus-motor-yacht-chester-1928
 Save_as: archive/vessels/wooden-barges-and-boats/cirrus-motor-yacht-chester-1928/index.html
 URL: archive/vessels/wooden-barges-and-boats/cirrus-motor-yacht-chester-1928/index.html
-Template: page
-Category: Wooden Barges and Boats
+Template: vessel_detail
+Summary: Cirrus came to Ireland in the summer of 1928. She was built for a Captain Hall of Donabate in Co. Dublin. She was built in Chester, England. Her construction is...
+Vessel_Category: Wooden Barges and Boats
+Vessel_Category_Slug: wooden-barges-and-boats
 Reg_Number: Cirrus
 Built_By: 
 Year_Built: 1928
+Construction: Oak
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: BMC 2.5
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/cirrus-1007.jpg
+Hero_Thumb: /images/thumbs/cirrus-1007.jpg
+Hero_Caption: Cirrus Oct 2007
+Article_ID: 208
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=208&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002733/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=208&Itemid=64
-
-[&larr; Back to Wooden Barges and Boats]({filename}/archive/vessels/wooden-barges-and-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Cirrus Oct 2007]({static}/images/vessels/cirrus-1007.jpg)
-*Cirrus Oct 2007*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Cirrus |
-| **Category** | Wooden Barges and Boats |
-| **Year Built** | 1928 |
-
----
-
-### Vessel History
-
-![Cirrus Oct 2007]({static}/images/vessels/cirrus-1007.jpg "Cirrus Oct 2007")
+Alternate_Editions: 
+Prev_Title: 
+Prev_URL: 
+Next_Title: G-Boats - Carlow, Dublin, Shannon Harbour 1939 - 1945
+Next_URL: /archive/vessels/wooden-barges-and-boats/g-boats-carlow-dublin-shannon-harbour-1939-1945/index.html
 
 Cirrus came to Ireland in the summer of 1928. She was built for a Captain Hall of Donabate in Co. Dublin.
 
@@ -46,6 +47,3 @@ Over the last 10 years we have had her lifted, not easy when a ton of Ballast ha
 Cirrus is an elegant old lady at this stage, but is still a dream to handle, except when the wind is strong on the beam, when she fairly rolls. We enjoy using her all year round, hail rain or snow.
 
 Geraldine Wilson
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 208`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002733/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=208&Itemid=64)*

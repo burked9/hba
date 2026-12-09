@@ -1,13 +1,20 @@
-Title: Spring 2007: vesselsLittleKnockKnocknagow (2004–2007 Early Archive)
+Title: Spring 2007: vesselsLittleKnockKnocknagow (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/spring2007-vesselslittleknockknocknagow
 Save_as: archive/vessels/early-archive-2004-2007/spring2007-vesselslittleknockknocknagow/index.html
 URL: archive/vessels/early-archive-2004-2007/spring2007-vesselslittleknockknocknagow/index.html
 Template: page
+Summary: The HBA membership includes a range of heritage boats of Irish and other nationalities. The craft age spans includes vessels over 100 years old to more recent...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `HBASiteSpring2007__vesselsLittleKnockKnocknagow.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>HBASiteSpring2007__vesselsLittleKnockKnocknagow.htm</code>).
+</div>
 
 The HBA
 membership includes a range of heritage boats of Irish and other

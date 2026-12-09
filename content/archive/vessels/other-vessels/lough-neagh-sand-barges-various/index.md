@@ -4,26 +4,33 @@ Modified: 2011-02-10
 Slug: archive/vessels/other-vessels/lough-neagh-sand-barges-various
 Save_as: archive/vessels/other-vessels/lough-neagh-sand-barges-various/index.html
 URL: archive/vessels/other-vessels/lough-neagh-sand-barges-various/index.html
-Template: page
-Category: Other Vessels
+Template: vessel_detail
+Summary: The largest commercial enterprise working on Lough Neagh, which is also the most significant commercial inland waterway activity on the island, is the sand...
+Vessel_Category: Other Vessels
+Vessel_Category_Slug: other-vessels
 Reg_Number: Lough Neagh
 Built_By: 
 Year_Built: 
-Hero_Image: /images/vessels/b-barge-line-up-2003.jpg
+Construction: 
+Length: 20’6”
+Beam: 19’3”
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder
+Former_Names: 
+Home_Base: 
+Hero_Image: 
+Hero_Thumb: /images/thumbs/b-barge-line-up-2003.jpg
+Hero_Caption: Lough Neagh - Sand Barges - Various
+Article_ID: 183
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=183&Itemid=64%20
 Wayback_URL: https://web.archive.org/web/20171101045322/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=183&Itemid=64%20
-
-[&larr; Back to Other Vessels]({filename}/archive/vessels/other-vessels/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Lough Neagh |
-| **Category** | Other Vessels |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: J D McFaul (Parcastle) - Duker - Northwich - 1952
+Prev_URL: /archive/vessels/other-vessels/j-d-mcfaul-parcastle-duker-northwich-1952/index.html
+Next_Title: Shannon Princess I - Cruise Boat - Netherlands 1923
+Next_URL: /archive/vessels/other-vessels/shannon-princess-i-cruise-boat-netherlands-1923/index.html
 
 The largest commercial enterprise working on Lough Neagh, which is also the most significant commercial inland waterway activity on the island, is the sand extraction business. Thousands of tons of sand are dredged daily from the bottom of the Lough to feed the construction industry. The sand is also used in a range of products from roof tiles to massive concrete bridge sections. Over seven thousand tons was delivered to Croke Park as a base for the playing surface.
 
@@ -40,6 +47,3 @@ The majority of the barges working on Lough Neagh today are Dutch barges bought 
 The Sand Barge Fleet on Neagh today consists of the Norman and the Bay Shore at Emersons, the Tramp and Fairhead at Lagans, the Libertas and Lennie at Mulhollands, the Delcapo at Walls, the Sandpiper, the Tredagh and the Gylfie at RMC.
 
 Scotts of Toomebridge have the largest purpose-built fleet; six identical barges, 120’6” by 19’3” and all loaded and discharged by pump. They were built to a size to fit the locks on the Lower Bann, Bann-Max, by James W Cook Limited in Wivenhoe, Essex. They are the William James built in 1968, Rams Island and Coney Island in the early 70s, and Sandy Bay, Ballyronan and Toomebridge. Two other barges of this class, the Lough Neagh and the Ballyginniff were blown up with sadly, the loss of three lives, during the 1970s.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 183`), last updated 2011-02-10. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171101045322/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=183&Itemid=64%20)*

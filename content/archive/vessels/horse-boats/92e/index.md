@@ -4,31 +4,33 @@ Modified: 2010-12-08
 Slug: archive/vessels/horse-boats/92e
 Save_as: archive/vessels/horse-boats/92e/index.html
 URL: archive/vessels/horse-boats/92e/index.html
-Template: page
-Category: Horse Boats
+Template: vessel_detail
+Summary: 92E started life as Horse Boat 66, one hundred and five years ago. She was built in 1905 by the Ringsend Dockyard Company for the Grand Canal Company (GCC). In 1912...
+Vessel_Category: Horse Boats
+Vessel_Category_Slug: horse-boats
 Reg_Number: 92E
 Built_By: Ringsend Dockyard Company
 Year_Built: 1905
+Construction: Timber
+Length: 62ft
+Beam: 12ft 10ins
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg
+Hero_Thumb: /images/thumbs/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg
+Hero_Caption: 92E in the foreground with 95E behind her in Tullamore Harbour 2009
+Article_ID: 368
+Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=368&Itemid=64
 Wayback_URL: https://web.archive.org/web/20120510122446/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=368&Itemid=64
-
-[&larr; Back to Horse Boats]({filename}/archive/vessels/horse-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![92E in the foreground with 95E behind her in Tullamore Harbour 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg)
-*92E in the foreground with 95E behind her in Tullamore Harbour 2009*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 92E |
-| **Category** | Horse Boats |
-| **Built By** | Ringsend Dockyard Company |
-| **Year Built** | 1905 |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: 53M - Shruleen - Horse Boat 36 - Portadown 1893
+Prev_URL: /archive/vessels/horse-boats/53m-shruleen/index.html
+Next_Title: 95E - Horse Boat Old Grey - Scotland 1895
+Next_URL: /archive/vessels/horse-boats/95e/index.html
 
 92E started life as Horse Boat 66, one hundred and five years ago.
 
@@ -42,8 +44,6 @@ Time hasn’t been kind to 92E, the hull above the water has corroded badly, her
 
 It has been done in the past so until then 93E is patiently lying in wait for another transformation, that could well extend her eventful life indefinitely.
 
-![92E in the foreground with 95E behind her in Tullamore Harbour 2009]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg "92E in the foreground with 95E behind her in Tullamore Harbour 2009")  
-*92E in the foreground with 95E behind her in Tullamore Harbour 2009*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 368`), last updated 2010-12-08. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20120510122446/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=368&Itemid=64)*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" data-lightbox="vessel-92e" data-title="92E in the foreground with 95E behind her in Tullamore Harbour 2009"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" alt="92E in the foreground with 95E behind her in Tullamore Harbour 2009" loading="lazy" /></a><figcaption>92E in the foreground with 95E behind her in Tullamore Harbour 2009</figcaption></figure>
+</div>

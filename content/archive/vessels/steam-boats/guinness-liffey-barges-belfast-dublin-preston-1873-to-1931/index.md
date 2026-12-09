@@ -4,31 +4,33 @@ Modified: 2011-04-06
 Slug: archive/vessels/steam-boats/guinness-liffey-barges-belfast-dublin-preston-1873-to-1931
 Save_as: archive/vessels/steam-boats/guinness-liffey-barges-belfast-dublin-preston-1873-to-1931/index.html
 URL: archive/vessels/steam-boats/guinness-liffey-barges-belfast-dublin-preston-1873-to-1931/index.html
-Template: page
-Category: Steam Boats
+Template: vessel_detail
+Summary: One cannot discuss Inland Waterways’ barges without reference to the Guinness barges that plied their cargo on the one mile run from St James Street Quay on the...
+Vessel_Category: Steam Boats
+Vessel_Category_Slug: steam-boats
 Reg_Number: Guinness Liffey Barges
-Built_By: Vickers
+Built_By: Vickers (Ireland)
 Year_Built: 1873
+Construction: Steel
+Length: 80ft
+Beam: 17ft
+Payload: 
+Draft: 
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-57.jpg
+Hero_Thumb: /images/thumbs/then-guinness-barges-on-the-liffey-w-guinness-barge-57.jpg
+Hero_Caption: Guinness Liffey Barges - Belfast, Dublin, Preston 1873 to 1931
+Article_ID: 181
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=181&Itemid=64&limit=1&limitstart=0
 Wayback_URL: https://web.archive.org/web/20171101115210/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=181&Itemid=64&limit=1&limitstart=0
-
-[&larr; Back to Steam Boats]({filename}/archive/vessels/steam-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Guinness Liffey Barges - Belfast, Dublin, Preston 1873 to 1931]({static}/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-57.jpg)
-*Guinness Liffey Barges - Belfast, Dublin, Preston 1873 to 1931*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Guinness Liffey Barges |
-| **Category** | Steam Boats |
-| **Built By** | Vickers |
-| **Year Built** | 1873 |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: Guinness Liffey Barge - on the Suir - Name Unknown - 1920s
+Prev_URL: /archive/vessels/steam-boats/guinness-liffey-barge-on-the-suir-name-unknown-1920s/index.html
+Next_Title: Jarra - Steamer - Chepstow 1895
+Next_URL: /archive/vessels/steam-boats/jarra/index.html
 
 One cannot discuss Inland Waterways’ barges without reference to the Guinness barges that plied their cargo on the one mile run from St James Street Quay on the Liffey to the Customs House docks. The steam driven barges conjure up romantic memories for Dubliners as they remember the smoke filled stacks being lowered to go under O’Connell Bridge at high tide.
 
@@ -82,7 +84,9 @@ The Docena was bought second-hand in England in 1920 and was towed over. She was
 
 This new fleet consisted of ten 80ft Motor Barges which were built by Vickers (Ireland) Limited, (the Dublin Dockyard Company). This fleet made its debut on the 29 November 1927 with the arrival of the first barge **Farmleigh**. The remaining nine barges, **Knockmaroon, Chapelizod, Fairyhouse, Castleknock, Clonsilla, Killiney, Sandyford, Howth** and **Seapoint** were delivered in succession up to 1931. They were all of similar specification and fit out, being 80ft long by 17ft beam with a draft of over 6ft when fully loaded and a very different barge from the previous fleet. Being well equipped and easy to manoeuvre they were ideally suited for the type of work required and could deliver 7 ½ knots with a full load of 105 tons.
 
-![]({static}/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-57.jpg)
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-57.jpg" data-lightbox="vessel-guinness-liffey-barges-belfast-dublin-preston-1873-to-1931" data-title=""><img src="{static}/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-57.jpg" alt="" loading="lazy" /></a></figure>
+</div>
 
 **1920 to 1922**
 
@@ -103,6 +107,3 @@ The above extract highlights the dedication and commitment to duty that was char
 ---
 
 
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 181`), last updated 2011-04-06. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171101115210/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=181&Itemid=64&limit=1&limitstart=0)*

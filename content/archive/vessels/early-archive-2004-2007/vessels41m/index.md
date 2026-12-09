@@ -1,18 +1,26 @@
-Title: Vessel 41M (2004–2007 Early Archive)
+Title: Vessel 41M (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vessels41m
 Save_as: archive/vessels/early-archive-2004-2007/vessels41m/index.html
 URL: archive/vessels/early-archive-2004-2007/vessels41m/index.html
 Template: page
+Summary: History Of Canal Boat 41M 41Mdigbybridgegc1954 41Mupshnaug2002 41M with a load of Manure on the Grand Canal Circ 1954. Digby Bridge (16th Lock ) in the...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vessels41M.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels41M.htm</code>).
+</div>
 
 **History Of Canal Boat 41M**
-![41Mdigbybridgegc1954]({static}/images/vessels/41mdigbybridgegc1954.gif)
 
-![41Mupshnaug2002]({static}/images/vessels/41mupshnaug2002.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/41mdigbybridgegc1954.gif" data-lightbox="early-vessels41m" data-title="41Mdigbybridgegc1954"><img src="{static}/images/vessels/41mdigbybridgegc1954.gif" alt="41Mdigbybridgegc1954" loading="lazy" /></a><figcaption>41Mdigbybridgegc1954</figcaption></figure>
+
+<figure class="archive-figure"><a href="{static}/images/vessels/41mupshnaug2002.gif" data-lightbox="early-vessels41m" data-title="41Mupshnaug2002"><img src="{static}/images/vessels/41mupshnaug2002.gif" alt="41Mupshnaug2002" loading="lazy" /></a><figcaption>41Mupshnaug2002</figcaption></figure>
 
 **41M with a load of Manure on the Grand Canal Circ 1954. Digby
 Bridge (16th Lock )
@@ -36,7 +44,7 @@ Working History
 
 She then went into service with the
 Grand Canal Company (GCC) carrying general cargo including porter
-for Guinnesss, manure from the city to the farms and flour and
+for Guinness’s, manure from the city to the farms and flour and
 potatoes back into the city.
 
 41M is enshrined in memory on the
@@ -101,14 +109,14 @@ Enniskillen, from which the raft was directed and filmed for UTV
 style with great reliability, and is set to continue to do so for
 many more years.
 
-Whats Living Heritage?
+What’s Living Heritage?
 
 "Taking something that is finished its useful
-working life, something thats destined for
+working life, something that’s destined for
 the scrap heap and giving it a new life while recognising its
 initial importance to our heritage"
 
-This work couldnt have been completed without the
+This work couldn’t have been completed without the
 thorough dedication of family, neighbours and friends, so I hope you
 (and history) will judge that is was a job well done by all
 concerned.

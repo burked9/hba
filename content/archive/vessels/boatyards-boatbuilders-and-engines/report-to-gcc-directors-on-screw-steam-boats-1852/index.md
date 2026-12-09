@@ -4,27 +4,33 @@ Modified: 2009-05-16
 Slug: archive/vessels/boatyards-boatbuilders-and-engines/report-to-gcc-directors-on-screw-steam-boats-1852
 Save_as: archive/vessels/boatyards-boatbuilders-and-engines/report-to-gcc-directors-on-screw-steam-boats-1852/index.html
 URL: archive/vessels/boatyards-boatbuilders-and-engines/report-to-gcc-directors-on-screw-steam-boats-1852/index.html
-Template: page
-Category: Boatyards, Boatbuilders and Engines
+Template: vessel_detail
+Summary: REPORT TO THE DIRECTORS OF THE GRAND CANAL COMPANY, ON SCREW STEAM BOATS. GENTLEMEN, I regret exceedingly that from various causes, over which I had no control, I...
+Vessel_Category: Boatyards, Boatbuilders and Engines
+Vessel_Category_Slug: boatyards-boatbuilders-and-engines
 Reg_Number: Report to GCC Directors on Screw Steam Boats
 Built_By: 
 Year_Built: 1852
-Hero_Image: /images/vessels/b-barge-line-up-2003.jpg
+Construction: 
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
+Hero_Image: 
+Hero_Thumb: /images/thumbs/b-barge-line-up-2003.jpg
+Hero_Caption: Report to GCC Directors on Screw Steam Boats - 1852
+Article_ID: 205
+Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=205&Itemid=64
 Wayback_URL: https://web.archive.org/web/20120510122348/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=205&Itemid=64
-
-[&larr; Back to Boatyards, Boatbuilders and Engines]({filename}/archive/vessels/boatyards-boatbuilders-and-engines/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Report to GCC Directors on Screw Steam Boats |
-| **Category** | Boatyards, Boatbuilders and Engines |
-| **Year Built** | 1852 |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: Bolinder Engine and the Grand Canal Company
+Prev_URL: /archive/vessels/boatyards-boatbuilders-and-engines/bolinder-engine-and-the-grand-canal-company/index.html
+Next_Title: Surviving Working Boats on Irish Inland Waterways - Cool Metal - Clear Water
+Next_URL: /archive/vessels/boatyards-boatbuilders-and-engines/surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water/index.html
 
 REPORT TO THE DIRECTORS OF THE GRAND CANAL COMPANY, ON SCREW STEAM BOATS.
 
@@ -73,6 +79,3 @@ JOHN MACNEILL
 This is from:
 
 Appendix to ***Rudimentary Treatise on Marine Engines and Steam Vessels; together with Practical Remarks on the Screw and Propelling Power as used in the Royal and Merchant Navy*** by Robert Murray CE, 2nd edition, John Weale, London, 1852. Found by Brian Goggin.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 205`), last updated 2009-05-16. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20120510122348/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=205&Itemid=64)*

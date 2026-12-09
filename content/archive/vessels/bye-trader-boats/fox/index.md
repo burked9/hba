@@ -4,33 +4,33 @@ Modified: 2011-02-10
 Slug: archive/vessels/bye-trader-boats/fox
 Save_as: archive/vessels/bye-trader-boats/fox/index.html
 URL: archive/vessels/bye-trader-boats/fox/index.html
-Template: page
-Category: Bye-Trader Boats
+Template: vessel_detail
+Summary: Fox was built in 1937 by William McMillen of the Ringsend Dockyard Company. She was sold to Thomas Hughes of Athy and is stated to have cost 1,175 pounds. She...
+Vessel_Category: Bye-Trader Boats
+Vessel_Category_Slug: bye-trader-boats
 Reg_Number: Fox
 Built_By: Ringsend Dockyard Company
 Year_Built: 1937
+Construction: 
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/fox.jpg
+Hero_Thumb: /images/thumbs/fox.jpg
+Hero_Caption: Fox
+Article_ID: 122
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=122&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001844/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=122&Itemid=64
-
-[&larr; Back to Bye-Trader Boats]({filename}/archive/vessels/bye-trader-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Fox]({static}/images/vessels/fox.jpg)
-*Fox*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Fox |
-| **Category** | Bye-Trader Boats |
-| **Built By** | Ringsend Dockyard Company |
-| **Year Built** | 1937 |
-
----
-
-### Vessel History
-
-![Fox]({static}/images/vessels/fox.jpg "Fox")
+Alternate_Editions: 
+Prev_Title: 118B - Bye Trader - Dublin 1939
+Prev_URL: /archive/vessels/bye-trader-boats/118b/index.html
+Next_Title: 
+Next_URL: 
 
 Fox was built in 1937 by William McMillen of the Ringsend Dockyard Company. She was sold to Thomas Hughes of Athy and is stated to have cost 1,175 pounds. She worked on the Barrow line of the Grand Canal carrying mixed cargo. She was subsequently bought by the OPW and used as a maintenance boat on the Shannon in the early 1950's to replace the original Fox, which Sid Shine had bought.
 
@@ -41,6 +41,3 @@ Her crew in her early days (1950's) when doing maintenance was Dinny Madigan as 
 Paddy Lynch was left on the Fox and a fresh crew,Jimmy Conroy of Killaloe and Tommy Ward of Athlone, joined him. Tony Hudson, Lock Keeper in Roosky, worked on her for a while. In the late 70's, Paddy Lynch was still in charge with Anthony Donohue and Tony Hudson. After Tony left to take over the lock another former canal man, Tom Nolan of Killaloe, took his place. Tom Nolan left some time later and Andy Mangan from Daingean joined in his place. Pat got sick and Anthony took over as skipper until he retired in the 1980's. Andy Mangan took over from him until he left. At that time George Herriott moved from the Coill-an-Eo to the Fox.
 
 George is still the Skipper of the Fox with Faughna O'Regan, Tommy Carthy, Liam Sherringham and John Reddy. A nicer and friendlier bunch of lads you couldn't meet on the waterways.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 122`), last updated 2011-02-10. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001844/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=122&Itemid=64)*

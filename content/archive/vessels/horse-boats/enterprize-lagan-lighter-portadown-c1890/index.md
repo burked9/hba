@@ -4,31 +4,37 @@ Modified: 2011-11-16
 Slug: archive/vessels/horse-boats/enterprize-lagan-lighter-portadown-c1890
 Save_as: archive/vessels/horse-boats/enterprize-lagan-lighter-portadown-c1890/index.html
 URL: archive/vessels/horse-boats/enterprize-lagan-lighter-portadown-c1890/index.html
-Template: page
-Category: Horse Boats
+Template: vessel_detail
+Summary: It is believed that the Enterprize is the last floating example of a Lagan lighter; she has recently been purchased by Craigavon Museum Service who intend restoring...
+Vessel_Category: Horse Boats
+Vessel_Category_Slug: horse-boats
 Reg_Number: Enterprize
 Built_By: 
 Year_Built: 
+Construction: Riveted Iron
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/then-b-w-photos-taken-in-the-1900s-w-enterprize-mc-cutcheon.jpg
+Hero_Thumb: /images/thumbs/then-b-w-photos-taken-in-the-1900s-w-enterprize-mc-cutcheon.jpg
+Hero_Caption: Enterprize - Lagan Lighter - Portadown c1890
+Article_ID: 402
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=402&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002904/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=402&Itemid=64
+Alternate_Editions: 2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-enterprize-lagan-lighter-portadown-c1890/index.html
+Prev_Title: Dabu - Horse Boat 2 - Dublin 1878
+Prev_URL: /archive/vessels/horse-boats/dabu/index.html
+Next_Title: Misneach - Horse Boat 1 - Dublin 1878
+Next_URL: /archive/vessels/horse-boats/misneach/index.html
 
-[&larr; Back to Horse Boats]({filename}/archive/vessels/horse-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Enterprize - Lagan Lighter - Portadown c1890]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-enterprize-mc-cutcheon.jpg)
-*Enterprize - Lagan Lighter - Portadown c1890*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Enterprize |
-| **Category** | Horse Boats |
-
----
-
-### Vessel History
-
-![]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-enterprize-mc-cutcheon.jpg)
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-enterprize-mc-cutcheon.jpg" data-lightbox="vessel-enterprize-lagan-lighter-portadown-c1890" data-title=""><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-enterprize-mc-cutcheon.jpg" alt="" loading="lazy" /></a></figure>
+</div>
 
 It is believed that the Enterprize is the last floating example of a Lagan lighter; she has recently been purchased by Craigavon Museum Service who intend restoring her as a dry land exhibit. She was built in Portadown foundry in the 1890’s, is sixty feet long and thirteen feet six inches wide. She is made of riveted iron, though was re bottomed with welded sheets in Hanna’s dry dock in Lisburn in the early 1950’s.
 
@@ -45,6 +51,3 @@ Funding to restore the barge has now been secured and we look forward to a new l
 From ‘Fine Lines – Clear Water’
 
 See [Bolinder Engines](index.php?option=com_content&task=view&id=406&Itemid=64)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 402`), last updated 2011-11-16. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002904/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=402&Itemid=64)*

@@ -4,32 +4,33 @@ Modified: 2010-11-19
 Slug: archive/vessels/royal-canal-floats/float-no-3
 Save_as: archive/vessels/royal-canal-floats/float-no-3/index.html
 URL: archive/vessels/royal-canal-floats/float-no-3/index.html
-Template: page
-Category: Royal Canal Floats
+Template: vessel_detail
+Summary: This boat is now known as the Killucan Project Barge and it currently lies opposite Thomastown Harbour on the Royal Canal at the 18th Lock. Up until 1993 the boat...
+Vessel_Category: Royal Canal Floats
+Vessel_Category_Slug: royal-canal-floats
 Reg_Number: Float No. 3
 Built_By: 
 Year_Built: 1800
+Construction: 
+Length: 60ft
+Beam: 13ft
+Payload: 
+Draft: 
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/no3float.jpg
+Hero_Thumb: /images/thumbs/no3float.jpg
+Hero_Caption: No 3 Float
+Article_ID: 136
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=136&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002113/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=136&Itemid=64
-
-[&larr; Back to Royal Canal Floats]({filename}/archive/vessels/royal-canal-floats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![No 3 Float]({static}/images/vessels/no3float.jpg)
-*No 3 Float*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Float No. 3 |
-| **Category** | Royal Canal Floats |
-| **Year Built** | 1800 |
-
----
-
-### Vessel History
-
-![No 3 Float]({static}/images/vessels/no3float.jpg "No 3 Float")
+Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.html;;2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-float-no-3-royal-canal-late-1800s/index.html
+Prev_Title: Float No. 1 - Royal Canal - 1890
+Prev_URL: /archive/vessels/royal-canal-floats/float-no-1/index.html
+Next_Title: Float No. 15 and 16 - Royal Canal - late 1800s (remains)
+Next_URL: /archive/vessels/royal-canal-floats/float-no-15-and-16/index.html
 
 This boat is now known as the Killucan Project Barge and it currently lies opposite Thomastown Harbour on the Royal Canal at the 18th Lock.
 
@@ -49,11 +50,3 @@ In the Summer of 2002 members of the community decided that the scheme would die
 After some negotiations, Waterways Ireland agreed to assist the completion of the project. A Tullamore based company got the contract to carry out the remainder of the welding and the boat was returned to the water in 2002. Tenders were sent out for the interior refit and by the Summer of 2004 Inhouse Technologies of Dublin had completed the task.
 
 A program of work has been agreed with the Dept. of Marine which, when complete, will allow this restored boat to bring a new lease of life to the restored Royal Canal.
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Vessel FloatNumberOneRCC (`vesselsFloatNumberOneRCC.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 136`), last updated 2010-11-19. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002113/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=136&Itemid=64)*

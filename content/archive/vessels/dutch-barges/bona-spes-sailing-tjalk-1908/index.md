@@ -4,32 +4,33 @@ Modified: 2012-02-07
 Slug: archive/vessels/dutch-barges/bona-spes-sailing-tjalk-1908
 Save_as: archive/vessels/dutch-barges/bona-spes-sailing-tjalk-1908/index.html
 URL: archive/vessels/dutch-barges/bona-spes-sailing-tjalk-1908/index.html
-Template: page
-Category: Dutch Motor and Sailing Barges
+Template: vessel_detail
+Summary: The sailing tjalk Bona Spes is reputed to have been built in the Netherlands in 1908. She was motorised with an MVM 12 cylinder engine and was brought to Ireland...
+Vessel_Category: Dutch Motor and Sailing Barges
+Vessel_Category_Slug: dutch-barges
 Reg_Number: Bona Spes sailing tjalk 1908
 Built_By: 
 Year_Built: 1908
+Construction: 
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/event-photos-2011-summer-on-the-shannon-and-the-erne-8w-bona-spes-2011-ej-102.jpg
+Hero_Thumb: /images/thumbs/event-photos-2011-summer-on-the-shannon-and-the-erne-8w-bona-spes-2011-ej-102.jpg
+Hero_Caption: Bona Spes sailing tjalk 1908
+Article_ID: 499
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=499&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003229/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=499&Itemid=64
-
-[&larr; Back to Dutch Motor and Sailing Barges]({filename}/archive/vessels/dutch-barges/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Bona Spes sailing tjalk 1908]({static}/images/vessels/event-photos-2011-summer-on-the-shannon-and-the-erne-8w-bona-spes-2011-ej-102.jpg)
-*Bona Spes sailing tjalk 1908*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Bona Spes sailing tjalk 1908 |
-| **Category** | Dutch Motor and Sailing Barges |
-| **Year Built** | 1908 |
-
----
-
-### Vessel History
-
-![]({static}/images/vessels/event-photos-2011-summer-on-the-shannon-and-the-erne-8w-bona-spes-2011-ej-102.jpg)
+Alternate_Editions: 2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-bona-spes-sailing-tjalk-1908/index.html
+Prev_Title: 
+Prev_URL: 
+Next_Title: Nieuwe Zorgen - Skutsje Tjalk - Netherlands - 1904
+Next_URL: /archive/vessels/dutch-barges/nieuwe-zorgen-skutsje-tjalk-netherlands-1904/index.html
 
 The sailing tjalk Bona Spes is reputed to have been built in the Netherlands in 1908. She was motorised with an MVM 12 cylinder engine and was brought to Ireland via England under her own power in 1988 by John Dunne. He then converted her for use as a tour hotel under the company name Shannon Barge Line.
 
@@ -44,6 +45,3 @@ In 2000 the Carlow Nationalist reported on the Lough Ree environment School: “
 In late 2006 it was purchased by John Connon, who started on a radical refurbishment programme to turn it into a luxury liveaboard and she is now moored in Carrick-on –Shannon.
 
 J.T. Feb.2012.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 499`), last updated 2012-02-07. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031003229/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=499&Itemid=64)*

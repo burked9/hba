@@ -1,13 +1,20 @@
-Title: Cool Metal Clear Water: M (2004–2007 Early Archive)
+Title: Cool Metal Clear Water: 45M (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vesselscmcwp3245mok
 Save_as: archive/vessels/early-archive-2004-2007/vesselscmcwp3245mok/index.html
 URL: archive/vessels/early-archive-2004-2007/vesselscmcwp3245mok/index.html
 Template: page
+Summary: The HBA membership includes a range of heritage boats of Irish and other nationalities. The craft age spans includes vessels over 100 years old to more recent...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vesselsCMCWp3245MOk.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp3245MOk.htm</code>).
+</div>
 
 The HBA
 membership includes a range of heritage boats of Irish and other
@@ -35,7 +42,7 @@ during the "Emergency", being used to carry sugar and general goods
 between Carlow and Dublin. She was also used for the shipment of turf
 into the city. In November 1946 Christy "Copper" Cross was Skipper
 with Jack Boland driving and Tony Brien as deckhand. They had left
-Dublin with a cargo of porter for Limerick. "Coppers" father was
+Dublin with a cargo of porter for Limerick. "Copper’s" father was
 seriously ill and on meeting 61M at Lowtown he swapped jobs with "Red"
 Ned Boland for the week so he would be close to home.
 
@@ -53,10 +60,10 @@ gale that passed over the lake. The high winds caused the cargo to
 shift. The tow rope snapped as large waves swept across the deck and
 the barge heeled over and sank. When she went down "Red" Ned Bolan,
 Jack Boland and Jimmy McGrath (who was Webbing) all died. Tony Brien
-swam to safety and was the only survivor. Jack Bolands body was
-recovered the next day on the shore, "Red "Neds body was found about
-three months later in Killaloe and Jimmy McGraths remains were never
-recovered. "Coppers" father also died that fatal day. 45M lay at rest
+swam to safety and was the only survivor. Jack Boland’s body was
+recovered the next day on the shore, "Red "Ned’s body was found about
+three months later in Killaloe and Jimmy McGrath’s remains were never
+recovered. "Copper’s" father also died that fatal day. 45M lay at rest
 for the next 29 years at the bottom of Lough Derg. In 1975 after
 buying it from CIE for £20 Donnacha Kennedy salvaged 45M from where
 she rested in 80ft of water. 42M was used as a base of operations for
@@ -73,14 +80,14 @@ restoring one, they agreed to swap and in March 1976 45M was sold to
 David Coote. She was moored at Hazelhatch for many years during her
 restoration, with the Bolinder being restored in the garage at home.
 Boat and engine were reunited in 1980 and she had her first voyage
-with her restored engine that year. In the mid 80s she travelled back
+with her restored engine that year. In the mid 80’s she travelled back
 to Lough Derg to her current moorings near Killaloe. She has travelled
 between Lough Derg and the Grand Canal in the years since then. 45M
 has been made famous world wide by the 1991 Waterways programme with
 Dick Warner, Dick and Declan Kearney when she carried a cargo of
 bricks, crystal and stout from Dublin to Limerick.
 
-Crew includedHer first skipper was Dan Logan. In January 1939 Joe
+Crew included—Her first skipper was Dan Logan. In January 1939 Joe
 Connolly, Shannon Harbour, joined the 45M as Greaser, at that time her
 crew were Mick "Oilhat" Connolly as skipper, Tom "Nanny" Lyons as
 deckman and Paddy "Smythy" Dunne as engineman. Tom Moore from Carlow
@@ -104,10 +111,10 @@ Engine
 Vickers (Ireland)Ltd
 1928
 Riveted Steel
-61  6 "
-13  2"
+61 ’ 6 "
+13 ’ 2"
 62Tons
-4  6"
+4 ’ 6"
 Killaloe 1928
 Bolinder EType 15Hp
 

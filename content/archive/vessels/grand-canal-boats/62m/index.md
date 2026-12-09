@@ -4,40 +4,33 @@ Modified: 2010-12-03
 Slug: archive/vessels/grand-canal-boats/62m
 Save_as: archive/vessels/grand-canal-boats/62m/index.html
 URL: archive/vessels/grand-canal-boats/62m/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 62M was built for the Grand Canal Company and went straight away as a workboat on the Canal, Barrow and river Shannon carrying general cargos. In 19S1 her crew were...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 62M
 Built_By: Vickers (Ireland) Ltd
 Year_Built: 1929
+Construction: Riveted Steel
+Length: 61' 9"
+Beam: 13' 2"
+Payload: 60 tons
+Draft: 4' 5.5"
+Weighed: Killaloe 1929
+Engine: Bolinder E Type 15Hp taken out of 27M Lister Marine Diesel Type 44.25hp 1975 Vetus Marine Diesel 65hp 2006
+Former_Names: 
+Home_Base: Killaloe
 Hero_Image: /images/vessels/62mb.jpg
+Hero_Thumb: /images/thumbs/62mb.jpg
+Hero_Caption: 62M being raised in 1986
+Article_ID: 91
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=91&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000850/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=91&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![62M being raised in 1986]({static}/images/vessels/62mb.jpg)
-*62M being raised in 1986*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 62M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Vickers (Ireland) Ltd |
-| **Year Built** | 1929 |
-| **Construction** | Riveted Steel |
-| **Length** | 61' 9" |
-| **Beam** | 13' 2" |
-| **Payload** | 60 tons |
-| **Draft** | 4' 5.5" |
-| **Weighed** | Killaloe 1929 |
-| **Engine** | Bolinder E Type 15Hp taken out of 27M Lister Marine Diesel Type 44.25hp 1975 Vetus Marine Diesel 65hp 2006 |
-
----
-
-### Vessel History
-
-![62M being raised in 1986]({static}/images/vessels/62mb.jpg "62M being raised in 1986")
+Alternate_Editions: 
+Prev_Title: 61M - An Murrough - GCC Canal Boat - Dublin 1929
+Prev_URL: /archive/vessels/grand-canal-boats/61m-an-murrough/index.html
+Next_Title: 63M - GCC Canal Boat - Dublin 1930
+Next_URL: /archive/vessels/grand-canal-boats/63m/index.html
 
 62M was built for the Grand Canal Company and went straight away as a workboat on the Canal, Barrow and river Shannon carrying general cargos. In 19S1 her crew were three brothers Willy Dunn with his brothers John "Seanie" and Paddy known as the "Waxer".
 
@@ -59,17 +52,9 @@ The following is a list of some of the people that have worked on 62M since 1954
   
 Many thanks to Senan McEvoy for his help in putting this together.
 
-![62M ESB 1952]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-62m-esb-1952-cnv00006.jpg "62M ESB 1952")  
-*62M ESB 1952*
-
-![62M being raised by 63M in 1986]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-62m-esb-being-raised-by-63m-1986-cnv00002.jpg "62M being raised by 63M in 1986")  
-*62M being raised by 63M in 1986*
-
-![62M Killaloe Dry Dock 1991 Clare Library Collection]({static}/images/vessels/clare-library-collection-w-62m-killaloe-dry-dock-1991-khc-cl-00004648.jpg "62M Killaloe Dry Dock 1991 Clare Library Collection")  
-*62M Killaloe Dry Dock 1991 Clare Library Collection*
-
-![62M ESB May 2006]({static}/images/vessels/old-barges-regenerated-recent-photos-w-62m-esb-boat-may-06.jpg "62M ESB May 2006")  
-*62M ESB May 2006*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 91`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031000850/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=91&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-62m-esb-1952-cnv00006.jpg" data-lightbox="vessel-62m" data-title="62M ESB 1952"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-62m-esb-1952-cnv00006.jpg" alt="62M ESB 1952" loading="lazy" /></a><figcaption>62M ESB 1952</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-62m-esb-being-raised-by-63m-1986-cnv00002.jpg" data-lightbox="vessel-62m" data-title="62M being raised by 63M in 1986"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-62m-esb-being-raised-by-63m-1986-cnv00002.jpg" alt="62M being raised by 63M in 1986" loading="lazy" /></a><figcaption>62M being raised by 63M in 1986</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/clare-library-collection-w-62m-killaloe-dry-dock-1991-khc-cl-00004648.jpg" data-lightbox="vessel-62m" data-title="62M Killaloe Dry Dock 1991 Clare Library Collection"><img src="{static}/images/thumbs/clare-library-collection-w-62m-killaloe-dry-dock-1991-khc-cl-00004648.jpg" alt="62M Killaloe Dry Dock 1991 Clare Library Collection" loading="lazy" /></a><figcaption>62M Killaloe Dry Dock 1991 Clare Library Collection</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-62m-esb-boat-may-06.jpg" data-lightbox="vessel-62m" data-title="62M ESB May 2006"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-62m-esb-boat-may-06.jpg" alt="62M ESB May 2006" loading="lazy" /></a><figcaption>62M ESB May 2006</figcaption></figure>
+</div>

@@ -4,33 +4,37 @@ Modified: 2009-04-04
 Slug: archive/vessels/grand-canal-boats/66m-bishop-whelan
 Save_as: archive/vessels/grand-canal-boats/66m-bishop-whelan/index.html
 URL: archive/vessels/grand-canal-boats/66m-bishop-whelan/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 66M with new wheelhouse On September 29th 1965 Padraic 0' Brolchain found himself to be the proud owner of 66M when he bought her at auction. He was furnished with...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 66M
 Built_By: 
 Year_Built: 1936
+Construction: Steel
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/66m-1.jpg
+Hero_Thumb: /images/thumbs/66m-1.jpg
+Hero_Caption: 66M with new wheelhouse
+Article_ID: 93
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=93&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000831/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=93&Itemid=64
+Alternate_Editions: 
+Prev_Title: 63M - GCC Canal Boat - Dublin 1930
+Prev_URL: /archive/vessels/grand-canal-boats/63m/index.html
+Next_Title: 67M - Seano - GCC Canal Boat - Dublin 1936
+Next_URL: /archive/vessels/grand-canal-boats/67m-seano/index.html
 
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![66M with new wheelhouse]({static}/images/vessels/66m-1.jpg)
-*66M with new wheelhouse*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 66M |
-| **Category** | Grand Canal Boats |
-| **Year Built** | 1936 |
-
----
-
-### Vessel History
-
-![66M with new wheelhouse]({static}/images/vessels/66m-1.jpg "66M with new wheelhouse")  
-*66M with new wheelhouse*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/66m-1.jpg" data-lightbox="vessel-66m-bishop-whelan" data-title="66M with new wheelhouse"><img src="{static}/images/vessels/66m-1.jpg" alt="66M with new wheelhouse" loading="lazy" /></a><figcaption>66M with new wheelhouse</figcaption></figure>
+</div>
 
 On September 29th 1965 Padraic 0' Brolchain found himself to be the proud owner of 66M when he bought her at auction. He was furnished with a lock pass for the 32 locks to Carlow and an instruction that the barge had to be got out of the harbour within a week. The Bolinder engine was in situ but was less most of the important bits that made it work. Within the week they had got together a team armed with a lock key, tow ropes, a 3hp outboard, and various slashers, saws, grabs etc.
 
@@ -53,6 +57,3 @@ The "Bishop Whelan" has traveled extensively attending many rallies over the yea
 1947 - 59 Tom "Bishop"Whelan was Skipper. His sons John, Pat and Tom, all came to came to work with him at some time. Pat Whelan and Oliver McDonald were crewing to 1959.
 
 66M was one of the fourteen boats put back on the Canal for six months in 1960. At that time its crew were Addy Danger (Aungier) and John Joe Mc Dermott.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 93`), last updated 2009-04-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031000831/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=93&Itemid=64)*

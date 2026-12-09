@@ -4,35 +4,39 @@ Modified: 2010-12-04
 Slug: archive/vessels/boatyards-boatbuilders-and-engines/bolinder-engine-and-the-grand-canal-company
 Save_as: archive/vessels/boatyards-boatbuilders-and-engines/bolinder-engine-and-the-grand-canal-company/index.html
 URL: archive/vessels/boatyards-boatbuilders-and-engines/bolinder-engine-and-the-grand-canal-company/index.html
-Template: page
-Category: Boatyards, Boatbuilders and Engines
+Template: vessel_detail
+Summary: The Grand Canal Company had long been aware of the problems of transportation on a mixed navigation of canal, river and lake. The existing fleet was mainly...
+Vessel_Category: Boatyards, Boatbuilders and Engines
+Vessel_Category_Slug: boatyards-boatbuilders-and-engines
 Reg_Number: Bolinder Engine and the Grand Canal Company
 Built_By: Ringsend Dockyard Company
 Year_Built: 
+Construction: Steel
+Length: 60'
+Beam: 13'
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/bollinderengine.jpg
+Hero_Thumb: /images/thumbs/bollinderengine.jpg
+Hero_Caption: Bolinder engine
+Article_ID: 113
+Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=113&Itemid=64
 Wayback_URL: https://web.archive.org/web/20120207000847/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=113&Itemid=64
-
-[&larr; Back to Boatyards, Boatbuilders and Engines]({filename}/archive/vessels/boatyards-boatbuilders-and-engines/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Bolinder engine]({static}/images/vessels/bollinderengine.jpg)
-*Bolinder engine*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Bolinder Engine and the Grand Canal Company |
-| **Category** | Boatyards, Boatbuilders and Engines |
-| **Built By** | Ringsend Dockyard Company |
-
----
-
-### Vessel History
+Alternate_Editions: 2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/bolinder-engine-and-the-grand-canal-company/index.html;;2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-bolinder-display-units-feb-2011/index.html
+Prev_Title: Bolinder display units - Feb 2011
+Prev_URL: /archive/vessels/boatyards-boatbuilders-and-engines/bolinder-display-units-feb-2011/index.html
+Next_Title: Report to GCC Directors on Screw Steam Boats - 1852
+Next_URL: /archive/vessels/boatyards-boatbuilders-and-engines/report-to-gcc-directors-on-screw-steam-boats-1852/index.html
 
 The Grand Canal Company had long been aware of the problems of transportation on a mixed navigation of canal, river and lake. The existing fleet was mainly horse-drawn boats with a number of steam tugs which towed them across lakes and along the Shannon, with some attempts to tow trains of barges over long sections of canal. When internal combustion oil engines became available, the GCC bought a 4 cylinder Scott Sterling engine in 1910 which they installed in a barge in May, but it was not a success. The following year they purchased and installed four Bolinder engines. A trial trip was carried out in July 1911 and was reported to be "very satisfactory". More engines were ordered and by 1914 twentyeight former horse barges had been converted.
 
-![Bolinder engine]({static}/images/vessels/bollinderengine.jpg "Bolinder engine")  
-*Bolinder engine*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/bollinderengine.jpg" data-lightbox="vessel-bolinder-engine-and-the-grand-canal-company" data-title="Bolinder engine"><img src="{static}/images/vessels/bollinderengine.jpg" alt="Bolinder engine" loading="lazy" /></a><figcaption>Bolinder engine</figcaption></figure>
+</div>
 
 The Bolinder Company
 
@@ -63,14 +67,8 @@ In Britain, where canal heritage is cherished, the Bolinders are highly prized. 
 
 © 2006 by the Heritage Boat Association
 
-![Bolinder-Munktell]({static}/images/vessels/engines-dry-docks-tlc-w-bolinder-munktell.jpg "Bolinder-Munktell")  
-*Bolinder-Munktell*
-
-![Bolinder Jan 2009]({static}/images/vessels/engines-dry-docks-tlc-w-bolinder-engine-2-jan-2009.jpg "Bolinder Jan 2009")  
-*Bolinder Jan 2009*
-
-![45M powered by a Bolinder E Type 15hp, arriving at Banagher 2006]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-45m-arriving-at-banagher-for-boatmans-reunion-2006-gb.jpg "45M powered by a Bolinder E Type 15hp, arriving at Banagher 2006")  
-*45M powered by a Bolinder E Type 15hp, arriving at Banagher 2006*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 113`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20120207000847/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=113&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/engines-dry-docks-tlc-w-bolinder-munktell.jpg" data-lightbox="vessel-bolinder-engine-and-the-grand-canal-company" data-title="Bolinder-Munktell"><img src="{static}/images/thumbs/engines-dry-docks-tlc-w-bolinder-munktell.jpg" alt="Bolinder-Munktell" loading="lazy" /></a><figcaption>Bolinder-Munktell</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/engines-dry-docks-tlc-w-bolinder-engine-2-jan-2009.jpg" data-lightbox="vessel-bolinder-engine-and-the-grand-canal-company" data-title="Bolinder Jan 2009"><img src="{static}/images/thumbs/engines-dry-docks-tlc-w-bolinder-engine-2-jan-2009.jpg" alt="Bolinder Jan 2009" loading="lazy" /></a><figcaption>Bolinder Jan 2009</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-45m-arriving-at-banagher-for-boatmans-reunion-2006-gb.jpg" data-lightbox="vessel-bolinder-engine-and-the-grand-canal-company" data-title="45M powered by a Bolinder E Type 15hp, arriving at Banagher 2006"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-45m-arriving-at-banagher-for-boatmans-reunion-2006-gb.jpg" alt="45M powered by a Bolinder E Type 15hp, arriving at Banagher 2006" loading="lazy" /></a><figcaption>45M powered by a Bolinder E Type 15hp, arriving at Banagher 2006</figcaption></figure>
+</div>

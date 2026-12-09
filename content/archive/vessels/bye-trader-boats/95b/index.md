@@ -4,33 +4,33 @@ Modified: 2010-12-04
 Slug: archive/vessels/bye-trader-boats/95b
 Save_as: archive/vessels/bye-trader-boats/95b/index.html
 URL: archive/vessels/bye-trader-boats/95b/index.html
-Template: page
-Category: Bye-Trader Boats
+Template: vessel_detail
+Summary: Canal Boat 95B commenced life transporting malt for the Barrow Transport Company from Minch Nortons in Athy to the Guinness Brewery in Dublin. It passed into the...
+Vessel_Category: Bye-Trader Boats
+Vessel_Category_Slug: bye-trader-boats
 Reg_Number: 95B
 Built_By: 
 Year_Built: 1919
+Construction: Riveted Steel
+Length: 60'
+Beam: 13' 3"
+Payload: 60 tons
+Draft: 
+Weighed: Killaloe 1919
+Engine: Original Bolinder 15E 1919-1962 Bolinder 1969-1986 Perkins 6354 1986 to date Original Tiller
+Former_Names: 
+Home_Base: Edenderry Harbour, Co. Offaly
 Hero_Image: /images/vessels/95b.jpg
+Hero_Thumb: /images/thumbs/95b.jpg
+Hero_Caption: 95B
+Article_ID: 104
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=104&Itemid=64
 Wayback_URL: https://web.archive.org/web/20160602151807/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=104&Itemid=64
-
-[&larr; Back to Bye-Trader Boats]({filename}/archive/vessels/bye-trader-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![95B]({static}/images/vessels/95b.jpg)
-*95B*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 95B |
-| **Category** | Bye-Trader Boats |
-| **Year Built** | 1919 |
-
----
-
-### Vessel History
-
-![95B]({static}/images/vessels/95b.jpg "95B")  
-*95B*
+Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vessels95b/index.html
+Prev_Title: 42B - The Snark - Bye Trader - Portadown 1913
+Prev_URL: /archive/vessels/bye-trader-boats/42b-the-snark/index.html
+Next_Title: 96E - The Enterprise - Bye Trader - Dublin 1922
+Next_URL: /archive/vessels/bye-trader-boats/96e-the-enterprise/index.html
 
 Canal Boat 95B commenced life transporting malt for the Barrow Transport Company from Minch Nortons in Athy to the Guinness Brewery in Dublin. It passed into the ownership of Tom Hughes in Athy in 1956, used for mixed cargo including carrying sugar beet to the factory in Carlow. At the closure of the canal in 1960 Tom Hughes continued to trade with his barges and 95B was the last boat to carry beet into the Carlow Sugar Company in 1962.
 
@@ -46,31 +46,12 @@ I had spotted 95B im Terryglass several times and always admired her fine lines 
 
 95B has always had a reputation as a hospitable boat where craic and music were abundant and we hope that she will carry on in this tradition and bring as much enjoyment as she gave the previous owners.
 
-![Film set]({static}/images/vessels/buttons-ww-95b-in-film.jpg "Film set")  
-*Film set*
-
-![95B in 2003]({static}/images/vessels/old-barges-regenerated-recent-photos-3-w-96b-jun-03-2.jpg "95B in 2003")  
-*95B in 2003*
-
-![95B in 2003]({static}/images/vessels/old-barges-regenerated-recent-photos-3-w-96b-jun-03.jpg "95B in 2003")  
-*95B in 2003*
-
-![95B at Ardreigh Bridge 2005]({static}/images/vessels/goggin-collection-knocknagow-other-photos-bw-95b-at-ardree-brudge-2005-bg.jpg "95B at Ardreigh Bridge 2005")  
-*95B at Ardreigh Bridge 2005*
-
-![95B, 36M and HB2 Dabu Edenderry 2003]({static}/images/vessels/grand-canal-offaly-kildare-dublin-27w-95b-36m-dabu-4e-edenderry-may-03-bg-02.jpg "95B, 36M and HB2 Dabu Edenderry 2003")  
-*95B, 36M and HB2 Dabu Edenderry 2003*
-
-![95B Vicarstown 2005]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-95b-2005-arriving-vicarstown-bagw.jpg "95B Vicarstown 2005")  
-*95B Vicarstown 2005*
-
-![95B Lady Jane 4E Daingean 2004]({static}/images/vessels/grand-canal-offaly-kildare-dublin-34w-95b-ladyjane-4e-daingean-jun-04-bg-06.jpg "95B Lady Jane 4E Daingean 2004")  
-*95B Lady Jane 4E Daingean 2004*
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Vessel 95B (`vessels95B.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels95b/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 104`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20160602151807/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=104&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/buttons-ww-95b-in-film.jpg" data-lightbox="vessel-95b" data-title="Film set"><img src="{static}/images/thumbs/buttons-ww-95b-in-film.jpg" alt="Film set" loading="lazy" /></a><figcaption>Film set</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-3-w-96b-jun-03-2.jpg" data-lightbox="vessel-95b" data-title="95B in 2003"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-3-w-96b-jun-03-2.jpg" alt="95B in 2003" loading="lazy" /></a><figcaption>95B in 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-3-w-96b-jun-03.jpg" data-lightbox="vessel-95b" data-title="95B in 2003"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-3-w-96b-jun-03.jpg" alt="95B in 2003" loading="lazy" /></a><figcaption>95B in 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/goggin-collection-knocknagow-other-photos-bw-95b-at-ardree-brudge-2005-bg.jpg" data-lightbox="vessel-95b" data-title="95B at Ardreigh Bridge 2005"><img src="{static}/images/thumbs/goggin-collection-knocknagow-other-photos-bw-95b-at-ardree-brudge-2005-bg.jpg" alt="95B at Ardreigh Bridge 2005" loading="lazy" /></a><figcaption>95B at Ardreigh Bridge 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/grand-canal-offaly-kildare-dublin-27w-95b-36m-dabu-4e-edenderry-may-03-bg-02.jpg" data-lightbox="vessel-95b" data-title="95B, 36M and HB2 Dabu Edenderry 2003"><img src="{static}/images/thumbs/grand-canal-offaly-kildare-dublin-27w-95b-36m-dabu-4e-edenderry-may-03-bg-02.jpg" alt="95B, 36M and HB2 Dabu Edenderry 2003" loading="lazy" /></a><figcaption>95B, 36M and HB2 Dabu Edenderry 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-95b-2005-arriving-vicarstown-bagw.jpg" data-lightbox="vessel-95b" data-title="95B Vicarstown 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-95b-2005-arriving-vicarstown-bagw.jpg" alt="95B Vicarstown 2005" loading="lazy" /></a><figcaption>95B Vicarstown 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/grand-canal-offaly-kildare-dublin-34w-95b-ladyjane-4e-daingean-jun-04-bg-06.jpg" data-lightbox="vessel-95b" data-title="95B Lady Jane 4E Daingean 2004"><img src="{static}/images/thumbs/grand-canal-offaly-kildare-dublin-34w-95b-ladyjane-4e-daingean-jun-04-bg-06.jpg" alt="95B Lady Jane 4E Daingean 2004" loading="lazy" /></a><figcaption>95B Lady Jane 4E Daingean 2004</figcaption></figure>
+</div>

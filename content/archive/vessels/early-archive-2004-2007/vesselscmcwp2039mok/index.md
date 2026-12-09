@@ -1,13 +1,20 @@
-Title: Cool Metal Clear Water: M (2004–2007 Early Archive)
+Title: Cool Metal Clear Water: 39M (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vesselscmcwp2039mok
 Save_as: archive/vessels/early-archive-2004-2007/vesselscmcwp2039mok/index.html
 URL: archive/vessels/early-archive-2004-2007/vesselscmcwp2039mok/index.html
 Template: page
+Summary: The HBA membership includes a range of heritage boats of Irish and other nationalities. The craft age spans includes vessels over 100 years old to more recent...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vesselsCMCWp2039Mok.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp2039Mok.htm</code>).
+</div>
 
 The HBA
 membership includes a range of heritage boats of Irish and other
@@ -28,14 +35,14 @@ Member Services
 **Heritage Horse Boat**
 **39M**
 
-![Vessels Cmcw1Misneachpic2]({static}/images/vessels/vessels-cmcw1misneachpic2.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-cmcw1misneachpic2.gif" data-lightbox="early-vesselscmcwp2039mok" data-title="Vessels Cmcw1Misneachpic2"><img src="{static}/images/vessels/vessels-cmcw1misneachpic2.gif" alt="Vessels Cmcw1Misneachpic2" loading="lazy" /></a><figcaption>Vessels Cmcw1Misneachpic2</figcaption></figure>
 
 *A*fter
 the closure of the Grand Canal, in 1960, 39M was sold by auction to
 Ted Barrett of Lowtown. A syndicate of four led by David Coote
 subsequently bought her from Ted in 1964 and brought her to Dublin
 where she could be seen at Harcourt Terrace for many years. She spent
-some time on the North Shannon and in the late 70s returned to Lough
+some time on the North Shannon and in the late 70’s returned to Lough
 Derg where she was used by various families over many weekends. 39M
 with David Coote was one of the 10 barges that went to
 Carrick-on-Shannon and on to Leitrim in 1972 to start with the opening
@@ -67,11 +74,11 @@ the country it was floated in Banagher.39M is based in Coole Harbour
 near Garrykennedy and continues to enjoy life on Lough Derg, hopefully
 for many generations to come.
 
-Crew Included Scotchman Connolly was
-her first skipper. Three men from RhodeJoe Cox, John Dunn and Con
+Crew Included— Scotchman Connolly was
+her first skipper. Three men from Rhode–Joe Cox, John Dunn and Con
 Lenihan were her crew for around 1948 to 1952-53. Jim Cox Ticknevin
 Christy "Ninthly" Bligh and his son Christy Bligh were on her after
-that. Dan McDermott, Tom Noon and Toms son also spent some time on
+that. Dan McDermott, Tom Noon and Tom’s son also spent some time on
 her. Her last crew was John Coyne, Peter "Gurkyman" Anderson and his
 son Sean.
 
@@ -98,8 +105,8 @@ Home Base
 Ringsend Dockyard Company
 1927
 Riveted Steel
-61  6 "
-13 3"
+61 ’ 6 "
+13 ’3"
 60 Tons
 4'.5.75"
 Killaloe 1928

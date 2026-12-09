@@ -1,13 +1,20 @@
-Title: Vessel Aqualegia (2004–2007 Early Archive)
+Title: Vessel Aqualegia (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vesselsaqualegia
 Save_as: archive/vessels/early-archive-2004-2007/vesselsaqualegia/index.html
 URL: archive/vessels/early-archive-2004-2007/vesselsaqualegia/index.html
 Template: page
+Summary: Aqualegia Aqualegia is a replica of a Dutch Luxemotor and has been specifically built to travel the inland waterways of Ireland and France. She was designed...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vesselsAqualegia.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsAqualegia.htm</code>).
+</div>
 
 **Aqualegia**
 
@@ -19,16 +26,16 @@ with some modern additions and replacements.
 Like the originals she has a round stern with pointed bow, a cabin to the
 rear, engine room with dismountable wheel house on top, a steel bulkhead
 in front of the engine room and where the deep hold would have been, is
-further living space. Under the water her hull is a double-ender
+further living space. Under the water her hull is a ‘double-ender’
 (pointed at both ends) making it ideal for cruising inland waterways as
 she handles well in confined waters and creates virtually no wash to
 disturb the banks and wildlife. The interior was inspired by vessels of
-the 1920s with painted tongue and groove trimmed with varnished wood.
+the 1920’s with painted tongue and groove trimmed with varnished wood.
 
 Since she does not carry freight, there is no need for a mast and boom but
 ballast is required, which is a combination of brick and water tanks. She
 has a quiet Beta Marine keel cooled engine which occupies about one fifth
-of the space needed for the original Brons and Kromhouts of the 1920s.
+of the space needed for the original Brons and Kromhouts of the 1920’s.
 
 **Dimensions**
 
@@ -45,7 +52,8 @@ A lot of the information below was compiled from the publication
 Evershed. Further details at end of this article, please read
 on.
 
-*![Aqualegiacanal200Dublinrall]({static}/images/vessels/aqualegiacanal200dublinrall.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/aqualegiacanal200dublinrall.gif" data-lightbox="early-vesselsaqualegia" data-title="Aqualegiacanal200Dublinrall"><img src="{static}/images/vessels/aqualegiacanal200dublinrall.gif" alt="Aqualegiacanal200Dublinrall" loading="lazy" /></a><figcaption>Aqualegiacanal200Dublinrall</figcaption></figure>
+
 Aqualegia on the River Liffey with wheelhouse down* *(©Tom McLoughlin 2004)**, Dublin
 Rally May2004*
 
@@ -58,7 +66,7 @@ steam power.
 
 Because of the topography of the Netherlands, the Dutch had extensive experience
 in building sailing and horse drawn barges for every kind of inland, coastal and
-offshore waterway. Using this experience and the technology of the 1920s, the
+offshore waterway. Using this experience and the technology of the 1920’s, the
 Luxemotor hull design was rounded at the stern (kont) and many had the pointed
 bow (kop) of a river ship with deep cargo holds. They ranged in length from 14
 metres with a beam of 2.8 metres and a cargo capacity of 30 tons, to 40 metres
@@ -101,7 +109,7 @@ with hasps at the sides to form a weatherproof covering.
 **Luxemotor Crew**
 
 A Luxemotor crew consisted of the Skipper with a deckhand (Knecht) and the
-Skippers Wife. They earned their living by carrying the manufactured goods of
+Skipper’s Wife. They earned their living by carrying the manufactured goods of
 the cities to the people in the countryside and the produce of the countryside
 to the cities. The barges were usually kept in good condition, being both the
 family home and a means of livelihood.
@@ -155,7 +163,7 @@ the canals and locks on the main waterways of France, Germany, Belgium and the
 Netherlands, skippers were encouraged to extend their barges or replace them
 with larger vessels of a more efficient size for freight carrying.
 
-Today the barges used as part of the Netherlands supply chain are huge and
+Today the barges used as part of the Netherlands’ supply chain are huge and
 compete with other forms of freight transport, travelling the waterways set up
 to accommodate them. A Eurobarge might load up with 3000 tons of cargo from an
 ocean going freighter at Rotterdam and travelling throughout the day and night,
@@ -177,6 +185,6 @@ If you are interested in Dutch motor barges, The Dutch Motor-Barge Book (the
 motorizing of the Dutch and Belgian barge fleet 1900-1950) by David Evershed is
 highly recommended. ISBN 0 9532231 0 9
 
-![Aqualegiaclonmacnois]({static}/images/vessels/aqualegiaclonmacnois.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/aqualegiaclonmacnois.gif" data-lightbox="early-vesselsaqualegia" data-title="Aqualegiaclonmacnois"><img src="{static}/images/vessels/aqualegiaclonmacnois.gif" alt="Aqualegiaclonmacnois" loading="lazy" /></a><figcaption>Aqualegiaclonmacnois</figcaption></figure>
 
 *Aqualegia at Clonmacnoise on the River Shannon*

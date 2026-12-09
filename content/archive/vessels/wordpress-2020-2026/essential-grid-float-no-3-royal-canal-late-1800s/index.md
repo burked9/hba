@@ -1,13 +1,20 @@
-Title: Float No. 3 – Royal Canal – late 1800’s – Heritage Boat Association (2020–2026 WordPress Edition)
+Title: Float No. 3 – Royal Canal – late 1800’s (2020–2026 WordPress Edition)
 Date: 2026-05-12
 Slug: archive/vessels/wordpress-2020-2026/essential-grid-float-no-3-royal-canal-late-1800s
 Save_as: archive/vessels/wordpress-2020-2026/essential-grid-float-no-3-royal-canal-late-1800s/index.html
 URL: archive/vessels/wordpress-2020-2026/essential-grid-float-no-3-royal-canal-late-1800s/index.html
 Template: page
+Summary: Float No. 3 – Royal Canal – late 1800’s Home Blog Float No. 3 – Royal Canal – late 1800’s + SEPTEMBER 20, 2017 + 0 COMMENTS Float No. 3 – Royal Canal – late...
 
-[&larr; Back to 2020–2026 WordPress Vessel Captures]({filename}/archive/vessels/wordpress-2020-2026/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
+</nav>
 
-> **Archival Note:** Preserved from the 2020–2026 WordPress edition of `heritageboatassociation.ie` (`essential_grid/float-no-3-royal-canal-late-1800s`).
+<div class="archival-notice">
+  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/float-no-3-royal-canal-late-1800s/</code>.
+</div>
 
 # Float No. 3 – Royal Canal – late 1800’s
 
@@ -18,7 +25,11 @@ Template: page
 * + SEPTEMBER 20, 2017
   + [0 COMMENTS](http://www.heritageboatassociation.ie/essential_grid/float-no-3-royal-canal-late-1800s/#respond "0 COMMENTS")
 
-  [![]({static}/images/vessels/no3float.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/no3float.jpg "Float No. 3 – Royal Canal – late 1800’s")
+  [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/no3float.jpg" data-lightbox="wp-essential-grid-float-no-3-royal-canal-late-1800s" data-title=""><img src="{static}/images/vessels/no3float.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/no3float.jpg "Float No. 3 – Royal Canal – late 1800’s")
 
   ## [Float No. 3 – Royal Canal – late 1800’s](http://www.heritageboatassociation.ie/essential_grid/float-no-3-royal-canal-late-1800s/ "Float No. 3 – Royal Canal – late 1800’s")
 

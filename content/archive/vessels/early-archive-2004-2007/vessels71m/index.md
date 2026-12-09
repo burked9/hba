@@ -1,18 +1,25 @@
-Title: Vessel 71M (2004–2007 Early Archive)
+Title: Vessel 71M (2004–2007 Edition)
 Date: 2006-01-01
 Slug: archive/vessels/early-archive-2004-2007/vessels71m
 Save_as: archive/vessels/early-archive-2004-2007/vessels71m/index.html
 URL: archive/vessels/early-archive-2004-2007/vessels71m/index.html
 Template: page
+Summary: History Of Canal Boat 71M Back to 71 M In Athy 1971Chwebsmall This photo is related to when Liam Coveny had just raised 71M from the bottom in Athy. 71M was...
 
-[&larr; Back to 2004–2007 Static Website Archive]({filename}/archive/vessels/early-archive-2004-2007/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
+</nav>
 
-> **Archival Note:** This page was preserved from the early static HTML edition of `heritageboatassociation.ie` (2004–2007 era, original file: `vessels71M.htm`).
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels71M.htm</code>).
+</div>
 
 **History Of Canal Boat 71M**                   Back
 to
 
-![71 M In Athy 1971Chwebsmall]({static}/images/vessels/71-m-in-athy-1971chwebsmall.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/71-m-in-athy-1971chwebsmall.gif" data-lightbox="early-vessels71m" data-title="71 M In Athy 1971Chwebsmall"><img src="{static}/images/vessels/71-m-in-athy-1971chwebsmall.gif" alt="71 M In Athy 1971Chwebsmall" loading="lazy" /></a><figcaption>71 M In Athy 1971Chwebsmall</figcaption></figure>
 
 This
 photo is related to when Liam Coveny had
@@ -34,7 +41,7 @@ subsequently bought her in 1987
 
 Ó 2004 Brian Crawford, Skipper, 71M
 
-![71 M On Weirchwebsmall]({static}/images/vessels/71-m-on-weirchwebsmall.gif)
+<figure class="archive-figure"><a href="{static}/images/vessels/71-m-on-weirchwebsmall.gif" data-lightbox="early-vessels71m" data-title="71 M On Weirchwebsmall"><img src="{static}/images/vessels/71-m-on-weirchwebsmall.gif" alt="71 M On Weirchwebsmall" loading="lazy" /></a><figcaption>71 M On Weirchwebsmall</figcaption></figure>
 
 Newspaper clippping re 71M
 caught on Bessfield Weir on the Barrow

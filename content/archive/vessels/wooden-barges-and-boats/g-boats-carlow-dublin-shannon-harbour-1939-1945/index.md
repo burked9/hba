@@ -4,33 +4,37 @@ Modified: 2010-12-04
 Slug: archive/vessels/wooden-barges-and-boats/g-boats-carlow-dublin-shannon-harbour-1939-1945
 Save_as: archive/vessels/wooden-barges-and-boats/g-boats-carlow-dublin-shannon-harbour-1939-1945/index.html
 URL: archive/vessels/wooden-barges-and-boats/g-boats-carlow-dublin-shannon-harbour-1939-1945/index.html
-Template: page
-Category: Wooden Barges and Boats
+Template: vessel_detail
+Summary: G9 at Barrack Street 1940s Most people will have seen ex-Grand Canal trading boats, now converted into spacious pleasure craft, and still making their way around...
+Vessel_Category: Wooden Barges and Boats
+Vessel_Category_Slug: wooden-barges-and-boats
 Reg_Number: G-Boats
 Built_By: 
 Year_Built: 1939
+Construction: Wooden
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/then-b-w-photos-taken-in-the-1900s-w-g9-at-barrack-st-1940s.jpg
+Hero_Thumb: /images/thumbs/then-b-w-photos-taken-in-the-1900s-w-g9-at-barrack-st-1940s.jpg
+Hero_Caption: G9 at Barrack Street 1940s
+Article_ID: 124
+Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=124&Itemid=64
 Wayback_URL: https://web.archive.org/web/20120326122723/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=124&Itemid=64
+Alternate_Editions: 
+Prev_Title: Cirrus - Motor Yacht - Chester 1928
+Prev_URL: /archive/vessels/wooden-barges-and-boats/cirrus-motor-yacht-chester-1928/index.html
+Next_Title: Paloma - Falmouth Quay Punt - Cornwall c1895
+Next_URL: /archive/vessels/wooden-barges-and-boats/paloma-falmouth-quay-punt-cornwall-c1895/index.html
 
-[&larr; Back to Wooden Barges and Boats]({filename}/archive/vessels/wooden-barges-and-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![G9 at Barrack Street 1940s]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g9-at-barrack-st-1940s.jpg)
-*G9 at Barrack Street 1940s*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | G-Boats |
-| **Category** | Wooden Barges and Boats |
-| **Year Built** | 1939 |
-
----
-
-### Vessel History
-
-![G9 at Barrack Street 1940s]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g9-at-barrack-st-1940s.jpg "G9 at Barrack Street 1940s")  
-*G9 at Barrack Street 1940s*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g9-at-barrack-st-1940s.jpg" data-lightbox="vessel-g-boats-carlow-dublin-shannon-harbour-1939-1945" data-title="G9 at Barrack Street 1940s"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g9-at-barrack-st-1940s.jpg" alt="G9 at Barrack Street 1940s" loading="lazy" /></a><figcaption>G9 at Barrack Street 1940s</figcaption></figure>
+</div>
 
 Most people will have seen ex-Grand Canal trading boats, now converted into spacious pleasure craft, and still making their way around the waterways system. The M-boats, formerly Grand Canal Company (GCC) motor boats, are most common, but B-boats survive too: they were owned by "bye-traders': independent individuals or companies, rather than by the GCC itself. E-boats were run by the GCC Engineering Department. Boats could change categories and sometimes GCC boats were hired out as hack boats, often to their own skippers.
 
@@ -48,23 +52,11 @@ The working life of the G-boats was not very long, but during their time they pl
 
 After that, the G-boats became redundant. They could be found tied up or water-logged all over the system. One became a home for a gentleman and his dog at the mouth of the River Dodder at Ringsend: Mickey Blue told me he was very happy in his beautiful G-boat.
 
-![G7 Launch in Carlow]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g7-launch-in-carlow.jpg "G7 Launch in Carlow")  
-*G7 Launch in Carlow*
-
-![G Boat under construction]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g-boat-under-construction.jpg "G Boat under construction")  
-*G Boat under construction*
-
-![G7 after launch]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g7-hold-launch-carlow.jpg "G7 after launch")  
-*G7 after launch*
-
-![G9 at Market Cross 1940s]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g9-at-market-cross-1940s.jpg "G9 at Market Cross 1940s")  
-*G9 at Market Cross 1940s*
-
-![G Boat Bow 2006]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g-boat-3-bow-may-06-dscf0190.jpg "G Boat Bow 2006")  
-*G Boat Bow 2006*
-
-![G Boat Stern & Rudder 2006]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g-boat-stern-with-rudder-may-06-dscf0186.jpg "G Boat Stern & Rudder 2006")  
-*G Boat Stern & Rudder 2006*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 124`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20120326122723/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=124&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g7-launch-in-carlow.jpg" data-lightbox="vessel-g-boats-carlow-dublin-shannon-harbour-1939-1945" data-title="G7 Launch in Carlow"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-g7-launch-in-carlow.jpg" alt="G7 Launch in Carlow" loading="lazy" /></a><figcaption>G7 Launch in Carlow</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g-boat-under-construction.jpg" data-lightbox="vessel-g-boats-carlow-dublin-shannon-harbour-1939-1945" data-title="G Boat under construction"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-g-boat-under-construction.jpg" alt="G Boat under construction" loading="lazy" /></a><figcaption>G Boat under construction</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g7-hold-launch-carlow.jpg" data-lightbox="vessel-g-boats-carlow-dublin-shannon-harbour-1939-1945" data-title="G7 after launch"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-g7-hold-launch-carlow.jpg" alt="G7 after launch" loading="lazy" /></a><figcaption>G7 after launch</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g9-at-market-cross-1940s.jpg" data-lightbox="vessel-g-boats-carlow-dublin-shannon-harbour-1939-1945" data-title="G9 at Market Cross 1940s"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-g9-at-market-cross-1940s.jpg" alt="G9 at Market Cross 1940s" loading="lazy" /></a><figcaption>G9 at Market Cross 1940s</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g-boat-3-bow-may-06-dscf0190.jpg" data-lightbox="vessel-g-boats-carlow-dublin-shannon-harbour-1939-1945" data-title="G Boat Bow 2006"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-g-boat-3-bow-may-06-dscf0190.jpg" alt="G Boat Bow 2006" loading="lazy" /></a><figcaption>G Boat Bow 2006</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-g-boat-stern-with-rudder-may-06-dscf0186.jpg" data-lightbox="vessel-g-boats-carlow-dublin-shannon-harbour-1939-1945" data-title="G Boat Stern &amp; Rudder 2006"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-g-boat-stern-with-rudder-may-06-dscf0186.jpg" alt="G Boat Stern &amp; Rudder 2006" loading="lazy" /></a><figcaption>G Boat Stern &amp; Rudder 2006</figcaption></figure>
+</div>

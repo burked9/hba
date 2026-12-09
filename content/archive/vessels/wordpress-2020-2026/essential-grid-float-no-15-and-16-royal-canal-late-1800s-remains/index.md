@@ -1,13 +1,20 @@
-Title: Float No. 15 and 16 – Royal Canal – late 1800s (remains) – Heritage Boat Association (2020–2026 WordPress Edition)
+Title: Float No. 15 and 16 – Royal Canal – late 1800s (remains) (2020–2026 WordPress Edition)
 Date: 2026-05-12
 Slug: archive/vessels/wordpress-2020-2026/essential-grid-float-no-15-and-16-royal-canal-late-1800s-remains
 Save_as: archive/vessels/wordpress-2020-2026/essential-grid-float-no-15-and-16-royal-canal-late-1800s-remains/index.html
 URL: archive/vessels/wordpress-2020-2026/essential-grid-float-no-15-and-16-royal-canal-late-1800s-remains/index.html
 Template: page
+Summary: Float No. 15 and 16 – Royal Canal – late 1800s (remains) Home Blog Float No. 15 and 16 – Royal Canal – late 1800s (remains) + SEPTEMBER 20, 2017 + 0 COMMENTS...
 
-[&larr; Back to 2020–2026 WordPress Vessel Captures]({filename}/archive/vessels/wordpress-2020-2026/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
+  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
+</nav>
 
-> **Archival Note:** Preserved from the 2020–2026 WordPress edition of `heritageboatassociation.ie` (`essential_grid/float-no-15-and-16-royal-canal-late-1800s-remains`).
+<div class="archival-notice">
+  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/float-no-15-and-16-royal-canal-late-1800s-remains/</code>.
+</div>
 
 # Float No. 15 and 16 – Royal Canal – late 1800s (remains)
 
@@ -18,7 +25,11 @@ Template: page
 * + SEPTEMBER 20, 2017
   + [0 COMMENTS](http://www.heritageboatassociation.ie/essential_grid/float-no-15-and-16-royal-canal-late-1800s-remains/#respond "0 COMMENTS")
 
-  [![]({static}/images/vessels/15and16.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/15and16.jpg "Float No. 15 and 16 – Royal Canal – late 1800s (remains)")
+  [
+
+<figure class="archive-figure"><a href="{static}/images/vessels/15and16.jpg" data-lightbox="wp-essential-grid-float-no-15-and-16-royal-canal-late-1800s-remains" data-title=""><img src="{static}/images/vessels/15and16.jpg" alt="" loading="lazy" /></a></figure>
+
+](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/15and16.jpg "Float No. 15 and 16 – Royal Canal – late 1800s (remains)")
 
   ## [Float No. 15 and 16 – Royal Canal – late 1800s (remains)](http://www.heritageboatassociation.ie/essential_grid/float-no-15-and-16-royal-canal-late-1800s-remains/ "Float No. 15 and 16 – Royal Canal – late 1800s (remains)")
 

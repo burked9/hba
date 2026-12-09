@@ -4,28 +4,33 @@ Modified: 2009-04-04
 Slug: archive/vessels/modern-barges-and-boats/coill-an-eo-maintenance-barge-dublin-1969
 Save_as: archive/vessels/modern-barges-and-boats/coill-an-eo-maintenance-barge-dublin-1969/index.html
 URL: archive/vessels/modern-barges-and-boats/coill-an-eo-maintenance-barge-dublin-1969/index.html
-Template: page
-Category: Modern Barges and Boats
+Template: vessel_detail
+Summary: Coill-an-Eo (wood of the yew) was built in 1969 in the Liffey Dockyard. She was designed specifically for the Shannon: at 95’ x 18’ x 4’6” she fits the locks and is...
+Vessel_Category: Modern Barges and Boats
+Vessel_Category_Slug: modern-barges-and-boats
 Reg_Number: Coill an Eo
 Built_By: Liffey Dockyard
 Year_Built: 1969
-Hero_Image: /images/vessels/b-barge-line-up-2003.jpg
+Construction: Wooden
+Length: 95’
+Beam: 18’
+Payload: 
+Draft: 
+Weighed: 
+Engine: Lister / Kelvin
+Former_Names: 
+Home_Base: 
+Hero_Image: 
+Hero_Thumb: /images/thumbs/b-barge-line-up-2003.jpg
+Hero_Caption: Coill an Eo - Maintenance Barge - Dublin 1969
+Article_ID: 182
+Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=182&Itemid=64
 Wayback_URL: https://web.archive.org/web/20100301143603/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=182&Itemid=64
-
-[&larr; Back to Modern Barges and Boats]({filename}/archive/vessels/modern-barges-and-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Coill an Eo |
-| **Category** | Modern Barges and Boats |
-| **Built By** | Liffey Dockyard |
-| **Year Built** | 1969 |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: 
+Prev_URL: 
+Next_Title: 
+Next_URL: 
 
 Coill-an-Eo (wood of the yew) was built in 1969 in the Liffey Dockyard. She was designed specifically for the Shannon: at 95’ x 18’ x 4’6” she fits the locks and is shallow enough to cope with low water levels. Coill-an-Eo covers the Shannon as far up as Leitrim and Lough Key, but not Lough Allen or the Shannon Erne Waterway. She can stand up to serious weather on the big lakes but, with her wheelhouse roof folded down, can also get down to Limerick.
 
@@ -50,6 +55,3 @@ Her first crew were Kevin Madigan (Skipper), Jimmy O’Brien (Fitter), with Mich
 **WI Fleet**
 
 Waterways Ireland’s Shannon Fleet includes the Inspector’s Launch and RIB, some Tugs and the maintenance boat Fox, which usually works on the northern reaches. But Coill-an-Eo is the biggest and best-equipped and an essential element in the maintenance and improvement of the Shannon Navigation.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 182`), last updated 2009-04-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20100301143603/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=182&Itemid=64)*

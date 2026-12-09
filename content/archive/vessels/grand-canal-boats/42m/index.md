@@ -4,38 +4,33 @@ Modified: 2010-12-03
 Slug: archive/vessels/grand-canal-boats/42m
 Save_as: archive/vessels/grand-canal-boats/42m/index.html
 URL: archive/vessels/grand-canal-boats/42m/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 42M was retired when the Canal ceased commercial operations in December 1959 and was sold off at auction by CIE in 1960. It was later bought by Donnacha Kennedy...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 42M
 Built_By: Vickers (Ireland) Ltd
 Year_Built: 1928
+Construction: Riveted Steel
+Length: 61' 6"
+Beam: 13' 3"
+Payload: 60 tons
+Draft: 4' 5.75"
+Weighed: Killaloe 1928
+Engine: Bolinder E Type, 15 HP
+Former_Names: 
+Home_Base: Garrykennedy
 Hero_Image: /images/vessels/42m.jpg
+Hero_Thumb: /images/thumbs/42m.jpg
+Hero_Caption: 42M at the 13th Lock 2006
+Article_ID: 71
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view%20&id=71&Itemid=64
 Wayback_URL: https://web.archive.org/web/20201108110858/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view%20&id=71&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![42M at the 13th Lock 2006]({static}/images/vessels/42m.jpg)
-*42M at the 13th Lock 2006*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 42M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Vickers (Ireland) Ltd |
-| **Year Built** | 1928 |
-| **Construction** | Riveted Steel |
-| **Length** | 61' 6" |
-| **Beam** | 13' 3" |
-| **Payload** | 60 tons |
-| **Draft** | 4' 5.75" |
-| **Weighed** | Killaloe 1928 |
-| **Engine** | Bolinder E Type, 15 HP |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: 41M - GCC Canal Boat - Dublin 1927
+Prev_URL: /archive/vessels/grand-canal-boats/41m/index.html
+Next_Title: 43M - GCC Canal Boat - Dublin 1928
+Next_URL: /archive/vessels/grand-canal-boats/43m/index.html
 
 42M was retired when the Canal ceased commercial operations in December 1959 and was sold off at auction by CIE in 1960. It was later bought by Donnacha Kennedy from Judge Connellan in Carnado in 1971. Donnacha converted the hull to a passenger charter boat and renamed her Jacaranda. The conversions were to similar specifications as the other boats of this time with felt roofs, and ship lapped superstructures. A small wheelhouse, which had only three sides, was mounted astern and access to the main cabin was by a stairway forward of the wheelhouse. The other boats in the fleet were 40M (Sequoia), 47M Palo Alto.
 
@@ -47,8 +42,6 @@ In 1987 the next new owners built the current wheelhouse and re-fitted the inter
 
 During a long and produtive life as a commerial boat she was crewed by some very interesting characters including John Conroy, whose son Jimmy is now the Lockkeeper in Lowtown, Tommy Hanlon, Paddy "Waxer" Dunne, Michael Connolly and Joe Cox.
 
-![Edenderry Harbour]({static}/images/vessels/buttons-ww-42m-edenderry-harbour.jpg "Edenderry Harbour")  
-*Edenderry Harbour*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 71`), last updated 2010-12-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20201108110858/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view%20&id=71&Itemid=64)*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/buttons-ww-42m-edenderry-harbour.jpg" data-lightbox="vessel-42m" data-title="Edenderry Harbour"><img src="{static}/images/vessels/buttons-ww-42m-edenderry-harbour.jpg" alt="Edenderry Harbour" loading="lazy" /></a><figcaption>Edenderry Harbour</figcaption></figure>
+</div>

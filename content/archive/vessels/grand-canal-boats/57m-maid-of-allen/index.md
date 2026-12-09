@@ -4,30 +4,33 @@ Modified: 2011-10-03
 Slug: archive/vessels/grand-canal-boats/57m-maid-of-allen
 Save_as: archive/vessels/grand-canal-boats/57m-maid-of-allen/index.html
 URL: archive/vessels/grand-canal-boats/57m-maid-of-allen/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: 57M was built for the Grand Canal Company in 1928 and was worked moving general cargo between Dublin, the Shannon and the Barrow for over 32 years. When the...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 57M
 Built_By: 
 Year_Built: 1928
+Construction: 
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/then-b-w-photos-taken-in-the-1900s-w-57m-janets-tow-aug-43.jpg
+Hero_Thumb: /images/thumbs/then-b-w-photos-taken-in-the-1900s-w-57m-janets-tow-aug-43.jpg
+Hero_Caption: 57M towing Janet August 1943
+Article_ID: 79
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=79&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001343/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=79&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![57M towing Janet August 1943]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-57m-janets-tow-aug-43.jpg)
-*57M towing Janet August 1943*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 57M |
-| **Category** | Grand Canal Boats |
-| **Year Built** | 1928 |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: 56M - GCC Canal Boat - Dublin 1928
+Prev_URL: /archive/vessels/grand-canal-boats/56m/index.html
+Next_Title: 58M - GCC Canal Boat - Dublin 1929
+Next_URL: /archive/vessels/grand-canal-boats/58m/index.html
 
 57M was built for the Grand Canal Company in 1928 and was worked moving general cargo between Dublin, the Shannon and the Barrow for over 32 years. When the commercial traffic closed on the canal in 1960 she was sold off by CIE at auction. Drogheda Harbour Commissioners owned her for a number of years and then Drogheda Rowing Club and possibly an M. Rowan after that. Around 1973 Garda George Smith of Birr bought her.
 
@@ -40,12 +43,7 @@ She then moved into Dublin and operated as a trip boat on the Circular Line befo
 **Crew included-**   
 While crews continuously swapped between boats, we do know that in 1937 Paddy Connolly Shannon Harbour was greaser on 57M. Also there at that time were Willie and Harry Pender and Pat "Baker" Sheridan. Joe Connolly worked on 57M as deckhand when "Lady" Jack Dunican was Skipper, Willie "Sledger" Dunne was Engineman and John Donoghue, Greaser. In 1951 Tom Manning left 54M and joined 57M as engine¬man, with Mick Donnelon "in charge" (Skipper) at that time.
 
-![57M towing Janet August 1943]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-57m-janets-tow-aug-43.jpg "57M towing Janet August 1943")
-
-![57M in 2011]({static}/images/vessels/vessels-w-57m-in-2011-1.jpg "57M in 2011")  
-*57M in 2011*
-
-![]({static}/images/vessels/vessels-w-57m-in-2011-2.jpg)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 79`), last updated 2011-10-03. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031001343/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=79&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-w-57m-in-2011-1.jpg" data-lightbox="vessel-57m-maid-of-allen" data-title="57M in 2011"><img src="{static}/images/vessels/vessels-w-57m-in-2011-1.jpg" alt="57M in 2011" loading="lazy" /></a><figcaption>57M in 2011</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-w-57m-in-2011-2.jpg" data-lightbox="vessel-57m-maid-of-allen" data-title=""><img src="{static}/images/vessels/vessels-w-57m-in-2011-2.jpg" alt="" loading="lazy" /></a></figure>
+</div>

@@ -4,38 +4,33 @@ Modified: 2009-04-04
 Slug: archive/vessels/grand-canal-boats/63m
 Save_as: archive/vessels/grand-canal-boats/63m/index.html
 URL: archive/vessels/grand-canal-boats/63m/index.html
-Template: page
-Category: Grand Canal Boats
+Template: vessel_detail
+Summary: She was built for the Grand Canal Company and operated as a trading boat on the Canal, Shannon and the Barrow until the CIE closed up operations in 1959. In the...
+Vessel_Category: Grand Canal Boats
+Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 63M
 Built_By: Vickers (Ireland) Ltd
 Year_Built: 1930
+Construction: Riveted Steel
+Length: 61' 6"
+Beam: 13' 2"
+Payload: 62 tons
+Draft: 4' 6"
+Weighed: Killaloe 1930
+Engine: Bolinder E Type, 15 HP
+Former_Names: 
+Home_Base: Lough Derg
 Hero_Image: /images/vessels/63m.jpg
+Hero_Thumb: /images/thumbs/63m.jpg
+Hero_Caption: 63M at Shannon Harbour May 2006
+Article_ID: 92
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=92&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000838/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=92&Itemid=64
-
-[&larr; Back to Grand Canal Boats]({filename}/archive/vessels/grand-canal-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![63M at Shannon Harbour May 2006]({static}/images/vessels/63m.jpg)
-*63M at Shannon Harbour May 2006*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | 63M |
-| **Category** | Grand Canal Boats |
-| **Built By** | Vickers (Ireland) Ltd |
-| **Year Built** | 1930 |
-| **Construction** | Riveted Steel |
-| **Length** | 61' 6" |
-| **Beam** | 13' 2" |
-| **Payload** | 62 tons |
-| **Draft** | 4' 6" |
-| **Weighed** | Killaloe 1930 |
-| **Engine** | Bolinder E Type, 15 HP |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: 62M - GCC Canal Boat - Dublin 1929
+Prev_URL: /archive/vessels/grand-canal-boats/62m/index.html
+Next_Title: 66M - Bishop Whelan - GCC Canal Boat - Dublin 1936
+Next_URL: /archive/vessels/grand-canal-boats/66m-bishop-whelan/index.html
 
 She was built for the Grand Canal Company and operated as a trading boat on the Canal, Shannon and the Barrow until the CIE closed up operations in 1959. In the winter of 1947, 63M rolled over and sank across the buttresses of Mathew Bridge in Limerick. Tom Maloney and Sam Cox were crewing her at the time. They had left the lock at the Canal Depot and were heading for Dublin back up the Abbey River with a load of empties. At Athlunkard Bridge (O'Dwyer's Bridge) the engine stalled. Furious attempts were made to re-start the engine as the boat was carried back down the Abbey River with the flow. Eventually she got stuck across the buttress of Mathew Bridge. The crew were immediately rescued from the boat by ropes down from the bridge, while the boat eventually lost its battle with the current, turned over and sank. She was left there for the winter and was raised by the Canal Company the following summer.
 
@@ -46,6 +41,3 @@ In 1990 Ken sold her on to Derg Line cruisers in Killaloe where she was used in 
 **Crew included -**
 
 Christy"Nigger" Cross was Skipper on her at one stage with Jack "Flinter" Bagnell as deckman and "Banagher" Jack was engineman. Joe Connolly from Shannon Harbour was engineman on her for a short while also. In 1947 Tom Maloney and Sam Cox.
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 92`), last updated 2009-04-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031000838/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=92&Itemid=64)*

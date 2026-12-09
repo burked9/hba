@@ -4,33 +4,37 @@ Modified: 2011-05-13
 Slug: archive/vessels/steam-boats/the-rambler
 Save_as: archive/vessels/steam-boats/the-rambler/index.html
 URL: archive/vessels/steam-boats/the-rambler/index.html
-Template: page
-Category: Steam Boats
+Template: vessel_detail
+Summary: The Rambler on the Liffey May 2010 Nineteenth Century The Rambler was one of five steamers purchased by the Midland Great Western Railway (MGWR) between 1876 and...
+Vessel_Category: Steam Boats
+Vessel_Category_Slug: steam-boats
 Reg_Number: The Rambler
 Built_By: 
 Year_Built: 1878
-Hero_Image: /images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-on-the-liffey-cn-may-14-2010.jpg
+Construction: Steel
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Ruston
+Former_Names: 
+Home_Base: 
+Hero_Image: /images/vessels/rambler.jpg
+Hero_Thumb: /images/thumbs/rambler.jpg
+Hero_Caption: The Rambler during refurbishment in GCD Dublin
+Article_ID: 134
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=134&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002602/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=134&Itemid=64
+Alternate_Editions: 
+Prev_Title: The Fox - Steam Tug - Drogheda 1865
+Prev_URL: /archive/vessels/steam-boats/the-fox/index.html
+Next_Title: 
+Next_URL: 
 
-[&larr; Back to Steam Boats]({filename}/archive/vessels/steam-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![The Rambler on the Liffey May 2010]({static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-on-the-liffey-cn-may-14-2010.jpg)
-*The Rambler on the Liffey May 2010*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | The Rambler |
-| **Category** | Steam Boats |
-| **Year Built** | 1878 |
-
----
-
-### Vessel History
-
-![The Rambler on the Liffey May 2010]({static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-on-the-liffey-cn-may-14-2010.jpg "The Rambler on the Liffey May 2010")  
-*The Rambler on the Liffey May 2010*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-on-the-liffey-cn-may-14-2010.jpg" data-lightbox="vessel-the-rambler" data-title="The Rambler on the Liffey May 2010"><img src="{static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-on-the-liffey-cn-may-14-2010.jpg" alt="The Rambler on the Liffey May 2010" loading="lazy" /></a><figcaption>The Rambler on the Liffey May 2010</figcaption></figure>
+</div>
 
 **Nineteenth Century**
 
@@ -56,19 +60,19 @@ She was then bought by Arthur Kass, who lived beside Connaught Harbour in Portum
 
 Calypso was purchased from the receiver by Ivan Smith who was, at that time, working in South Africa so she lay virtually unused on the north bank below Connaught Harbour. In the mid-1970s, Ivan stripped-out the hull and demolished the superstructure. The Atlantic engine was removed and a six-cylinder Ruston air-cooled diesel installed. She reverted to her original name, and a steel deck and wheelhouse were built. Towards the end of the 1980s Ivan reluctantly decided to sell her as pressure of time prevented him from completing the conversion. She was towed up to Shannon Harbour by the Phoenix, to be delivered to her next owner. When she was docked in Shannon Harbour, some plates were found to be cracked and repairs were necessary.
 
-After some time, Mick and Fran Stains bought her, as she lay partially sunk outside the last lock at Shannon Harbour. They set about re-floating her and getting her engine going again. They did a complete refit with plenty of accommodation. She was based in Shannon Harbour after that and was used regularly on the Shannon up to around 1998. After that she became a permanent fixture tied up in Shannon Harbour until the current owner bought her.  
-  
-![The Rambler during refurbishment in GCD Dublin]({static}/images/vessels/rambler.jpg "The Rambler during refurbishment in GCD Dublin")
+After some time, Mick and Fran Stains bought her, as she lay partially sunk outside the last lock at Shannon Harbour. They set about re-floating her and getting her engine going again. They did a complete refit with plenty of accommodation. She was based in Shannon Harbour after that and was used regularly on the Shannon up to around 1998. After that she became a permanent fixture tied up in Shannon Harbour until the current owner bought her.
 
 **Twenty-first Century**
 
 John Connon Junior took her by road back to Grand Canal Docks, and in the Outer Basin once again everything was gutted out, including the wheel house as all the decks surrounding it were very badly rusted. He then set about another refit, keeping in mind her age on the outside and comfort on the inside. It took John five years of steadfast work to complete her renewal, keeping in mind her age on the outside and comfort on the inside. John believes “we do not own these boats, we are mere custodians”, a munificent view shared by other heritage boat owners. . In recent years, the Rambler has sat in Ringsend, awaiting the opening of the Royal Canal to bring her back to her old stomping ground.
 
-![Heritage Boats in Spencer Docks May 2010]({static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w04-heritage-boats-in-spencer-dock-pm-may-14-2010-4466.jpg "Heritage Boats in Spencer Docks May 2010")
+<figure class="archive-figure"><a href="{static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w04-heritage-boats-in-spencer-dock-pm-may-14-2010-4466.jpg" data-lightbox="vessel-the-rambler" data-title="Heritage Boats in Spencer Docks May 2010"><img src="{static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w04-heritage-boats-in-spencer-dock-pm-may-14-2010-4466.jpg" alt="Heritage Boats in Spencer Docks May 2010" loading="lazy" /></a><figcaption>Heritage Boats in Spencer Docks May 2010</figcaption></figure>
 
 In 2010 she finally got a glimpse of both her past and her future. In May, with members of the Royal Canal Amenity Group on board, The Rambler led a flotilla of other heritage boats in a symbolic trip from Grand Canal Docks, through the Liffey flood gates and into Spencer Dock, the eastern end of the Royal Canal.  See [HBA Spencer Dock May 2011](http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=306&Itemid=43)
 
-![]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-the-rambler-in-dublin-bay-2011-7429.jpg)In Feb 2011 for the first recorded time in 133 years, she once again made her way out into Dublin Bay, the final stage of the route she travelled when first coming to Ireland in the nineteenth century.
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-the-rambler-in-dublin-bay-2011-7429.jpg" data-lightbox="vessel-the-rambler" data-title=""><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-the-rambler-in-dublin-bay-2011-7429.jpg" alt="" loading="lazy" /></a></figure>
+
+In Feb 2011 for the first recorded time in 133 years, she once again made her way out into Dublin Bay, the final stage of the route she travelled when first coming to Ireland in the nineteenth century.
 
 **Research:**
 
@@ -80,10 +84,7 @@ In 2010 she finally got a glimpse of both her past and her future. In May, with 
 
 The Rambler in May 2010 on the River Liffey when she led the way through the Flood Gates into Spencer Docks, followed by other Heritage Boats
 
-![The Rambler outside Conference Centre 2010]({static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-outside-conference-centre-cn-may-14-2010.jpg "The Rambler outside Conference Centre 2010")  
-*The Rambler outside Conference Centre 2010*
-
-![]({static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w01-rambler-entering-spencer-lock-cn-may-14-2010.jpg)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 134`), last updated 2011-05-13. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002602/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=134&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-outside-conference-centre-cn-may-14-2010.jpg" data-lightbox="vessel-the-rambler" data-title="The Rambler outside Conference Centre 2010"><img src="{static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-outside-conference-centre-cn-may-14-2010.jpg" alt="The Rambler outside Conference Centre 2010" loading="lazy" /></a><figcaption>The Rambler outside Conference Centre 2010</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w01-rambler-entering-spencer-lock-cn-may-14-2010.jpg" data-lightbox="vessel-the-rambler" data-title=""><img src="{static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w01-rambler-entering-spencer-lock-cn-may-14-2010.jpg" alt="" loading="lazy" /></a></figure>
+</div>

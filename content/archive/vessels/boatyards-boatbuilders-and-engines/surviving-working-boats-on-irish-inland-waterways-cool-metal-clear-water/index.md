@@ -4,32 +4,37 @@ Modified: 2010-12-04
 Slug: archive/vessels/boatyards-boatbuilders-and-engines/surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water
 Save_as: archive/vessels/boatyards-boatbuilders-and-engines/surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water/index.html
 URL: archive/vessels/boatyards-boatbuilders-and-engines/surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water/index.html
-Template: page
-Category: Boatyards, Boatbuilders and Engines
+Template: vessel_detail
+Summary: Cover Cool Metal - Clear water "As for as it is possible to befriend a piece of steel, I look on the 59M as an old friend who has repaid my efforts a hundred times...
+Vessel_Category: Boatyards, Boatbuilders and Engines
+Vessel_Category_Slug: boatyards-boatbuilders-and-engines
 Reg_Number: Surviving Working Boats on Irish Inland Waterways
 Built_By: 
 Year_Built: 
+Construction: Steel
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/coolmetalclearwaterb-1.gif
+Hero_Thumb: /images/thumbs/coolmetalclearwaterb-1.jpg
+Hero_Caption: Cover Cool Metal - Clear water
+Article_ID: 112
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=112&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031042150/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=112&Itemid=64
+Alternate_Editions: 
+Prev_Title: Report to GCC Directors on Screw Steam Boats - 1852
+Prev_URL: /archive/vessels/boatyards-boatbuilders-and-engines/report-to-gcc-directors-on-screw-steam-boats-1852/index.html
+Next_Title: 
+Next_URL: 
 
-[&larr; Back to Boatyards, Boatbuilders and Engines]({filename}/archive/vessels/boatyards-boatbuilders-and-engines/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Cover Cool Metal - Clear water]({static}/images/vessels/coolmetalclearwaterb-1.gif)
-*Cover Cool Metal - Clear water*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Surviving Working Boats on Irish Inland Waterways |
-| **Category** | Boatyards, Boatbuilders and Engines |
-
----
-
-### Vessel History
-
-![Cover Cool Metal - Clear water]({static}/images/vessels/coolmetalclearwaterb-1.gif "Cover Cool Metal - Clear water")  
-*Cover Cool Metal - Clear water*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/coolmetalclearwaterb-1.gif" data-lightbox="vessel-surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water" data-title="Cover Cool Metal - Clear water"><img src="{static}/images/vessels/coolmetalclearwaterb-1.gif" alt="Cover Cool Metal - Clear water" loading="lazy" /></a><figcaption>Cover Cool Metal - Clear water</figcaption></figure>
+</div>
 
 **"As for as it is possible to befriend a piece of steel, I look on the 59M as an old friend who has repaid my efforts a hundred times* over"*
 
@@ -45,11 +50,7 @@ We trust that the book and this website will go some way to providing an appreci
 
 As boat owners we are all proud of our boats and their history. Some owners are more passionate than others which is best summarised by the following statement - "As for as it is possible to befriend a piece of steel, I look on the 59M as an old friend who has repaid my efforts a hundred times over"
 
-![Boatmen's Reunion Banagher 2006]({static}/images/vessels/hba-events-w-boatmans-r-banagher-jul-06-rl.jpg "Boatmen's Reunion Banagher 2006")  
-*Boatmen's Reunion Banagher 2006*
-
-![Carrick 2002]({static}/images/vessels/hba-events-w-carrick-02-ls-3.jpg "Carrick 2002")  
-*Carrick 2002*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 112`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031042150/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=112&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/hba-events-w-boatmans-r-banagher-jul-06-rl.jpg" data-lightbox="vessel-surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water" data-title="Boatmen&#x27;s Reunion Banagher 2006"><img src="{static}/images/vessels/hba-events-w-boatmans-r-banagher-jul-06-rl.jpg" alt="Boatmen&#x27;s Reunion Banagher 2006" loading="lazy" /></a><figcaption>Boatmen&#x27;s Reunion Banagher 2006</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/hba-events-w-carrick-02-ls-3.jpg" data-lightbox="vessel-surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water" data-title="Carrick 2002"><img src="{static}/images/vessels/hba-events-w-carrick-02-ls-3.jpg" alt="Carrick 2002" loading="lazy" /></a><figcaption>Carrick 2002</figcaption></figure>
+</div>

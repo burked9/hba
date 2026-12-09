@@ -4,30 +4,33 @@ Modified: 2009-04-04
 Slug: archive/vessels/steam-boats/the-bat
 Save_as: archive/vessels/steam-boats/the-bat/index.html
 URL: archive/vessels/steam-boats/the-bat/index.html
-Template: page
-Category: Steam Boats
+Template: vessel_detail
+Summary: In the 1850’s the Grand Canal Company decided to use steam tugs to speed up the passage times of boats on the canal. For this purpose four boats were built, The...
+Vessel_Category: Steam Boats
+Vessel_Category_Slug: steam-boats
 Reg_Number: The Bat
 Built_By: 
 Year_Built: 1866
+Construction: Wrought iron
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: Bolinder / Gardner 4LW
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg
+Hero_Thumb: /images/thumbs/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg
+Hero_Caption: The Bat Jan 2002
+Article_ID: 179
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=179&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002501/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=179&Itemid=64
-
-[&larr; Back to Steam Boats]({filename}/archive/vessels/steam-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![The Bat Jan 2002]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg)
-*The Bat Jan 2002*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | The Bat |
-| **Category** | Steam Boats |
-| **Year Built** | 1866 |
-
----
-
-### Vessel History
+Alternate_Editions: 
+Prev_Title: Phoenix - Steam Yacht - Waterford 1872
+Prev_URL: /archive/vessels/steam-boats/phoenix/index.html
+Next_Title: The Fox - Steam Tug - Drogheda 1865
+Next_URL: /archive/vessels/steam-boats/the-fox/index.html
 
 In the 1850’s the Grand Canal Company decided to use steam tugs to speed up the passage times of boats on the canal. For this purpose four boats were built, The Fox, The Bat, The Fly and The Bee.
 
@@ -43,8 +46,6 @@ The Bat was bought by Ken Murphy and Grainne Duffy in 1999. They carried out ext
 
 The Bat has travelled the navigation extensively in recent years, from Graiguenamanagh to Lough Derg and Ballinamore, and down the Barrow to New Ross, the Estuary and Inistioge.
 
-![The Bat Jan 2002]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg "The Bat Jan 2002")  
-*The Bat Jan 2002*
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 179`), last updated 2009-04-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002501/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=179&Itemid=64)*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg" data-lightbox="vessel-the-bat" data-title="The Bat Jan 2002"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg" alt="The Bat Jan 2002" loading="lazy" /></a><figcaption>The Bat Jan 2002</figcaption></figure>
+</div>

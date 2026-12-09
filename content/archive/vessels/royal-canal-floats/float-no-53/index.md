@@ -4,33 +4,37 @@ Modified: 2011-02-11
 Slug: archive/vessels/royal-canal-floats/float-no-53
 Save_as: archive/vessels/royal-canal-floats/float-no-53/index.html
 URL: archive/vessels/royal-canal-floats/float-no-53/index.html
-Template: page
-Category: Royal Canal Floats
+Template: vessel_detail
+Summary: Longford 53 This barge, which can be seen on the left bank of the Royal Canal near Killeshin approaching Longford, has been reduced to a set of rusting ribs by the...
+Vessel_Category: Royal Canal Floats
+Vessel_Category_Slug: royal-canal-floats
 Reg_Number: Float No 53
-Built_By: 
+Built_By: Passage Dock Company
 Year_Built: 1890
+Construction: Steel
+Length: 
+Beam: 
+Payload: 
+Draft: 
+Weighed: 
+Engine: 
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/longford53.jpg
+Hero_Thumb: /images/thumbs/longford53.jpg
+Hero_Caption: Longford 53
+Article_ID: 133
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=133&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002323/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=133&Itemid=64
+Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.html
+Prev_Title: Float No. 15 and 16 - Royal Canal - late 1800s (remains)
+Prev_URL: /archive/vessels/royal-canal-floats/float-no-15-and-16/index.html
+Next_Title: 
+Next_URL: 
 
-[&larr; Back to Royal Canal Floats]({filename}/archive/vessels/royal-canal-floats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![Longford 53]({static}/images/vessels/longford53.jpg)
-*Longford 53*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Float No 53 |
-| **Category** | Royal Canal Floats |
-| **Year Built** | 1890 |
-
----
-
-### Vessel History
-
-![Longford 53]({static}/images/vessels/longford53.jpg "Longford 53")  
-*Longford 53*
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="{static}/images/vessels/longford53.jpg" data-lightbox="vessel-float-no-53" data-title="Longford 53"><img src="{static}/images/vessels/longford53.jpg" alt="Longford 53" loading="lazy" /></a><figcaption>Longford 53</figcaption></figure>
+</div>
 
 This barge, which can be seen on the left bank of the Royal Canal near Killeshin approaching Longford, has been reduced to a set of rusting ribs by the ravages of time. However, on closer examination you will notice the fine lines that are indicative of a horse boat from the 1890's. It was of mild steel construction on the lines of GCC Horse Boat 53 (4E), so it could well have been built by the Passage Dock Company in Cork. Maintenance boats on the Royal Canal were called Floats and were generally retired trade boats of various vintages and types.
 
@@ -44,16 +48,7 @@ Due to its original position in the Canal, it was in the way of Waterways Irelan
 
 Is she too far gone to bring back? That's a matter of opinion, especially when one considers some of the rebuilding jobs that's been done on other barges over the past 20 years. All that is needed is a person of vision with deep pockets and a determination to deliver her to her former glory.
 
-![Longford 53]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dcp-longford-53-aug-02-0015.jpg "Longford 53")  
-*Longford 53*
-
-![Longford 53]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dcp-longford-53-aug-02-0017.jpg "Longford 53")  
-*Longford 53*
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Vessel FloatNumberOneRCC (`vesselsFloatNumberOneRCC.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 133`), last updated 2011-02-11. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031002323/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=133&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dcp-longford-53-aug-02-0015.jpg" data-lightbox="vessel-float-no-53" data-title="Longford 53"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dcp-longford-53-aug-02-0015.jpg" alt="Longford 53" loading="lazy" /></a><figcaption>Longford 53</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dcp-longford-53-aug-02-0017.jpg" data-lightbox="vessel-float-no-53" data-title="Longford 53"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dcp-longford-53-aug-02-0017.jpg" alt="Longford 53" loading="lazy" /></a><figcaption>Longford 53</figcaption></figure>
+</div>

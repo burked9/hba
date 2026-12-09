@@ -4,16 +4,21 @@ Slug: archive/vessels/modern-barges-and-boats
 Save_as: archive/vessels/modern-barges-and-boats/index.html
 URL: archive/vessels/modern-barges-and-boats/index.html
 Template: page
+Summary: Modern vessels considered as exemplars of their style (1 archived entries).
 
-[&larr; Back to All Vessel Categories]({filename}/archive/vessels/index.md)
+<nav class="breadcrumb">
+  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <span>Modern Barges and Boats</span>
+</nav>
 
-Modern vessels considered as exemplars of their style.
+<p class="lead-text">Modern vessels considered as exemplars of their style.</p>
 
-<div class="vessel-grid">
-  <a href="{filename}/archive/vessels/modern-barges-and-boats/coill-an-eo-maintenance-barge-dublin-1969/index.md" class="vessel-card">
-    <img src="{static}/images/vessels/b-barge-line-up-2003.jpg" class="vessel-thumb" alt="Coill an Eo - Maintenance Barge - Dublin 1969" loading="lazy">
+<div class="vessel-grid" id="categoryGrid">
+  <a href="{filename}/archive/vessels/modern-barges-and-boats/coill-an-eo-maintenance-barge-dublin-1969/index.md" class="vessel-card" data-search="coill an eo coill an eo - maintenance barge - dublin 1969 liffey dockyard lister / kelvin">
+    <img src="{static}/images/thumbs/b-barge-line-up-2003.jpg" class="vessel-thumb" alt="Coill an Eo - Maintenance Barge - Dublin 1969" loading="lazy">
     <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">Coill an Eo</span>
+      <span class="vessel-reg">Coill an Eo</span>
       <span class="vessel-title">Coill an Eo - Maintenance Barge - Dublin 1969</span>
+      <span class="vessel-meta-sub">1969 · Liffey Dockyard</span>
     </div>
   </a></div>

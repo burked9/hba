@@ -4,39 +4,33 @@ Modified: 2010-12-04
 Slug: archive/vessels/horse-boats/dabu
 Save_as: archive/vessels/horse-boats/dabu/index.html
 URL: archive/vessels/horse-boats/dabu/index.html
-Template: page
-Category: Horse Boats
-Reg_Number: Dabu
+Template: vessel_detail
+Summary: Built in 1878, probably by Bewley & Webb, Dublin, who built most of the early iron trade boats, she would have cost in the region of £300. 61'3" in length and...
+Vessel_Category: Horse Boats
+Vessel_Category_Slug: horse-boats
+Reg_Number: No. 2
 Built_By: Bewley & Webb, Dublin
 Year_Built: 1878
+Construction: Riveted Swedish Iron
+Length: 60' 4"
+Beam: 13' 3"
+Payload: 50 tons
+Draft: 
+Weighed: Killaloe 1907
+Engine: 1967 Perkins S6M / 2004 Ford Diesel 120hp
+Former_Names: 
+Home_Base: 
 Hero_Image: /images/vessels/2.jpg
+Hero_Thumb: /images/thumbs/2.jpg
+Hero_Caption: No 2 Dabu On the Barrow 2005
+Article_ID: 114
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=114&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003112/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=114&Itemid=64
-
-[&larr; Back to Horse Boats]({filename}/archive/vessels/horse-boats/index.md) | [&larr; Master Vessels Register]({filename}/archive/vessels/index.md)
-
-![No 2 Dabu On the Barrow 2005]({static}/images/vessels/2.jpg)
-*No 2 Dabu On the Barrow 2005*
-
-### Technical Details
-
-| Specification | Detail |
-| :--- | :--- |
-| **Registration / Name** | Dabu |
-| **Category** | Horse Boats |
-| **Built By** | Bewley & Webb, Dublin |
-| **Year Built** | 1878 |
-| **Construction** | Riveted Swedish Iron |
-| **Length** | 60' 4" |
-| **Beam** | 13' 3" |
-| **Payload** | 50 tons |
-| **Weighed** | Killaloe 1907 |
-| **Engine** | 1967 Perkins S6M / 2004 Ford Diesel 120hp |
-
----
-
-### Vessel History
-
-![No 2 Dabu On the Barrow 2005]({static}/images/vessels/2.jpg "No 2 Dabu On the Barrow 2005 ")
+Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vessels2dabu/index.html
+Prev_Title: 112B - Terrapin - Horse Boat 21 - Portadown 1873
+Prev_URL: /archive/vessels/horse-boats/112b-terrapin/index.html
+Next_Title: Enterprize - Lagan Lighter - Portadown c1890
+Next_URL: /archive/vessels/horse-boats/enterprize-lagan-lighter-portadown-c1890/index.html
 
 Built in 1878, probably by Bewley & Webb, Dublin, who built most of the early iron trade boats, she would have cost in the region of £300. 61'3" in length and 13'3"wide, she is constructed of 3/8-inch Swedish iron, and her ribs, which are 21/2" x 2'1/2" angle iron, are at 2' centres. Everything is held together with "hot rivets" which are 2" apart.
 
@@ -50,51 +44,19 @@ She ended her working days as a 'dumb barge' carrying muck and dirt etc. on the 
 
 A stern tube and No. 2's first engine, a Perkins 120hp S6M, were installed between the 10th and 11th locks along with a timber superstructure and wheelhouse. After Sean's death in 1984, his son Robert (Robby) replaced the timber superstructure with a steel one and Dabu has continued to travel to all corners of our waterways ever since. The S6M was replaced by a more mod¬ern Ford 6 cylinder engine in 2004 and a new wheel¬house built in 2005. That combined with regular hull maintenance should ensure that she will still be seen around the system for many years to come. In 2005 she made the journey from Dublin to Waterford to partake in the Tall Ships festivities. 2006 will see her throughout the Shannon and Erne Navigations.
 
-![HB2 Dabu & 35M Carlow 2005]({static}/images/vessels/goggin-collection-knocknagow-other-photos-bw-2-dabu-35m-in-carlow-2005-bg.jpg "HB2 Dabu & 35M Carlow 2005")  
-*HB2 Dabu & 35M Carlow 2005*
-
-![Ardreigh 2005]({static}/images/vessels/goggin-collection-knocknagow-other-photos-bw-2-dabu-ardree-lifting-bridge-2005-bg.jpg "Ardreigh 2005")  
-*Ardreigh 2005*
-
-![HB2 Dabu in Grand Canal Docks Dublin 2004]({static}/images/vessels/grand-canal-docks-in-dublin-w-2dabu-ironlung-gcd-may-04-10.jpg "HB2 Dabu in Grand Canal Docks Dublin 2004")  
-*HB2 Dabu in Grand Canal Docks Dublin 2004*
-
-![Edenderry 2003]({static}/images/vessels/grand-canal-offaly-kildare-dublin-25w-2dabu-edenderry-water-arch-may-03-bg-04.jpg "Edenderry 2003")  
-*Edenderry 2003*
-
-![HB2 & 34B Tullamore 2003]({static}/images/vessels/grand-canal-offaly-kildare-dublin-44w-2dabu-34b-tullamore-jun-03-bg-01.jpg "HB2 & 34B Tullamore 2003")  
-*HB2 & 34B Tullamore 2003*
-
-![June 2003]({static}/images/vessels/old-barges-regenerated-recent-photos-w-2-dabu-jun-03.jpg "June 2003")  
-*June 2003*
-
-![Erne Trip 2003]({static}/images/vessels/hba-events-ulster-2.jpg "Erne Trip 2003")  
-*Erne Trip 2003*
-
-![Dry dock Shannon Harbour]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-2-dabu-dry-dock-shn-hbr-04-036.jpg "Dry dock Shannon Harbour")  
-*Dry dock Shannon Harbour*
-
-![HB2 Dabu Barrow 2005]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-dabu-2005-barrow-2-bagw.jpg "HB2 Dabu Barrow 2005")  
-*HB2 Dabu Barrow 2005*
-
-![Monasterevan 2005]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-dabu-2005-monsterevan-bagw.jpg "Monasterevan 2005")  
-*Monasterevan 2005*
-
-![No 2 Dabu on shannon 2001]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-dabu-on-shannon-aug-2001-gb.jpg "No 2 Dabu on shannon 2001")  
-*No 2 Dabu on shannon 2001*
-
-![The Skipper - Waterford 2005]({static}/images/vessels/old-barges-regenerated-recent-photos-4-w-dabu-skipper-barrow-2005.jpg "The Skipper - Waterford 2005")  
-*The Skipper - Waterford 2005*
-
-![The Bat & Dabu]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dabu-b-w-1.jpg "The Bat & Dabu")  
-*The Bat & Dabu*
-
-![]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dabu-2.jpg)
-
----
-
-### Earlier Archived Editions (2004–2007 Static Website)
-- [Vessel 2Dabu (`vessels2Dabu.htm`)]({filename}/archive/vessels/early-archive-2004-2007/vessels2dabu/index.md)
-
----
-*Archival Provenance: Preserved from the Heritage Boat Association CMS (`Article ID 114`), last updated 2010-12-04. [View Wayback Machine Snapshot &nearr;](https://web.archive.org/web/20171031003112/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=114&Itemid=64)*
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/goggin-collection-knocknagow-other-photos-bw-2-dabu-35m-in-carlow-2005-bg.jpg" data-lightbox="vessel-dabu" data-title="HB2 Dabu &amp; 35M Carlow 2005"><img src="{static}/images/thumbs/goggin-collection-knocknagow-other-photos-bw-2-dabu-35m-in-carlow-2005-bg.jpg" alt="HB2 Dabu &amp; 35M Carlow 2005" loading="lazy" /></a><figcaption>HB2 Dabu &amp; 35M Carlow 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/goggin-collection-knocknagow-other-photos-bw-2-dabu-ardree-lifting-bridge-2005-bg.jpg" data-lightbox="vessel-dabu" data-title="Ardreigh 2005"><img src="{static}/images/thumbs/goggin-collection-knocknagow-other-photos-bw-2-dabu-ardree-lifting-bridge-2005-bg.jpg" alt="Ardreigh 2005" loading="lazy" /></a><figcaption>Ardreigh 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/grand-canal-docks-in-dublin-w-2dabu-ironlung-gcd-may-04-10.jpg" data-lightbox="vessel-dabu" data-title="HB2 Dabu in Grand Canal Docks Dublin 2004"><img src="{static}/images/thumbs/grand-canal-docks-in-dublin-w-2dabu-ironlung-gcd-may-04-10.jpg" alt="HB2 Dabu in Grand Canal Docks Dublin 2004" loading="lazy" /></a><figcaption>HB2 Dabu in Grand Canal Docks Dublin 2004</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/grand-canal-offaly-kildare-dublin-25w-2dabu-edenderry-water-arch-may-03-bg-04.jpg" data-lightbox="vessel-dabu" data-title="Edenderry 2003"><img src="{static}/images/thumbs/grand-canal-offaly-kildare-dublin-25w-2dabu-edenderry-water-arch-may-03-bg-04.jpg" alt="Edenderry 2003" loading="lazy" /></a><figcaption>Edenderry 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/grand-canal-offaly-kildare-dublin-44w-2dabu-34b-tullamore-jun-03-bg-01.jpg" data-lightbox="vessel-dabu" data-title="HB2 &amp; 34B Tullamore 2003"><img src="{static}/images/thumbs/grand-canal-offaly-kildare-dublin-44w-2dabu-34b-tullamore-jun-03-bg-01.jpg" alt="HB2 &amp; 34B Tullamore 2003" loading="lazy" /></a><figcaption>HB2 &amp; 34B Tullamore 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-2-dabu-jun-03.jpg" data-lightbox="vessel-dabu" data-title="June 2003"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-2-dabu-jun-03.jpg" alt="June 2003" loading="lazy" /></a><figcaption>June 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/hba-events-ulster-2.jpg" data-lightbox="vessel-dabu" data-title="Erne Trip 2003"><img src="{static}/images/thumbs/hba-events-ulster-2.jpg" alt="Erne Trip 2003" loading="lazy" /></a><figcaption>Erne Trip 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-2-dabu-dry-dock-shn-hbr-04-036.jpg" data-lightbox="vessel-dabu" data-title="Dry dock Shannon Harbour"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-2-dabu-dry-dock-shn-hbr-04-036.jpg" alt="Dry dock Shannon Harbour" loading="lazy" /></a><figcaption>Dry dock Shannon Harbour</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-dabu-2005-barrow-2-bagw.jpg" data-lightbox="vessel-dabu" data-title="HB2 Dabu Barrow 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-dabu-2005-barrow-2-bagw.jpg" alt="HB2 Dabu Barrow 2005" loading="lazy" /></a><figcaption>HB2 Dabu Barrow 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-dabu-2005-monsterevan-bagw.jpg" data-lightbox="vessel-dabu" data-title="Monasterevan 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-dabu-2005-monsterevan-bagw.jpg" alt="Monasterevan 2005" loading="lazy" /></a><figcaption>Monasterevan 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-dabu-on-shannon-aug-2001-gb.jpg" data-lightbox="vessel-dabu" data-title="No 2 Dabu on shannon 2001"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-dabu-on-shannon-aug-2001-gb.jpg" alt="No 2 Dabu on shannon 2001" loading="lazy" /></a><figcaption>No 2 Dabu on shannon 2001</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-dabu-skipper-barrow-2005.jpg" data-lightbox="vessel-dabu" data-title="The Skipper - Waterford 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-dabu-skipper-barrow-2005.jpg" alt="The Skipper - Waterford 2005" loading="lazy" /></a><figcaption>The Skipper - Waterford 2005</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dabu-b-w-1.jpg" data-lightbox="vessel-dabu" data-title="The Bat &amp; Dabu"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-dabu-b-w-1.jpg" alt="The Bat &amp; Dabu" loading="lazy" /></a><figcaption>The Bat &amp; Dabu</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dabu-2.jpg" data-lightbox="vessel-dabu" data-title=""><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-dabu-2.jpg" alt="" loading="lazy" /></a></figure>
+</div>
