@@ -18,7 +18,7 @@ Template: page
 * + SEPTEMBER 20, 2017
   + [0 COMMENTS](http://www.heritageboatassociation.ie/essential_grid/bona-spes-sailing-tjalk-1908/#respond "0 COMMENTS")
 
-  [![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/8W-Bona-Spes-2011-EJ-102.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/8W-Bona-Spes-2011-EJ-102.jpg "Bona Spes Sailing Tjalk 1908")
+  [![]({static}/images/vessels/event-photos-2011-summer-on-the-shannon-and-the-erne-8w-bona-spes-2011-ej-102.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/8W-Bona-Spes-2011-EJ-102.jpg "Bona Spes Sailing Tjalk 1908")
 
   ## [Bona Spes Sailing Tjalk 1908](http://www.heritageboatassociation.ie/essential_grid/bona-spes-sailing-tjalk-1908/ "Bona Spes Sailing Tjalk 1908")
 

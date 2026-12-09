@@ -609,6 +609,20 @@ In accordance with our archival principle of preserving every historical edition
     # Parse WordPress 2020-2026 Vessel & Essential Grid pages
     wp_out_dir = VESSELS_ARCHIVE_DIR / "wordpress-2020-2026"
     wp_out_dir.mkdir(parents=True, exist_ok=True)
+    local_vessel_imgs = sorted(p.name for p in (BASE_DIR / "content" / "images" / "vessels").glob("*.*"))
+
+    def match_wp_local_img(src_url: str):
+        fname = Path(urllib.parse.unquote(src_url.split("?")[0])).name.lower()
+        clean_f = re.sub(r"[^a-z0-9.]+", "-", fname).strip("-")
+        # Strip WP resize suffix (-300x225) and duplicate suffix (-1)
+        clean_no_dim = re.sub(r"-\d+x\d+(?=\.[a-z]+$)", "", clean_f)
+        clean_no_dup = re.sub(r"-\d+(?=\.[a-z]+$)", "", clean_no_dim)
+        for cand in (clean_f, clean_no_dim, clean_no_dup):
+            for loc in local_vessel_imgs:
+                if loc.endswith(cand):
+                    return "{static}/images/vessels/" + loc
+        return None
+
     wp_records = []
     for wf in sorted(WP_DIR.glob("*.html")):
         soup = BeautifulSoup(wf.read_text(encoding="utf-8", errors="replace"), "html.parser")
@@ -617,6 +631,16 @@ In accordance with our archival principle of preserving every historical edition
         main_el = soup.select_one("div.theme-page, main, article, div.entry-content") or soup.find("body") or soup
         for tag in main_el.find_all(["script", "style", "nav", "header", "footer"]):
             tag.decompose()
+        for img in list(main_el.find_all("img")):
+            src = (img.get("src") or "").strip()
+            if "heritageboatassociation.ie" in src:
+                local_hit = match_wp_local_img(src)
+                if local_hit:
+                    img["src"] = local_hit
+                else:
+                    note = soup.new_tag("em")
+                    note.string = f"[WordPress image not yet archived locally: {Path(src.split('?')[0]).name}]"
+                    img.replace_with(note)
         w_md = md(str(main_el), heading_style="ATX").replace("\xa0", " ")
         w_md = re.sub(r"\n{3,}", "\n\n", w_md).strip()
         wslug = slugify(wf.stem)

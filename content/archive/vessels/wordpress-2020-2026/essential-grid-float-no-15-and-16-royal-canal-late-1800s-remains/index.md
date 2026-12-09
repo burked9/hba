@@ -18,7 +18,7 @@ Template: page
 * + SEPTEMBER 20, 2017
   + [0 COMMENTS](http://www.heritageboatassociation.ie/essential_grid/float-no-15-and-16-royal-canal-late-1800s-remains/#respond "0 COMMENTS")
 
-  [![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/15and16.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/15and16.jpg "Float No. 15 and 16 – Royal Canal – late 1800s (remains)")
+  [![]({static}/images/vessels/15and16.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/15and16.jpg "Float No. 15 and 16 – Royal Canal – late 1800s (remains)")
 
   ## [Float No. 15 and 16 – Royal Canal – late 1800s (remains)](http://www.heritageboatassociation.ie/essential_grid/float-no-15-and-16-royal-canal-late-1800s-remains/ "Float No. 15 and 16 – Royal Canal – late 1800s (remains)")
 

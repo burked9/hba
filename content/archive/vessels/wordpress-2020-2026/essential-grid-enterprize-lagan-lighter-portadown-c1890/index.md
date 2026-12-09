@@ -18,7 +18,7 @@ Template: page
 * + SEPTEMBER 20, 2017
   + [0 COMMENTS](http://www.heritageboatassociation.ie/essential_grid/enterprize-lagan-lighter-portadown-c1890/#respond "0 COMMENTS")
 
-  [![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Enterprize-Mc-Cutcheon.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Enterprize-Mc-Cutcheon.jpg "Enterprize – Lagan Lighter – Portadown c1890")
+  [![]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-enterprize-mc-cutcheon.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Enterprize-Mc-Cutcheon.jpg "Enterprize – Lagan Lighter – Portadown c1890")
 
   ## [Enterprize – Lagan Lighter – Portadown c1890](http://www.heritageboatassociation.ie/essential_grid/enterprize-lagan-lighter-portadown-c1890/ "Enterprize – Lagan Lighter – Portadown c1890")
 

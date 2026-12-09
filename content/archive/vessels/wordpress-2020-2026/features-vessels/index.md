@@ -18,6 +18,6 @@ Template: page
 
   The information on vessels was first gathered in 2006 for the book *Cool Metal ‑ Clear Water*. Vessels continue to be added and HBA Members continue to add details uncovered since then and to bring the information up to date.
 
-  [![](http://www.heritageboatassociation.ie/wp-content/uploads/2013/02/VESSELS-01-1024x560.jpg)](http://new.heritageboatassociation.ie/vessels/)
+  [*[WordPress image not yet archived locally: VESSELS-01-1024x560.jpg]*](http://new.heritageboatassociation.ie/vessels/)
 
 ### Features

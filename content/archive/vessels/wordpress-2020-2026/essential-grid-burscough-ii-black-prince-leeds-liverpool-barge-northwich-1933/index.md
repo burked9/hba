@@ -18,7 +18,7 @@ Template: page
 * + SEPTEMBER 20, 2017
   + [0 COMMENTS](http://www.heritageboatassociation.ie/essential_grid/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/#respond "0 COMMENTS")
 
-  [![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Burscough-II-on-Bridgewater-Canal-at-Astley-Green-Colliery-1972-by-Mike-Clarke-1.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Burscough-II-on-Bridgewater-Canal-at-Astley-Green-Colliery-1972-by-Mike-Clarke-1.jpg "Burscough II (Black Prince) – Leeds & Liverpool Barge – Northwich – 1933")
+  [![]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Burscough-II-on-Bridgewater-Canal-at-Astley-Green-Colliery-1972-by-Mike-Clarke-1.jpg "Burscough II (Black Prince) – Leeds & Liverpool Barge – Northwich – 1933")
 
   ## [Burscough II (Black Prince) – Leeds & Liverpool Barge – Northwich – 1933](http://www.heritageboatassociation.ie/essential_grid/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/ "Burscough II (Black Prince) – Leeds & Liverpool Barge – Northwich – 1933")
 
@@ -30,7 +30,7 @@ Template: page
 
   In 1941 the barge Burscough was destroyed by bombing in Liverpool and Black Prince was renamed Bursough II. The later working life of Burscough II was spent carrying coal for Monks and Apollo Canal Carriers Ltd of Shipley.
 
-  [![](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Ambush-by-E-Paget-Tomlinson-1958-at-Mill-in-Burscough-294x300.jpg)](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Ambush-by-E-Paget-Tomlinson-1958-at-Mill-in-Burscough.jpg)[![](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Burscough-II-on-Bridgewater-Canal-at-Astley-Green-Colliery-1972-by-Mike-Clarke-2-209x300.jpg)](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Burscough-II-on-Bridgewater-Canal-at-Astley-Green-Colliery-1972-by-Mike-Clarke-2.jpg)
+  [![]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-ambush-by-e-paget-tomlinson-1958-at-mill-in-burscough.jpg)](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Ambush-by-E-Paget-Tomlinson-1958-at-Mill-in-Burscough.jpg)[![]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-2.jpg)](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Burscough-II-on-Bridgewater-Canal-at-Astley-Green-Colliery-1972-by-Mike-Clarke-2.jpg)
 
   In 1976 she was brought to Ireland by sea under her own steam. Her engine at this time was a six cylinder 120 hp Gardner proving well up to the job.
 

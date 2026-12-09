@@ -18,7 +18,7 @@ Template: page
 * + SEPTEMBER 20, 2017
   + [0 COMMENTS](http://www.heritageboatassociation.ie/essential_grid/float-no-3-royal-canal-late-1800s/#respond "0 COMMENTS")
 
-  [![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/no3float.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/no3float.jpg "Float No. 3 – Royal Canal – late 1800’s")
+  [![]({static}/images/vessels/no3float.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/no3float.jpg "Float No. 3 – Royal Canal – late 1800’s")
 
   ## [Float No. 3 – Royal Canal – late 1800’s](http://www.heritageboatassociation.ie/essential_grid/float-no-3-royal-canal-late-1800s/ "Float No. 3 – Royal Canal – late 1800’s")
 

@@ -40,7 +40,7 @@ Royal Canal Floats
 
 Steam Boats
 
-* ![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-68M-Carlow-Bridge-May-05-2-1.jpg)
+* ![]({static}/images/vessels/old-barges-regenerated-recent-photos-2-w-68m-carlow-bridge-may-05-2.jpg)
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/barges-boats-bridges/)
 
@@ -49,7 +49,7 @@ Steam Boats
   September 20, 2017
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/barges-boats-bridges/)
-* ![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-68M-37M-79M-in-Banagher.jpg)
+* ![]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-68m-37m-79m-in-banagher.jpg)
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/79m-gcc-canal-boat-dublin-1939/)
 
@@ -60,7 +60,7 @@ Steam Boats
   79M was the last boat built for the Grand Canal Company and went into service in 1939. She was built to maximum dimensions for...
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/79m-gcc-canal-boat-dublin-1939/)
-* ![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Enterprize-Mc-Cutcheon.jpg)
+* ![]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-enterprize-mc-cutcheon.jpg)
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/enterprize-lagan-lighter-portadown-c1890/)
 
@@ -71,7 +71,7 @@ Steam Boats
   It is believed that the Enterprize is the last floating example of a Lagan lighter; she has recently been purchased by Craigavon Museum Service...
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/enterprize-lagan-lighter-portadown-c1890/)
-* ![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/15and16.jpg)
+* ![]({static}/images/vessels/15and16.jpg)
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/float-no-15-and-16-royal-canal-late-1800s-remains/)
 
@@ -82,7 +82,7 @@ Steam Boats
   Two canal boats lie at Darcy's Bridge on the Royal Canal. They look old and damaged, and more than likely incite many a comment...
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/float-no-15-and-16-royal-canal-late-1800s-remains/)
-* ![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/8W-Bona-Spes-2011-EJ-102.jpg)
+* ![]({static}/images/vessels/event-photos-2011-summer-on-the-shannon-and-the-erne-8w-bona-spes-2011-ej-102.jpg)
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/bona-spes-sailing-tjalk-1908/)
 
@@ -102,7 +102,7 @@ Steam Boats
   77M was built in 1937 by the Ringsend Dockyard Company and known as a McMillen boat after the boat builder. Together with 78M and...
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/77m-gcc-canal-boat-dublin-1937/)
-* ![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/no3float.jpg)
+* ![]({static}/images/vessels/no3float.jpg)
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/float-no-3-royal-canal-late-1800s/)
 
@@ -122,7 +122,7 @@ Steam Boats
   4B was built in Portadown for Sir John Purser Griffith of the Leinster Carbonising Turf Company in Turraun, Co. Offaly and was first weighed...
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/4b-bye-trader-portadown-1912/)
-* ![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-in-Dromineer.jpg)
+* ![]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg)
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/3977/)
 
@@ -133,7 +133,7 @@ Steam Boats
   There is no record of where or when the Little Knocknagow was built. But there may be a clue in the boat's dimensions.
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/3977/)
-* ![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Burscough-II-on-Bridgewater-Canal-at-Astley-Green-Colliery-1972-by-Mike-Clarke-1.jpg)
+* ![]({static}/images/vessels/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg)
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/)
 
@@ -145,7 +145,7 @@ Steam Boats
   She was originally named Black Prince and was...
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/)
-* ![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-41M-tn.jpg)
+* ![]({static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-41m-tn.jpg)
 
   [READ MORE](http://www.heritageboatassociation.ie/essential_grid/41m-gcc-canal-boat-dublin-1927/)
 

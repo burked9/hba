@@ -18,13 +18,13 @@ Template: page
 * + SEPTEMBER 20, 2017
   + [0 COMMENTS](http://www.heritageboatassociation.ie/essential_grid/79m-gcc-canal-boat-dublin-1939/#respond "0 COMMENTS")
 
-  [![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-68M-37M-79M-in-Banagher.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-68M-37M-79M-in-Banagher.jpg "79M – GCC Canal Boat – Dublin 1939")
+  [![]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-68m-37m-79m-in-banagher.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-68M-37M-79M-in-Banagher.jpg "79M – GCC Canal Boat – Dublin 1939")
 
   ## [79M – GCC Canal Boat – Dublin 1939](http://www.heritageboatassociation.ie/essential_grid/79m-gcc-canal-boat-dublin-1939/ "79M – GCC Canal Boat – Dublin 1939")
 
   79.M was the last boat built for the Grand Canal Company and went into service in 1939. She was built to maximum dimensions for locks on the Grand Canal and measured 61ft 9ins x 13ft 3ins.When the canal closed down in December 1959, 79M was one of the 14 boats that were taken back for six months to bring Guinness to Limerick and help in the de-commissioning of the company stations.
 
-  [![](http://new.heritageboatassociation.ie/wp-content/uploads/2024/03/79M-300x225.jpeg)](http://new.heritageboatassociation.ie/wp-content/uploads/2024/03/79M.jpeg)
+  [*[WordPress image not yet archived locally: 79M-300x225.jpeg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2024/03/79M.jpeg)
 
   ##### 79.M at Banagher Quay – R. Shortall
 
@@ -53,7 +53,7 @@ Template: page
 
   she has since been sold on and is destined to be converted to have inside accommodation
 
-  [![](http://new.heritageboatassociation.ie/wp-content/uploads/2024/03/IMG_4741-300x300.jpeg)](http://new.heritageboatassociation.ie/wp-content/uploads/2024/03/IMG_4741.jpeg) 79.M before her conversion began – Photo J. Kearns
+  [*[WordPress image not yet archived locally: IMG\_4741-300x300.jpeg]*](http://new.heritageboatassociation.ie/wp-content/uploads/2024/03/IMG_4741.jpeg) 79.M before her conversion began – Photo J. Kearns
 
   **Crew Included**
 
@@ -69,7 +69,7 @@ Template: page
 
   1980s Frank Dowdle and his son Michael worked on her after that.
 
-  [![](http://new.heritageboatassociation.ie/wp-content/uploads/2024/03/79m-1.png)](http://new.heritageboatassociation.ie/wp-content/uploads/2024/03/79m-1.png)
+  [*[WordPress image not yet archived locally: 79m-1.png]*](http://new.heritageboatassociation.ie/wp-content/uploads/2024/03/79m-1.png)
 
   [Leave a reply](#comment_form "Leave a reply")
 

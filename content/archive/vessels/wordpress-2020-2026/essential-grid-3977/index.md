@@ -18,7 +18,7 @@ Template: page
 * + SEPTEMBER 20, 2017
   + [0 COMMENTS](http://www.heritageboatassociation.ie/essential_grid/3977/#respond "0 COMMENTS")
 
-  [![](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-in-Dromineer.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-in-Dromineer.jpg "Little Knocknagow – Steam Tug – Lanarkshire c1890")
+  [![]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg)](http://www.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-in-Dromineer.jpg "Little Knocknagow – Steam Tug – Lanarkshire c1890")
 
   ## [Little Knocknagow – Steam Tug – Lanarkshire c1890](http://www.heritageboatassociation.ie/essential_grid/3977/ "Little Knocknagow – Steam Tug – Lanarkshire c1890")
 
@@ -36,7 +36,7 @@ Template: page
 
   **Working for Dowleys**
 
-  [![](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-with-62M-300x193.jpg)](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-with-62M.jpg)
+  [![]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-with-62m.jpg)](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-with-62M.jpg)
 
   Dr Patrick C Power says that the boat’s first skipper was J Healy and that the cost “was recouped quickly by towing sand-boats that collected river-sand for Waterford builders”. It could carry about 40 tons.
 
@@ -74,7 +74,7 @@ Template: page
 
   Roadstone Wexford took over a quarry at Brownswood on the River Slaney, two miles below Enniscorthy, from the County Council. Washed aggregates (gravel) were being bought in from a local supplier, but Roadstone felt it could get them from the bed of the river, already washed. Accordingly, in the mid-1960s it bought the Knocknagow, used it on the Suir for a while and then sailed it around the south-east coast to Brownswood Jetty.
 
-  [![](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-as-sand-barge-courtesy-Roadstone-300x171.jpg)](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-as-sand-barge-courtesy-Roadstone.jpg)
+  [![]({static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-as-sand-barge-courtesy-roadstone.jpg)](http://new.heritageboatassociation.ie/wp-content/uploads/2017/09/W-Knocknagow-as-sand-barge-courtesy-Roadstone.jpg)
 
   Nick O’Donnell, an inter-county hurler, managed the conversion from barge to dredger, placing a mechanical shovel on the bow; up to 100 tons were extracted daily and most Wexford concrete of the time used Knocknagow sand. The crew was John Myles and Willie Kavanagh.
 
