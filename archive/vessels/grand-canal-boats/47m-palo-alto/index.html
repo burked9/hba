@@ -4,87 +4,62 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>47M - Palo Alto - GCC Canal Boat - Dublin 1928 - Heritage Boat Association Archive</title>
-    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=2" />
+    <title>47M - Palo Alto - GCC Canal Boat - Dublin 1928 — Heritage Boat Association Archive</title>
+    <meta name="description" content="After a long and productive life as a commercial barge she was sold by CIE to the Dalkey Sea Scouts who had hoped to convert her to a clubhouse. However, this was..." />
+    <meta property="og:site_name" content="Heritage Boat Association Archive" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="47M - Palo Alto - GCC Canal Boat - Dublin 1928 — Heritage Boat Association Archive" />
+    <meta property="og:description" content="After a long and productive life as a commercial barge she was sold by CIE to the Dalkey Sea Scouts who had hoped to convert her to a clubhouse. However, this was..." />
+    <meta property="og:image" content="https://burked9.github.io/hba/images/vessels/47m.jpg" />
+
+    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=3" />
+
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
+
     <!-- Lightbox2 CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
-    <style>
-        :root {
-            --font-main: 'Geist', sans-serif;
-        }
-        body {
-            background-image: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.96)), url('https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        /* Quick Navigation Sidebar */
-        #quick-nav {
-            position: fixed;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 1000;
-        }
-        #quick-nav a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.9);
-            color: #333;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: all 0.2s ease;
-            border: 1px solid #eee;
-        }
-        #quick-nav a:hover {
-            background-color: #333;
-            color: #fff;
-            transform: scale(1.1);
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Floating Quick Navigation Sidebar -->
-    <nav id="quick-nav">
+    <!-- Floating Quick Navigation Sidebar (desktop wide screens only) -->
+    <nav id="quick-nav" aria-label="Quick sections">
         <a href="https://burked9.github.io/hba/" title="Home">Ho</a>
-        <a href="https://burked9.github.io/hba/pages/about.html" title="About">Ab</a>
         <a href="https://burked9.github.io/hba/archive/vessels/index.html" title="All Vessels">Ve</a>
         <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html" title="Grand Canal Boats">GC</a>
         <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html" title="Bye-Trader Boats">BT</a>
         <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html" title="Steam Boats">St</a>
-        <a href="https://burked9.github.io/hba/pages/archive.html" title="Full Archive">Ar</a>
+        <a href="https://burked9.github.io/hba/pages/search.html" title="Search Archive">Sr</a>
+        <a href="https://burked9.github.io/hba/archive/snapshots/index.html" title="Archival Snapshots">Sn</a>
     </nav>
 
-    <div class="l-container">
-        <header class="l-site-head">
-            <a href="https://burked9.github.io/hba/" class="site-title" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
-                <img src="https://burked9.github.io/hba/images/vessels/b-72m.jpg" alt="HBA Logo" style="height: 64px; width: auto; border-radius: 6px; border: 1px solid #ddd;">
-                Heritage Boat Association Archive
+    <!-- Full-Width Canal Navy Header Bar -->
+    <header class="site-header-bar">
+        <div class="l-container l-site-head">
+            <a href="https://burked9.github.io/hba/" class="site-brand">
+                <img src="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="brand-crest">
+                <span class="brand-text">
+                    <span class="brand-title">Heritage Boat Association Archive</span>
+                    <span class="brand-tagline">Ireland's Inland Waterways Floating Heritage</span>
+                </span>
             </a>
 
-            <nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileNav()">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="mainNav" class="main-nav" aria-label="Primary navigation">
                 <ul class="l-navigation">
                     <li><a href="https://burked9.github.io/hba/">Home</a></li>
-                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                     <li class="dropdown">
                         <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="dropbtn">Vessels ▾</a>
                         <div class="dropdown-content">
+                            <a href="https://burked9.github.io/hba/archive/vessels/index.html"><strong>All 11 Categories (105)</strong></a>
+                            <div class="dropdown-divider"></div>
                             <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats (41)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">Bye-Trader Boats (9)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/index.html">Royal Canal Floats (4)</a>
@@ -93,109 +68,143 @@
                             <a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/index.html">Wooden Boats (6)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">Dutch Barges (3)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/other-vessels/index.html">Other Vessels (9)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/index.html">Modern Barges (1)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards &amp; Engines (7)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/boat-photos/index.html">Boat Photo Galleries (5)</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots (2004–2026)</a>
                         </div>
                     </li>
+                    <li><a href="https://burked9.github.io/hba/pages/search.html">Search</a></li>
                     <li><a href="https://burked9.github.io/hba/pages/archive.html">Archive</a></li>
-                    <li><a href="https://burked9.github.io/hba/category/news.html">News & Articles</a></li>
+                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                 </ul>
             </nav>
-        </header>
-    </div>
+        </div>
+    </header>
 
     <main>
-<div class="l-container" style="padding-top: 20px; padding-bottom: 66px;">
-    <article class="page">
-        <header>
-            <h1 class="h1" style="font-size: 2.3rem; margin-bottom: 18px;">47M - Palo Alto - GCC Canal Boat - Dublin 1928</h1>
-        </header>
-        <div class="entry-content">
-            <p><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">&larr; Back to Grand Canal Boats</a> | <a href="https://burked9.github.io/hba/archive/vessels/index.html">&larr; Master Vessels Register</a></p>
-<p><img alt="47M at Liberty on the Liffey in 1997!" src="https://burked9.github.io/hba/images/vessels/47m.jpg">
-<em>47M at Liberty on the Liffey in 1997!</em></p>
-<h3>Technical Details</h3>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Specification</th>
-<th style="text-align: left;">Detail</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>Registration / Name</strong></td>
-<td style="text-align: left;">47M</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Category</strong></td>
-<td style="text-align: left;">Grand Canal Boats</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Built By</strong></td>
-<td style="text-align: left;">Vickers (Ireland) Ltd</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Year Built</strong></td>
-<td style="text-align: left;">1928</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Construction</strong></td>
-<td style="text-align: left;">Riveted Steel</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Length</strong></td>
-<td style="text-align: left;">61' 6"</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Beam</strong></td>
-<td style="text-align: left;">13' 2"</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Payload</strong></td>
-<td style="text-align: left;">62 tons</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Draft</strong></td>
-<td style="text-align: left;">4' 6"</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Weighed</strong></td>
-<td style="text-align: left;">Killaloe 1928</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Engine</strong></td>
-<td style="text-align: left;">Bolinder E Type, 15 HP Ford 80hp 6Cyl Water Cooled</td>
-</tr>
-</tbody>
-</table>
-<hr>
-<h3>Vessel History</h3>
-<p>After a long and productive life as a commercial barge she was sold by CIE to the Dalkey Sea Scouts who had hoped to convert her to a clubhouse. However, this was not to come to pass, and after an idle year or two, she was bought by Donncha Kennedy in the 1960's, who installed a Ford 80HP six cylinder diesel engine internally cooled from water in the ballast tank. He also named her Palo Alto, teaming her up 40M - Sequoia, and 42M -Jacaranda as part of the charter fleet known as Weaver Boats. All these barges were to a similar specifications with felt roofs, and shiplapped superstructures. The original beams which were used to cover the hold, were used to support the roof, and the GCC stamp can still be seen on many of them today. A small wheel house which had only three sides was mounted astern and access to the main cabin was by a stairway forward of the wheel house.</p>
-<p><img alt="" src="https://burked9.github.io/hba/images/vessels/47mb.jpg"></p>
+<div class="l-container page-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://burked9.github.io/hba/">Home</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats</a> &rsaquo;
+        <span>47M</span>
+    </nav>
+
+    <header class="vessel-page-header">
+        <div class="vessel-title-row">
+            <h1 class="vessel-h1">47M - Palo Alto - GCC Canal Boat - Dublin 1928</h1>
+            <div class="vessel-badges">
+<span class="pill-navy">Grand Canal Boats</span><span class="pill-slate">Built 1928</span><span class="pill-slate">Vickers (Ireland) Ltd</span>            </div>
+        </div>
+
+        <div class="edition-switcher" role="navigation" aria-label="Archived editions">
+            <span class="edition-label">Archived Editions:</span>
+            <span class="edition-pill is-active">Canonical (2008–2017)</span>
+                    <a href="https://burked9.github.io/hba/archive/vessels/early-archive-2004-2007/vesselscmcwp347mok/index.html" class="edition-pill">2006 Book Draft</a>
+        </div>
+    </header>
+
+
+    <div class="vessel-detail-layout">
+        <aside class="vessel-infobox">
+            <figure class="infobox-hero">
+                <a href="https://burked9.github.io/hba/images/vessels/47m.jpg" data-lightbox="vessel-47m" data-title="47M at Liberty on the Liffey in 1997!">
+                    <img src="https://burked9.github.io/hba/images/thumbs/47m.jpg" alt="47M at Liberty on the Liffey in 1997!" />
+                </a>
+<figcaption>47M at Liberty on the Liffey in 1997!</figcaption>            </figure>
+
+            <div class="infobox-section">
+                <h2 class="infobox-heading">Technical Specifications</h2>
+                <dl class="specs-dl">
+<dt>Registration</dt><dd>47M</dd><dt>Built By</dt><dd>Vickers (Ireland) Ltd</dd><dt>Year Built</dt><dd>1928</dd><dt>Construction</dt><dd>Riveted Steel</dd><dt>Length</dt><dd>61' 6"</dd><dt>Beam</dt><dd>13' 2"</dd><dt>Draft</dt><dd>4' 6"</dd><dt>Payload</dt><dd>62 tons</dd><dt>Weighed</dt><dd>Killaloe 1928</dd><dt>Engine</dt><dd>Bolinder E Type, 15 HP Ford 80hp 6Cyl Water Cooled</dd><dt>Home Base</dt><dd>Gortmore Boat Club, Lough Derg</dd>                </dl>
+            </div>
+
+            <div class="infobox-provenance">
+                <h3>Archival Provenance</h3>
+                <p>Recorded: <strong>21 Sep 2008</strong><br>Last Updated: <strong>27 May 2011</strong></p>
+                <p><a href="https://web.archive.org/web/20171031000950/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=86&Itemid=64" target="_blank" rel="noopener">View Wayback Snapshot &nearr;</a></p>
+            </div>
+        </aside>
+
+        <div class="vessel-narrative entry-content">
+            <p>After a long and productive life as a commercial barge she was sold by CIE to the Dalkey Sea Scouts who had hoped to convert her to a clubhouse. However, this was not to come to pass, and after an idle year or two, she was bought by Donncha Kennedy in the 1960's, who installed a Ford 80HP six cylinder diesel engine internally cooled from water in the ballast tank. He also named her Palo Alto, teaming her up 40M - Sequoia, and 42M -Jacaranda as part of the charter fleet known as Weaver Boats. All these barges were to a similar specifications with felt roofs, and shiplapped superstructures. The original beams which were used to cover the hold, were used to support the roof, and the GCC stamp can still be seen on many of them today. A small wheel house which had only three sides was mounted astern and access to the main cabin was by a stairway forward of the wheel house.</p>
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/47mb.jpg" data-lightbox="vessel-47m-palo-alto" data-title=""><img src="https://burked9.github.io/hba/images/vessels/47mb.jpg" alt="" loading="lazy" /></a></figure>
+</div>
+
 <p>The wheelhouse described above is not the original. Donncha added this to the Palo Alto after he had sold 40M and 42M In the 80's. The open stairwell was covered and access to below was through the wheel house. He also cut the tiller and fitted a chain driven, universal jointed, steering mechanism. The steering wheel itself is made of iron and was originally used on Kilmainham weir! Donncha never wasted anything!   </p>
 <p>In July 1990 while she was still being chartered, she was bought by Piaras and Pam O'Brien. They replaced the wheelhouse and made a few other changes down below. The engine was completely overhauled with a heat exchanger fitted to give her a wet exhaust. They travelled extensively to many parts of the Shannon and took part in many rallies, including Shannon Harbour, North Shannon and Lough Derg. In 1997 she was taken to Dublin to take part in the annual Dublin Rally and managed to get as far as Capel St. Bridge on the Liffey. She travelled also to the Lough Derg Yacht Club in Dromineer each summer, where the O'Briens used her as a home away from home.</p>
 <p>She was one of the original boats involved in the building of the Gortmore Boat Club. Palto Alto and the O'Briens parted company in late 2006 and she is now owned by Dave and Lynda Saunders (Dave's Dad owns 41M)   </p>
 <p><strong>Crew Included-</strong> <br>
 Crews on the companies boats swapped and changed all the time, what we do know about 47M is that in the early 40's John "Pim" Donoghue was in charge (Skipper) with Tony Dunn driving (engineman), Larry Maloney was deckhand and Johnny Codd was greaser.   </p>
 <p>Around 1948 she was with the Barrow men for a while before being tied up. After that two guys called Bruton and Morin had her for one winter. The crew at one time were Tony and Peter Brien and Peter (Peadarl Boland. At another time it was Paddy Day from Athy with Peter Boland and Paddy Addley. Her last Crew were Thomas McGrath with his two sons Larry and Paddy.</p>
-<hr>
-<h3>Earlier Archived Editions (2004–2007 Static Website)</h3>
-<ul>
-<li><a href="https://burked9.github.io/hba/archive/vessels/early-archive-2004-2007/vesselscmcwp347mok/index.html">Cool Metal Clear Water: M (<code>vesselsCMCWp347MOk.htm</code>)</a></li>
-</ul>
-<hr>
-<p><em>Archival Provenance: Preserved from the Heritage Boat Association CMS (<code>Article ID 86</code>), last updated 2011-05-27. <a href="https://web.archive.org/web/20171031000950/http://heritageboatassociation.ie/cms/index.php?option=com_content&amp;task=view&amp;id=86&amp;Itemid=64">View Wayback Machine Snapshot &nearr;</a></em></p>
+
+            <div class="citation-box">
+                <div class="citation-header">
+                    <strong>Cite This Archival Record</strong>
+                    <button type="button" class="btn-copy" onclick="copyCitation()">Copy Citation</button>
+                </div>
+                <p id="citationText">Heritage Boat Association Archive, "47M - Palo Alto - GCC Canal Boat - Dublin 1928" (CMS Record #86, last updated 27 May 2011), preserved from heritageboatassociation.ie via the Internet Archive.</p>
+            </div>
         </div>
-    </article>
+    </div>
+
+    <nav class="prev-next-nav" aria-label="Adjacent vessels">
+        <div class="prev-link">
+            <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/45m/index.html">
+                <span class="pn-dir">&larr; Previous Vessel</span>
+                <span class="pn-title">45M - GCC Canal Boat - Dublin 1928</span>
+            </a>
+        </div>
+        <div class="next-link">
+            <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/48m-cluaine-uaine-bheag/index.html">
+                <span class="pn-dir">Next Vessel &rarr;</span>
+                <span class="pn-title">48M - Cluaine Uaine Bheag - GCC Canal Boat - Dublin 1928</span>
+            </a>
+        </div>
+    </nav>
 </div>
+
+<script>
+function copyCitation() {
+    var txt = document.getElementById('citationText').innerText;
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).then(function() {
+            var btn = document.querySelector('.btn-copy');
+            btn.textContent = 'Copied!';
+            setTimeout(function() { btn.textContent = 'Copy Citation'; }, 1800);
+        });
+    }
+}
+</script>
     </main>
 
     <footer class="site-footer">
-        <div class="l-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <p>&copy; 2001–2026 Heritage Boat Association Archive. Celebrating &amp; Preserving Ireland's Floating Heritage.</p>
-            <a href="https://burked9.github.io/hba/pages/admin.html" style="color: #ccc; text-decoration: none; font-size: 1.2rem;" title="Admin Portal">⚙️</a>
+        <div class="l-container footer-inner">
+            <div>
+                <p class="footer-copy">&copy; 2001–2026 Heritage Boat Association Archive. Original vessel histories &amp; photography credited to HBA members &amp; contributors.</p>
+                <p class="footer-links">
+                    <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/search.html">Full-Text Search</a> &middot;
+                    <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/about.html">About</a>
+                </p>
+            </div>
+            <a href="https://burked9.github.io/hba/pages/admin.html" class="admin-gear" title="Admin Roadmap">⚙️</a>
         </div>
     </footer>
+
+    <script>
+        function toggleMobileNav() {
+            var nav = document.getElementById('mainNav');
+            var btn = document.getElementById('navToggle');
+            var open = nav.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+    </script>
+
     <!-- Lightbox2 JS -->
     <script>
         if (typeof window.jQuery === 'undefined') {
@@ -203,6 +212,17 @@ Crews on the companies boats swapped and changed all the time, what we do know a
         } else {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"><\/script>');
         }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.lightbox) {
+                lightbox.option({
+                    'resizeDuration': 180,
+                    'wrapAround': true,
+                    'fadeDuration': 200
+                });
+            }
+        });
     </script>
 </body>
 

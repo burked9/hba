@@ -4,87 +4,62 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Paradijs Vogel - Dutch Hevelaak - Netherlands 1911 - Heritage Boat Association Archive</title>
-    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=2" />
+    <title>Paradijs Vogel - Dutch Hevelaak - Netherlands 1911 — Heritage Boat Association Archive</title>
+    <meta name="description" content="Built in 1911 as a steel "hevelaak" sailing barge. Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010 Previous Names: "Acht Gebroeders" 1911-1926..." />
+    <meta property="og:site_name" content="Heritage Boat Association Archive" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Paradijs Vogel - Dutch Hevelaak - Netherlands 1911 — Heritage Boat Association Archive" />
+    <meta property="og:description" content="Built in 1911 as a steel "hevelaak" sailing barge. Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010 Previous Names: "Acht Gebroeders" 1911-1926..." />
+    <meta property="og:image" content="https://burked9.github.io/hba/images/vessels/ga982n.jpg" />
+
+    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=3" />
+
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
+
     <!-- Lightbox2 CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
-    <style>
-        :root {
-            --font-main: 'Geist', sans-serif;
-        }
-        body {
-            background-image: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.96)), url('https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        /* Quick Navigation Sidebar */
-        #quick-nav {
-            position: fixed;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 1000;
-        }
-        #quick-nav a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.9);
-            color: #333;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: all 0.2s ease;
-            border: 1px solid #eee;
-        }
-        #quick-nav a:hover {
-            background-color: #333;
-            color: #fff;
-            transform: scale(1.1);
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Floating Quick Navigation Sidebar -->
-    <nav id="quick-nav">
+    <!-- Floating Quick Navigation Sidebar (desktop wide screens only) -->
+    <nav id="quick-nav" aria-label="Quick sections">
         <a href="https://burked9.github.io/hba/" title="Home">Ho</a>
-        <a href="https://burked9.github.io/hba/pages/about.html" title="About">Ab</a>
         <a href="https://burked9.github.io/hba/archive/vessels/index.html" title="All Vessels">Ve</a>
         <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html" title="Grand Canal Boats">GC</a>
         <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html" title="Bye-Trader Boats">BT</a>
         <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html" title="Steam Boats">St</a>
-        <a href="https://burked9.github.io/hba/pages/archive.html" title="Full Archive">Ar</a>
+        <a href="https://burked9.github.io/hba/pages/search.html" title="Search Archive">Sr</a>
+        <a href="https://burked9.github.io/hba/archive/snapshots/index.html" title="Archival Snapshots">Sn</a>
     </nav>
 
-    <div class="l-container">
-        <header class="l-site-head">
-            <a href="https://burked9.github.io/hba/" class="site-title" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
-                <img src="https://burked9.github.io/hba/images/vessels/b-72m.jpg" alt="HBA Logo" style="height: 64px; width: auto; border-radius: 6px; border: 1px solid #ddd;">
-                Heritage Boat Association Archive
+    <!-- Full-Width Canal Navy Header Bar -->
+    <header class="site-header-bar">
+        <div class="l-container l-site-head">
+            <a href="https://burked9.github.io/hba/" class="site-brand">
+                <img src="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="brand-crest">
+                <span class="brand-text">
+                    <span class="brand-title">Heritage Boat Association Archive</span>
+                    <span class="brand-tagline">Ireland's Inland Waterways Floating Heritage</span>
+                </span>
             </a>
 
-            <nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileNav()">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="mainNav" class="main-nav" aria-label="Primary navigation">
                 <ul class="l-navigation">
                     <li><a href="https://burked9.github.io/hba/">Home</a></li>
-                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                     <li class="dropdown">
                         <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="dropbtn">Vessels ▾</a>
                         <div class="dropdown-content">
+                            <a href="https://burked9.github.io/hba/archive/vessels/index.html"><strong>All 11 Categories (105)</strong></a>
+                            <div class="dropdown-divider"></div>
                             <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats (41)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">Bye-Trader Boats (9)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/index.html">Royal Canal Floats (4)</a>
@@ -93,54 +68,67 @@
                             <a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/index.html">Wooden Boats (6)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">Dutch Barges (3)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/other-vessels/index.html">Other Vessels (9)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/index.html">Modern Barges (1)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards &amp; Engines (7)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/boat-photos/index.html">Boat Photo Galleries (5)</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots (2004–2026)</a>
                         </div>
                     </li>
+                    <li><a href="https://burked9.github.io/hba/pages/search.html">Search</a></li>
                     <li><a href="https://burked9.github.io/hba/pages/archive.html">Archive</a></li>
-                    <li><a href="https://burked9.github.io/hba/category/news.html">News & Articles</a></li>
+                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                 </ul>
             </nav>
-        </header>
-    </div>
+        </div>
+    </header>
 
     <main>
-<div class="l-container" style="padding-top: 20px; padding-bottom: 66px;">
-    <article class="page">
-        <header>
-            <h1 class="h1" style="font-size: 2.3rem; margin-bottom: 18px;">Paradijs Vogel - Dutch Hevelaak - Netherlands 1911</h1>
-        </header>
-        <div class="entry-content">
-            <p><a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">&larr; Back to Dutch Motor and Sailing Barges</a> | <a href="https://burked9.github.io/hba/archive/vessels/index.html">&larr; Master Vessels Register</a></p>
-<p><img alt="Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010" src="https://burked9.github.io/hba/images/vessels/event-photos-2010-hba-in-dublin-apr-may-2010-w07-paradijs-arriving-at-gcd-may-2010.jpg">
-<em>Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010</em></p>
-<h3>Technical Details</h3>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Specification</th>
-<th style="text-align: left;">Detail</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>Registration / Name</strong></td>
-<td style="text-align: left;">Paradijs Vogel</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Category</strong></td>
-<td style="text-align: left;">Dutch Motor and Sailing Barges</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Year Built</strong></td>
-<td style="text-align: left;">1911</td>
-</tr>
-</tbody>
-</table>
-<hr>
-<h3>Vessel History</h3>
-<p>Built in 1911 as a steel "hevelaak" sailing barge.</p>
-<p><img alt="Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010" src="https://burked9.github.io/hba/images/vessels/event-photos-2010-hba-in-dublin-apr-may-2010-w07-paradijs-arriving-at-gcd-may-2010.jpg" title="Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010"><br>
-<em>Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010</em></p>
+<div class="l-container page-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://burked9.github.io/hba/">Home</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">Dutch Motor and Sailing Barges</a> &rsaquo;
+        <span>Paradijs Vogel</span>
+    </nav>
+
+    <header class="vessel-page-header">
+        <div class="vessel-title-row">
+            <h1 class="vessel-h1">Paradijs Vogel - Dutch Hevelaak - Netherlands 1911</h1>
+            <div class="vessel-badges">
+<span class="pill-navy">Dutch Motor and Sailing Barges</span><span class="pill-slate">Built 1911</span>            </div>
+        </div>
+
+    </header>
+
+
+    <div class="vessel-detail-layout">
+        <aside class="vessel-infobox">
+            <figure class="infobox-hero">
+                <a href="https://burked9.github.io/hba/images/vessels/ga982n.jpg" data-lightbox="vessel-paradijs-vogel" data-title="Paradijs Vogel - Dutch Hevelaak - Netherlands 1911">
+                    <img src="https://burked9.github.io/hba/images/thumbs/ga982n.jpg" alt="Paradijs Vogel - Dutch Hevelaak - Netherlands 1911" />
+                </a>
+<figcaption>Paradijs Vogel - Dutch Hevelaak - Netherlands 1911</figcaption>            </figure>
+
+            <div class="infobox-section">
+                <h2 class="infobox-heading">Technical Specifications</h2>
+                <dl class="specs-dl">
+<dt>Registration</dt><dd>Paradijs Vogel</dd><dt>Year Built</dt><dd>1911</dd><dt>Construction</dt><dd>Steel</dd><dt>Engine</dt><dd>Mercedes OM352</dd>                </dl>
+            </div>
+
+            <div class="infobox-provenance">
+                <h3>Archival Provenance</h3>
+                <p>Recorded: <strong>21 Mar 2010</strong><br>Last Updated: <strong>05 Jun 2011</strong></p>
+                <p><a href="https://web.archive.org/web/20171031003256/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=287&Itemid=64" target="_blank" rel="noopener">View Wayback Snapshot &nearr;</a></p>
+            </div>
+        </aside>
+
+        <div class="vessel-narrative entry-content">
+            <p>Built in 1911 as a steel "hevelaak" sailing barge.</p>
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/event-photos-2010-hba-in-dublin-apr-may-2010-w07-paradijs-arriving-at-gcd-may-2010.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title="Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010"><img src="https://burked9.github.io/hba/images/vessels/event-photos-2010-hba-in-dublin-apr-may-2010-w07-paradijs-arriving-at-gcd-may-2010.jpg" alt="Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010" loading="lazy" /></a><figcaption>Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010</figcaption></figure>
+</div>
+
 <p>Previous Names:</p>
 <p>"Acht Gebroeders" 1911-1926</p>
 <p>"Disponible" 1926-?</p>
@@ -148,11 +136,11 @@
 <p>"Johannes" ?-1990</p>
 <p>"Paradijs Vogel" 1990-</p>
 <p>Along the hull, just below the front of the wheel house, “GA982N” is stamped into the steel plate, together with loading marks. With this number the Maritiem Museum in Rotterdam and the Kadaster (Dutch Land Registry) were able to unlock the earliest history of the barge.</p>
-<p><img alt="" src="https://burked9.github.io/hba/images/vessels/ga982n.jpg"></p>
 <p>The Tonnage Certificate Register, courtesy of the Maritiem Museum, Rotterdam</p>
 <p>The Maritiem Museum used GA982N to identify the boat's first owner as Johannes Möllers who named it 'Acht Gebroeders' or “Eight Brothers”. Officially, its dimensions were 15,94m x 3,46 m (30,959 kg).</p>
 <p>From that basic information the Kadaster (Dutch Land Registry) records identified a barge of that name and owner registered in Leiden on the 8th of July 1911 as “749 Leiden 1911”. It was built by De Bock en Meijer in Leimuiden, a small village 30km from Gouda: they are still in business today building boats. GA982N is described as the "tonnage certificate number".</p>
-<p><img alt="" src="https://burked9.github.io/hba/images/vessels/800px-stevenaak.jpg"></p>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/800px-stevenaak.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="https://burked9.github.io/hba/images/vessels/800px-stevenaak.jpg" alt="" loading="lazy" /></a></figure>
+
 <p>Drawing of how the steel plates curve at the stern and bow on a typical hevelaak, courtesy of the Maritiem Museum, Rotterdam</p>
 <p>Holland’s long shipbuilding tradition can be seen in its construction: timber had given way to cast iron and steel in turn but the traditional “longship” shape persisted, a distinctly different shape to Irish heritage boats. This is a steel hevelaak, meaning the steel plates of the hull curve round to be joined on a triangular plate at the bow and stern, all riveted and welded to steel ribs.</p>
 <p>A long counter-weighted mast (for passing under low bridges) would have carried the sails until an engine was fitted later in its life. Long teardrop-shaped “leeboards” of timber on both sides of the hull acted as retractable keels to provide essential stability.</p>
@@ -162,32 +150,85 @@
 <p>Such gaps are not unusual with these Dutch boats because they only had to be registered if there was a mortgage: it was a point of pride not to be registered.</p>
 <p>However, there are clues to its life. The rolled corners of the steel superstructure suggest that it was converted to a houseboat in the 1970s. The history picks up again in 1990 when it was registered as "Loekie ex Johannes” by Gezina van der Leeuw and Henk Louis Los of Leeuwarden in northern Holland; there's still a small brass nameplate of theirs on the boat.</p>
 <p>In 1998 it passed to Mr &amp; Mrs Kaminga who re-named it “Paradijs Vogel” and lived on it until it left the Netherlands and was de-registered in 2004.</p>
-<p><img alt="" src="https://burked9.github.io/hba/images/vessels/paradisevogel-003.jpg"></p>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/paradisevogel-003.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="https://burked9.github.io/hba/images/vessels/paradisevogel-003.jpg" alt="" loading="lazy" /></a></figure>
+
 <p>Paradijs Vogel in dry dock at Rooskey awaiting survey in 2004</p>
 <p>Since arriving in Ireland the superstructure has been extended to provide a new master cabin in the bow and the interior has been completely refurbished by Irish craftsmen for the Macfarlane family. A penknife with "Kaminga" carved on it was found in the bilge under the engine when it was removed for complete overhaul in 2008.</p>
-<p><img alt="" src="https://burked9.github.io/hba/images/vessels/dscn0951.jpg"></p>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/dscn0951.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="https://burked9.github.io/hba/images/vessels/dscn0951.jpg" alt="" loading="lazy" /></a></figure>
+
 <p>The extension to the superstructure</p>
-<p><img alt="" src="https://burked9.github.io/hba/images/vessels/dscn0976.jpg"></p>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/dscn0976.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="https://burked9.github.io/hba/images/vessels/dscn0976.jpg" alt="" loading="lazy" /></a></figure>
+
 <p>New portholes and roof hatch</p>
-<p><img alt="" src="https://burked9.github.io/hba/images/vessels/dscn1356.jpg"></p>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/dscn1356.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="https://burked9.github.io/hba/images/vessels/dscn1356.jpg" alt="" loading="lazy" /></a></figure>
+
 <p>The gutted interior for a major refit in 2007</p>
 <p>"Paradijs" is powered by a 1970s-vintage 6 cylinder 5.8ltr Mercedes OM352 diesel providing approx 120HP. Fuel capacity is 400ltrs of diesel for the engine, 80ltrs of kerosene for the central heating stove and drinking water capacity is 400ltrs. The hull has been over-plated wherever a century of wear required it.</p>
-<p><img alt="" src="https://burked9.github.io/hba/images/vessels/dscf0625-1.jpg"></p>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/dscf0625-1.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="https://burked9.github.io/hba/images/vessels/dscf0625-1.jpg" alt="" loading="lazy" /></a></figure>
+
 <p>Paradijs is 16m long by 3.5m wide by 0.8m, approx 29 tons with a max speed of 18kph.</p>
 <p>Today “Paradijs Vogel” (Bird of Paradise) is a leisure boat cruising the inland waterways of Ireland.</p>
-<hr>
-<p><em>Archival Provenance: Preserved from the Heritage Boat Association CMS (<code>Article ID 287</code>), last updated 2011-06-05. <a href="https://web.archive.org/web/20171031003256/http://heritageboatassociation.ie/cms/index.php?option=com_content&amp;task=view&amp;id=287&amp;Itemid=64">View Wayback Machine Snapshot &nearr;</a></em></p>
+
+            <div class="citation-box">
+                <div class="citation-header">
+                    <strong>Cite This Archival Record</strong>
+                    <button type="button" class="btn-copy" onclick="copyCitation()">Copy Citation</button>
+                </div>
+                <p id="citationText">Heritage Boat Association Archive, "Paradijs Vogel - Dutch Hevelaak - Netherlands 1911" (CMS Record #287, last updated 05 June 2011), preserved from heritageboatassociation.ie via the Internet Archive.</p>
+            </div>
         </div>
-    </article>
+    </div>
+
+    <nav class="prev-next-nav" aria-label="Adjacent vessels">
+        <div class="prev-link">
+            <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/nieuwe-zorgen-skutsje-tjalk-netherlands-1904/index.html">
+                <span class="pn-dir">&larr; Previous Vessel</span>
+                <span class="pn-title">Nieuwe Zorgen - Skutsje Tjalk - Netherlands - 1904</span>
+            </a>
+        </div>
+        <div class="next-link">
+        </div>
+    </nav>
 </div>
+
+<script>
+function copyCitation() {
+    var txt = document.getElementById('citationText').innerText;
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).then(function() {
+            var btn = document.querySelector('.btn-copy');
+            btn.textContent = 'Copied!';
+            setTimeout(function() { btn.textContent = 'Copy Citation'; }, 1800);
+        });
+    }
+}
+</script>
     </main>
 
     <footer class="site-footer">
-        <div class="l-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <p>&copy; 2001–2026 Heritage Boat Association Archive. Celebrating &amp; Preserving Ireland's Floating Heritage.</p>
-            <a href="https://burked9.github.io/hba/pages/admin.html" style="color: #ccc; text-decoration: none; font-size: 1.2rem;" title="Admin Portal">⚙️</a>
+        <div class="l-container footer-inner">
+            <div>
+                <p class="footer-copy">&copy; 2001–2026 Heritage Boat Association Archive. Original vessel histories &amp; photography credited to HBA members &amp; contributors.</p>
+                <p class="footer-links">
+                    <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/search.html">Full-Text Search</a> &middot;
+                    <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/about.html">About</a>
+                </p>
+            </div>
+            <a href="https://burked9.github.io/hba/pages/admin.html" class="admin-gear" title="Admin Roadmap">⚙️</a>
         </div>
     </footer>
+
+    <script>
+        function toggleMobileNav() {
+            var nav = document.getElementById('mainNav');
+            var btn = document.getElementById('navToggle');
+            var open = nav.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+    </script>
+
     <!-- Lightbox2 JS -->
     <script>
         if (typeof window.jQuery === 'undefined') {
@@ -195,6 +236,17 @@
         } else {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"><\/script>');
         }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.lightbox) {
+                lightbox.option({
+                    'resizeDuration': 180,
+                    'wrapAround': true,
+                    'fadeDuration': 200
+                });
+            }
+        });
     </script>
 </body>
 

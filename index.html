@@ -5,86 +5,61 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Heritage Boat Association Archive</title>
-    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=2" />
+    <meta name="description" content="Digital preservation archive of the Heritage Boat Association: historic Irish inland waterways vessels, Grand Canal M-Boats, Bye-Traders, Royal Canal Floats, Steamers, and Horse Boats." />
+    <meta property="og:site_name" content="Heritage Boat Association Archive" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Heritage Boat Association Archive" />
+    <meta property="og:description" content="Digital preservation archive of Ireland's historic inland waterways vessels compiled by the Heritage Boat Association." />
+    <meta property="og:image" content="https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg" />
+
+    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=3" />
+
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
+
     <!-- Lightbox2 CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
-    <style>
-        :root {
-            --font-main: 'Geist', sans-serif;
-        }
-        body {
-            background-image: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.96)), url('https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        /* Quick Navigation Sidebar */
-        #quick-nav {
-            position: fixed;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 1000;
-        }
-        #quick-nav a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.9);
-            color: #333;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: all 0.2s ease;
-            border: 1px solid #eee;
-        }
-        #quick-nav a:hover {
-            background-color: #333;
-            color: #fff;
-            transform: scale(1.1);
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Floating Quick Navigation Sidebar -->
-    <nav id="quick-nav">
+    <!-- Floating Quick Navigation Sidebar (desktop wide screens only) -->
+    <nav id="quick-nav" aria-label="Quick sections">
         <a href="https://burked9.github.io/hba/" title="Home">Ho</a>
-        <a href="https://burked9.github.io/hba/pages/about.html" title="About">Ab</a>
         <a href="https://burked9.github.io/hba/archive/vessels/index.html" title="All Vessels">Ve</a>
         <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html" title="Grand Canal Boats">GC</a>
         <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html" title="Bye-Trader Boats">BT</a>
         <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html" title="Steam Boats">St</a>
-        <a href="https://burked9.github.io/hba/pages/archive.html" title="Full Archive">Ar</a>
+        <a href="https://burked9.github.io/hba/pages/search.html" title="Search Archive">Sr</a>
+        <a href="https://burked9.github.io/hba/archive/snapshots/index.html" title="Archival Snapshots">Sn</a>
     </nav>
 
-    <div class="l-container">
-        <header class="l-site-head">
-            <a href="https://burked9.github.io/hba/" class="site-title" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
-                <img src="https://burked9.github.io/hba/images/vessels/b-72m.jpg" alt="HBA Logo" style="height: 64px; width: auto; border-radius: 6px; border: 1px solid #ddd;">
-                Heritage Boat Association Archive
+    <!-- Full-Width Canal Navy Header Bar -->
+    <header class="site-header-bar">
+        <div class="l-container l-site-head">
+            <a href="https://burked9.github.io/hba/" class="site-brand">
+                <img src="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="brand-crest">
+                <span class="brand-text">
+                    <span class="brand-title">Heritage Boat Association Archive</span>
+                    <span class="brand-tagline">Ireland's Inland Waterways Floating Heritage</span>
+                </span>
             </a>
 
-            <nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileNav()">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="mainNav" class="main-nav" aria-label="Primary navigation">
                 <ul class="l-navigation">
                     <li><a href="https://burked9.github.io/hba/">Home</a></li>
-                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                     <li class="dropdown">
                         <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="dropbtn">Vessels ▾</a>
                         <div class="dropdown-content">
+                            <a href="https://burked9.github.io/hba/archive/vessels/index.html"><strong>All 11 Categories (105)</strong></a>
+                            <div class="dropdown-divider"></div>
                             <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats (41)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">Bye-Trader Boats (9)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/index.html">Royal Canal Floats (4)</a>
@@ -93,989 +68,1002 @@
                             <a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/index.html">Wooden Boats (6)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">Dutch Barges (3)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/other-vessels/index.html">Other Vessels (9)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/index.html">Modern Barges (1)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards &amp; Engines (7)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/boat-photos/index.html">Boat Photo Galleries (5)</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots (2004–2026)</a>
                         </div>
                     </li>
+                    <li><a href="https://burked9.github.io/hba/pages/search.html">Search</a></li>
                     <li><a href="https://burked9.github.io/hba/pages/archive.html">Archive</a></li>
-                    <li><a href="https://burked9.github.io/hba/category/news.html">News & Articles</a></li>
+                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                 </ul>
             </nav>
-        </header>
-    </div>
+        </div>
+    </header>
 
     <main>
-<style>
-/* Full width override for the homepage */
-main {
-    max-width: 100% !important;
-    margin: 0 !important;
-    padding: 0 !important;
-}
-
-/* Hero Section */
-.hero-section {
-    position: relative;
-    width: 100%;
-    min-height: 75vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    background: transparent;
-    padding: 60px 20px;
-}
-
-.hero-content {
-    max-width: 960px;
-    margin: 0 auto;
-    z-index: 2;
-}
-
-.hero-avatar img {
-    max-width: 280px;
-    border-radius: 10px;
-    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
-    margin-bottom: 20px;
-}
-
-.hero-title {
-    font-size: 2.5rem;
-    font-weight: 800;
-    color: #111;
-    margin-bottom: 20px;
-}
-
-.hero-subtitle {
-    font-size: 1.2rem;
-    color: #333;
-    line-height: 1.6;
-    margin-bottom: 40px;
-}
-
-/* 4-Widget Archive Row */
-.archive-widget-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-.widget-card {
-    flex: 1 1 200px;
-    background: #fff;
-    border: 1px solid #eaeaea;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-    text-decoration: none !important;
-    color: inherit;
-    display: flex;
-    flex-direction: column;
-}
-
-.widget-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-}
-
-.widget-card img {
-    width: 100%;
-    height: 140px;
-    object-fit: cover;
-    border-bottom: 1px solid #eaeaea;
-}
-
-.widget-content {
-    padding: 15px;
-    text-align: center;
-}
-
-.widget-content h3 {
-    margin: 0 0 5px 0;
-    font-size: 1.2rem;
-    color: #222;
-}
-.widget-content p {
-    margin: 0;
-    font-size: 0.9rem;
-    color: #666;
-}
-
-/* Vintage Vessels Roll-Call Table Section */
-.vessels-register-section {
-    width: 100%;
-    background-color: #fcf9f2;
-    padding: 80px 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    border-top: 2px solid #eaddcf;
-}
-.vintage-title {
-    font-family: "Georgia", serif;
-    font-size: 2.5rem;
-    color: #4a3f35;
-    margin-bottom: 30px;
-    text-align: center;
-    font-style: italic;
-    border-bottom: 1px solid #d4c4b7;
-    padding-bottom: 10px;
-}
-.vintage-table-container {
-    width: 100%;
-    max-width: 980px;
-    max-height: 550px;
-    overflow-y: auto;
-    border: 1px solid #d4c4b7;
-    border-radius: 4px;
-    background: #fffdf9;
-    box-shadow: inset 0 0 20px rgba(139, 115, 85, 0.1);
-    padding: 20px;
-    scrollbar-width: thin;
-    scrollbar-color: #d4c4b7 #fffdf9;
-}
-.vintage-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-family: "Georgia", serif;
-    color: #5c4d40;
-    font-size: 1.05rem;
-}
-.vintage-table th {
-    text-align: left;
-    padding: 12px 8px;
-    border-bottom: 2px solid #d4c4b7;
-    font-weight: bold;
-    color: #3b3129;
-    position: sticky;
-    top: -20px;
-    background: #fffdf9;
-}
-.vintage-table td {
-    padding: 10px 8px;
-    border-bottom: 1px dashed #eaddcf;
-}
-.vintage-table tr:hover td {
-    background-color: #f7f0e6;
-}
-</style>
-
 <section class="hero-section">
-    <div class="hero-content">
-        <div class="hero-avatar">
-            <img src="https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg" alt="Heritage Boat Association Barge Line Up">
+    <div class="l-container hero-content">
+        <div class="hero-crest-wrap">
+            <img src="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="hero-crest">
         </div>
         <h1 class="hero-title">The Heritage Boat Association Archive</h1>
         <p class="hero-subtitle">
-            Protecting, promoting, and celebrating the floating heritage of the inland waterways of Ireland. Explore the complete historical register of Grand Canal M-Boats, Bye-Traders, Royal Canal Floats, Steamers, and Horse Boats.
+            Preserving the histories, technical records, crew recollections, and photographs of Ireland's historic inland waterways craft — from Grand Canal M-Boats and Bye-Traders to Royal Canal Floats, Steamers, and Horse Boats.
         </p>
-        
+
+        <div class="hero-actions">
+            <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="btn-primary">Browse All 105 Vessels</a>
+            <a href="https://burked9.github.io/hba/pages/search.html" class="btn-secondary">Full-Text Search</a>
+        </div>
+
         <div class="archive-widget-row">
-            <!-- Grand Canal Boats Widget -->
             <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html" class="widget-card">
-                <img src="https://burked9.github.io/hba/images/vessels/b-72m.jpg" alt="Grand Canal Boats">
+                <img src="https://burked9.github.io/hba/images/thumbs/b-72m.jpg" alt="Grand Canal Boats" loading="lazy">
                 <div class="widget-content">
                     <h3>Grand Canal Boats</h3>
-                    <p>41 Historic M-Boats</p>
+                    <p>41 Historic M-Boats (31M–79M)</p>
                 </div>
             </a>
 
-            <!-- Bye-Trader & Horse Boats Widget -->
             <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html" class="widget-card">
-                <img src="https://burked9.github.io/hba/images/vessels/34b.jpg" alt="Bye-Trader Boats">
+                <img src="https://burked9.github.io/hba/images/thumbs/34b.jpg" alt="Bye-Trader Boats" loading="lazy">
                 <div class="widget-content">
                     <h3>Bye-Trader Boats</h3>
-                    <p>Trading &amp; Hack Boats</p>
+                    <p>9 Trading &amp; Hack Boats</p>
                 </div>
             </a>
 
-            <!-- Steam & Royal Canal Floats Widget -->
             <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html" class="widget-card">
-                <img src="https://burked9.github.io/hba/images/vessels/15and16.jpg" alt="Steam Boats & Floats">
+                <img src="https://burked9.github.io/hba/images/thumbs/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg" alt="Steam Boats" loading="lazy">
                 <div class="widget-content">
-                    <h3>Steam &amp; Floats</h3>
-                    <p>Steamers, Tugs &amp; Lighters</p>
+                    <h3>Steam Boats</h3>
+                    <p>10 Steamers, Tugs &amp; Barges</p>
                 </div>
             </a>
 
-            <!-- Full Vessels Register Widget -->
-            <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="widget-card">
-                <img src="https://burked9.github.io/hba/images/vessels/61m.jpg" alt="All Vessels">
+            <a href="https://burked9.github.io/hba/archive/vessels/horse-boats/index.html" class="widget-card">
+                <img src="https://burked9.github.io/hba/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-enterprize-mc-cutcheon.jpg" alt="Horse Boats" loading="lazy">
                 <div class="widget-content">
-                    <h3>All 11 Categories</h3>
-                    <p>Complete Vessels Register</p>
+                    <h3>Horse Boats</h3>
+                    <p>10 Horse Boats &amp; Lighters</p>
                 </div>
             </a>
         </div>
     </div>
 </section>
 
-<!-- Roll Call of Heritage Vessels Section -->
+<!-- Searchable Master Roll Call of Heritage Vessels -->
 <section class="vessels-register-section">
-    <h2 class="vintage-title">The Roll Call of Heritage Vessels (105 Entries)</h2>
-    <div class="vintage-table-container">
-<table class="vintage-table" style="width:100%">
+    <div class="l-container">
+        <div class="section-header-row">
+            <div>
+                <h2 class="section-heading">Master Roll Call of Heritage Vessels</h2>
+                <p class="section-sub">Filter all 105 archived vessels, boatyards, and photo collections instantaneously by hull number, name, builder, year, or engine.</p>
+            </div>
+            <span id="rollCallCount" class="filter-count">Showing 105 of 105</span>
+        </div>
+
+        <div class="filter-bar">
+            <input type="search" id="rollCallSearch" class="search-input" placeholder="Search hull number (e.g. 61M), boat name (e.g. Murrough), builder, year, or engine (e.g. Bolinder)..." oninput="filterRollCall()" />
+            <select id="rollCallCategory" class="category-select" onchange="filterRollCall()" aria-label="Filter by vessel category">
+                <option value="">All 11 Categories</option>
+                <option value="Grand Canal Boats">Grand Canal Boats (41)</option>
+                <option value="Bye-Trader Boats">Bye-Trader Boats (9)</option>
+                <option value="Royal Canal Floats">Royal Canal Floats (4)</option>
+                <option value="Steam Boats">Steam Boats (10)</option>
+                <option value="Horse Boats">Horse Boats (10)</option>
+                <option value="Wooden Barges and Boats">Wooden Barges and Boats (6)</option>
+                <option value="Dutch Motor and Sailing Barges">Dutch Motor and Sailing Barges (3)</option>
+                <option value="Other Vessels">Other Vessels (9)</option>
+                <option value="Modern Barges and Boats">Modern Barges and Boats (1)</option>
+                <option value="Boatyards, Boatbuilders and Engines">Boatyards, Boatbuilders and Engines (7)</option>
+                <option value="Boat Photos">Boat Photos (5)</option>
+            </select>
+        </div>
+
+        <div class="register-table-wrap">
+<table class="register-table" id="vesselsRegisterTable">
         <thead>
             <tr>
-                <th style="text-align: left;">Vessel</th>
-                <th style="text-align: left;">Full Title</th>
-                <th style="text-align: left;">Category</th>
-                <th style="text-align: left;">Year</th>
-                <th style="text-align: left;">Builder</th>
+                <th>Vessel</th>
+                <th>Full Title &amp; History</th>
+                <th>Category</th>
+                <th>Year</th>
+                <th>Builder</th>
+                <th>Engine</th>
             </tr>
         </thead>
         <tbody>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/79m/index.html">79M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/79m/index.html">79M - GCC Canal Boat - Dublin 1939</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1939</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/77m/index.html">77M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/77m/index.html">77M - GCC Canal Boat - Dublin 1937</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1937</td>
-                <td>Ringsend Dockyard Company</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/41m/index.html">41M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/41m/index.html">41M - GCC Canal Boat - Dublin 1927</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1927</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/32e/index.html">32E</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/32e/index.html">32E - GCC Canal Boat - Dublin 1926</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1926</td>
-                <td>Ross & Walpole</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/34m-whistler/index.html">34M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/34m-whistler/index.html">34M - Whistler - GCC Canal Boat - Dublin 1926</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1926</td>
-                <td>Ringsend Dockyard Company</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/31m/index.html">31M</a></strong></td>
+            <tr data-category="Grand Canal Boats" data-search="31m 31m - gcc canal boat - dublin 1925 grand canal boats 1925 ringsend dockyard company bolinder e type 15hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/31m/index.html">31M</a></strong></td>
                 <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/31m/index.html">31M - GCC Canal Boat - Dublin 1925</a></td>
-                <td>Grand Canal Boats</td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
                 <td>1925</td>
                 <td>Ringsend Dockyard Company</td>
+                <td>Bolinder E Type 15HP</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/36m/index.html">36M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/36m/index.html">36M - GCC Canal Boat - Dublin 1927</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1927</td>
+            <tr data-category="Grand Canal Boats" data-search="32e 32e - gcc canal boat - dublin 1926 grand canal boats 1926 ross &amp; walpole bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/32e/index.html">32E</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/32e/index.html">32E - GCC Canal Boat - Dublin 1926</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1926</td>
+                <td>Ross &amp; Walpole</td>
+                <td>Bolinder</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="34m 34m - whistler - gcc canal boat - dublin 1926 grand canal boats 1926 ringsend dockyard company bolinder e type 15hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/34m-whistler/index.html">34M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/34m-whistler/index.html">34M - Whistler - GCC Canal Boat - Dublin 1926</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1926</td>
                 <td>Ringsend Dockyard Company</td>
+                <td>Bolinder E Type 15HP</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/75m/index.html">75M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/75m/index.html">75M - GCC Canal Boat - Dublin 1937</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1937</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/74m/index.html">74M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/74m/index.html">74M - GCC Canal Boat - Dublin 1936</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1936</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/73m-the-millicent/index.html">73M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/73m-the-millicent/index.html">73M - The Millicent - GCC Canal Boat - Dublin 1936</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1936</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/72m/index.html">72M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/72m/index.html">72M - GCC Canal Boat - Dublin 1936</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1936</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/71m/index.html">71M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/71m/index.html">71M - GCC Canal Boat - Dublin 1936</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1936</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/70m-lady-avalon/index.html">70M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/70m-lady-avalon/index.html">70M - Lady Avalon - GCC Canal Boat - Dublin 1936</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1936</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/68m-the-lora-marie/index.html">68M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/68m-the-lora-marie/index.html">68M - The Lora Marie - GCC Canal Boat - Dublin 1936</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1936</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/66m-bishop-whelan/index.html">66M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/66m-bishop-whelan/index.html">66M - Bishop Whelan - GCC Canal Boat - Dublin 1936</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1936</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/63m/index.html">63M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/63m/index.html">63M - GCC Canal Boat - Dublin 1930</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1930</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/62m/index.html">62M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/62m/index.html">62M - GCC Canal Boat - Dublin 1929</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1929</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/60m-eureka/index.html">60M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/60m-eureka/index.html">60M - Eureka - GCC Canal Boat - Dublin 1929</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1929</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/59m-countess-corinne/index.html">59M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/59m-countess-corinne/index.html">59M - Countess Corinne - GCC Canal Boat - Dublin 1929</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1929</td>
-                <td>Vickers (Ireland)</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/43m/index.html">43M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/43m/index.html">43M - GCC Canal Boat - Dublin 1928</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1928</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/44m-sandpiper/index.html">44M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/44m-sandpiper/index.html">44M - Sandpiper - GCC Canal Boat - Dublin 1928</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1928</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/47m-palo-alto/index.html">47M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/47m-palo-alto/index.html">47M - Palo Alto - GCC Canal Boat - Dublin 1928</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1928</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/48m-cluaine-uaine-bheag/index.html">48M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/48m-cluaine-uaine-bheag/index.html">48M - Cluaine Uaine Bheag - GCC Canal Boat - Dublin 1928</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1928</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/49m-ye-iron-lung/index.html">49M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/49m-ye-iron-lung/index.html">49M - Ye Iron Lung - GCC Canal Boat - Dublin 1928</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1928</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/52m-the-eustace/index.html">52M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/52m-the-eustace/index.html">52M - The Eustace - GCC Canal Boat - Dublin 1928</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1928</td>
-                <td>Vickers (Ireland) Ltd.</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/56m/index.html">56M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/56m/index.html">56M - GCC Canal Boat - Dublin 1928</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1928</td>
-                <td>Vickers ( Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/54m-aiseiri/index.html">54M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/54m-aiseiri/index.html">54M - Aiseiri - GCC Canal Boat - Dublin 1928</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1928</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/57m-maid-of-allen/index.html">57M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/57m-maid-of-allen/index.html">57M - Maid of Allen - GCC Canal Boat - Dublin 1928</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1928</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/58m/index.html">58M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/58m/index.html">58M - GCC Canal Boat - Dublin 1929</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1929</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/69m-mason-s-boat/index.html">69M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/69m-mason-s-boat/index.html">69M - Mason's Boat - GCC Canal Boat - Dublin 1936</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1936</td>
-                <td>Vickers (Ireland) Ltd.</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/78m/index.html">78M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/78m/index.html">78M - GCC Canal Boat - Dublin 1939</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1939</td>
-                <td>Ringsend Dockyard Company</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/67m-seano/index.html">67M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/67m-seano/index.html">67M - Seano - GCC Canal Boat - Dublin 1936</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1936</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/51m-carpenters-boat/index.html">51M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/51m-carpenters-boat/index.html">51M - Carpenters Boat - GCC Canal Boat - Dublin 1928</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1928</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/42m/index.html">42M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/42m/index.html">42M - GCC Canal Boat - Dublin 1928</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1928</td>
-                <td>Vickers (Ireland) Ltd</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/40m-sequoia/index.html">40M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/40m-sequoia/index.html">40M - Sequoia - GCC Canal Boat - Dublin 1927</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1927</td>
-                <td>Vickers</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/76m/index.html">76M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/76m/index.html">76M - GCC Canal Boat - Dublin 1937</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1937</td>
-                <td>Ringsend Dockyard Company for Grand Canal Company</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/39m-caoife/index.html">39M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/39m-caoife/index.html">39M - Caoife - GCC Canal Boat - Dublin 1927</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1927</td>
-                <td>Ringsend Dockyard Company</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/35m/index.html">35M</a></strong></td>
+            <tr data-category="Grand Canal Boats" data-search="35m 35m - gcc canal boat - dublin 1926 grand canal boats 1926 mcmillans for grand canal company originally fitted with a bolinder current engine purchased from a fisheries boat in killybegs and rebuilt in 1993 - ford 120hp k series 6 cylinder diesel.">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/35m/index.html">35M</a></strong></td>
                 <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/35m/index.html">35M - GCC Canal Boat - Dublin 1926</a></td>
-                <td>Grand Canal Boats</td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
                 <td>1926</td>
                 <td>McMillans for Grand Canal Company</td>
+                <td>Originally fitted with a Bolinder Current engine purchased from a fisheries boat in Killybegs and rebuilt in 1993 - Ford 120hp K Series 6 cylinder diesel.</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/45m/index.html">45M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/45m/index.html">45M - GCC Canal Boat - Dublin 1928</a></td>
-                <td>Grand Canal Boats</td>
+            <tr data-category="Grand Canal Boats" data-search="36m 36m - gcc canal boat - dublin 1927 grand canal boats 1927 ringsend dockyard company bolinder / ford d">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/36m/index.html">36M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/36m/index.html">36M - GCC Canal Boat - Dublin 1927</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1927</td>
+                <td>Ringsend Dockyard Company</td>
+                <td>Bolinder / Ford D</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="39m 39m - caoife - gcc canal boat - dublin 1927 grand canal boats 1927 ringsend dockyard company bolinder e type, 15 hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/39m-caoife/index.html">39M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/39m-caoife/index.html">39M - Caoife - GCC Canal Boat - Dublin 1927</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1927</td>
+                <td>Ringsend Dockyard Company</td>
+                <td>Bolinder E Type, 15 HP</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="40m 40m - sequoia - gcc canal boat - dublin 1927 grand canal boats 1927 vickers bolinder / ailsa craig">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/40m-sequoia/index.html">40M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/40m-sequoia/index.html">40M - Sequoia - GCC Canal Boat - Dublin 1927</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1927</td>
+                <td>Vickers</td>
+                <td>Bolinder / Ailsa Craig</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="41m 41m - gcc canal boat - dublin 1927 grand canal boats 1927  leyland">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/41m/index.html">41M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/41m/index.html">41M - GCC Canal Boat - Dublin 1927</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1927</td>
+                <td>—</td>
+                <td>Leyland</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="42m 42m - gcc canal boat - dublin 1928 grand canal boats 1928 vickers (ireland) ltd bolinder e type, 15 hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/42m/index.html">42M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/42m/index.html">42M - GCC Canal Boat - Dublin 1928</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
                 <td>1928</td>
                 <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/50m-venus/index.html">50M</a></strong></td>
+            <tr data-category="Grand Canal Boats" data-search="43m 43m - gcc canal boat - dublin 1928 grand canal boats 1928 vickers (ireland) ltd bolinder e type, 15 hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/43m/index.html">43M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/43m/index.html">43M - GCC Canal Boat - Dublin 1928</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1928</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="44m 44m - sandpiper - gcc canal boat - dublin 1928 grand canal boats 1928 vickers (ireland) ltd bolinder e type, 15 hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/44m-sandpiper/index.html">44M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/44m-sandpiper/index.html">44M - Sandpiper - GCC Canal Boat - Dublin 1928</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1928</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="45m 45m - gcc canal boat - dublin 1928 grand canal boats 1928 vickers (ireland) ltd bolinder e type 15 hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/45m/index.html">45M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/45m/index.html">45M - GCC Canal Boat - Dublin 1928</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1928</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type 15 HP</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="47m 47m - palo alto - gcc canal boat - dublin 1928 grand canal boats 1928 vickers (ireland) ltd bolinder e type, 15 hp ford 80hp 6cyl water cooled">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/47m-palo-alto/index.html">47M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/47m-palo-alto/index.html">47M - Palo Alto - GCC Canal Boat - Dublin 1928</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1928</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP Ford 80hp 6Cyl Water Cooled</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="48m 48m - cluaine uaine bheag - gcc canal boat - dublin 1928 grand canal boats 1928 vickers (ireland) ltd bolinder e type, 15 hp ford mermaid melody ii 4 cyl diesel">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/48m-cluaine-uaine-bheag/index.html">48M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/48m-cluaine-uaine-bheag/index.html">48M - Cluaine Uaine Bheag - GCC Canal Boat - Dublin 1928</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1928</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP Ford Mermaid Melody II 4 Cyl Diesel</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="49m 49m - ye iron lung - gcc canal boat - dublin 1928 grand canal boats 1928 vickers (ireland) ltd bolinder e type, 15 hp atlantic marine engine bmc 6cyl diesel">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/49m-ye-iron-lung/index.html">49M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/49m-ye-iron-lung/index.html">49M - Ye Iron Lung - GCC Canal Boat - Dublin 1928</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1928</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP Atlantic Marine Engine BMC 6Cyl Diesel</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="50m 50m - venus - gcc canal boat - dublin 1928 grand canal boats 1928 vickers (ireland) ltd. bolinder e type, 15 hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/50m-venus/index.html">50M</a></strong></td>
                 <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/50m-venus/index.html">50M - Venus - GCC Canal Boat - Dublin 1928</a></td>
-                <td>Grand Canal Boats</td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
                 <td>1928</td>
                 <td>Vickers (Ireland) Ltd.</td>
+                <td>Bolinder E Type, 15 HP</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/61m-an-murrough/index.html">61M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/61m-an-murrough/index.html">61M - An Murrough - GCC Canal Boat - Dublin 1929</a></td>
-                <td>Grand Canal Boats</td>
-                <td>1929</td>
-                <td>Ringsend Dockyard Company</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/4b/index.html">4B</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/4b/index.html">4B - Bye Trader - Portadown 1912</a></td>
-                <td>Bye-Trader Boats</td>
-                <td>1912</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/96e-the-enterprise/index.html">96E</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/96e-the-enterprise/index.html">96E - The Enterprise - Bye Trader - Dublin 1922</a></td>
-                <td>Bye-Trader Boats</td>
-                <td>1922</td>
-                <td>Ringsend Dockyard Co.</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/118b/index.html">118B</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/118b/index.html">118B - Bye Trader - Dublin 1939</a></td>
-                <td>Bye-Trader Boats</td>
-                <td>1939</td>
-                <td>Ringsend Dockyard Company</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/fox/index.html">Fox</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/fox/index.html">Fox - Bye Trader - Dublin 1937</a></td>
-                <td>Bye-Trader Boats</td>
-                <td>1937</td>
-                <td>Ringsend Dockyard Company</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/107b/index.html">107B</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/107b/index.html">107B - Bye Trader - Dublin 1929</a></td>
-                <td>Bye-Trader Boats</td>
-                <td>1929</td>
-                <td>Ringsend Dockyard Company</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/103b-snipe/index.html">103B</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/103b-snipe/index.html">103B - Snipe - Bye Trader - Dublin 1928</a></td>
-                <td>Bye-Trader Boats</td>
+            <tr data-category="Grand Canal Boats" data-search="51m 51m - carpenters boat - gcc canal boat - dublin 1928 grand canal boats 1928 vickers (ireland) ltd bolinder e type, 15 hp, lister 4 cyl">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/51m-carpenters-boat/index.html">51M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/51m-carpenters-boat/index.html">51M - Carpenters Boat - GCC Canal Boat - Dublin 1928</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
                 <td>1928</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/95b/index.html">95B</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/95b/index.html">95B - Bye Trader - Portadown 1919</a></td>
-                <td>Bye-Trader Boats</td>
-                <td>1919</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/42b-the-snark/index.html">42B</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/42b-the-snark/index.html">42B - The Snark - Bye Trader - Portadown 1913</a></td>
-                <td>Bye-Trader Boats</td>
-                <td>1913</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/31b-williams-woods/index.html">31B</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/31b-williams-woods/index.html">31B - Williams & Woods - Bye-Trader - Portadown 1910</a></td>
-                <td>Bye-Trader Boats</td>
-                <td>1910</td>
-                <td>Either Portadown Foundry or Bright Patent Pulley Lisburn</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-15-and-16/index.html">Float No. 15 and 16</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-15-and-16/index.html">Float No. 15 and 16 - Royal Canal - late 1800s (remains)</a></td>
-                <td>Royal Canal Floats</td>
-                <td>—</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-3/index.html">Float No. 3</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-3/index.html">Float No. 3 - Royal Canal - late 1800's</a></td>
-                <td>Royal Canal Floats</td>
-                <td>1800</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-1/index.html">Float No. 1</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-1/index.html">Float No. 1 - Royal Canal - 1890</a></td>
-                <td>Royal Canal Floats</td>
-                <td>1890</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-53/index.html">Float No 53</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-53/index.html">Float No 53 - Royal Canal - Longford 53 - 1890's (remains)</a></td>
-                <td>Royal Canal Floats</td>
-                <td>1890</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/little-knocknagow/index.html">Little Knocknagow</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/little-knocknagow/index.html">Little Knocknagow - Steam Tug - Lanarkshire c1890</a></td>
-                <td>Steam Boats</td>
-                <td>—</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/guinness-liffey-barge-on-the-suir-name-unknown-1920s/index.html">Guinness Liffey Barge</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/guinness-liffey-barge-on-the-suir-name-unknown-1920s/index.html">Guinness Liffey Barge - on the Suir - Name Unknown - 1920s</a></td>
-                <td>Steam Boats</td>
-                <td>—</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/guinness-liffey-barges-belfast-dublin-preston-1873-to-1931/index.html">Guinness Liffey Barges</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/guinness-liffey-barges-belfast-dublin-preston-1873-to-1931/index.html">Guinness Liffey Barges - Belfast, Dublin, Preston 1873 to 1931</a></td>
-                <td>Steam Boats</td>
-                <td>1873</td>
-                <td>Vickers</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-bat/index.html">The Bat</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-bat/index.html">The Bat - Steam Tug - Drogheda 1866</a></td>
-                <td>Steam Boats</td>
-                <td>1866</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/phoenix/index.html">Phoenix</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/phoenix/index.html">Phoenix - Steam Yacht - Waterford 1872</a></td>
-                <td>Steam Boats</td>
-                <td>1872</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/jarra/index.html">Jarra</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/jarra/index.html">Jarra - Steamer - Chepstow 1895</a></td>
-                <td>Steam Boats</td>
-                <td>1895</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-fox/index.html">The Fox</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-fox/index.html">The Fox - Steam Tug - Drogheda 1865</a></td>
-                <td>Steam Boats</td>
-                <td>1865</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/coolawn/index.html">Coolawn</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/coolawn/index.html">Coolawn - Steamer - Portadown 1898 (remains)</a></td>
-                <td>Steam Boats</td>
-                <td>1898</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/chang-sha/index.html">Chang Sha</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/chang-sha/index.html">Chang Sha - Steam Yacht - Scotland 1846</a></td>
-                <td>Steam Boats</td>
-                <td>1846</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-rambler/index.html">The Rambler</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-rambler/index.html">The Rambler - Steam Yacht - Stony Stratford 1878</a></td>
-                <td>Steam Boats</td>
-                <td>1878</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/snocat-shamrock-catamaran-hamble-southampton-1960/index.html">Snocat</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/snocat-shamrock-catamaran-hamble-southampton-1960/index.html">Snocat - Shamrock Catamaran - Hamble, Southampton 1960</a></td>
-                <td>Wooden Barges and Boats</td>
-                <td>1960</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/paloma-falmouth-quay-punt-cornwall-c1895/index.html">Paloma</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/paloma-falmouth-quay-punt-cornwall-c1895/index.html">Paloma - Falmouth Quay Punt - Cornwall c1895</a></td>
-                <td>Wooden Barges and Boats</td>
-                <td>—</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/santa-cristina-pleasure-yacht-suffolk-broads-1961/index.html">Santa Cristina</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/santa-cristina-pleasure-yacht-suffolk-broads-1961/index.html">Santa Cristina - Pleasure Yacht - Suffolk Broads 1961</a></td>
-                <td>Wooden Barges and Boats</td>
-                <td>1961</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/cirrus-motor-yacht-chester-1928/index.html">Cirrus</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/cirrus-motor-yacht-chester-1928/index.html">Cirrus - Motor Yacht - Chester 1928</a></td>
-                <td>Wooden Barges and Boats</td>
-                <td>1928</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930/index.html">Vicki May</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930/index.html">Vicki May - Gentleman's Motor Cruiser - Norfolk Broads 1930</a></td>
-                <td>Wooden Barges and Boats</td>
-                <td>1930</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/g-boats-carlow-dublin-shannon-harbour-1939-1945/index.html">G-Boats</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/g-boats-carlow-dublin-shannon-harbour-1939-1945/index.html">G-Boats - Carlow, Dublin, Shannon Harbour 1939 - 1945</a></td>
-                <td>Wooden Barges and Boats</td>
-                <td>1939</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/enterprize-lagan-lighter-portadown-c1890/index.html">Enterprize</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/enterprize-lagan-lighter-portadown-c1890/index.html">Enterprize - Lagan Lighter - Portadown c1890</a></td>
-                <td>Horse Boats</td>
-                <td>—</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/92e/index.html">92E</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/92e/index.html">92E - Horse Boat 66 - Dublin 1905</a></td>
-                <td>Horse Boats</td>
-                <td>1905</td>
-                <td>Ringsend Dockyard Company</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/95e/index.html">95E</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/95e/index.html">95E - Horse Boat Old Grey - Scotland 1895</a></td>
-                <td>Horse Boats</td>
-                <td>1895</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/4e/index.html">4E</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/4e/index.html">4E - Horse Boat 53 - Cork 1895</a></td>
-                <td>Horse Boats</td>
-                <td>1895</td>
-                <td>Passage Dock Company, Cork</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/112b-terrapin/index.html">112B</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/112b-terrapin/index.html">112B - Terrapin - Horse Boat 21 - Portadown 1873</a></td>
-                <td>Horse Boats</td>
-                <td>1873</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/108b-bowler/index.html">108B</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/108b-bowler/index.html">108B - Bowler - Horse Boat 17 - Cork 1898</a></td>
-                <td>Horse Boats</td>
-                <td>1898</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/dabu/index.html">Dabu</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/dabu/index.html">Dabu - Horse Boat 2 - Dublin 1878</a></td>
-                <td>Horse Boats</td>
-                <td>1878</td>
-                <td>Bewley & Webb, Dublin</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/misneach/index.html">No. 1</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/misneach/index.html">Misneach - Horse Boat 1 - Dublin 1878</a></td>
-                <td>Horse Boats</td>
-                <td>1877</td>
                 <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP, Lister 4 cyl</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/34b/index.html">34B</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/34b/index.html">34B - Horse Boat - Shannon Harbour 1896</a></td>
-                <td>Horse Boats</td>
-                <td>1896</td>
+            <tr data-category="Grand Canal Boats" data-search="52m 52m - the eustace - gcc canal boat - dublin 1928 grand canal boats 1928 vickers (ireland) ltd. bolinder e type, 15 hp ford 5000 diesel 1991">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/52m-the-eustace/index.html">52M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/52m-the-eustace/index.html">52M - The Eustace - GCC Canal Boat - Dublin 1928</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1928</td>
+                <td>Vickers (Ireland) Ltd.</td>
+                <td>Bolinder E Type, 15 HP Ford 5000 Diesel 1991</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="54m 54m - aiseiri - gcc canal boat - dublin 1928 grand canal boats 1928  bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/54m-aiseiri/index.html">54M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/54m-aiseiri/index.html">54M - Aiseiri - GCC Canal Boat - Dublin 1928</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1928</td>
                 <td>—</td>
+                <td>Bolinder</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/53m-shruleen/index.html">53M</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/53m-shruleen/index.html">53M - Shruleen - Horse Boat 36 - Portadown 1893</a></td>
-                <td>Horse Boats</td>
-                <td>1893</td>
-                <td>Portadown</td>
+            <tr data-category="Grand Canal Boats" data-search="56m 56m - gcc canal boat - dublin 1928 grand canal boats 1928 vickers ( ireland) ltd bolinder e type, 15 hpford thames trader 120hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/56m/index.html">56M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/56m/index.html">56M - GCC Canal Boat - Dublin 1928</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1928</td>
+                <td>Vickers ( Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HPFord Thames Trader 120HP</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/bona-spes-sailing-tjalk-1908/index.html">Bona Spes sailing tjalk 1908</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/bona-spes-sailing-tjalk-1908/index.html">Bona Spes sailing tjalk 1908</a></td>
-                <td>Dutch Motor and Sailing Barges</td>
-                <td>1908</td>
+            <tr data-category="Grand Canal Boats" data-search="57m 57m - maid of allen - gcc canal boat - dublin 1928 grand canal boats 1928  bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/57m-maid-of-allen/index.html">57M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/57m-maid-of-allen/index.html">57M - Maid of Allen - GCC Canal Boat - Dublin 1928</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1928</td>
                 <td>—</td>
+                <td>Bolinder</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/nieuwe-zorgen-skutsje-tjalk-netherlands-1904/index.html">Nieuwe Zorgen</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/nieuwe-zorgen-skutsje-tjalk-netherlands-1904/index.html">Nieuwe Zorgen - Skutsje Tjalk - Netherlands - 1904</a></td>
-                <td>Dutch Motor and Sailing Barges</td>
-                <td>1904</td>
+            <tr data-category="Grand Canal Boats" data-search="58m 58m - gcc canal boat - dublin 1929 grand canal boats 1929  bmc 5.1">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/58m/index.html">58M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/58m/index.html">58M - GCC Canal Boat - Dublin 1929</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1929</td>
                 <td>—</td>
+                <td>BMC 5.1</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/paradijs-vogel-dutch-hevelaak-netherlands-1911/index.html">Paradijs Vogel</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/paradijs-vogel-dutch-hevelaak-netherlands-1911/index.html">Paradijs Vogel - Dutch Hevelaak - Netherlands 1911</a></td>
-                <td>Dutch Motor and Sailing Barges</td>
-                <td>1911</td>
-                <td>—</td>
+            <tr data-category="Grand Canal Boats" data-search="59m 59m - countess corinne - gcc canal boat - dublin 1929 grand canal boats 1929 vickers (ireland) bolinder e type, 15 hp ford d series 120hp 6 cyl diesel">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/59m-countess-corinne/index.html">59M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/59m-countess-corinne/index.html">59M - Countess Corinne - GCC Canal Boat - Dublin 1929</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1929</td>
+                <td>Vickers (Ireland)</td>
+                <td>Bolinder E Type, 15 HP Ford D series 120hp 6 Cyl Diesel</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html">Burscough II (Black Prince)</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html">Burscough II (Black Prince) - Leeds & Liverpool Barge - Northwich - 1933</a></td>
-                <td>Other Vessels</td>
-                <td>1933</td>
-                <td>—</td>
+            <tr data-category="Grand Canal Boats" data-search="60m 60m - eureka - gcc canal boat - dublin 1929 grand canal boats 1929 vickers (ireland) ltd bolinder e type, 15 hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/60m-eureka/index.html">60M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/60m-eureka/index.html">60M - Eureka - GCC Canal Boat - Dublin 1929</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1929</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/j-d-mcfaul-parcastle-duker-northwich-1952/index.html">J D McFaul (Parcastle)</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/j-d-mcfaul-parcastle-duker-northwich-1952/index.html">J D McFaul (Parcastle) - Duker - Northwich - 1952</a></td>
-                <td>Other Vessels</td>
-                <td>1952</td>
-                <td>—</td>
+            <tr data-category="Grand Canal Boats" data-search="61m 61m - an murrough - gcc canal boat - dublin 1929 grand canal boats 1929 ringsend dockyard company bolinder e type, 15 hp / perkins 6354">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/61m-an-murrough/index.html">61M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/61m-an-murrough/index.html">61M - An Murrough - GCC Canal Boat - Dublin 1929</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1929</td>
+                <td>Ringsend Dockyard Company</td>
+                <td>Bolinder E Type, 15 HP / Perkins 6354</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/ferry-king-passenger-steam-boat-gosport-1918/index.html">Ferry King</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/ferry-king-passenger-steam-boat-gosport-1918/index.html">Ferry King - Passenger Steam Boat - Gosport 1918</a></td>
-                <td>Other Vessels</td>
-                <td>1918</td>
-                <td>—</td>
+            <tr data-category="Grand Canal Boats" data-search="62m 62m - gcc canal boat - dublin 1929 grand canal boats 1929 vickers (ireland) ltd bolinder e type 15hp taken out of 27m lister marine diesel type 44.25hp 1975 vetus marine diesel 65hp 2006">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/62m/index.html">62M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/62m/index.html">62M - GCC Canal Boat - Dublin 1929</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1929</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type 15Hp taken out of 27M Lister Marine Diesel Type 44.25hp 1975 Vetus Marine Diesel 65hp 2006</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/dukers-northwich-1948-to-1952/index.html">Dukers</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/dukers-northwich-1948-to-1952/index.html">Dukers - Northwich - 1948 to 1952</a></td>
-                <td>Other Vessels</td>
-                <td>1948</td>
-                <td>—</td>
+            <tr data-category="Grand Canal Boats" data-search="63m 63m - gcc canal boat - dublin 1930 grand canal boats 1930 vickers (ireland) ltd bolinder e type, 15 hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/63m/index.html">63M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/63m/index.html">63M - GCC Canal Boat - Dublin 1930</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1930</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/countess-cadogan-passenger-steam-boat-scotland-1897-scrapped/index.html">Countess Cadogan</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/countess-cadogan-passenger-steam-boat-scotland-1897-scrapped/index.html">Countess Cadogan - Passenger Steam Boat - Scotland 1897 (scrapped)</a></td>
-                <td>Other Vessels</td>
-                <td>1897</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/shannon-princess-i-cruise-boat-netherlands-1923/index.html">Shannon Princess I</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/shannon-princess-i-cruise-boat-netherlands-1923/index.html">Shannon Princess I - Cruise Boat - Netherlands 1923</a></td>
-                <td>Other Vessels</td>
-                <td>1923</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/st-ciaran-st-brendan-passenger-boats-colchester-1936/index.html">St Ciaran & St Brendan- Passenger Boats</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/st-ciaran-st-brendan-passenger-boats-colchester-1936/index.html">St Ciaran & St Brendan- Passenger Boats - Colchester 1936 &</a></td>
-                <td>Other Vessels</td>
+            <tr data-category="Grand Canal Boats" data-search="66m 66m - bishop whelan - gcc canal boat - dublin 1936 grand canal boats 1936  bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/66m-bishop-whelan/index.html">66M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/66m-bishop-whelan/index.html">66M - Bishop Whelan - GCC Canal Boat - Dublin 1936</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
                 <td>1936</td>
                 <td>—</td>
+                <td>Bolinder</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/esb-1-esb-2-maintenance-barges-germany-1924/index.html">ESB 1 & ESB 2</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/esb-1-esb-2-maintenance-barges-germany-1924/index.html">ESB 1 & ESB 2 - Maintenance Barges - Germany 1924</a></td>
-                <td>Other Vessels</td>
+            <tr data-category="Grand Canal Boats" data-search="67m 67m - seano - gcc canal boat - dublin 1936 grand canal boats 1936 vickers (ireland) ltd bolinder e type, 15 hp petrol engine ford 80hp diesel 120hp 6 cyl diesel">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/67m-seano/index.html">67M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/67m-seano/index.html">67M - Seano - GCC Canal Boat - Dublin 1936</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1936</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP Petrol engine Ford 80hp Diesel 120HP 6 Cyl Diesel</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="68m 68m - the lora marie - gcc canal boat - dublin 1936 grand canal boats 1936 vickers (ireland) ltd bolinder e type, 15 hp perkins s6m, 120 hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/68m-the-lora-marie/index.html">68M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/68m-the-lora-marie/index.html">68M - The Lora Marie - GCC Canal Boat - Dublin 1936</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1936</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP Perkins S6M, 120 HP</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="69m 69m - mason&#x27;s boat - gcc canal boat - dublin 1936 grand canal boats 1936 vickers (ireland) ltd. ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/69m-mason-s-boat/index.html">69M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/69m-mason-s-boat/index.html">69M - Mason&#x27;s Boat - GCC Canal Boat - Dublin 1936</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1936</td>
+                <td>Vickers (Ireland) Ltd.</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="70m 70m - lady avalon - gcc canal boat - dublin 1936 grand canal boats 1936 vickers (ireland) ltd bolinder e type, 15 hp perkins 120hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/70m-lady-avalon/index.html">70M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/70m-lady-avalon/index.html">70M - Lady Avalon - GCC Canal Boat - Dublin 1936</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1936</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP Perkins 120hp</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="71m 71m - gcc canal boat - dublin 1936 grand canal boats 1936 vickers (ireland) ltd bolinder e type, 15 hp ford thornycroft 6.251t">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/71m/index.html">71M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/71m/index.html">71M - GCC Canal Boat - Dublin 1936</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1936</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP Ford Thornycroft 6.251t</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="72m 72m - gcc canal boat - dublin 1936 grand canal boats 1936 vickers (ireland) ltd bolinder e type, 15 hp ford 130hp diesel">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/72m/index.html">72M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/72m/index.html">72M - GCC Canal Boat - Dublin 1936</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1936</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP Ford 130hp Diesel</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="73m 73m - the millicent - gcc canal boat - dublin 1936 grand canal boats 1936 vickers (ireland) ltd bolinder e type diesel engine">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/73m-the-millicent/index.html">73M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/73m-the-millicent/index.html">73M - The Millicent - GCC Canal Boat - Dublin 1936</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1936</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type Diesel Engine</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="74m 74m - gcc canal boat - dublin 1936 grand canal boats 1936 vickers (ireland) ltd bolinder e type, 15 hp perkins 6354">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/74m/index.html">74M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/74m/index.html">74M - GCC Canal Boat - Dublin 1936</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1936</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP Perkins 6354</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="75m 75m - gcc canal boat - dublin 1937 grand canal boats 1937 vickers (ireland) ltd bolinder e type, 15 hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/75m/index.html">75M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/75m/index.html">75M - GCC Canal Boat - Dublin 1937</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1937</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Bolinder E Type, 15 HP</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="76m 76m - gcc canal boat - dublin 1937 grand canal boats 1937 ringsend dockyard company for grand canal company 120hp 6 cylinder ford d series">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/76m/index.html">76M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/76m/index.html">76M - GCC Canal Boat - Dublin 1937</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1937</td>
+                <td>Ringsend Dockyard Company for Grand Canal Company</td>
+                <td>120hp 6 cylinder Ford D series</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="77m 77m - gcc canal boat - dublin 1937 grand canal boats 1937 ringsend dockyard company bolinder / lister">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/77m/index.html">77M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/77m/index.html">77M - GCC Canal Boat - Dublin 1937</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1937</td>
+                <td>Ringsend Dockyard Company</td>
+                <td>Bolinder / Lister</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="78m 78m - gcc canal boat - dublin 1939 grand canal boats 1939 ringsend dockyard company bolinder semi diesel">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/78m/index.html">78M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/78m/index.html">78M - GCC Canal Boat - Dublin 1939</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1939</td>
+                <td>Ringsend Dockyard Company</td>
+                <td>Bolinder semi diesel</td>
+            </tr>
+            <tr data-category="Grand Canal Boats" data-search="79m 79m - gcc canal boat - dublin 1939 grand canal boats 1939  bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/79m/index.html">79M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/79m/index.html">79M - GCC Canal Boat - Dublin 1939</a></td>
+                <td><span class="cat-tag">Grand Canal Boats</span></td>
+                <td>1939</td>
+                <td>—</td>
+                <td>Bolinder</td>
+            </tr>
+            <tr data-category="Bye-Trader Boats" data-search="4b 4b - bye trader - portadown 1912 bye-trader boats 1912  bolinder / perkins">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/4b/index.html">4B</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/4b/index.html">4B - Bye Trader - Portadown 1912</a></td>
+                <td><span class="cat-tag">Bye-Trader Boats</span></td>
+                <td>1912</td>
+                <td>—</td>
+                <td>Bolinder / Perkins</td>
+            </tr>
+            <tr data-category="Bye-Trader Boats" data-search="31b 31b - williams &amp; woods - bye-trader - portadown 1910 bye-trader boats 1910 either portadown foundry or bright patent pulley lisburn bolinder 1919-1958 bmc 1978 - 2001 perkins 6354.4 2002 to date she also had twin seagull outboards attached to the rudder in 1978 or 79">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/31b-williams-woods/index.html">31B</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/31b-williams-woods/index.html">31B - Williams &amp; Woods - Bye-Trader - Portadown 1910</a></td>
+                <td><span class="cat-tag">Bye-Trader Boats</span></td>
+                <td>1910</td>
+                <td>Either Portadown Foundry or Bright Patent Pulley Lisburn</td>
+                <td>Bolinder 1919-1958 BMC 1978 - 2001 Perkins 6354.4 2002 to date She also had twin Seagull outboards attached to the rudder in 1978 or 79</td>
+            </tr>
+            <tr data-category="Bye-Trader Boats" data-search="42b 42b - the snark - bye trader - portadown 1913 bye-trader boats 1913  leyland">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/42b-the-snark/index.html">42B</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/42b-the-snark/index.html">42B - The Snark - Bye Trader - Portadown 1913</a></td>
+                <td><span class="cat-tag">Bye-Trader Boats</span></td>
+                <td>1913</td>
+                <td>—</td>
+                <td>Leyland</td>
+            </tr>
+            <tr data-category="Bye-Trader Boats" data-search="95b 95b - bye trader - portadown 1919 bye-trader boats 1919  original bolinder 15e 1919-1962 bolinder 1969-1986 perkins 6354 1986 to date original tiller">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/95b/index.html">95B</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/95b/index.html">95B - Bye Trader - Portadown 1919</a></td>
+                <td><span class="cat-tag">Bye-Trader Boats</span></td>
+                <td>1919</td>
+                <td>—</td>
+                <td>Original Bolinder 15E 1919-1962 Bolinder 1969-1986 Perkins 6354 1986 to date Original Tiller</td>
+            </tr>
+            <tr data-category="Bye-Trader Boats" data-search="96e 96e - the enterprise - bye trader - dublin 1922 bye-trader boats 1922 ringsend dockyard co. bolinder e type 15hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/96e-the-enterprise/index.html">96E</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/96e-the-enterprise/index.html">96E - The Enterprise - Bye Trader - Dublin 1922</a></td>
+                <td><span class="cat-tag">Bye-Trader Boats</span></td>
+                <td>1922</td>
+                <td>Ringsend Dockyard Co.</td>
+                <td>Bolinder E Type 15hp</td>
+            </tr>
+            <tr data-category="Bye-Trader Boats" data-search="103b 103b - snipe - bye trader - dublin 1928 bye-trader boats 1928  bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/103b-snipe/index.html">103B</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/103b-snipe/index.html">103B - Snipe - Bye Trader - Dublin 1928</a></td>
+                <td><span class="cat-tag">Bye-Trader Boats</span></td>
+                <td>1928</td>
+                <td>—</td>
+                <td>Bolinder</td>
+            </tr>
+            <tr data-category="Bye-Trader Boats" data-search="107b 107b - bye trader - dublin 1929 bye-trader boats 1929 ringsend dockyard company bmc">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/107b/index.html">107B</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/107b/index.html">107B - Bye Trader - Dublin 1929</a></td>
+                <td><span class="cat-tag">Bye-Trader Boats</span></td>
+                <td>1929</td>
+                <td>Ringsend Dockyard Company</td>
+                <td>BMC</td>
+            </tr>
+            <tr data-category="Bye-Trader Boats" data-search="118b 118b - bye trader - dublin 1939 bye-trader boats 1939 ringsend dockyard company bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/118b/index.html">118B</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/118b/index.html">118B - Bye Trader - Dublin 1939</a></td>
+                <td><span class="cat-tag">Bye-Trader Boats</span></td>
+                <td>1939</td>
+                <td>Ringsend Dockyard Company</td>
+                <td>Bolinder</td>
+            </tr>
+            <tr data-category="Bye-Trader Boats" data-search="fox fox - bye trader - dublin 1937 bye-trader boats 1937 ringsend dockyard company ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/fox/index.html">Fox</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/fox/index.html">Fox - Bye Trader - Dublin 1937</a></td>
+                <td><span class="cat-tag">Bye-Trader Boats</span></td>
+                <td>1937</td>
+                <td>Ringsend Dockyard Company</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Royal Canal Floats" data-search="float no. 1 float no. 1 - royal canal - 1890 royal canal floats 1890  bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-1/index.html">Float No. 1</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-1/index.html">Float No. 1 - Royal Canal - 1890</a></td>
+                <td><span class="cat-tag">Royal Canal Floats</span></td>
+                <td>1890</td>
+                <td>—</td>
+                <td>Bolinder</td>
+            </tr>
+            <tr data-category="Royal Canal Floats" data-search="float no. 3 float no. 3 - royal canal - late 1800&#x27;s royal canal floats 1800  ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-3/index.html">Float No. 3</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-3/index.html">Float No. 3 - Royal Canal - late 1800&#x27;s</a></td>
+                <td><span class="cat-tag">Royal Canal Floats</span></td>
+                <td>1800</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Royal Canal Floats" data-search="float no. 15 and 16 float no. 15 and 16 - royal canal - late 1800s (remains) royal canal floats   ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-15-and-16/index.html">Float No. 15 and 16</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-15-and-16/index.html">Float No. 15 and 16 - Royal Canal - late 1800s (remains)</a></td>
+                <td><span class="cat-tag">Royal Canal Floats</span></td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Royal Canal Floats" data-search="float no 53 float no 53 - royal canal - longford 53 - 1890&#x27;s (remains) royal canal floats 1890 passage dock company ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-53/index.html">Float No 53</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/float-no-53/index.html">Float No 53 - Royal Canal - Longford 53 - 1890&#x27;s (remains)</a></td>
+                <td><span class="cat-tag">Royal Canal Floats</span></td>
+                <td>1890</td>
+                <td>Passage Dock Company</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Steam Boats" data-search="chang sha chang sha - steam yacht - scotland 1846 steam boats 1846  perkins / gardner">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/chang-sha/index.html">Chang Sha</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/chang-sha/index.html">Chang Sha - Steam Yacht - Scotland 1846</a></td>
+                <td><span class="cat-tag">Steam Boats</span></td>
+                <td>1846</td>
+                <td>—</td>
+                <td>Perkins / Gardner</td>
+            </tr>
+            <tr data-category="Steam Boats" data-search="coolawn coolawn - steamer - portadown 1898 (remains) steam boats 1898  bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/coolawn/index.html">Coolawn</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/coolawn/index.html">Coolawn - Steamer - Portadown 1898 (remains)</a></td>
+                <td><span class="cat-tag">Steam Boats</span></td>
+                <td>1898</td>
+                <td>—</td>
+                <td>Bolinder</td>
+            </tr>
+            <tr data-category="Steam Boats" data-search="guinness liffey barge guinness liffey barge - on the suir - name unknown - 1920s steam boats   ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/guinness-liffey-barge-on-the-suir-name-unknown-1920s/index.html">Guinness Liffey Barge</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/guinness-liffey-barge-on-the-suir-name-unknown-1920s/index.html">Guinness Liffey Barge - on the Suir - Name Unknown - 1920s</a></td>
+                <td><span class="cat-tag">Steam Boats</span></td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Steam Boats" data-search="guinness liffey barges guinness liffey barges - belfast, dublin, preston 1873 to 1931 steam boats 1873 vickers (ireland) ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/guinness-liffey-barges-belfast-dublin-preston-1873-to-1931/index.html">Guinness Liffey Barges</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/guinness-liffey-barges-belfast-dublin-preston-1873-to-1931/index.html">Guinness Liffey Barges - Belfast, Dublin, Preston 1873 to 1931</a></td>
+                <td><span class="cat-tag">Steam Boats</span></td>
+                <td>1873</td>
+                <td>Vickers (Ireland)</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Steam Boats" data-search="jarra jarra - steamer - chepstow 1895 steam boats 1895  ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/jarra/index.html">Jarra</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/jarra/index.html">Jarra - Steamer - Chepstow 1895</a></td>
+                <td><span class="cat-tag">Steam Boats</span></td>
+                <td>1895</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Steam Boats" data-search="little knocknagow little knocknagow - steam tug - lanarkshire c1890 steam boats   bolinder / lister">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/little-knocknagow/index.html">Little Knocknagow</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/little-knocknagow/index.html">Little Knocknagow - Steam Tug - Lanarkshire c1890</a></td>
+                <td><span class="cat-tag">Steam Boats</span></td>
+                <td>—</td>
+                <td>—</td>
+                <td>Bolinder / Lister</td>
+            </tr>
+            <tr data-category="Steam Boats" data-search="phoenix phoenix - steam yacht - waterford 1872 steam boats neptune iron works, waterford (malcolmstown bros.) in 1872 yard number 45  perkins 56">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/phoenix/index.html">Phoenix</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/phoenix/index.html">Phoenix - Steam Yacht - Waterford 1872</a></td>
+                <td><span class="cat-tag">Steam Boats</span></td>
+                <td>Neptune Iron Works, Waterford (Malcolmstown Bros.) in 1872 Yard number 45</td>
+                <td>—</td>
+                <td>Perkins 56</td>
+            </tr>
+            <tr data-category="Steam Boats" data-search="the bat the bat - steam tug - drogheda 1866 steam boats 1866  bolinder / gardner 4lw">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-bat/index.html">The Bat</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-bat/index.html">The Bat - Steam Tug - Drogheda 1866</a></td>
+                <td><span class="cat-tag">Steam Boats</span></td>
+                <td>1866</td>
+                <td>—</td>
+                <td>Bolinder / Gardner 4LW</td>
+            </tr>
+            <tr data-category="Steam Boats" data-search="the fox the fox - steam tug - drogheda 1865 steam boats 1865  perkins r6115h / kelvin">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-fox/index.html">The Fox</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-fox/index.html">The Fox - Steam Tug - Drogheda 1865</a></td>
+                <td><span class="cat-tag">Steam Boats</span></td>
+                <td>1865</td>
+                <td>—</td>
+                <td>Perkins R6115h / Kelvin</td>
+            </tr>
+            <tr data-category="Steam Boats" data-search="the rambler the rambler - steam yacht - stony stratford 1878 steam boats 1878  ruston">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-rambler/index.html">The Rambler</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-rambler/index.html">The Rambler - Steam Yacht - Stony Stratford 1878</a></td>
+                <td><span class="cat-tag">Steam Boats</span></td>
+                <td>1878</td>
+                <td>—</td>
+                <td>Ruston</td>
+            </tr>
+            <tr data-category="Wooden Barges and Boats" data-search="cirrus cirrus - motor yacht - chester 1928 wooden barges and boats 1928  bmc 2.5">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/cirrus-motor-yacht-chester-1928/index.html">Cirrus</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/cirrus-motor-yacht-chester-1928/index.html">Cirrus - Motor Yacht - Chester 1928</a></td>
+                <td><span class="cat-tag">Wooden Barges and Boats</span></td>
+                <td>1928</td>
+                <td>—</td>
+                <td>BMC 2.5</td>
+            </tr>
+            <tr data-category="Wooden Barges and Boats" data-search="g-boats g-boats - carlow, dublin, shannon harbour 1939 - 1945 wooden barges and boats 1939  ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/g-boats-carlow-dublin-shannon-harbour-1939-1945/index.html">G-Boats</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/g-boats-carlow-dublin-shannon-harbour-1939-1945/index.html">G-Boats - Carlow, Dublin, Shannon Harbour 1939 - 1945</a></td>
+                <td><span class="cat-tag">Wooden Barges and Boats</span></td>
+                <td>1939</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Wooden Barges and Boats" data-search="paloma paloma - falmouth quay punt - cornwall c1895 wooden barges and boats   ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/paloma-falmouth-quay-punt-cornwall-c1895/index.html">Paloma</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/paloma-falmouth-quay-punt-cornwall-c1895/index.html">Paloma - Falmouth Quay Punt - Cornwall c1895</a></td>
+                <td><span class="cat-tag">Wooden Barges and Boats</span></td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Wooden Barges and Boats" data-search="santa cristina santa cristina - pleasure yacht - suffolk broads 1961 wooden barges and boats 1961  perkins">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/santa-cristina-pleasure-yacht-suffolk-broads-1961/index.html">Santa Cristina</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/santa-cristina-pleasure-yacht-suffolk-broads-1961/index.html">Santa Cristina - Pleasure Yacht - Suffolk Broads 1961</a></td>
+                <td><span class="cat-tag">Wooden Barges and Boats</span></td>
+                <td>1961</td>
+                <td>—</td>
+                <td>Perkins</td>
+            </tr>
+            <tr data-category="Wooden Barges and Boats" data-search="snocat snocat - shamrock catamaran - hamble, southampton 1960 wooden barges and boats 1960 hawker siddeley ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/snocat-shamrock-catamaran-hamble-southampton-1960/index.html">Snocat</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/snocat-shamrock-catamaran-hamble-southampton-1960/index.html">Snocat - Shamrock Catamaran - Hamble, Southampton 1960</a></td>
+                <td><span class="cat-tag">Wooden Barges and Boats</span></td>
+                <td>1960</td>
+                <td>Hawker Siddeley</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Wooden Barges and Boats" data-search="vicki may vicki may - gentleman&#x27;s motor cruiser - norfolk broads 1930 wooden barges and boats 1930 a.g.ward, thorpe st., andrew, norfolk, england perkins 4108">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930/index.html">Vicki May</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/vicki-may-gentleman-s-motor-cruiser-norfolk-broads-1930/index.html">Vicki May - Gentleman&#x27;s Motor Cruiser - Norfolk Broads 1930</a></td>
+                <td><span class="cat-tag">Wooden Barges and Boats</span></td>
+                <td>1930</td>
+                <td>A.G.Ward, Thorpe St., Andrew, Norfolk, England</td>
+                <td>Perkins 4108</td>
+            </tr>
+            <tr data-category="Horse Boats" data-search="4e 4e - horse boat 53 - cork 1895 horse boats 1895 passage dock company, cork bolinder e-type 15hp (1913-1952) 15 hp evinrude (1980) bmc 4 cylinder diesel (1982-2011) bmc commodore diesel 2011">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/4e/index.html">4E</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/4e/index.html">4E - Horse Boat 53 - Cork 1895</a></td>
+                <td><span class="cat-tag">Horse Boats</span></td>
+                <td>1895</td>
+                <td>Passage Dock Company, Cork</td>
+                <td>Bolinder E-Type 15Hp (1913-1952) 15 hp Evinrude (1980) BMC 4 Cylinder Diesel (1982-2011) BMC Commodore Diesel 2011</td>
+            </tr>
+            <tr data-category="Horse Boats" data-search="34b 34b - horse boat - shannon harbour 1896 horse boats 1896  horse drawn converted to paraffin engine bolinder circa. 19&quot; 3.8 6mc diesel ford 0 series diesel 120hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/34b/index.html">34B</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/34b/index.html">34B - Horse Boat - Shannon Harbour 1896</a></td>
+                <td><span class="cat-tag">Horse Boats</span></td>
+                <td>1896</td>
+                <td>—</td>
+                <td>Horse drawn Converted to Paraffin Engine Bolinder circa. 19&quot; 3.8 6MC Diesel Ford 0 Series Diesel 120Hp</td>
+            </tr>
+            <tr data-category="Horse Boats" data-search="53m 53m - shruleen - horse boat 36 - portadown 1893 horse boats 1893 portadown horse drawn up to 1928 bolinder e type, 15 hp bmc sea lord 6 cyl diesel">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/53m-shruleen/index.html">53M</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/53m-shruleen/index.html">53M - Shruleen - Horse Boat 36 - Portadown 1893</a></td>
+                <td><span class="cat-tag">Horse Boats</span></td>
+                <td>1893</td>
+                <td>Portadown</td>
+                <td>Horse drawn up to 1928 Bolinder E Type, 15 HP BMC Sea Lord 6 Cyl Diesel</td>
+            </tr>
+            <tr data-category="Horse Boats" data-search="92e 92e - horse boat 66 - dublin 1905 horse boats 1905 ringsend dockyard company bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/92e/index.html">92E</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/92e/index.html">92E - Horse Boat 66 - Dublin 1905</a></td>
+                <td><span class="cat-tag">Horse Boats</span></td>
+                <td>1905</td>
+                <td>Ringsend Dockyard Company</td>
+                <td>Bolinder</td>
+            </tr>
+            <tr data-category="Horse Boats" data-search="95e 95e - horse boat old grey - scotland 1895 horse boats 1895 passage dock company bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/95e/index.html">95E</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/95e/index.html">95E - Horse Boat Old Grey - Scotland 1895</a></td>
+                <td><span class="cat-tag">Horse Boats</span></td>
+                <td>1895</td>
+                <td>Passage Dock Company</td>
+                <td>Bolinder</td>
+            </tr>
+            <tr data-category="Horse Boats" data-search="108b 108b - bowler - horse boat 17 - cork 1898 horse boats 1898 passage dock company bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/108b-bowler/index.html">108B</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/108b-bowler/index.html">108B - Bowler - Horse Boat 17 - Cork 1898</a></td>
+                <td><span class="cat-tag">Horse Boats</span></td>
+                <td>1898</td>
+                <td>Passage Dock Company</td>
+                <td>Bolinder</td>
+            </tr>
+            <tr data-category="Horse Boats" data-search="112b 112b - terrapin - horse boat 21 - portadown 1873 horse boats 1873  bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/112b-terrapin/index.html">112B</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/112b-terrapin/index.html">112B - Terrapin - Horse Boat 21 - Portadown 1873</a></td>
+                <td><span class="cat-tag">Horse Boats</span></td>
+                <td>1873</td>
+                <td>—</td>
+                <td>Bolinder</td>
+            </tr>
+            <tr data-category="Horse Boats" data-search="no. 2 dabu - horse boat 2 - dublin 1878 horse boats 1878 bewley &amp; webb, dublin 1967 perkins s6m / 2004 ford diesel 120hp">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/dabu/index.html">No. 2</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/dabu/index.html">Dabu - Horse Boat 2 - Dublin 1878</a></td>
+                <td><span class="cat-tag">Horse Boats</span></td>
+                <td>1878</td>
+                <td>Bewley &amp; Webb, Dublin</td>
+                <td>1967 Perkins S6M / 2004 Ford Diesel 120hp</td>
+            </tr>
+            <tr data-category="Horse Boats" data-search="enterprize enterprize - lagan lighter - portadown c1890 horse boats   bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/enterprize-lagan-lighter-portadown-c1890/index.html">Enterprize</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/enterprize-lagan-lighter-portadown-c1890/index.html">Enterprize - Lagan Lighter - Portadown c1890</a></td>
+                <td><span class="cat-tag">Horse Boats</span></td>
+                <td>—</td>
+                <td>—</td>
+                <td>Bolinder</td>
+            </tr>
+            <tr data-category="Horse Boats" data-search="no. 1 misneach - horse boat 1 - dublin 1878 horse boats 1877 vickers (ireland) ltd allis chalmers 6 cylinder buda">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/misneach/index.html">No. 1</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/misneach/index.html">Misneach - Horse Boat 1 - Dublin 1878</a></td>
+                <td><span class="cat-tag">Horse Boats</span></td>
+                <td>1877</td>
+                <td>Vickers (Ireland) Ltd</td>
+                <td>Allis Chalmers 6 cylinder BUDA</td>
+            </tr>
+            <tr data-category="Dutch Motor and Sailing Barges" data-search="bona spes sailing tjalk 1908 bona spes sailing tjalk 1908 dutch motor and sailing barges 1908  ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/bona-spes-sailing-tjalk-1908/index.html">Bona Spes sailing tjalk 1908</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/bona-spes-sailing-tjalk-1908/index.html">Bona Spes sailing tjalk 1908</a></td>
+                <td><span class="cat-tag">Dutch Motor and Sailing Barges</span></td>
+                <td>1908</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Dutch Motor and Sailing Barges" data-search="nieuwe zorgen nieuwe zorgen - skutsje tjalk - netherlands - 1904 dutch motor and sailing barges 1904  ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/nieuwe-zorgen-skutsje-tjalk-netherlands-1904/index.html">Nieuwe Zorgen</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/nieuwe-zorgen-skutsje-tjalk-netherlands-1904/index.html">Nieuwe Zorgen - Skutsje Tjalk - Netherlands - 1904</a></td>
+                <td><span class="cat-tag">Dutch Motor and Sailing Barges</span></td>
+                <td>1904</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Dutch Motor and Sailing Barges" data-search="paradijs vogel paradijs vogel - dutch hevelaak - netherlands 1911 dutch motor and sailing barges 1911  mercedes om352">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/paradijs-vogel-dutch-hevelaak-netherlands-1911/index.html">Paradijs Vogel</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/paradijs-vogel-dutch-hevelaak-netherlands-1911/index.html">Paradijs Vogel - Dutch Hevelaak - Netherlands 1911</a></td>
+                <td><span class="cat-tag">Dutch Motor and Sailing Barges</span></td>
+                <td>1911</td>
+                <td>—</td>
+                <td>Mercedes OM352</td>
+            </tr>
+            <tr data-category="Other Vessels" data-search="burscough ii (black prince) burscough ii (black prince) - leeds &amp; liverpool barge - northwich - 1933 other vessels 1933  gardner">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html">Burscough II (Black Prince)</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html">Burscough II (Black Prince) - Leeds &amp; Liverpool Barge - Northwich - 1933</a></td>
+                <td><span class="cat-tag">Other Vessels</span></td>
+                <td>1933</td>
+                <td>—</td>
+                <td>Gardner</td>
+            </tr>
+            <tr data-category="Other Vessels" data-search="countess cadogan countess cadogan - passenger steam boat - scotland 1897 (scrapped) other vessels 1897  ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/countess-cadogan-passenger-steam-boat-scotland-1897-scrapped/index.html">Countess Cadogan</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/countess-cadogan-passenger-steam-boat-scotland-1897-scrapped/index.html">Countess Cadogan - Passenger Steam Boat - Scotland 1897 (scrapped)</a></td>
+                <td><span class="cat-tag">Other Vessels</span></td>
+                <td>1897</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Other Vessels" data-search="dukers dukers - northwich - 1948 to 1952 other vessels 1948  gardner">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/dukers-northwich-1948-to-1952/index.html">Dukers</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/dukers-northwich-1948-to-1952/index.html">Dukers - Northwich - 1948 to 1952</a></td>
+                <td><span class="cat-tag">Other Vessels</span></td>
+                <td>1948</td>
+                <td>—</td>
+                <td>Gardner</td>
+            </tr>
+            <tr data-category="Other Vessels" data-search="esb 1 &amp; esb 2 esb 1 &amp; esb 2 - maintenance barges - germany 1924 other vessels 1924  ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/esb-1-esb-2-maintenance-barges-germany-1924/index.html">ESB 1 &amp; ESB 2</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/esb-1-esb-2-maintenance-barges-germany-1924/index.html">ESB 1 &amp; ESB 2 - Maintenance Barges - Germany 1924</a></td>
+                <td><span class="cat-tag">Other Vessels</span></td>
                 <td>1924</td>
                 <td>—</td>
+                <td>—</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/lough-neagh-sand-barges-various/index.html">Lough Neagh</a></strong></td>
+            <tr data-category="Other Vessels" data-search="ferry king ferry king - passenger steam boat - gosport 1918 other vessels 1918  gardner 6lx">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/ferry-king-passenger-steam-boat-gosport-1918/index.html">Ferry King</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/ferry-king-passenger-steam-boat-gosport-1918/index.html">Ferry King - Passenger Steam Boat - Gosport 1918</a></td>
+                <td><span class="cat-tag">Other Vessels</span></td>
+                <td>1918</td>
+                <td>—</td>
+                <td>Gardner 6lx</td>
+            </tr>
+            <tr data-category="Other Vessels" data-search="j d mcfaul (parcastle) j d mcfaul (parcastle) - duker - northwich - 1952 other vessels 1952  gardner">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/j-d-mcfaul-parcastle-duker-northwich-1952/index.html">J D McFaul (Parcastle)</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/j-d-mcfaul-parcastle-duker-northwich-1952/index.html">J D McFaul (Parcastle) - Duker - Northwich - 1952</a></td>
+                <td><span class="cat-tag">Other Vessels</span></td>
+                <td>1952</td>
+                <td>—</td>
+                <td>Gardner</td>
+            </tr>
+            <tr data-category="Other Vessels" data-search="lough neagh lough neagh - sand barges - various other vessels   bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/lough-neagh-sand-barges-various/index.html">Lough Neagh</a></strong></td>
                 <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/lough-neagh-sand-barges-various/index.html">Lough Neagh - Sand Barges - Various</a></td>
-                <td>Other Vessels</td>
+                <td><span class="cat-tag">Other Vessels</span></td>
+                <td>—</td>
+                <td>—</td>
+                <td>Bolinder</td>
+            </tr>
+            <tr data-category="Other Vessels" data-search="shannon princess i shannon princess i - cruise boat - netherlands 1923 other vessels 1923  ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/shannon-princess-i-cruise-boat-netherlands-1923/index.html">Shannon Princess I</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/shannon-princess-i-cruise-boat-netherlands-1923/index.html">Shannon Princess I - Cruise Boat - Netherlands 1923</a></td>
+                <td><span class="cat-tag">Other Vessels</span></td>
+                <td>1923</td>
                 <td>—</td>
                 <td>—</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/coill-an-eo-maintenance-barge-dublin-1969/index.html">Coill an Eo</a></strong></td>
+            <tr data-category="Other Vessels" data-search="st ciaran &amp; st brendan- passenger boats st ciaran &amp; st brendan- passenger boats - colchester 1936 &amp; other vessels 1936  gardner">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/st-ciaran-st-brendan-passenger-boats-colchester-1936/index.html">St Ciaran &amp; St Brendan- Passenger Boats</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/other-vessels/st-ciaran-st-brendan-passenger-boats-colchester-1936/index.html">St Ciaran &amp; St Brendan- Passenger Boats - Colchester 1936 &amp;</a></td>
+                <td><span class="cat-tag">Other Vessels</span></td>
+                <td>1936</td>
+                <td>—</td>
+                <td>Gardner</td>
+            </tr>
+            <tr data-category="Modern Barges and Boats" data-search="coill an eo coill an eo - maintenance barge - dublin 1969 modern barges and boats 1969 liffey dockyard lister / kelvin">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/coill-an-eo-maintenance-barge-dublin-1969/index.html">Coill an Eo</a></strong></td>
                 <td><a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/coill-an-eo-maintenance-barge-dublin-1969/index.html">Coill an Eo - Maintenance Barge - Dublin 1969</a></td>
-                <td>Modern Barges and Boats</td>
+                <td><span class="cat-tag">Modern Barges and Boats</span></td>
                 <td>1969</td>
                 <td>Liffey Dockyard</td>
+                <td>Lister / Kelvin</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/bolinder-display-units-feb-2011/index.html">Bolinder display units</a></strong></td>
+            <tr data-category="Boatyards, Boatbuilders and Engines" data-search="boatyards &amp; boatbuilders i boatyards &amp; boatbuilders i - norfolk &amp; suffolk broads boatyards, boatbuilders and engines  c.j. broom ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-i-norfolk-suffolk-broads/index.html">Boatyards &amp; Boatbuilders I</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-i-norfolk-suffolk-broads/index.html">Boatyards &amp; Boatbuilders I - Norfolk &amp; Suffolk Broads</a></td>
+                <td><span class="cat-tag">Boatyards, Boatbuilders and Engines</span></td>
+                <td>—</td>
+                <td>C.J. Broom</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Boatyards, Boatbuilders and Engines" data-search="boatyards &amp; boatbuilders ii boatyards &amp; boatbuilders ii - dublin boatyards, boatbuilders and engines  ringsend dockyard company ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-ii-dublin/index.html">Boatyards &amp; Boatbuilders II</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-ii-dublin/index.html">Boatyards &amp; Boatbuilders II - Dublin</a></td>
+                <td><span class="cat-tag">Boatyards, Boatbuilders and Engines</span></td>
+                <td>—</td>
+                <td>Ringsend Dockyard Company</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Boatyards, Boatbuilders and Engines" data-search="boatyards &amp; boatbuilders iii boatyards &amp; boatbuilders iii - cork, drogheda, portadown &amp; waterford boatyards, boatbuilders and engines  passage dock company, cork bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-iii-cork-drogheda-portadown-waterford/index.html">Boatyards &amp; Boatbuilders III</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-iii-cork-drogheda-portadown-waterford/index.html">Boatyards &amp; Boatbuilders III - Cork, Drogheda, Portadown &amp; Waterford</a></td>
+                <td><span class="cat-tag">Boatyards, Boatbuilders and Engines</span></td>
+                <td>—</td>
+                <td>Passage Dock Company, Cork</td>
+                <td>Bolinder</td>
+            </tr>
+            <tr data-category="Boatyards, Boatbuilders and Engines" data-search="bolinder display units bolinder display units - feb 2011 boatyards, boatbuilders and engines 2011  bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/bolinder-display-units-feb-2011/index.html">Bolinder display units</a></strong></td>
                 <td><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/bolinder-display-units-feb-2011/index.html">Bolinder display units - Feb 2011</a></td>
-                <td>Boatyards, Boatbuilders and Engines</td>
+                <td><span class="cat-tag">Boatyards, Boatbuilders and Engines</span></td>
                 <td>2011</td>
                 <td>—</td>
+                <td>Bolinder</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/report-to-gcc-directors-on-screw-steam-boats-1852/index.html">Report to GCC Directors on Screw Steam Boats</a></strong></td>
+            <tr data-category="Boatyards, Boatbuilders and Engines" data-search="bolinder engine and the grand canal company bolinder engine and the grand canal company boatyards, boatbuilders and engines  ringsend dockyard company bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/bolinder-engine-and-the-grand-canal-company/index.html">Bolinder Engine and the Grand Canal Company</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/bolinder-engine-and-the-grand-canal-company/index.html">Bolinder Engine and the Grand Canal Company</a></td>
+                <td><span class="cat-tag">Boatyards, Boatbuilders and Engines</span></td>
+                <td>—</td>
+                <td>Ringsend Dockyard Company</td>
+                <td>Bolinder</td>
+            </tr>
+            <tr data-category="Boatyards, Boatbuilders and Engines" data-search="report to gcc directors on screw steam boats report to gcc directors on screw steam boats - 1852 boatyards, boatbuilders and engines 1852  ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/report-to-gcc-directors-on-screw-steam-boats-1852/index.html">Report to GCC Directors on Screw Steam Boats</a></strong></td>
                 <td><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/report-to-gcc-directors-on-screw-steam-boats-1852/index.html">Report to GCC Directors on Screw Steam Boats - 1852</a></td>
-                <td>Boatyards, Boatbuilders and Engines</td>
+                <td><span class="cat-tag">Boatyards, Boatbuilders and Engines</span></td>
                 <td>1852</td>
                 <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-iii-cork-drogheda-portadown-waterford/index.html">Boatyards & Boatbuilders III</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-iii-cork-drogheda-portadown-waterford/index.html">Boatyards & Boatbuilders III - Cork, Drogheda, Portadown & Waterford</a></td>
-                <td>Boatyards, Boatbuilders and Engines</td>
-                <td>—</td>
                 <td>—</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-ii-dublin/index.html">Boatyards & Boatbuilders II</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-ii-dublin/index.html">Boatyards & Boatbuilders II - Dublin</a></td>
-                <td>Boatyards, Boatbuilders and Engines</td>
-                <td>—</td>
-                <td>Ringsend Dockyard Company</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water/index.html">Surviving Working Boats on Irish Inland Waterways</a></strong></td>
+            <tr data-category="Boatyards, Boatbuilders and Engines" data-search="surviving working boats on irish inland waterways surviving working boats on irish inland waterways - cool metal - clear water boatyards, boatbuilders and engines   ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water/index.html">Surviving Working Boats on Irish Inland Waterways</a></strong></td>
                 <td><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water/index.html">Surviving Working Boats on Irish Inland Waterways - Cool Metal - Clear Water</a></td>
-                <td>Boatyards, Boatbuilders and Engines</td>
+                <td><span class="cat-tag">Boatyards, Boatbuilders and Engines</span></td>
                 <td>—</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-i-norfolk-suffolk-broads/index.html">Boatyards & Boatbuilders I</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-i-norfolk-suffolk-broads/index.html">Boatyards & Boatbuilders I - Norfolk & Suffolk Broads</a></td>
-                <td>Boatyards, Boatbuilders and Engines</td>
                 <td>—</td>
                 <td>—</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/bolinder-engine-and-the-grand-canal-company/index.html">Bolinder Engine and the Grand Canal Company</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/bolinder-engine-and-the-grand-canal-company/index.html">Bolinder Engine and the Grand Canal Company</a></td>
-                <td>Boatyards, Boatbuilders and Engines</td>
-                <td>—</td>
-                <td>Ringsend Dockyard Company</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/barges-boats-bridges/index.html">Barges, Boats & Bridges</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/barges-boats-bridges/index.html">Barges, Boats & Bridges</a></td>
-                <td>Boat Photos</td>
-                <td>—</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/dry-docks-engines-tlc/index.html">Dry Docks, Engines & TLC</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/dry-docks-engines-tlc/index.html">Dry Docks, Engines & TLC</a></td>
-                <td>Boat Photos</td>
-                <td>—</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/boat-lines/index.html">Boat Lines</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/boat-lines/index.html">Boat Lines</a></td>
-                <td>Boat Photos</td>
-                <td>—</td>
-                <td>—</td>
-            </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/barge-lines/index.html">Barge Lines</a></strong></td>
+            <tr data-category="Boat Photos" data-search="barge lines barge lines boat photos   ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/barge-lines/index.html">Barge Lines</a></strong></td>
                 <td><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/barge-lines/index.html">Barge Lines</a></td>
-                <td>Boat Photos</td>
+                <td><span class="cat-tag">Boat Photos</span></td>
+                <td>—</td>
                 <td>—</td>
                 <td>—</td>
             </tr>
-            <tr>
-                <td><strong><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.html">Barges & Boats Regenerated</a></strong></td>
-                <td><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.html">Barges & Boats Regenerated - Before & After Photographs</a></td>
-                <td>Boat Photos</td>
+            <tr data-category="Boat Photos" data-search="barges &amp; boats regenerated barges &amp; boats regenerated - before &amp; after photographs boat photos   bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.html">Barges &amp; Boats Regenerated</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.html">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></td>
+                <td><span class="cat-tag">Boat Photos</span></td>
                 <td>—</td>
                 <td>—</td>
+                <td>bolinder</td>
+            </tr>
+            <tr data-category="Boat Photos" data-search="barges, boats &amp; bridges barges, boats &amp; bridges boat photos   ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/barges-boats-bridges/index.html">Barges, Boats &amp; Bridges</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/barges-boats-bridges/index.html">Barges, Boats &amp; Bridges</a></td>
+                <td><span class="cat-tag">Boat Photos</span></td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Boat Photos" data-search="boat lines boat lines boat photos   ">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/boat-lines/index.html">Boat Lines</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/boat-lines/index.html">Boat Lines</a></td>
+                <td><span class="cat-tag">Boat Photos</span></td>
+                <td>—</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+            <tr data-category="Boat Photos" data-search="dry docks, engines &amp; tlc dry docks, engines &amp; tlc boat photos   bolinder">
+                <td class="col-reg"><strong><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/dry-docks-engines-tlc/index.html">Dry Docks, Engines &amp; TLC</a></strong></td>
+                <td><a href="https://burked9.github.io/hba/archive/vessels/boat-photos/dry-docks-engines-tlc/index.html">Dry Docks, Engines &amp; TLC</a></td>
+                <td><span class="cat-tag">Boat Photos</span></td>
+                <td>—</td>
+                <td>—</td>
+                <td>Bolinder</td>
             </tr>
         </tbody>
-    </table>    </div>
+    </table>        </div>
+    </div>
 </section>
+
+<script>
+function filterRollCall() {
+    var q = document.getElementById('rollCallSearch').value.toLowerCase().trim();
+    var cat = document.getElementById('rollCallCategory').value;
+    var rows = document.querySelectorAll('#vesselsRegisterTable tbody tr');
+    var shown = 0;
+    rows.forEach(function (row) {
+        var matchText = !q || row.dataset.search.indexOf(q) > -1;
+        var matchCat = !cat || row.dataset.category === cat;
+        var ok = matchText && matchCat;
+        row.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+    });
+    document.getElementById('rollCallCount').textContent = 'Showing ' + shown + ' of ' + rows.length;
+}
+</script>
     </main>
 
     <footer class="site-footer">
-        <div class="l-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <p>&copy; 2001–2026 Heritage Boat Association Archive. Celebrating &amp; Preserving Ireland's Floating Heritage.</p>
-            <a href="https://burked9.github.io/hba/pages/admin.html" style="color: #ccc; text-decoration: none; font-size: 1.2rem;" title="Admin Portal">⚙️</a>
+        <div class="l-container footer-inner">
+            <div>
+                <p class="footer-copy">&copy; 2001–2026 Heritage Boat Association Archive. Original vessel histories &amp; photography credited to HBA members &amp; contributors.</p>
+                <p class="footer-links">
+                    <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/search.html">Full-Text Search</a> &middot;
+                    <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/about.html">About</a>
+                </p>
+            </div>
+            <a href="https://burked9.github.io/hba/pages/admin.html" class="admin-gear" title="Admin Roadmap">⚙️</a>
         </div>
     </footer>
+
+    <script>
+        function toggleMobileNav() {
+            var nav = document.getElementById('mainNav');
+            var btn = document.getElementById('navToggle');
+            var open = nav.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+    </script>
+
     <!-- Lightbox2 JS -->
     <script>
         if (typeof window.jQuery === 'undefined') {
@@ -1083,6 +1071,17 @@ main {
         } else {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"><\/script>');
         }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.lightbox) {
+                lightbox.option({
+                    'resizeDuration': 180,
+                    'wrapAround': true,
+                    'fadeDuration': 200
+                });
+            }
+        });
     </script>
 </body>
 

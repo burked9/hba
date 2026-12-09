@@ -4,87 +4,62 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>WordPress Edition Vessel & Regional Overview Pages (2020–2026) - Heritage Boat Association Archive</title>
-    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=2" />
+    <title>2020–2026 WordPress Edition Captures — Heritage Boat Association Archive</title>
+    <meta name="description" content="Substantive vessel pages and raw archival snapshots captured from the post-2020 WordPress edition of heritageboatassociation.ie." />
+    <meta property="og:site_name" content="Heritage Boat Association Archive" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="2020–2026 WordPress Edition Captures — Heritage Boat Association Archive" />
+    <meta property="og:description" content="Substantive vessel pages and raw archival snapshots captured from the post-2020 WordPress edition of heritageboatassociation.ie." />
+    <meta property="og:image" content="https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg" />
+
+    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=3" />
+
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
+
     <!-- Lightbox2 CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
-    <style>
-        :root {
-            --font-main: 'Geist', sans-serif;
-        }
-        body {
-            background-image: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.96)), url('https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        /* Quick Navigation Sidebar */
-        #quick-nav {
-            position: fixed;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 1000;
-        }
-        #quick-nav a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.9);
-            color: #333;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: all 0.2s ease;
-            border: 1px solid #eee;
-        }
-        #quick-nav a:hover {
-            background-color: #333;
-            color: #fff;
-            transform: scale(1.1);
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Floating Quick Navigation Sidebar -->
-    <nav id="quick-nav">
+    <!-- Floating Quick Navigation Sidebar (desktop wide screens only) -->
+    <nav id="quick-nav" aria-label="Quick sections">
         <a href="https://burked9.github.io/hba/" title="Home">Ho</a>
-        <a href="https://burked9.github.io/hba/pages/about.html" title="About">Ab</a>
         <a href="https://burked9.github.io/hba/archive/vessels/index.html" title="All Vessels">Ve</a>
         <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html" title="Grand Canal Boats">GC</a>
         <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html" title="Bye-Trader Boats">BT</a>
         <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html" title="Steam Boats">St</a>
-        <a href="https://burked9.github.io/hba/pages/archive.html" title="Full Archive">Ar</a>
+        <a href="https://burked9.github.io/hba/pages/search.html" title="Search Archive">Sr</a>
+        <a href="https://burked9.github.io/hba/archive/snapshots/index.html" title="Archival Snapshots">Sn</a>
     </nav>
 
-    <div class="l-container">
-        <header class="l-site-head">
-            <a href="https://burked9.github.io/hba/" class="site-title" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
-                <img src="https://burked9.github.io/hba/images/vessels/b-72m.jpg" alt="HBA Logo" style="height: 64px; width: auto; border-radius: 6px; border: 1px solid #ddd;">
-                Heritage Boat Association Archive
+    <!-- Full-Width Canal Navy Header Bar -->
+    <header class="site-header-bar">
+        <div class="l-container l-site-head">
+            <a href="https://burked9.github.io/hba/" class="site-brand">
+                <img src="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="brand-crest">
+                <span class="brand-text">
+                    <span class="brand-title">Heritage Boat Association Archive</span>
+                    <span class="brand-tagline">Ireland's Inland Waterways Floating Heritage</span>
+                </span>
             </a>
 
-            <nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileNav()">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="mainNav" class="main-nav" aria-label="Primary navigation">
                 <ul class="l-navigation">
                     <li><a href="https://burked9.github.io/hba/">Home</a></li>
-                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                     <li class="dropdown">
                         <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="dropbtn">Vessels ▾</a>
                         <div class="dropdown-content">
+                            <a href="https://burked9.github.io/hba/archive/vessels/index.html"><strong>All 11 Categories (105)</strong></a>
+                            <div class="dropdown-divider"></div>
                             <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats (41)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">Bye-Trader Boats (9)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/index.html">Royal Canal Floats (4)</a>
@@ -93,80 +68,117 @@
                             <a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/index.html">Wooden Boats (6)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">Dutch Barges (3)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/other-vessels/index.html">Other Vessels (9)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/index.html">Modern Barges (1)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards &amp; Engines (7)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/boat-photos/index.html">Boat Photo Galleries (5)</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots (2004–2026)</a>
                         </div>
                     </li>
+                    <li><a href="https://burked9.github.io/hba/pages/search.html">Search</a></li>
                     <li><a href="https://burked9.github.io/hba/pages/archive.html">Archive</a></li>
-                    <li><a href="https://burked9.github.io/hba/category/news.html">News & Articles</a></li>
+                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                 </ul>
             </nav>
-        </header>
-    </div>
+        </div>
+    </header>
 
     <main>
-<div class="l-container" style="padding-top: 20px; padding-bottom: 66px;">
+<div class="l-container page-shell">
     <article class="page">
-        <header>
-            <h1 class="h1" style="font-size: 2.3rem; margin-bottom: 18px;">WordPress Edition Vessel & Regional Overview Pages (2020–2026)</h1>
+        <header class="page-header">
+            <h1 class="page-h1">2020–2026 WordPress Edition Captures</h1>
         </header>
         <div class="entry-content">
-            <p><a href="https://burked9.github.io/hba/archive/vessels/index.html">&larr; Back to Master Vessels Register</a></p>
-<p>All <strong>42</strong> vessel overview pages and Essential Grid entries captured from the post-2020 WordPress edition of <code>heritageboatassociation.ie</code>.</p>
+            <nav class="breadcrumb">
+  <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &rsaquo;
+  <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &rsaquo;
+  <span>2020–2026 WordPress Edition</span>
+</nav>
+
+<h3>Substantive Vessel &amp; Grid Articles (16)</h3>
+<p>These pages from the post-2020 WordPress edition contain full vessel narratives, Bolinder engine notes, or photo galleries:</p>
 <ul>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/bolinder-engine-and-the-grand-canal-company/index.html">Bolinder Engine and the Grand Canal Company – Heritage Boat Association</a></strong> (<code>/bolinder-engine-and-the-grand-canal-company/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-3977/index.html">Little Knocknagow – Steam Tug – Lanarkshire c1890 – Heritage Boat Association</a></strong> (<code>/essential_grid/3977/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-3982/index.html">Coill an Eo – Maintenance Barge – Dublin 1969 – Heritage Boat Association</a></strong> (<code>/essential_grid/3982/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-41m-gcc-canal-boat-dublin-1927/index.html">41M – GCC Canal Boat – Dublin 1927 – Heritage Boat Association</a></strong> (<code>/essential_grid/41m-gcc-canal-boat-dublin-1927/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-4b-bye-trader-portadown-1912/index.html">4B – Bye Trader – Portadown 1912 – Heritage Boat Association</a></strong> (<code>/essential_grid/4b-bye-trader-portadown-1912/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-77m-gcc-canal-boat-dublin-1937/index.html">77M – GCC Canal Boat – Dublin 1937 – Heritage Boat Association</a></strong> (<code>/essential_grid/77m-gcc-canal-boat-dublin-1937/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-79m-gcc-canal-boat-dublin-1939/index.html">79M – GCC Canal Boat – Dublin 1939 – Heritage Boat Association</a></strong> (<code>/essential_grid/79m-gcc-canal-boat-dublin-1939/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-barges-boats-bridges/index.html">Barges, Boats &amp; Bridges – Heritage Boat Association</a></strong> (<code>/essential_grid/barges-boats-bridges/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-bolinder-display-units-feb-2011/index.html">Bolinder display units – Feb 2011 – Heritage Boat Association</a></strong> (<code>/essential_grid/bolinder-display-units-feb-2011/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-bona-spes-sailing-tjalk-1908/index.html">Bona Spes Sailing Tjalk 1908 – Heritage Boat Association</a></strong> (<code>/essential_grid/bona-spes-sailing-tjalk-1908/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html">Burscough II (Black Prince) – Leeds &amp; Liverpool Barge – Northwich – 1933 – Heritage Boat Association</a></strong> (<code>/essential_grid/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-enterprize-lagan-lighter-portadown-c1890/index.html">Enterprize – Lagan Lighter – Portadown c1890 – Heritage Boat Association</a></strong> (<code>/essential_grid/enterprize-lagan-lighter-portadown-c1890/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-float-no-15-and-16-royal-canal-late-1800s-remains/index.html">Float No. 15 and 16 – Royal Canal – late 1800s (remains) – Heritage Boat Association</a></strong> (<code>/essential_grid/float-no-15-and-16-royal-canal-late-1800s-remains/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-float-no-3-royal-canal-late-1800s/index.html">Float No. 3 – Royal Canal – late 1800’s – Heritage Boat Association</a></strong> (<code>/essential_grid/float-no-3-royal-canal-late-1800s/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-all/index.html">All – Heritage Boat Association</a></strong> (<code>/essential_grid_category/all/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-barges-boats-bridges/index.html">Barges, Boats &amp; Bridges – Heritage Boat Association</a></strong> (<code>/essential_grid_category/barges-boats-bridges/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-boat-photos/index.html">Boat Photos – Heritage Boat Association</a></strong> (<code>/essential_grid_category/boat-photos/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-boatyards-boatbuilders-and-engines/index.html">Boatyards, Boatbuilders and Engines – Heritage Boat Association</a></strong> (<code>/essential_grid_category/boatyards-boatbuilders-and-engines/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-bye-trader-boats/index.html">Bye-Trader Boats – Heritage Boat Association</a></strong> (<code>/essential_grid_category/bye-trader-boats/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-dutch-motor-and-sailing-barges/index.html">Dutch Motor and Sailing Barges – Heritage Boat Association</a></strong> (<code>/essential_grid_category/dutch-motor-and-sailing-barges/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-grand-canal-boats/index.html">Grand Canal Boats – Heritage Boat Association</a></strong> (<code>/essential_grid_category/grand-canal-boats/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-horse-boats/index.html">Horse Boats – Heritage Boat Association</a></strong> (<code>/essential_grid_category/horse-boats/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-modern-barges-and-boats/index.html">Modern Barges and Boats – Heritage Boat Association</a></strong> (<code>/essential_grid_category/modern-barges-and-boats/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-other-vessels/index.html">Other Vessels – Heritage Boat Association</a></strong> (<code>/essential_grid_category/other-vessels/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-royal-canal-floats/index.html">Royal Canal Floats – Heritage Boat Association</a></strong> (<code>/essential_grid_category/royal-canal-floats/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-steam-boats/index.html">Steam Boats – Heritage Boat Association</a></strong> (<code>/essential_grid_category/steam-boats/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/features-vessels/index.html">Vessels – Heritage Boat Association</a></strong> (<code>/features/vessels/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/uk-vessels/index.html">UK Vessels – Heritage Boat Association</a></strong> (<code>/uk-vessels/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels/index.html">Vessels – Heritage Boat Association</a></strong> (<code>/vessels/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-bye-trader-boats/index.html">Bye-Trader Boats – Heritage Boat Association</a></strong> (<code>/vessels/bye-trader-boats/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-dutch-vessels/index.html">Dutch Vessels – Heritage Boat Association</a></strong> (<code>/vessels/dutch-vessels/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-grand-canal-m-boats/index.html">Grand Canal Company M-Boats – Heritage Boat Association</a></strong> (<code>/vessels/grand-canal-m-boats/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-grand-canal/index.html">Grand Canal – Heritage Boat Association</a></strong> (<code>/vessels/grand-canal/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-horse-boats/index.html">Horse Boats – Heritage Boat Association</a></strong> (<code>/vessels/horse-boats/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-lighters/index.html">Lighters – Heritage Boat Association</a></strong> (<code>/vessels/lighters/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-lough-neagh-the-canals-of-ulster/index.html">Lough Neagh &amp; The canals of Ulster – Heritage Boat Association</a></strong> (<code>/vessels/lough-neagh-the-canals-of-ulster/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-river-barrow/index.html">River Barrow – Heritage Boat Association</a></strong> (<code>/vessels/river-barrow/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-river-liffey/index.html">River Liffey – Heritage Boat Association</a></strong> (<code>/vessels/river-liffey/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-river-shannon/index.html">River Shannon – Heritage Boat Association</a></strong> (<code>/vessels/river-shannon/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-royal-canal-boats/index.html">Royal Canal Boats – Heritage Boat Association</a></strong> (<code>/vessels/royal-canal-boats/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-royal-canal/index.html">Royal Canal – Heritage Boat Association</a></strong> (<code>/vessels/royal-canal/</code>)</li>
-<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-steam-boats/index.html">Steam Boats – Heritage Boat Association</a></strong> (<code>/vessels/steam-boats/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/bolinder-engine-and-the-grand-canal-company/index.html">Bolinder Engine and the Grand Canal Company</a></strong> (<code>/bolinder-engine-and-the-grand-canal-company/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-3977/index.html">Little Knocknagow – Steam Tug – Lanarkshire c1890</a></strong> (<code>/essential_grid/3977/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-3982/index.html">Coill an Eo – Maintenance Barge – Dublin 1969</a></strong> (<code>/essential_grid/3982/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-41m-gcc-canal-boat-dublin-1927/index.html">41M – GCC Canal Boat – Dublin 1927</a></strong> (<code>/essential_grid/41m-gcc-canal-boat-dublin-1927/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-4b-bye-trader-portadown-1912/index.html">4B – Bye Trader – Portadown 1912</a></strong> (<code>/essential_grid/4b-bye-trader-portadown-1912/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-77m-gcc-canal-boat-dublin-1937/index.html">77M – GCC Canal Boat – Dublin 1937</a></strong> (<code>/essential_grid/77m-gcc-canal-boat-dublin-1937/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-79m-gcc-canal-boat-dublin-1939/index.html">79M – GCC Canal Boat – Dublin 1939</a></strong> (<code>/essential_grid/79m-gcc-canal-boat-dublin-1939/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-barges-boats-bridges/index.html">Barges, Boats &amp; Bridges</a></strong> (<code>/essential_grid/barges-boats-bridges/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-bolinder-display-units-feb-2011/index.html">Bolinder display units – Feb 2011</a></strong> (<code>/essential_grid/bolinder-display-units-feb-2011/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-bona-spes-sailing-tjalk-1908/index.html">Bona Spes Sailing Tjalk 1908</a></strong> (<code>/essential_grid/bona-spes-sailing-tjalk-1908/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html">Burscough II (Black Prince) – Leeds &amp; Liverpool Barge – Northwich – 1933</a></strong> (<code>/essential_grid/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-enterprize-lagan-lighter-portadown-c1890/index.html">Enterprize – Lagan Lighter – Portadown c1890</a></strong> (<code>/essential_grid/enterprize-lagan-lighter-portadown-c1890/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-float-no-15-and-16-royal-canal-late-1800s-remains/index.html">Float No. 15 and 16 – Royal Canal – late 1800s (remains)</a></strong> (<code>/essential_grid/float-no-15-and-16-royal-canal-late-1800s-remains/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-float-no-3-royal-canal-late-1800s/index.html">Float No. 3 – Royal Canal – late 1800’s</a></strong> (<code>/essential_grid/float-no-3-royal-canal-late-1800s/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/features-vessels/index.html">Vessels</a></strong> (<code>/features/vessels/</code>)</li>
+<li><strong><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels/index.html">Vessels</a></strong> (<code>/vessels/</code>)</li>
 </ul>
+<details class="archival-drawer" style="margin-top: 2rem;">
+  <summary><strong>Raw WordPress Regional Stubs &amp; Category Index Captures (26 preserved snapshots)</strong> — click to expand</summary>
+  <div class="drawer-body">
+    <p><em>These pages on the post-2020 WordPress site contained only brief 1-sentence headers or duplicated blog index listings. They are preserved here for complete archival provenance without cluttering the main vessel register.</em></p>
+    <ul>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-all/index.html">All</a> <code>/essential_grid_category/all/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-barges-boats-bridges/index.html">Barges, Boats &amp; Bridges</a> <code>/essential_grid_category/barges-boats-bridges/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-boat-photos/index.html">Boat Photos</a> <code>/essential_grid_category/boat-photos/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-boatyards-boatbuilders-and-engines/index.html">Boatyards, Boatbuilders and Engines</a> <code>/essential_grid_category/boatyards-boatbuilders-and-engines/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-bye-trader-boats/index.html">Bye-Trader Boats</a> <code>/essential_grid_category/bye-trader-boats/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-dutch-motor-and-sailing-barges/index.html">Dutch Motor and Sailing Barges</a> <code>/essential_grid_category/dutch-motor-and-sailing-barges/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-grand-canal-boats/index.html">Grand Canal Boats</a> <code>/essential_grid_category/grand-canal-boats/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-horse-boats/index.html">Horse Boats</a> <code>/essential_grid_category/horse-boats/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-modern-barges-and-boats/index.html">Modern Barges and Boats</a> <code>/essential_grid_category/modern-barges-and-boats/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-other-vessels/index.html">Other Vessels</a> <code>/essential_grid_category/other-vessels/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-royal-canal-floats/index.html">Royal Canal Floats</a> <code>/essential_grid_category/royal-canal-floats/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-category-steam-boats/index.html">Steam Boats</a> <code>/essential_grid_category/steam-boats/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/uk-vessels/index.html">UK Vessels</a> <code>/uk-vessels/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-bye-trader-boats/index.html">Bye-Trader Boats</a> <code>/vessels/bye-trader-boats/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-dutch-vessels/index.html">Dutch Vessels</a> <code>/vessels/dutch-vessels/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-grand-canal-m-boats/index.html">Grand Canal Company M-Boats</a> <code>/vessels/grand-canal-m-boats/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-grand-canal/index.html">Grand Canal</a> <code>/vessels/grand-canal/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-horse-boats/index.html">Horse Boats</a> <code>/vessels/horse-boats/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-lighters/index.html">Lighters</a> <code>/vessels/lighters/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-lough-neagh-the-canals-of-ulster/index.html">Lough Neagh &amp; The canals of Ulster</a> <code>/vessels/lough-neagh-the-canals-of-ulster/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-river-barrow/index.html">River Barrow</a> <code>/vessels/river-barrow/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-river-liffey/index.html">River Liffey</a> <code>/vessels/river-liffey/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-river-shannon/index.html">River Shannon</a> <code>/vessels/river-shannon/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-royal-canal-boats/index.html">Royal Canal Boats</a> <code>/vessels/royal-canal-boats/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-royal-canal/index.html">Royal Canal</a> <code>/vessels/royal-canal/</code></li>
+      <li><a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/vessels-steam-boats/index.html">Steam Boats</a> <code>/vessels/steam-boats/</code></li>
+    </ul>
+  </div>
+</details>
         </div>
     </article>
 </div>
     </main>
 
     <footer class="site-footer">
-        <div class="l-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <p>&copy; 2001–2026 Heritage Boat Association Archive. Celebrating &amp; Preserving Ireland's Floating Heritage.</p>
-            <a href="https://burked9.github.io/hba/pages/admin.html" style="color: #ccc; text-decoration: none; font-size: 1.2rem;" title="Admin Portal">⚙️</a>
+        <div class="l-container footer-inner">
+            <div>
+                <p class="footer-copy">&copy; 2001–2026 Heritage Boat Association Archive. Original vessel histories &amp; photography credited to HBA members &amp; contributors.</p>
+                <p class="footer-links">
+                    <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/search.html">Full-Text Search</a> &middot;
+                    <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/about.html">About</a>
+                </p>
+            </div>
+            <a href="https://burked9.github.io/hba/pages/admin.html" class="admin-gear" title="Admin Roadmap">⚙️</a>
         </div>
     </footer>
+
+    <script>
+        function toggleMobileNav() {
+            var nav = document.getElementById('mainNav');
+            var btn = document.getElementById('navToggle');
+            var open = nav.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+    </script>
+
     <!-- Lightbox2 JS -->
     <script>
         if (typeof window.jQuery === 'undefined') {
@@ -174,6 +186,17 @@
         } else {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"><\/script>');
         }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.lightbox) {
+                lightbox.option({
+                    'resizeDuration': 180,
+                    'wrapAround': true,
+                    'fadeDuration': 200
+                });
+            }
+        });
     </script>
 </body>
 

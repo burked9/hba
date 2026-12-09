@@ -4,87 +4,62 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Rambler - Steam Yacht - Stony Stratford 1878 - Heritage Boat Association Archive</title>
-    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=2" />
+    <title>The Rambler - Steam Yacht - Stony Stratford 1878 — Heritage Boat Association Archive</title>
+    <meta name="description" content="The Rambler on the Liffey May 2010 Nineteenth Century The Rambler was one of five steamers purchased by the Midland Great Western Railway (MGWR) between 1876 and..." />
+    <meta property="og:site_name" content="Heritage Boat Association Archive" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="The Rambler - Steam Yacht - Stony Stratford 1878 — Heritage Boat Association Archive" />
+    <meta property="og:description" content="The Rambler on the Liffey May 2010 Nineteenth Century The Rambler was one of five steamers purchased by the Midland Great Western Railway (MGWR) between 1876 and..." />
+    <meta property="og:image" content="https://burked9.github.io/hba/images/vessels/rambler.jpg" />
+
+    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=3" />
+
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
+
     <!-- Lightbox2 CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
-    <style>
-        :root {
-            --font-main: 'Geist', sans-serif;
-        }
-        body {
-            background-image: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.96)), url('https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        /* Quick Navigation Sidebar */
-        #quick-nav {
-            position: fixed;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 1000;
-        }
-        #quick-nav a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.9);
-            color: #333;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: all 0.2s ease;
-            border: 1px solid #eee;
-        }
-        #quick-nav a:hover {
-            background-color: #333;
-            color: #fff;
-            transform: scale(1.1);
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Floating Quick Navigation Sidebar -->
-    <nav id="quick-nav">
+    <!-- Floating Quick Navigation Sidebar (desktop wide screens only) -->
+    <nav id="quick-nav" aria-label="Quick sections">
         <a href="https://burked9.github.io/hba/" title="Home">Ho</a>
-        <a href="https://burked9.github.io/hba/pages/about.html" title="About">Ab</a>
         <a href="https://burked9.github.io/hba/archive/vessels/index.html" title="All Vessels">Ve</a>
         <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html" title="Grand Canal Boats">GC</a>
         <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html" title="Bye-Trader Boats">BT</a>
         <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html" title="Steam Boats">St</a>
-        <a href="https://burked9.github.io/hba/pages/archive.html" title="Full Archive">Ar</a>
+        <a href="https://burked9.github.io/hba/pages/search.html" title="Search Archive">Sr</a>
+        <a href="https://burked9.github.io/hba/archive/snapshots/index.html" title="Archival Snapshots">Sn</a>
     </nav>
 
-    <div class="l-container">
-        <header class="l-site-head">
-            <a href="https://burked9.github.io/hba/" class="site-title" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
-                <img src="https://burked9.github.io/hba/images/vessels/b-72m.jpg" alt="HBA Logo" style="height: 64px; width: auto; border-radius: 6px; border: 1px solid #ddd;">
-                Heritage Boat Association Archive
+    <!-- Full-Width Canal Navy Header Bar -->
+    <header class="site-header-bar">
+        <div class="l-container l-site-head">
+            <a href="https://burked9.github.io/hba/" class="site-brand">
+                <img src="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="brand-crest">
+                <span class="brand-text">
+                    <span class="brand-title">Heritage Boat Association Archive</span>
+                    <span class="brand-tagline">Ireland's Inland Waterways Floating Heritage</span>
+                </span>
             </a>
 
-            <nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileNav()">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="mainNav" class="main-nav" aria-label="Primary navigation">
                 <ul class="l-navigation">
                     <li><a href="https://burked9.github.io/hba/">Home</a></li>
-                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                     <li class="dropdown">
                         <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="dropbtn">Vessels ▾</a>
                         <div class="dropdown-content">
+                            <a href="https://burked9.github.io/hba/archive/vessels/index.html"><strong>All 11 Categories (105)</strong></a>
+                            <div class="dropdown-divider"></div>
                             <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats (41)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">Bye-Trader Boats (9)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/index.html">Royal Canal Floats (4)</a>
@@ -93,53 +68,66 @@
                             <a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/index.html">Wooden Boats (6)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">Dutch Barges (3)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/other-vessels/index.html">Other Vessels (9)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/index.html">Modern Barges (1)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards &amp; Engines (7)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/boat-photos/index.html">Boat Photo Galleries (5)</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots (2004–2026)</a>
                         </div>
                     </li>
+                    <li><a href="https://burked9.github.io/hba/pages/search.html">Search</a></li>
                     <li><a href="https://burked9.github.io/hba/pages/archive.html">Archive</a></li>
-                    <li><a href="https://burked9.github.io/hba/category/news.html">News & Articles</a></li>
+                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                 </ul>
             </nav>
-        </header>
-    </div>
+        </div>
+    </header>
 
     <main>
-<div class="l-container" style="padding-top: 20px; padding-bottom: 66px;">
-    <article class="page">
-        <header>
-            <h1 class="h1" style="font-size: 2.3rem; margin-bottom: 18px;">The Rambler - Steam Yacht - Stony Stratford 1878</h1>
-        </header>
-        <div class="entry-content">
-            <p><a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html">&larr; Back to Steam Boats</a> | <a href="https://burked9.github.io/hba/archive/vessels/index.html">&larr; Master Vessels Register</a></p>
-<p><img alt="The Rambler on the Liffey May 2010" src="https://burked9.github.io/hba/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-on-the-liffey-cn-may-14-2010.jpg">
-<em>The Rambler on the Liffey May 2010</em></p>
-<h3>Technical Details</h3>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Specification</th>
-<th style="text-align: left;">Detail</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>Registration / Name</strong></td>
-<td style="text-align: left;">The Rambler</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Category</strong></td>
-<td style="text-align: left;">Steam Boats</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Year Built</strong></td>
-<td style="text-align: left;">1878</td>
-</tr>
-</tbody>
-</table>
-<hr>
-<h3>Vessel History</h3>
-<p><img alt="The Rambler on the Liffey May 2010" src="https://burked9.github.io/hba/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-on-the-liffey-cn-may-14-2010.jpg" title="The Rambler on the Liffey May 2010"><br>
-<em>The Rambler on the Liffey May 2010</em></p>
+<div class="l-container page-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://burked9.github.io/hba/">Home</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html">Steam Boats</a> &rsaquo;
+        <span>The Rambler</span>
+    </nav>
+
+    <header class="vessel-page-header">
+        <div class="vessel-title-row">
+            <h1 class="vessel-h1">The Rambler - Steam Yacht - Stony Stratford 1878</h1>
+            <div class="vessel-badges">
+<span class="pill-navy">Steam Boats</span><span class="pill-slate">Built 1878</span>            </div>
+        </div>
+
+    </header>
+
+
+    <div class="vessel-detail-layout">
+        <aside class="vessel-infobox">
+            <figure class="infobox-hero">
+                <a href="https://burked9.github.io/hba/images/vessels/rambler.jpg" data-lightbox="vessel-the-rambler" data-title="The Rambler during refurbishment in GCD Dublin">
+                    <img src="https://burked9.github.io/hba/images/thumbs/rambler.jpg" alt="The Rambler during refurbishment in GCD Dublin" />
+                </a>
+<figcaption>The Rambler during refurbishment in GCD Dublin</figcaption>            </figure>
+
+            <div class="infobox-section">
+                <h2 class="infobox-heading">Technical Specifications</h2>
+                <dl class="specs-dl">
+<dt>Registration</dt><dd>The Rambler</dd><dt>Year Built</dt><dd>1878</dd><dt>Construction</dt><dd>Steel</dd><dt>Engine</dt><dd>Ruston</dd>                </dl>
+            </div>
+
+            <div class="infobox-provenance">
+                <h3>Archival Provenance</h3>
+                <p>Recorded: <strong>02 Nov 2008</strong><br>Last Updated: <strong>13 May 2011</strong></p>
+                <p><a href="https://web.archive.org/web/20171031002602/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=134&Itemid=64" target="_blank" rel="noopener">View Wayback Snapshot &nearr;</a></p>
+            </div>
+        </aside>
+
+        <div class="vessel-narrative entry-content">
+            <div class="single-photo-wrap">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-on-the-liffey-cn-may-14-2010.jpg" data-lightbox="vessel-the-rambler" data-title="The Rambler on the Liffey May 2010"><img src="https://burked9.github.io/hba/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-on-the-liffey-cn-may-14-2010.jpg" alt="The Rambler on the Liffey May 2010" loading="lazy" /></a><figcaption>The Rambler on the Liffey May 2010</figcaption></figure>
+</div>
+
 <p><strong>Nineteenth Century</strong></p>
 <p><strong>The Rambler</strong> was one of five steamers purchased by the Midland Great Western Railway (MGWR) between 1876 and 1878. The MGWR had entered the carrying business on the Royal Canal in 1871, using horse-drawn boats initially. The other steamers were Pioneer, Mermaid, Conqueror and Rattler. Three of the five boats were tugs and the other two were reputed to have been used to carry freight as well as tow on the Royal Canal and the River Shannon.</p>
 <p>Recent research (1) into the early life of The Rambler has uncovered her birthplace as Stony Stratford, an ancient coaching town on Watling Street, the old Roman road in England, far away from the sea. Edward Hayes Senior founded a forge here in 1840 called the Watling Works. Following their success with steam engines, this organisation grew into the Hayes Boatyard. Boats were built in the yard and then towed by steam tractor to a local wharf where they were launched sideways into the Grand Junction Canal. Some of the boats were dismantled when built, towed on the canal to London, and then re-assembled. They then continued their journeys by sea to their final destinations. (2)</p>
@@ -152,34 +140,85 @@
 <p><strong>Latter half of Twentieth Century</strong></p>
 <p>She was then bought by Arthur Kass, who lived beside Connaught Harbour in Portumna. He and his wife, Alma, were Estonians, and had fled the Continent at the end of World War II. His plan was to convert The Rambler into accommodation for visiting coarse-fishermen. She was towed by the ESB tug in about 1967 to Connaught Harbour, where she was completely stripped-out. The hull was divided into double and single cabins, and a large superstructure covered the entire deck, with the exception of the foredeck. She was re-named Calypso. Unfortunately this venture never got off the ground, due to planning and safety implications. Shannon Marine Services (Arthur's company) folded in 1970.</p>
 <p>Calypso was purchased from the receiver by Ivan Smith who was, at that time, working in South Africa so she lay virtually unused on the north bank below Connaught Harbour. In the mid-1970s, Ivan stripped-out the hull and demolished the superstructure. The Atlantic engine was removed and a six-cylinder Ruston air-cooled diesel installed. She reverted to her original name, and a steel deck and wheelhouse were built. Towards the end of the 1980s Ivan reluctantly decided to sell her as pressure of time prevented him from completing the conversion. She was towed up to Shannon Harbour by the Phoenix, to be delivered to her next owner. When she was docked in Shannon Harbour, some plates were found to be cracked and repairs were necessary.</p>
-<p>After some time, Mick and Fran Stains bought her, as she lay partially sunk outside the last lock at Shannon Harbour. They set about re-floating her and getting her engine going again. They did a complete refit with plenty of accommodation. She was based in Shannon Harbour after that and was used regularly on the Shannon up to around 1998. After that she became a permanent fixture tied up in Shannon Harbour until the current owner bought her.  </p>
-<p><img alt="The Rambler during refurbishment in GCD Dublin" src="https://burked9.github.io/hba/images/vessels/rambler.jpg" title="The Rambler during refurbishment in GCD Dublin"></p>
+<p>After some time, Mick and Fran Stains bought her, as she lay partially sunk outside the last lock at Shannon Harbour. They set about re-floating her and getting her engine going again. They did a complete refit with plenty of accommodation. She was based in Shannon Harbour after that and was used regularly on the Shannon up to around 1998. After that she became a permanent fixture tied up in Shannon Harbour until the current owner bought her.</p>
 <p><strong>Twenty-first Century</strong></p>
 <p>John Connon Junior took her by road back to Grand Canal Docks, and in the Outer Basin once again everything was gutted out, including the wheel house as all the decks surrounding it were very badly rusted. He then set about another refit, keeping in mind her age on the outside and comfort on the inside. It took John five years of steadfast work to complete her renewal, keeping in mind her age on the outside and comfort on the inside. John believes “we do not own these boats, we are mere custodians”, a munificent view shared by other heritage boat owners. . In recent years, the Rambler has sat in Ringsend, awaiting the opening of the Royal Canal to bring her back to her old stomping ground.</p>
-<p><img alt="Heritage Boats in Spencer Docks May 2010" src="https://burked9.github.io/hba/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w04-heritage-boats-in-spencer-dock-pm-may-14-2010-4466.jpg" title="Heritage Boats in Spencer Docks May 2010"></p>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w04-heritage-boats-in-spencer-dock-pm-may-14-2010-4466.jpg" data-lightbox="vessel-the-rambler" data-title="Heritage Boats in Spencer Docks May 2010"><img src="https://burked9.github.io/hba/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w04-heritage-boats-in-spencer-dock-pm-may-14-2010-4466.jpg" alt="Heritage Boats in Spencer Docks May 2010" loading="lazy" /></a><figcaption>Heritage Boats in Spencer Docks May 2010</figcaption></figure>
+
 <p>In 2010 she finally got a glimpse of both her past and her future. In May, with members of the Royal Canal Amenity Group on board, The Rambler led a flotilla of other heritage boats in a symbolic trip from Grand Canal Docks, through the Liffey flood gates and into Spencer Dock, the eastern end of the Royal Canal.  See <a href="http://heritageboatassociation.ie/cms/index.php?option=com_content&amp;task=view&amp;id=306&amp;Itemid=43">HBA Spencer Dock May 2011</a></p>
-<p><img alt="" src="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-6-w-the-rambler-in-dublin-bay-2011-7429.jpg">In Feb 2011 for the first recorded time in 133 years, she once again made her way out into Dublin Bay, the final stage of the route she travelled when first coming to Ireland in the nineteenth century.</p>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-6-w-the-rambler-in-dublin-bay-2011-7429.jpg" data-lightbox="vessel-the-rambler" data-title=""><img src="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-6-w-the-rambler-in-dublin-bay-2011-7429.jpg" alt="" loading="lazy" /></a></figure>
+
+<p>In Feb 2011 for the first recorded time in 133 years, she once again made her way out into Dublin Bay, the final stage of the route she travelled when first coming to Ireland in the nineteenth century.</p>
 <p><strong>Research:</strong></p>
 <p>(1)B J Goggin of IWH <a href="http://irishwaterwayshistory.com/">http://irishwaterwayshistory.com/</a> research on the MGWR</p>
 <p>(2)Milton Keynes Heritage <a href="http://www.mkheritage.co.uk/mkm/stonystratford/docs/hayes.html">http://www.mkheritage.co.uk/mkm/stonystratford/docs/hayes.html</a></p>
 <p>(3)Ruth Delany, The Shannon Navigation</p>
 <p>The Rambler in May 2010 on the River Liffey when she led the way through the Flood Gates into Spencer Docks, followed by other Heritage Boats</p>
-<p><img alt="The Rambler outside Conference Centre 2010" src="https://burked9.github.io/hba/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-outside-conference-centre-cn-may-14-2010.jpg" title="The Rambler outside Conference Centre 2010"><br>
-<em>The Rambler outside Conference Centre 2010</em></p>
-<p><img alt="" src="https://burked9.github.io/hba/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w01-rambler-entering-spencer-lock-cn-may-14-2010.jpg"></p>
-<hr>
-<p><em>Archival Provenance: Preserved from the Heritage Boat Association CMS (<code>Article ID 134</code>), last updated 2011-05-13. <a href="https://web.archive.org/web/20171031002602/http://heritageboatassociation.ie/cms/index.php?option=com_content&amp;task=view&amp;id=134&amp;Itemid=64">View Wayback Machine Snapshot &nearr;</a></em></p>
-        </div>
-    </article>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-outside-conference-centre-cn-may-14-2010.jpg" data-lightbox="vessel-the-rambler" data-title="The Rambler outside Conference Centre 2010"><img src="https://burked9.github.io/hba/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-outside-conference-centre-cn-may-14-2010.jpg" alt="The Rambler outside Conference Centre 2010" loading="lazy" /></a><figcaption>The Rambler outside Conference Centre 2010</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w01-rambler-entering-spencer-lock-cn-may-14-2010.jpg" data-lightbox="vessel-the-rambler" data-title=""><img src="https://burked9.github.io/hba/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w01-rambler-entering-spencer-lock-cn-may-14-2010.jpg" alt="" loading="lazy" /></a></figure>
 </div>
+
+            <div class="citation-box">
+                <div class="citation-header">
+                    <strong>Cite This Archival Record</strong>
+                    <button type="button" class="btn-copy" onclick="copyCitation()">Copy Citation</button>
+                </div>
+                <p id="citationText">Heritage Boat Association Archive, "The Rambler - Steam Yacht - Stony Stratford 1878" (CMS Record #134, last updated 13 May 2011), preserved from heritageboatassociation.ie via the Internet Archive.</p>
+            </div>
+        </div>
+    </div>
+
+    <nav class="prev-next-nav" aria-label="Adjacent vessels">
+        <div class="prev-link">
+            <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-fox/index.html">
+                <span class="pn-dir">&larr; Previous Vessel</span>
+                <span class="pn-title">The Fox - Steam Tug - Drogheda 1865</span>
+            </a>
+        </div>
+        <div class="next-link">
+        </div>
+    </nav>
+</div>
+
+<script>
+function copyCitation() {
+    var txt = document.getElementById('citationText').innerText;
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).then(function() {
+            var btn = document.querySelector('.btn-copy');
+            btn.textContent = 'Copied!';
+            setTimeout(function() { btn.textContent = 'Copy Citation'; }, 1800);
+        });
+    }
+}
+</script>
     </main>
 
     <footer class="site-footer">
-        <div class="l-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <p>&copy; 2001–2026 Heritage Boat Association Archive. Celebrating &amp; Preserving Ireland's Floating Heritage.</p>
-            <a href="https://burked9.github.io/hba/pages/admin.html" style="color: #ccc; text-decoration: none; font-size: 1.2rem;" title="Admin Portal">⚙️</a>
+        <div class="l-container footer-inner">
+            <div>
+                <p class="footer-copy">&copy; 2001–2026 Heritage Boat Association Archive. Original vessel histories &amp; photography credited to HBA members &amp; contributors.</p>
+                <p class="footer-links">
+                    <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/search.html">Full-Text Search</a> &middot;
+                    <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/about.html">About</a>
+                </p>
+            </div>
+            <a href="https://burked9.github.io/hba/pages/admin.html" class="admin-gear" title="Admin Roadmap">⚙️</a>
         </div>
     </footer>
+
+    <script>
+        function toggleMobileNav() {
+            var nav = document.getElementById('mainNav');
+            var btn = document.getElementById('navToggle');
+            var open = nav.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+    </script>
+
     <!-- Lightbox2 JS -->
     <script>
         if (typeof window.jQuery === 'undefined') {
@@ -187,6 +226,17 @@
         } else {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"><\/script>');
         }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.lightbox) {
+                lightbox.option({
+                    'resizeDuration': 180,
+                    'wrapAround': true,
+                    'fadeDuration': 200
+                });
+            }
+        });
     </script>
 </body>
 

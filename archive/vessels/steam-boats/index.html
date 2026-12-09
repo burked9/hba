@@ -4,87 +4,62 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Steam Boats (10) - Heritage Boat Association Archive</title>
-    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=2" />
+    <title>Steam Boats (10) — Heritage Boat Association Archive</title>
+    <meta name="description" content="Steam Barges, Tugs and Yachts from the 19th and 20th century (10 archived entries)." />
+    <meta property="og:site_name" content="Heritage Boat Association Archive" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Steam Boats (10) — Heritage Boat Association Archive" />
+    <meta property="og:description" content="Steam Barges, Tugs and Yachts from the 19th and 20th century (10 archived entries)." />
+    <meta property="og:image" content="https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg" />
+
+    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=3" />
+
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
+
     <!-- Lightbox2 CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
-    <style>
-        :root {
-            --font-main: 'Geist', sans-serif;
-        }
-        body {
-            background-image: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.96)), url('https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        /* Quick Navigation Sidebar */
-        #quick-nav {
-            position: fixed;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 1000;
-        }
-        #quick-nav a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.9);
-            color: #333;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: all 0.2s ease;
-            border: 1px solid #eee;
-        }
-        #quick-nav a:hover {
-            background-color: #333;
-            color: #fff;
-            transform: scale(1.1);
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Floating Quick Navigation Sidebar -->
-    <nav id="quick-nav">
+    <!-- Floating Quick Navigation Sidebar (desktop wide screens only) -->
+    <nav id="quick-nav" aria-label="Quick sections">
         <a href="https://burked9.github.io/hba/" title="Home">Ho</a>
-        <a href="https://burked9.github.io/hba/pages/about.html" title="About">Ab</a>
         <a href="https://burked9.github.io/hba/archive/vessels/index.html" title="All Vessels">Ve</a>
         <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html" title="Grand Canal Boats">GC</a>
         <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html" title="Bye-Trader Boats">BT</a>
         <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html" title="Steam Boats">St</a>
-        <a href="https://burked9.github.io/hba/pages/archive.html" title="Full Archive">Ar</a>
+        <a href="https://burked9.github.io/hba/pages/search.html" title="Search Archive">Sr</a>
+        <a href="https://burked9.github.io/hba/archive/snapshots/index.html" title="Archival Snapshots">Sn</a>
     </nav>
 
-    <div class="l-container">
-        <header class="l-site-head">
-            <a href="https://burked9.github.io/hba/" class="site-title" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
-                <img src="https://burked9.github.io/hba/images/vessels/b-72m.jpg" alt="HBA Logo" style="height: 64px; width: auto; border-radius: 6px; border: 1px solid #ddd;">
-                Heritage Boat Association Archive
+    <!-- Full-Width Canal Navy Header Bar -->
+    <header class="site-header-bar">
+        <div class="l-container l-site-head">
+            <a href="https://burked9.github.io/hba/" class="site-brand">
+                <img src="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="brand-crest">
+                <span class="brand-text">
+                    <span class="brand-title">Heritage Boat Association Archive</span>
+                    <span class="brand-tagline">Ireland's Inland Waterways Floating Heritage</span>
+                </span>
             </a>
 
-            <nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileNav()">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="mainNav" class="main-nav" aria-label="Primary navigation">
                 <ul class="l-navigation">
                     <li><a href="https://burked9.github.io/hba/">Home</a></li>
-                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                     <li class="dropdown">
                         <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="dropbtn">Vessels ▾</a>
                         <div class="dropdown-content">
+                            <a href="https://burked9.github.io/hba/archive/vessels/index.html"><strong>All 11 Categories (105)</strong></a>
+                            <div class="dropdown-divider"></div>
                             <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats (41)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">Bye-Trader Boats (9)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/index.html">Royal Canal Floats (4)</a>
@@ -93,94 +68,132 @@
                             <a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/index.html">Wooden Boats (6)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">Dutch Barges (3)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/other-vessels/index.html">Other Vessels (9)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/index.html">Modern Barges (1)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards &amp; Engines (7)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/boat-photos/index.html">Boat Photo Galleries (5)</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots (2004–2026)</a>
                         </div>
                     </li>
+                    <li><a href="https://burked9.github.io/hba/pages/search.html">Search</a></li>
                     <li><a href="https://burked9.github.io/hba/pages/archive.html">Archive</a></li>
-                    <li><a href="https://burked9.github.io/hba/category/news.html">News & Articles</a></li>
+                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                 </ul>
             </nav>
-        </header>
-    </div>
+        </div>
+    </header>
 
     <main>
-<div class="l-container" style="padding-top: 20px; padding-bottom: 66px;">
+<div class="l-container page-shell">
     <article class="page">
-        <header>
-            <h1 class="h1" style="font-size: 2.3rem; margin-bottom: 18px;">Steam Boats (10)</h1>
+        <header class="page-header">
+            <h1 class="page-h1">Steam Boats (10)</h1>
         </header>
         <div class="entry-content">
-            <p><a href="https://burked9.github.io/hba/archive/vessels/index.html">&larr; Back to All Vessel Categories</a></p>
-<p>Steam Barges, Tugs and Yachts from the 19th and 20th century.</p>
-<div class="vessel-grid">
-  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/little-knocknagow/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg" class="vessel-thumb" alt="Little Knocknagow - Steam Tug - Lanarkshire c1890" loading="lazy">
+            <nav class="breadcrumb">
+  <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &rsaquo;
+  <span>Steam Boats</span>
+</nav>
+
+<p class="lead-text">Steam Barges, Tugs and Yachts from the 19th and 20th century.</p>
+
+<div class="filter-bar">
+  <input type="search" id="catFilterInput" class="search-input" placeholder="Filter Steam Boats by number, name, builder, year, or engine..." oninput="filterCategoryCards()" />
+  <span id="catFilterCount" class="filter-count">Showing 10 of 10</span>
+</div>
+<script>
+function filterCategoryCards() {
+  var q = document.getElementById('catFilterInput').value.toLowerCase().trim();
+  var cards = document.querySelectorAll('#categoryGrid .vessel-card');
+  var shown = 0;
+  cards.forEach(function(c) {
+    var ok = !q || c.dataset.search.indexOf(q) > -1;
+    c.style.display = ok ? '' : 'none';
+    if (ok) shown++;
+  });
+  document.getElementById('catFilterCount').textContent = 'Showing ' + shown + ' of ' + cards.length;
+}
+</script>
+
+<div class="vessel-grid" id="categoryGrid">
+  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/chang-sha/index.html" class="vessel-card" data-search="chang sha chang sha - steam yacht - scotland 1846  perkins / gardner">
+    <img src="https://burked9.github.io/hba/images/thumbs/changsha.jpg" class="vessel-thumb" alt="Chang Sha - Steam Yacht - Scotland 1846" loading="lazy">
     <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">Little Knocknagow</span>
-      <span class="vessel-title">Little Knocknagow - Steam Tug - Lanarkshire c1890</span>
-    </div>
-  </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/guinness-liffey-barge-on-the-suir-name-unknown-1920s/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/guinness-barge-on-suir-in-waterford-1w-guinness-barge-killiney-1950s-at-custom-house-barge.jpg" class="vessel-thumb" alt="Guinness Liffey Barge - on the Suir - Name Unknown - 1920s" loading="lazy">
-    <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">Guinness Liffey Barge</span>
-      <span class="vessel-title">Guinness Liffey Barge - on the Suir - Name Unknown - 1920s</span>
-    </div>
-  </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/guinness-liffey-barges-belfast-dublin-preston-1873-to-1931/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-57.jpg" class="vessel-thumb" alt="Guinness Liffey Barges - Belfast, Dublin, Preston 1873 to 1931" loading="lazy">
-    <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">Guinness Liffey Barges</span>
-      <span class="vessel-title">Guinness Liffey Barges - Belfast, Dublin, Preston 1873 to 1931</span>
-    </div>
-  </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-bat/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg" class="vessel-thumb" alt="The Bat - Steam Tug - Drogheda 1866" loading="lazy">
-    <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">The Bat</span>
-      <span class="vessel-title">The Bat - Steam Tug - Drogheda 1866</span>
-    </div>
-  </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/phoenix/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg" class="vessel-thumb" alt="Phoenix - Steam Yacht - Waterford 1872" loading="lazy">
-    <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">Phoenix</span>
-      <span class="vessel-title">Phoenix - Steam Yacht - Waterford 1872</span>
-    </div>
-  </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/jarra/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/jarra.jpg" class="vessel-thumb" alt="Jarra - Steamer - Chepstow 1895" loading="lazy">
-    <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">Jarra</span>
-      <span class="vessel-title">Jarra - Steamer - Chepstow 1895</span>
-    </div>
-  </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-fox/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/thefox.jpg" class="vessel-thumb" alt="The Fox - Steam Tug - Drogheda 1865" loading="lazy">
-    <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">The Fox</span>
-      <span class="vessel-title">The Fox - Steam Tug - Drogheda 1865</span>
-    </div>
-  </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/coolawn/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/coolawn.jpg" class="vessel-thumb" alt="Coolawn - Steamer - Portadown 1898 (remains)" loading="lazy">
-    <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">Coolawn</span>
-      <span class="vessel-title">Coolawn - Steamer - Portadown 1898 (remains)</span>
-    </div>
-  </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/chang-sha/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/changsha.jpg" class="vessel-thumb" alt="Chang Sha - Steam Yacht - Scotland 1846" loading="lazy">
-    <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">Chang Sha</span>
+      <span class="vessel-reg">Chang Sha</span>
       <span class="vessel-title">Chang Sha - Steam Yacht - Scotland 1846</span>
+      <span class="vessel-meta-sub">1846</span>
     </div>
   </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-rambler/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-on-the-liffey-cn-may-14-2010.jpg" class="vessel-thumb" alt="The Rambler - Steam Yacht - Stony Stratford 1878" loading="lazy">
+  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/coolawn/index.html" class="vessel-card" data-search="coolawn coolawn - steamer - portadown 1898 (remains)  bolinder">
+    <img src="https://burked9.github.io/hba/images/thumbs/coolawn.jpg" class="vessel-thumb" alt="Coolawn - Steamer - Portadown 1898 (remains)" loading="lazy">
     <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">The Rambler</span>
+      <span class="vessel-reg">Coolawn</span>
+      <span class="vessel-title">Coolawn - Steamer - Portadown 1898 (remains)</span>
+      <span class="vessel-meta-sub">1898</span>
+    </div>
+  </a>
+  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/guinness-liffey-barge-on-the-suir-name-unknown-1920s/index.html" class="vessel-card" data-search="guinness liffey barge guinness liffey barge - on the suir - name unknown - 1920s  ">
+    <img src="https://burked9.github.io/hba/images/thumbs/guinness-barge-on-suir-in-waterford-1w-guinness-barge-killiney-1950s-at-custom-house-barge.jpg" class="vessel-thumb" alt="Guinness Liffey Barge - on the Suir - Name Unknown - 1920s" loading="lazy">
+    <div class="vessel-info">
+      <span class="vessel-reg">Guinness Liffey Barge</span>
+      <span class="vessel-title">Guinness Liffey Barge - on the Suir - Name Unknown - 1920s</span>
+
+    </div>
+  </a>
+  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/guinness-liffey-barges-belfast-dublin-preston-1873-to-1931/index.html" class="vessel-card" data-search="guinness liffey barges guinness liffey barges - belfast, dublin, preston 1873 to 1931 vickers (ireland) ">
+    <img src="https://burked9.github.io/hba/images/thumbs/then-guinness-barges-on-the-liffey-w-guinness-barge-57.jpg" class="vessel-thumb" alt="Guinness Liffey Barges - Belfast, Dublin, Preston 1873 to 1931" loading="lazy">
+    <div class="vessel-info">
+      <span class="vessel-reg">Guinness Liffey Barges</span>
+      <span class="vessel-title">Guinness Liffey Barges - Belfast, Dublin, Preston 1873 to 1931</span>
+      <span class="vessel-meta-sub">1873 · Vickers (Ireland)</span>
+    </div>
+  </a>
+  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/jarra/index.html" class="vessel-card" data-search="jarra jarra - steamer - chepstow 1895  ">
+    <img src="https://burked9.github.io/hba/images/thumbs/jarra.jpg" class="vessel-thumb" alt="Jarra - Steamer - Chepstow 1895" loading="lazy">
+    <div class="vessel-info">
+      <span class="vessel-reg">Jarra</span>
+      <span class="vessel-title">Jarra - Steamer - Chepstow 1895</span>
+      <span class="vessel-meta-sub">1895</span>
+    </div>
+  </a>
+  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/little-knocknagow/index.html" class="vessel-card" data-search="little knocknagow little knocknagow - steam tug - lanarkshire c1890  bolinder / lister">
+    <img src="https://burked9.github.io/hba/images/thumbs/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg" class="vessel-thumb" alt="Little Knocknagow - Steam Tug - Lanarkshire c1890" loading="lazy">
+    <div class="vessel-info">
+      <span class="vessel-reg">Little Knocknagow</span>
+      <span class="vessel-title">Little Knocknagow - Steam Tug - Lanarkshire c1890</span>
+
+    </div>
+  </a>
+  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/phoenix/index.html" class="vessel-card" data-search="phoenix phoenix - steam yacht - waterford 1872  perkins 56">
+    <img src="https://burked9.github.io/hba/images/thumbs/b-barge-line-up-2003.jpg" class="vessel-thumb" alt="Phoenix - Steam Yacht - Waterford 1872" loading="lazy">
+    <div class="vessel-info">
+      <span class="vessel-reg">Phoenix</span>
+      <span class="vessel-title">Phoenix - Steam Yacht - Waterford 1872</span>
+      <span class="vessel-meta-sub">Neptune Iron Works, Waterford (Malcolmstown Bros.) in 1872 Yard number 45</span>
+    </div>
+  </a>
+  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-bat/index.html" class="vessel-card" data-search="the bat the bat - steam tug - drogheda 1866  bolinder / gardner 4lw">
+    <img src="https://burked9.github.io/hba/images/thumbs/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg" class="vessel-thumb" alt="The Bat - Steam Tug - Drogheda 1866" loading="lazy">
+    <div class="vessel-info">
+      <span class="vessel-reg">The Bat</span>
+      <span class="vessel-title">The Bat - Steam Tug - Drogheda 1866</span>
+      <span class="vessel-meta-sub">1866</span>
+    </div>
+  </a>
+  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-fox/index.html" class="vessel-card" data-search="the fox the fox - steam tug - drogheda 1865  perkins r6115h / kelvin">
+    <img src="https://burked9.github.io/hba/images/thumbs/thefox.jpg" class="vessel-thumb" alt="The Fox - Steam Tug - Drogheda 1865" loading="lazy">
+    <div class="vessel-info">
+      <span class="vessel-reg">The Fox</span>
+      <span class="vessel-title">The Fox - Steam Tug - Drogheda 1865</span>
+      <span class="vessel-meta-sub">1865</span>
+    </div>
+  </a>
+  <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/the-rambler/index.html" class="vessel-card" data-search="the rambler the rambler - steam yacht - stony stratford 1878  ruston">
+    <img src="https://burked9.github.io/hba/images/thumbs/rambler.jpg" class="vessel-thumb" alt="The Rambler - Steam Yacht - Stony Stratford 1878" loading="lazy">
+    <div class="vessel-info">
+      <span class="vessel-reg">The Rambler</span>
       <span class="vessel-title">The Rambler - Steam Yacht - Stony Stratford 1878</span>
+      <span class="vessel-meta-sub">1878</span>
     </div>
   </a></div>
         </div>
@@ -189,11 +202,29 @@
     </main>
 
     <footer class="site-footer">
-        <div class="l-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <p>&copy; 2001–2026 Heritage Boat Association Archive. Celebrating &amp; Preserving Ireland's Floating Heritage.</p>
-            <a href="https://burked9.github.io/hba/pages/admin.html" style="color: #ccc; text-decoration: none; font-size: 1.2rem;" title="Admin Portal">⚙️</a>
+        <div class="l-container footer-inner">
+            <div>
+                <p class="footer-copy">&copy; 2001–2026 Heritage Boat Association Archive. Original vessel histories &amp; photography credited to HBA members &amp; contributors.</p>
+                <p class="footer-links">
+                    <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/search.html">Full-Text Search</a> &middot;
+                    <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/about.html">About</a>
+                </p>
+            </div>
+            <a href="https://burked9.github.io/hba/pages/admin.html" class="admin-gear" title="Admin Roadmap">⚙️</a>
         </div>
     </footer>
+
+    <script>
+        function toggleMobileNav() {
+            var nav = document.getElementById('mainNav');
+            var btn = document.getElementById('navToggle');
+            var open = nav.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+    </script>
+
     <!-- Lightbox2 JS -->
     <script>
         if (typeof window.jQuery === 'undefined') {
@@ -201,6 +232,17 @@
         } else {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"><\/script>');
         }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.lightbox) {
+                lightbox.option({
+                    'resizeDuration': 180,
+                    'wrapAround': true,
+                    'fadeDuration': 200
+                });
+            }
+        });
     </script>
 </body>
 

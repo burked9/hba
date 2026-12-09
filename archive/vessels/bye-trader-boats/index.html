@@ -4,87 +4,62 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bye-Trader Boats (9) - Heritage Boat Association Archive</title>
-    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=2" />
+    <title>Bye-Trader Boats (9) — Heritage Boat Association Archive</title>
+    <meta name="description" content="Boats originally built as Bye-trader or Hack Boats (9 archived entries)." />
+    <meta property="og:site_name" content="Heritage Boat Association Archive" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Bye-Trader Boats (9) — Heritage Boat Association Archive" />
+    <meta property="og:description" content="Boats originally built as Bye-trader or Hack Boats (9 archived entries)." />
+    <meta property="og:image" content="https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg" />
+
+    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=3" />
+
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
+
     <!-- Lightbox2 CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
-    <style>
-        :root {
-            --font-main: 'Geist', sans-serif;
-        }
-        body {
-            background-image: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.96)), url('https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        /* Quick Navigation Sidebar */
-        #quick-nav {
-            position: fixed;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 1000;
-        }
-        #quick-nav a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.9);
-            color: #333;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: all 0.2s ease;
-            border: 1px solid #eee;
-        }
-        #quick-nav a:hover {
-            background-color: #333;
-            color: #fff;
-            transform: scale(1.1);
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Floating Quick Navigation Sidebar -->
-    <nav id="quick-nav">
+    <!-- Floating Quick Navigation Sidebar (desktop wide screens only) -->
+    <nav id="quick-nav" aria-label="Quick sections">
         <a href="https://burked9.github.io/hba/" title="Home">Ho</a>
-        <a href="https://burked9.github.io/hba/pages/about.html" title="About">Ab</a>
         <a href="https://burked9.github.io/hba/archive/vessels/index.html" title="All Vessels">Ve</a>
         <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html" title="Grand Canal Boats">GC</a>
         <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html" title="Bye-Trader Boats">BT</a>
         <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html" title="Steam Boats">St</a>
-        <a href="https://burked9.github.io/hba/pages/archive.html" title="Full Archive">Ar</a>
+        <a href="https://burked9.github.io/hba/pages/search.html" title="Search Archive">Sr</a>
+        <a href="https://burked9.github.io/hba/archive/snapshots/index.html" title="Archival Snapshots">Sn</a>
     </nav>
 
-    <div class="l-container">
-        <header class="l-site-head">
-            <a href="https://burked9.github.io/hba/" class="site-title" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
-                <img src="https://burked9.github.io/hba/images/vessels/b-72m.jpg" alt="HBA Logo" style="height: 64px; width: auto; border-radius: 6px; border: 1px solid #ddd;">
-                Heritage Boat Association Archive
+    <!-- Full-Width Canal Navy Header Bar -->
+    <header class="site-header-bar">
+        <div class="l-container l-site-head">
+            <a href="https://burked9.github.io/hba/" class="site-brand">
+                <img src="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="brand-crest">
+                <span class="brand-text">
+                    <span class="brand-title">Heritage Boat Association Archive</span>
+                    <span class="brand-tagline">Ireland's Inland Waterways Floating Heritage</span>
+                </span>
             </a>
 
-            <nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileNav()">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="mainNav" class="main-nav" aria-label="Primary navigation">
                 <ul class="l-navigation">
                     <li><a href="https://burked9.github.io/hba/">Home</a></li>
-                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                     <li class="dropdown">
                         <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="dropbtn">Vessels ▾</a>
                         <div class="dropdown-content">
+                            <a href="https://burked9.github.io/hba/archive/vessels/index.html"><strong>All 11 Categories (105)</strong></a>
+                            <div class="dropdown-divider"></div>
                             <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats (41)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">Bye-Trader Boats (9)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/index.html">Royal Canal Floats (4)</a>
@@ -93,87 +68,124 @@
                             <a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/index.html">Wooden Boats (6)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">Dutch Barges (3)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/other-vessels/index.html">Other Vessels (9)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/index.html">Modern Barges (1)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards &amp; Engines (7)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/boat-photos/index.html">Boat Photo Galleries (5)</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots (2004–2026)</a>
                         </div>
                     </li>
+                    <li><a href="https://burked9.github.io/hba/pages/search.html">Search</a></li>
                     <li><a href="https://burked9.github.io/hba/pages/archive.html">Archive</a></li>
-                    <li><a href="https://burked9.github.io/hba/category/news.html">News & Articles</a></li>
+                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                 </ul>
             </nav>
-        </header>
-    </div>
+        </div>
+    </header>
 
     <main>
-<div class="l-container" style="padding-top: 20px; padding-bottom: 66px;">
+<div class="l-container page-shell">
     <article class="page">
-        <header>
-            <h1 class="h1" style="font-size: 2.3rem; margin-bottom: 18px;">Bye-Trader Boats (9)</h1>
+        <header class="page-header">
+            <h1 class="page-h1">Bye-Trader Boats (9)</h1>
         </header>
         <div class="entry-content">
-            <p><a href="https://burked9.github.io/hba/archive/vessels/index.html">&larr; Back to All Vessel Categories</a></p>
-<p>Boats originally built as Bye-trader or Hack Boats.</p>
-<div class="vessel-grid">
-  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/4b/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/ej-s-pictures-of-4b-4b-lough-derg-2007.jpg" class="vessel-thumb" alt="4B - Bye Trader - Portadown 1912" loading="lazy">
+            <nav class="breadcrumb">
+  <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &rsaquo;
+  <span>Bye-Trader Boats</span>
+</nav>
+
+<p class="lead-text">Boats originally built as Bye-trader or Hack Boats.</p>
+
+<div class="filter-bar">
+  <input type="search" id="catFilterInput" class="search-input" placeholder="Filter Bye-Trader Boats by number, name, builder, year, or engine..." oninput="filterCategoryCards()" />
+  <span id="catFilterCount" class="filter-count">Showing 9 of 9</span>
+</div>
+<script>
+function filterCategoryCards() {
+  var q = document.getElementById('catFilterInput').value.toLowerCase().trim();
+  var cards = document.querySelectorAll('#categoryGrid .vessel-card');
+  var shown = 0;
+  cards.forEach(function(c) {
+    var ok = !q || c.dataset.search.indexOf(q) > -1;
+    c.style.display = ok ? '' : 'none';
+    if (ok) shown++;
+  });
+  document.getElementById('catFilterCount').textContent = 'Showing ' + shown + ' of ' + cards.length;
+}
+</script>
+
+<div class="vessel-grid" id="categoryGrid">
+  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/4b/index.html" class="vessel-card" data-search="4b 4b - bye trader - portadown 1912  bolinder / perkins">
+    <img src="https://burked9.github.io/hba/images/thumbs/ej-s-pictures-of-4b-4b-lough-derg-2007.jpg" class="vessel-thumb" alt="4B - Bye Trader - Portadown 1912" loading="lazy">
     <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">4B</span>
+      <span class="vessel-reg">4B</span>
       <span class="vessel-title">4B - Bye Trader - Portadown 1912</span>
+      <span class="vessel-meta-sub">1912</span>
     </div>
   </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/96e-the-enterprise/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/96e.jpg" class="vessel-thumb" alt="96E - The Enterprise - Bye Trader - Dublin 1922" loading="lazy">
+  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/31b-williams-woods/index.html" class="vessel-card" data-search="31b 31b - williams &amp; woods - bye-trader - portadown 1910 either portadown foundry or bright patent pulley lisburn bolinder 1919-1958 bmc 1978 - 2001 perkins 6354.4 2002 to date she also had twin seagull outboards attached to the rudder in 1978 or 79">
+    <img src="https://burked9.github.io/hba/images/thumbs/31bweb.jpg" class="vessel-thumb" alt="31B - Williams &amp; Woods - Bye-Trader - Portadown 1910" loading="lazy">
     <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">96E</span>
-      <span class="vessel-title">96E - The Enterprise - Bye Trader - Dublin 1922</span>
+      <span class="vessel-reg">31B</span>
+      <span class="vessel-title">31B - Williams &amp; Woods - Bye-Trader - Portadown 1910</span>
+      <span class="vessel-meta-sub">1910 · Either Portadown Foundry or Bright Patent Pulley Lisburn</span>
     </div>
   </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/118b/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/vessels-118b-118b-wford.jpg" class="vessel-thumb" alt="118B - Bye Trader - Dublin 1939" loading="lazy">
+  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/42b-the-snark/index.html" class="vessel-card" data-search="42b 42b - the snark - bye trader - portadown 1913  leyland">
+    <img src="https://burked9.github.io/hba/images/thumbs/42b.jpg" class="vessel-thumb" alt="42B - The Snark - Bye Trader - Portadown 1913" loading="lazy">
     <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">118B</span>
-      <span class="vessel-title">118B - Bye Trader - Dublin 1939</span>
-    </div>
-  </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/fox/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/fox.jpg" class="vessel-thumb" alt="Fox - Bye Trader - Dublin 1937" loading="lazy">
-    <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">Fox</span>
-      <span class="vessel-title">Fox - Bye Trader - Dublin 1937</span>
-    </div>
-  </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/107b/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/event-photos-2010-slow-architecture-w-slow-architecture-on-irish-barge-107b-in-dublin-pm-oct-2010-2.jpg" class="vessel-thumb" alt="107B - Bye Trader - Dublin 1929" loading="lazy">
-    <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">107B</span>
-      <span class="vessel-title">107B - Bye Trader - Dublin 1929</span>
-    </div>
-  </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/103b-snipe/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/103b.jpg" class="vessel-thumb" alt="103B - Snipe - Bye Trader - Dublin 1928" loading="lazy">
-    <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">103B</span>
-      <span class="vessel-title">103B - Snipe - Bye Trader - Dublin 1928</span>
-    </div>
-  </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/95b/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/95b.jpg" class="vessel-thumb" alt="95B - Bye Trader - Portadown 1919" loading="lazy">
-    <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">95B</span>
-      <span class="vessel-title">95B - Bye Trader - Portadown 1919</span>
-    </div>
-  </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/42b-the-snark/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/42b.jpg" class="vessel-thumb" alt="42B - The Snark - Bye Trader - Portadown 1913" loading="lazy">
-    <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">42B</span>
+      <span class="vessel-reg">42B</span>
       <span class="vessel-title">42B - The Snark - Bye Trader - Portadown 1913</span>
+      <span class="vessel-meta-sub">1913</span>
     </div>
   </a>
-  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/31b-williams-woods/index.html" class="vessel-card">
-    <img src="https://burked9.github.io/hba/images/vessels/31bweb.jpg" class="vessel-thumb" alt="31B - Williams & Woods - Bye-Trader - Portadown 1910" loading="lazy">
+  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/95b/index.html" class="vessel-card" data-search="95b 95b - bye trader - portadown 1919  original bolinder 15e 1919-1962 bolinder 1969-1986 perkins 6354 1986 to date original tiller">
+    <img src="https://burked9.github.io/hba/images/thumbs/95b.jpg" class="vessel-thumb" alt="95B - Bye Trader - Portadown 1919" loading="lazy">
     <div class="vessel-info">
-      <span class="vessel-reg" style="font-size: 1.15rem;">31B</span>
-      <span class="vessel-title">31B - Williams & Woods - Bye-Trader - Portadown 1910</span>
+      <span class="vessel-reg">95B</span>
+      <span class="vessel-title">95B - Bye Trader - Portadown 1919</span>
+      <span class="vessel-meta-sub">1919</span>
+    </div>
+  </a>
+  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/96e-the-enterprise/index.html" class="vessel-card" data-search="96e 96e - the enterprise - bye trader - dublin 1922 ringsend dockyard co. bolinder e type 15hp">
+    <img src="https://burked9.github.io/hba/images/thumbs/96e.jpg" class="vessel-thumb" alt="96E - The Enterprise - Bye Trader - Dublin 1922" loading="lazy">
+    <div class="vessel-info">
+      <span class="vessel-reg">96E</span>
+      <span class="vessel-title">96E - The Enterprise - Bye Trader - Dublin 1922</span>
+      <span class="vessel-meta-sub">1922 · Ringsend Dockyard Co.</span>
+    </div>
+  </a>
+  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/103b-snipe/index.html" class="vessel-card" data-search="103b 103b - snipe - bye trader - dublin 1928  bolinder">
+    <img src="https://burked9.github.io/hba/images/thumbs/103b.jpg" class="vessel-thumb" alt="103B - Snipe - Bye Trader - Dublin 1928" loading="lazy">
+    <div class="vessel-info">
+      <span class="vessel-reg">103B</span>
+      <span class="vessel-title">103B - Snipe - Bye Trader - Dublin 1928</span>
+      <span class="vessel-meta-sub">1928</span>
+    </div>
+  </a>
+  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/107b/index.html" class="vessel-card" data-search="107b 107b - bye trader - dublin 1929 ringsend dockyard company bmc">
+    <img src="https://burked9.github.io/hba/images/thumbs/event-photos-2010-slow-architecture-w-slow-architecture-on-irish-barge-107b-in-dublin-pm-oct-2010-2.jpg" class="vessel-thumb" alt="107B - Bye Trader - Dublin 1929" loading="lazy">
+    <div class="vessel-info">
+      <span class="vessel-reg">107B</span>
+      <span class="vessel-title">107B - Bye Trader - Dublin 1929</span>
+      <span class="vessel-meta-sub">1929 · Ringsend Dockyard Company</span>
+    </div>
+  </a>
+  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/118b/index.html" class="vessel-card" data-search="118b 118b - bye trader - dublin 1939 ringsend dockyard company bolinder">
+    <img src="https://burked9.github.io/hba/images/thumbs/vessels-118b-118b-wford.jpg" class="vessel-thumb" alt="118B - Bye Trader - Dublin 1939" loading="lazy">
+    <div class="vessel-info">
+      <span class="vessel-reg">118B</span>
+      <span class="vessel-title">118B - Bye Trader - Dublin 1939</span>
+      <span class="vessel-meta-sub">1939 · Ringsend Dockyard Company</span>
+    </div>
+  </a>
+  <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/fox/index.html" class="vessel-card" data-search="fox fox - bye trader - dublin 1937 ringsend dockyard company ">
+    <img src="https://burked9.github.io/hba/images/thumbs/fox.jpg" class="vessel-thumb" alt="Fox - Bye Trader - Dublin 1937" loading="lazy">
+    <div class="vessel-info">
+      <span class="vessel-reg">Fox</span>
+      <span class="vessel-title">Fox - Bye Trader - Dublin 1937</span>
+      <span class="vessel-meta-sub">1937 · Ringsend Dockyard Company</span>
     </div>
   </a></div>
         </div>
@@ -182,11 +194,29 @@
     </main>
 
     <footer class="site-footer">
-        <div class="l-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <p>&copy; 2001–2026 Heritage Boat Association Archive. Celebrating &amp; Preserving Ireland's Floating Heritage.</p>
-            <a href="https://burked9.github.io/hba/pages/admin.html" style="color: #ccc; text-decoration: none; font-size: 1.2rem;" title="Admin Portal">⚙️</a>
+        <div class="l-container footer-inner">
+            <div>
+                <p class="footer-copy">&copy; 2001–2026 Heritage Boat Association Archive. Original vessel histories &amp; photography credited to HBA members &amp; contributors.</p>
+                <p class="footer-links">
+                    <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/search.html">Full-Text Search</a> &middot;
+                    <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/about.html">About</a>
+                </p>
+            </div>
+            <a href="https://burked9.github.io/hba/pages/admin.html" class="admin-gear" title="Admin Roadmap">⚙️</a>
         </div>
     </footer>
+
+    <script>
+        function toggleMobileNav() {
+            var nav = document.getElementById('mainNav');
+            var btn = document.getElementById('navToggle');
+            var open = nav.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+    </script>
+
     <!-- Lightbox2 JS -->
     <script>
         if (typeof window.jQuery === 'undefined') {
@@ -194,6 +224,17 @@
         } else {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"><\/script>');
         }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.lightbox) {
+                lightbox.option({
+                    'resizeDuration': 180,
+                    'wrapAround': true,
+                    'fadeDuration': 200
+                });
+            }
+        });
     </script>
 </body>
 

@@ -4,87 +4,62 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Boatyards & Boatbuilders II - Dublin - Heritage Boat Association Archive</title>
-    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=2" />
+    <title>Boatyards & Boatbuilders II - Dublin — Heritage Boat Association Archive</title>
+    <meta name="description" content="Finding information on the various boat, barge and ship builders in Dublin over the past 150 years is not straightforward. It has been gleaned from many sources,..." />
+    <meta property="og:site_name" content="Heritage Boat Association Archive" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Boatyards & Boatbuilders II - Dublin — Heritage Boat Association Archive" />
+    <meta property="og:description" content="Finding information on the various boat, barge and ship builders in Dublin over the past 150 years is not straightforward. It has been gleaned from many sources,..." />
+    <meta property="og:image" content="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-dublin-no-1-graving-dock-built-1860-alexandra-basin-img060se7.jpg" />
+
+    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=3" />
+
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
+
     <!-- Lightbox2 CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
-    <style>
-        :root {
-            --font-main: 'Geist', sans-serif;
-        }
-        body {
-            background-image: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.96)), url('https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        /* Quick Navigation Sidebar */
-        #quick-nav {
-            position: fixed;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 1000;
-        }
-        #quick-nav a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.9);
-            color: #333;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: all 0.2s ease;
-            border: 1px solid #eee;
-        }
-        #quick-nav a:hover {
-            background-color: #333;
-            color: #fff;
-            transform: scale(1.1);
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Floating Quick Navigation Sidebar -->
-    <nav id="quick-nav">
+    <!-- Floating Quick Navigation Sidebar (desktop wide screens only) -->
+    <nav id="quick-nav" aria-label="Quick sections">
         <a href="https://burked9.github.io/hba/" title="Home">Ho</a>
-        <a href="https://burked9.github.io/hba/pages/about.html" title="About">Ab</a>
         <a href="https://burked9.github.io/hba/archive/vessels/index.html" title="All Vessels">Ve</a>
         <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html" title="Grand Canal Boats">GC</a>
         <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html" title="Bye-Trader Boats">BT</a>
         <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html" title="Steam Boats">St</a>
-        <a href="https://burked9.github.io/hba/pages/archive.html" title="Full Archive">Ar</a>
+        <a href="https://burked9.github.io/hba/pages/search.html" title="Search Archive">Sr</a>
+        <a href="https://burked9.github.io/hba/archive/snapshots/index.html" title="Archival Snapshots">Sn</a>
     </nav>
 
-    <div class="l-container">
-        <header class="l-site-head">
-            <a href="https://burked9.github.io/hba/" class="site-title" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
-                <img src="https://burked9.github.io/hba/images/vessels/b-72m.jpg" alt="HBA Logo" style="height: 64px; width: auto; border-radius: 6px; border: 1px solid #ddd;">
-                Heritage Boat Association Archive
+    <!-- Full-Width Canal Navy Header Bar -->
+    <header class="site-header-bar">
+        <div class="l-container l-site-head">
+            <a href="https://burked9.github.io/hba/" class="site-brand">
+                <img src="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="brand-crest">
+                <span class="brand-text">
+                    <span class="brand-title">Heritage Boat Association Archive</span>
+                    <span class="brand-tagline">Ireland's Inland Waterways Floating Heritage</span>
+                </span>
             </a>
 
-            <nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileNav()">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="mainNav" class="main-nav" aria-label="Primary navigation">
                 <ul class="l-navigation">
                     <li><a href="https://burked9.github.io/hba/">Home</a></li>
-                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                     <li class="dropdown">
                         <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="dropbtn">Vessels ▾</a>
                         <div class="dropdown-content">
+                            <a href="https://burked9.github.io/hba/archive/vessels/index.html"><strong>All 11 Categories (105)</strong></a>
+                            <div class="dropdown-divider"></div>
                             <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats (41)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">Bye-Trader Boats (9)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/index.html">Royal Canal Floats (4)</a>
@@ -93,52 +68,63 @@
                             <a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/index.html">Wooden Boats (6)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">Dutch Barges (3)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/other-vessels/index.html">Other Vessels (9)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/index.html">Modern Barges (1)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards &amp; Engines (7)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/boat-photos/index.html">Boat Photo Galleries (5)</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots (2004–2026)</a>
                         </div>
                     </li>
+                    <li><a href="https://burked9.github.io/hba/pages/search.html">Search</a></li>
                     <li><a href="https://burked9.github.io/hba/pages/archive.html">Archive</a></li>
-                    <li><a href="https://burked9.github.io/hba/category/news.html">News & Articles</a></li>
+                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                 </ul>
             </nav>
-        </header>
-    </div>
+        </div>
+    </header>
 
     <main>
-<div class="l-container" style="padding-top: 20px; padding-bottom: 66px;">
-    <article class="page">
-        <header>
-            <h1 class="h1" style="font-size: 2.3rem; margin-bottom: 18px;">Boatyards & Boatbuilders II - Dublin</h1>
-        </header>
-        <div class="entry-content">
-            <p><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">&larr; Back to Boatyards, Boatbuilders and Engines</a> | <a href="https://burked9.github.io/hba/archive/vessels/index.html">&larr; Master Vessels Register</a></p>
-<p><img alt="Graving Dock built 1860" src="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-dublin-no-1-graving-dock-built-1860-alexandra-basin-img060se7.jpg">
-<em>Graving Dock built 1860</em></p>
-<h3>Technical Details</h3>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Specification</th>
-<th style="text-align: left;">Detail</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>Registration / Name</strong></td>
-<td style="text-align: left;">Boatyards &amp; Boatbuilders II</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Category</strong></td>
-<td style="text-align: left;">Boatyards, Boatbuilders and Engines</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Built By</strong></td>
-<td style="text-align: left;">Ringsend Dockyard Company</td>
-</tr>
-</tbody>
-</table>
-<hr>
-<h3>Vessel History</h3>
-<p>Finding information on the various boat, barge and ship builders in Dublin over the past 150 years is not straightforward. It has been gleaned from many sources, including the book Cool Metal Clear Water, the Miramar Index, engineering documents and from some of the Wise Ones. [For those of you who are not HBA members, the Wise Ones are those who are the font of all knowledge on our waterway’s floating heritage].</p>
+<div class="l-container page-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://burked9.github.io/hba/">Home</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards, Boatbuilders and Engines</a> &rsaquo;
+        <span>Boatyards & Boatbuilders II</span>
+    </nav>
+
+    <header class="vessel-page-header">
+        <div class="vessel-title-row">
+            <h1 class="vessel-h1">Boatyards & Boatbuilders II - Dublin</h1>
+            <div class="vessel-badges">
+<span class="pill-navy">Boatyards, Boatbuilders and Engines</span><span class="pill-slate">Ringsend Dockyard Company</span>            </div>
+        </div>
+
+    </header>
+
+
+    <div class="vessel-detail-layout">
+        <aside class="vessel-infobox">
+            <figure class="infobox-hero">
+                <a href="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-dublin-no-1-graving-dock-built-1860-alexandra-basin-img060se7.jpg" data-lightbox="vessel-boatyards-&-boatbuilders-ii" data-title="Graving Dock built 1860">
+                    <img src="https://burked9.github.io/hba/images/thumbs/engines-dry-docks-tlc-w-dublin-no-1-graving-dock-built-1860-alexandra-basin-img060se7.jpg" alt="Graving Dock built 1860" />
+                </a>
+<figcaption>Graving Dock built 1860</figcaption>            </figure>
+
+            <div class="infobox-section">
+                <h2 class="infobox-heading">Technical Specifications</h2>
+                <dl class="specs-dl">
+<dt>Registration</dt><dd>Boatyards & Boatbuilders II</dd><dt>Built By</dt><dd>Ringsend Dockyard Company</dd><dt>Construction</dt><dd>Steel</dd><dt>Beam</dt><dd>70 ft</dd>                </dl>
+            </div>
+
+            <div class="infobox-provenance">
+                <h3>Archival Provenance</h3>
+                <p>Recorded: <strong>20 Feb 2009</strong><br>Last Updated: <strong>30 Jan 2013</strong></p>
+                <p><a href="https://web.archive.org/web/20171031042109/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=198&Itemid=64" target="_blank" rel="noopener">View Wayback Snapshot &nearr;</a></p>
+            </div>
+        </aside>
+
+        <div class="vessel-narrative entry-content">
+            <p>Finding information on the various boat, barge and ship builders in Dublin over the past 150 years is not straightforward. It has been gleaned from many sources, including the book Cool Metal Clear Water, the Miramar Index, engineering documents and from some of the Wise Ones. [For those of you who are not HBA members, the Wise Ones are those who are the font of all knowledge on our waterway’s floating heritage].</p>
 <p>So here are answers to part of the puzzle and many questions. If you can add anything to this, do contact us.</p>
 <p><strong>Dublin – the development from River Estuary to Port</strong></p>
 <p>One of the difficulties historically in getting ships into Dublin was the conditions in the then harbour; it required constant dredging, was wide open to wind and storms and even at full tide would only take ships of 100 tonnes. But starting in the 1700’s this was improved; the reclamation programme began, first by building walls and draining within these walls from what is now O’Connell Bridge out into the bay. The North Wall was built and the North Lotts land reclaimed by 1730, then the East Wall was built by 1760. To accommodate the projected increase in ships a new Custom House and Quay was built further east. The North Wall Quays were further extended for shipping with deep water berths in the late 1800’s and this process of extension, deepening and reclamation has continued to accommodate today’s shipping.</p>
@@ -146,13 +132,16 @@
 <p><strong>Ship &amp; Boat Building</strong></p>
 <p>By the mid 1860’s, there were two areas devoted to the building of iron vessels in Dublin port; ships and large barges were built on the north side, and smaller boats and barges on the south side. Repairs could be carried out in both locations, depending on the size of the vessel. The fact that some of the companies were involved in both locations and their names changed over time, adds to the confusion, when investigating the sources.</p>
 <p><strong>Yards on the North side</strong></p>
-<p><img alt="Graving Dock built 1860" src="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-dublin-no-1-graving-dock-built-1860-alexandra-basin-img060se7.jpg" title="Graving Dock built 1860"><br>
-<em>Graving Dock built 1860</em></p>
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-dublin-no-1-graving-dock-built-1860-alexandra-basin-img060se7.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Graving Dock built 1860"><img src="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-dublin-no-1-graving-dock-built-1860-alexandra-basin-img060se7.jpg" alt="Graving Dock built 1860" loading="lazy" /></a><figcaption>Graving Dock built 1860</figcaption></figure>
+</div>
+
 <p>The Graving Dock on the North Wall, completed in 1860, measured 412 ft (125m) by 70 ft (21m), and could accommodate the Holyhead Paddle Steamer. This dock was in use almost continuously until 1989 when it was filled in but in the late 1990s was fitted with new lock gates and re-opened, but filled in again in 2008. Another Dock of 630 ft (202m) by 80 ft (25m) was built and became operational in 1957. (Ships Monthly Volume 37 and <a href="http://dublin.iwai.ie/download/Dublin_dry_dock_1957.pdf">Dublin IWAI Dry Dock Opening 1957</a>). It was filled in 2009.</p>
-<p><img alt="Bing aerial photo of Northside Dry Docks when small one was filled in" src="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-north-wall-graving-docks-smaller-one-filled.jpg" title="Bing aerial photo of Northside Dry Docks when small one was filled in"><br>
-<em>Bing aerial photo of Northside Dry Docks when small one was filled in</em></p>
-<p><img alt="Bing aerial view of Northside Dry Docks today" src="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-north-wall-graving-docks-present.jpg" title="Bing aerial view of Northside Dry Docks today"><br>
-<em>Bing aerial view of Northside Dry Docks today</em></p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-north-wall-graving-docks-smaller-one-filled.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Bing aerial photo of Northside Dry Docks when small one was filled in"><img src="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-north-wall-graving-docks-smaller-one-filled.jpg" alt="Bing aerial photo of Northside Dry Docks when small one was filled in" loading="lazy" /></a><figcaption>Bing aerial photo of Northside Dry Docks when small one was filled in</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-north-wall-graving-docks-present.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Bing aerial view of Northside Dry Docks today"><img src="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-north-wall-graving-docks-present.jpg" alt="Bing aerial view of Northside Dry Docks today" loading="lazy" /></a><figcaption>Bing aerial view of Northside Dry Docks today</figcaption></figure>
+</div>
+
 <p>In extrapolating information from the Miramar Ship Index and the information available on Guinness barges, the following companies were building ships and large barges on the north side of the Liffey from the mid 1800’s to the mid 1900’s.</p>
 <table>
 <thead>
@@ -254,13 +243,16 @@
 <p><em>[Question: There’s a gap in these records between 1870 and 1876. What was the exact name of the company occupying this site during this time? From the Civil Engineering publications, we know there was a Stephens, Ross and Walpole involved but not the order of names, Stephens retired in 1876. Were they the builders of Guinness’ first fleet of Liffey barges numbered 1 through 9, which were launched beginning in 1873? Also, Guinness had 6 steam barges operating on the canal by 1872, who built them? Who built the Liffey ferries?]</em></p>
 <p>Ross &amp; Walpole built most of the second fleet of barges for Guinness, numbers 12 through 21. They also built boilers and engines, architectural frames and features for buildings, large metal tanks (as seen in Lockes of Kilbeggan in 1887), railway wagons and bridges, including the swivel predecessor to the McMahon Bridge in 1900, but some of this work was at a second site.</p>
 <p>The Dublin Dockyard Company Ltd, North Wall, was established in 1902 with yards covering an area of 11 acres and employing over 1000 people. The Dublin Dockyard Company was owned by Vickers (Ireland) and built Guinness' third fleet of 80 foot barges from 1927 to 1931.</p>
-<p><img alt="Dublin Dockyards advert 1929 courtesy of Michael Slevin" src="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-ad-dublindockyards-illustration-1929-from-michael-slevin-feb-2011.jpg" title="Dublin Dockyards advert 1929 courtesy of Michael Slevin"><br>
-<em>Dublin Dockyards advert 1929 courtesy of Michael Slevin</em></p>
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-ad-dublindockyards-illustration-1929-from-michael-slevin-feb-2011.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Dublin Dockyards advert 1929 courtesy of Michael Slevin"><img src="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-ad-dublindockyards-illustration-1929-from-michael-slevin-feb-2011.jpg" alt="Dublin Dockyards advert 1929 courtesy of Michael Slevin" loading="lazy" /></a><figcaption>Dublin Dockyards advert 1929 courtesy of Michael Slevin</figcaption></figure>
+</div>
+
 <p>In 1920, Dublin Shipbuilders Ltd had 11 acres at Alexandra Basin, North Wall. They also took over repairing works at Ringsend Dockyard Company, as a going concern. According to a contemporary description “this is a new yard on the most up to date lines”. <em>[Question: There are no ships listed under this name so did they launch their ships under the Dublin Vickers name?]</em></p>
-<p><img alt="Last Guinness Barge on Liffey towed home 1961" src="https://burked9.github.io/hba/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-4-the-last-barge-is-towed-home-sep-1961.jpg" title="Last Guinness Barge on Liffey towed home 1961"><br>
-<em>Last Guinness Barge on Liffey towed home 1961</em></p>
-<p><img alt="Killiney at Custom House" src="https://burked9.github.io/hba/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-killiney-at-custom-house-barge.jpg" title="Killiney at Custom House"><br>
-<em>Killiney at Custom House</em></p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-4-the-last-barge-is-towed-home-sep-1961.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Last Guinness Barge on Liffey towed home 1961"><img src="https://burked9.github.io/hba/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-4-the-last-barge-is-towed-home-sep-1961.jpg" alt="Last Guinness Barge on Liffey towed home 1961" loading="lazy" /></a><figcaption>Last Guinness Barge on Liffey towed home 1961</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-killiney-at-custom-house-barge.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Killiney at Custom House"><img src="https://burked9.github.io/hba/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-killiney-at-custom-house-barge.jpg" alt="Killiney at Custom House" loading="lazy" /></a><figcaption>Killiney at Custom House</figcaption></figure>
+</div>
+
 <p><strong>Yards on the South Side</strong></p>
 <p>By 1796, three Graving Docks were available on the south side in the Grand Canal Basin in Ringsend, the largest 180 feet long by 60 feet wide. However, one was closed in 1851 and the space used as a coal yard.</p>
 <table>
@@ -326,30 +318,84 @@
 <p>The Dublin Dockyard Company had a lease on the basins from 1851 until 1881 and managed the two smaller graving docks.</p>
 <p>Vickers (Ireland) was a subsidiary of Vickers-Armstrong Ltd, but according to Miramar they launched their ships under the Dublin Vickers name on the north side of the Liffey.</p>
 <p>Ringsend Dockyard (Dublin) Limited in the Grand Canal Basin was identified as McMillan’s by many and the boats built here were known as McMillan boats, after the company's main director and chief builder - a Scot who arrived in Ireland, from Paisley, in 1903. This company built all kinds of floating craft in steel and wood and were also ship repairers and manufacturers of steel for constructions. In their advert they point out that they have two private dry docks, one 150 feet long the other 90 feet long. They also refer to the public graving dock north of the Liffey.</p>
-<p><img alt="Ringsend Dockyard Company advert 1929 courtesy of Michael Slevin" src="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-ad-ringsenddockyard-illustration-1929-from-michael-slevin-feb-2011.jpg" title="Ringsend Dockyard Company advert 1929 courtesy of Michael Slevin"><br>
-<em>Ringsend Dockyard Company advert 1929 courtesy of Michael Slevin</em></p>
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-ad-ringsenddockyard-illustration-1929-from-michael-slevin-feb-2011.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Ringsend Dockyard Company advert 1929 courtesy of Michael Slevin"><img src="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-ad-ringsenddockyard-illustration-1929-from-michael-slevin-feb-2011.jpg" alt="Ringsend Dockyard Company advert 1929 courtesy of Michael Slevin" loading="lazy" /></a><figcaption>Ringsend Dockyard Company advert 1929 courtesy of Michael Slevin</figcaption></figure>
+</div>
+
 <p><em>[In 1920, Dublin Shipbuilders Ltd were said to have taken over repairing works at Ringsend Dockyard Company, as a going concern. Who are they and what did they build or repair? Note: Pat Sweeney in</em> Liffey Ships pubnlished in 2010 <em>states Dublin Shipbuilders was placed in liquidation in 1920 but did not cease to exist until 1929. The Ringsend Dockyard Company took over the lease of the three dry docks from them in 1928.]</em></p>
-<p><img alt="37M on the Suir in Waterford" src="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-37m.jpg" title="37M on the Suir in Waterford"><br>
-<em>37M on the Suir in Waterford</em></p>
-<p><img alt="61M and 64M Athlone" src="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-61m-64m-with-load-for-athlone-wool-mills10003.jpg" title="61M and 64M Athlone"><br>
-<em>61M and 64M Athlone</em></p>
-<p><img alt="Aerial view of Graving Docks 1 &amp; 2 in GCD - 2009" src="https://burked9.github.io/hba/images/vessels/grand-canal-docks-in-dublin-w-gcd-graving-docks-google.jpg" title="Aerial view of Graving Docks 1 &amp; 2 in GCD - 2009"><br>
-<em>Aerial view of Graving Docks 1 &amp; 2 in GCD - 2009</em></p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-37m.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="37M on the Suir in Waterford"><img src="https://burked9.github.io/hba/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-37m.jpg" alt="37M on the Suir in Waterford" loading="lazy" /></a><figcaption>37M on the Suir in Waterford</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-61m-64m-with-load-for-athlone-wool-mills10003.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="61M and 64M Athlone"><img src="https://burked9.github.io/hba/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-61m-64m-with-load-for-athlone-wool-mills10003.jpg" alt="61M and 64M Athlone" loading="lazy" /></a><figcaption>61M and 64M Athlone</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/grand-canal-docks-in-dublin-w-gcd-graving-docks-google.jpg" data-lightbox="vessel-boatyards-boatbuilders-ii-dublin" data-title="Aerial view of Graving Docks 1 &amp; 2 in GCD - 2009"><img src="https://burked9.github.io/hba/images/thumbs/grand-canal-docks-in-dublin-w-gcd-graving-docks-google.jpg" alt="Aerial view of Graving Docks 1 &amp; 2 in GCD - 2009" loading="lazy" /></a><figcaption>Aerial view of Graving Docks 1 &amp; 2 in GCD - 2009</figcaption></figure>
+</div>
+
 <p>EOL 2009</p>
 <p>Thanks to Michael Slevin for additional information on the Dublin Graving Docks, added in Feb 2011. Liffey Ships and Shipbuilding by Pat Sweeney, published in 2010, gives in-depth information on the building of all types of vessels in Dublin. See Publication and Reference section on how to order this book.</p>
-<hr>
-<p><em>Archival Provenance: Preserved from the Heritage Boat Association CMS (<code>Article ID 198</code>), last updated 2013-01-30. <a href="https://web.archive.org/web/20171031042109/http://heritageboatassociation.ie/cms/index.php?option=com_content&amp;task=view&amp;id=198&amp;Itemid=64">View Wayback Machine Snapshot &nearr;</a></em></p>
+
+            <div class="citation-box">
+                <div class="citation-header">
+                    <strong>Cite This Archival Record</strong>
+                    <button type="button" class="btn-copy" onclick="copyCitation()">Copy Citation</button>
+                </div>
+                <p id="citationText">Heritage Boat Association Archive, "Boatyards & Boatbuilders II - Dublin" (CMS Record #198, last updated 30 January 2013), preserved from heritageboatassociation.ie via the Internet Archive.</p>
+            </div>
         </div>
-    </article>
+    </div>
+
+    <nav class="prev-next-nav" aria-label="Adjacent vessels">
+        <div class="prev-link">
+            <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-i-norfolk-suffolk-broads/index.html">
+                <span class="pn-dir">&larr; Previous Vessel</span>
+                <span class="pn-title">Boatyards & Boatbuilders I - Norfolk & Suffolk Broads</span>
+            </a>
+        </div>
+        <div class="next-link">
+            <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-iii-cork-drogheda-portadown-waterford/index.html">
+                <span class="pn-dir">Next Vessel &rarr;</span>
+                <span class="pn-title">Boatyards & Boatbuilders III - Cork, Drogheda, Portadown & Waterford</span>
+            </a>
+        </div>
+    </nav>
 </div>
+
+<script>
+function copyCitation() {
+    var txt = document.getElementById('citationText').innerText;
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).then(function() {
+            var btn = document.querySelector('.btn-copy');
+            btn.textContent = 'Copied!';
+            setTimeout(function() { btn.textContent = 'Copy Citation'; }, 1800);
+        });
+    }
+}
+</script>
     </main>
 
     <footer class="site-footer">
-        <div class="l-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <p>&copy; 2001–2026 Heritage Boat Association Archive. Celebrating &amp; Preserving Ireland's Floating Heritage.</p>
-            <a href="https://burked9.github.io/hba/pages/admin.html" style="color: #ccc; text-decoration: none; font-size: 1.2rem;" title="Admin Portal">⚙️</a>
+        <div class="l-container footer-inner">
+            <div>
+                <p class="footer-copy">&copy; 2001–2026 Heritage Boat Association Archive. Original vessel histories &amp; photography credited to HBA members &amp; contributors.</p>
+                <p class="footer-links">
+                    <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/search.html">Full-Text Search</a> &middot;
+                    <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/about.html">About</a>
+                </p>
+            </div>
+            <a href="https://burked9.github.io/hba/pages/admin.html" class="admin-gear" title="Admin Roadmap">⚙️</a>
         </div>
     </footer>
+
+    <script>
+        function toggleMobileNav() {
+            var nav = document.getElementById('mainNav');
+            var btn = document.getElementById('navToggle');
+            var open = nav.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+    </script>
+
     <!-- Lightbox2 JS -->
     <script>
         if (typeof window.jQuery === 'undefined') {
@@ -357,6 +403,17 @@
         } else {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"><\/script>');
         }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.lightbox) {
+                lightbox.option({
+                    'resizeDuration': 180,
+                    'wrapAround': true,
+                    'fadeDuration': 200
+                });
+            }
+        });
     </script>
 </body>
 

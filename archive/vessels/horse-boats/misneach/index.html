@@ -4,87 +4,62 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Misneach - Horse Boat 1 - Dublin 1878 - Heritage Boat Association Archive</title>
-    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=2" />
+    <title>Misneach - Horse Boat 1 - Dublin 1878 — Heritage Boat Association Archive</title>
+    <meta name="description" content="The Chairman of the Grand Canal Company, William Digges La Touche announced the order of two new iron trading boats on August 10th 1877.These boats were delivered..." />
+    <meta property="og:site_name" content="Heritage Boat Association Archive" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Misneach - Horse Boat 1 - Dublin 1878 — Heritage Boat Association Archive" />
+    <meta property="og:description" content="The Chairman of the Grand Canal Company, William Digges La Touche announced the order of two new iron trading boats on August 10th 1877.These boats were delivered..." />
+    <meta property="og:image" content="https://burked9.github.io/hba/images/vessels/misneach.gif" />
+
+    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=3" />
+
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
+
     <!-- Lightbox2 CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
-    <style>
-        :root {
-            --font-main: 'Geist', sans-serif;
-        }
-        body {
-            background-image: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.96)), url('https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        /* Quick Navigation Sidebar */
-        #quick-nav {
-            position: fixed;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 1000;
-        }
-        #quick-nav a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.9);
-            color: #333;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: all 0.2s ease;
-            border: 1px solid #eee;
-        }
-        #quick-nav a:hover {
-            background-color: #333;
-            color: #fff;
-            transform: scale(1.1);
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Floating Quick Navigation Sidebar -->
-    <nav id="quick-nav">
+    <!-- Floating Quick Navigation Sidebar (desktop wide screens only) -->
+    <nav id="quick-nav" aria-label="Quick sections">
         <a href="https://burked9.github.io/hba/" title="Home">Ho</a>
-        <a href="https://burked9.github.io/hba/pages/about.html" title="About">Ab</a>
         <a href="https://burked9.github.io/hba/archive/vessels/index.html" title="All Vessels">Ve</a>
         <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html" title="Grand Canal Boats">GC</a>
         <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html" title="Bye-Trader Boats">BT</a>
         <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html" title="Steam Boats">St</a>
-        <a href="https://burked9.github.io/hba/pages/archive.html" title="Full Archive">Ar</a>
+        <a href="https://burked9.github.io/hba/pages/search.html" title="Search Archive">Sr</a>
+        <a href="https://burked9.github.io/hba/archive/snapshots/index.html" title="Archival Snapshots">Sn</a>
     </nav>
 
-    <div class="l-container">
-        <header class="l-site-head">
-            <a href="https://burked9.github.io/hba/" class="site-title" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
-                <img src="https://burked9.github.io/hba/images/vessels/b-72m.jpg" alt="HBA Logo" style="height: 64px; width: auto; border-radius: 6px; border: 1px solid #ddd;">
-                Heritage Boat Association Archive
+    <!-- Full-Width Canal Navy Header Bar -->
+    <header class="site-header-bar">
+        <div class="l-container l-site-head">
+            <a href="https://burked9.github.io/hba/" class="site-brand">
+                <img src="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="brand-crest">
+                <span class="brand-text">
+                    <span class="brand-title">Heritage Boat Association Archive</span>
+                    <span class="brand-tagline">Ireland's Inland Waterways Floating Heritage</span>
+                </span>
             </a>
 
-            <nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileNav()">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="mainNav" class="main-nav" aria-label="Primary navigation">
                 <ul class="l-navigation">
                     <li><a href="https://burked9.github.io/hba/">Home</a></li>
-                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                     <li class="dropdown">
                         <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="dropbtn">Vessels ▾</a>
                         <div class="dropdown-content">
+                            <a href="https://burked9.github.io/hba/archive/vessels/index.html"><strong>All 11 Categories (105)</strong></a>
+                            <div class="dropdown-divider"></div>
                             <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats (41)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">Bye-Trader Boats (9)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/index.html">Royal Canal Floats (4)</a>
@@ -93,80 +68,68 @@
                             <a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/index.html">Wooden Boats (6)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">Dutch Barges (3)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/other-vessels/index.html">Other Vessels (9)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/index.html">Modern Barges (1)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards &amp; Engines (7)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/boat-photos/index.html">Boat Photo Galleries (5)</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots (2004–2026)</a>
                         </div>
                     </li>
+                    <li><a href="https://burked9.github.io/hba/pages/search.html">Search</a></li>
                     <li><a href="https://burked9.github.io/hba/pages/archive.html">Archive</a></li>
-                    <li><a href="https://burked9.github.io/hba/category/news.html">News & Articles</a></li>
+                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                 </ul>
             </nav>
-        </header>
-    </div>
+        </div>
+    </header>
 
     <main>
-<div class="l-container" style="padding-top: 20px; padding-bottom: 66px;">
-    <article class="page">
-        <header>
-            <h1 class="h1" style="font-size: 2.3rem; margin-bottom: 18px;">Misneach - Horse Boat 1 - Dublin 1878</h1>
-        </header>
-        <div class="entry-content">
-            <p><a href="https://burked9.github.io/hba/archive/vessels/horse-boats/index.html">&larr; Back to Horse Boats</a> | <a href="https://burked9.github.io/hba/archive/vessels/index.html">&larr; Master Vessels Register</a></p>
-<p><img alt="No. 1 Misneach at Banagher" src="https://burked9.github.io/hba/images/vessels/misneach.gif">
-<em>No. 1 Misneach at Banagher</em></p>
-<h3>Technical Details</h3>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Specification</th>
-<th style="text-align: left;">Detail</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>Registration / Name</strong></td>
-<td style="text-align: left;">No. 1</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Category</strong></td>
-<td style="text-align: left;">Horse Boats</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Built By</strong></td>
-<td style="text-align: left;">Vickers (Ireland) Ltd</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Year Built</strong></td>
-<td style="text-align: left;">1877</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Construction</strong></td>
-<td style="text-align: left;">Riveted Iron</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Length</strong></td>
-<td style="text-align: left;">60' 8"</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Beam</strong></td>
-<td style="text-align: left;">13'</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Payload</strong></td>
-<td style="text-align: left;">48 tons</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Weighed</strong></td>
-<td style="text-align: left;">Killaloe 1900</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Engine</strong></td>
-<td style="text-align: left;">Allis Chalmers 6 cylinder BUDA</td>
-</tr>
-</tbody>
-</table>
-<hr>
-<h3>Vessel History</h3>
-<p>The Chairman of the Grand Canal Company, William Digges La Touche announced the order of two new iron trading boats on August 10th 1877.These boats were delivered in 1878 at a cost of £820. More iron boats were then ordered to take advantage of the then low cost of iron.</p>
+<div class="l-container page-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://burked9.github.io/hba/">Home</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/horse-boats/index.html">Horse Boats</a> &rsaquo;
+        <span>No. 1</span>
+    </nav>
+
+    <header class="vessel-page-header">
+        <div class="vessel-title-row">
+            <h1 class="vessel-h1">Misneach - Horse Boat 1 - Dublin 1878</h1>
+            <div class="vessel-badges">
+<span class="pill-navy">Horse Boats</span><span class="pill-slate">Built 1877</span><span class="pill-slate">Vickers (Ireland) Ltd</span>            </div>
+        </div>
+
+        <div class="edition-switcher" role="navigation" aria-label="Archived editions">
+            <span class="edition-label">Archived Editions:</span>
+            <span class="edition-pill is-active">Canonical (2008–2017)</span>
+                    <a href="https://burked9.github.io/hba/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw1misneach/index.html" class="edition-pill">Spring 2007 Draft</a>
+        </div>
+    </header>
+
+
+    <div class="vessel-detail-layout">
+        <aside class="vessel-infobox">
+            <figure class="infobox-hero">
+                <a href="https://burked9.github.io/hba/images/vessels/misneach.gif" data-lightbox="vessel-no.-1" data-title="No. 1 Misneach at Banagher">
+                    <img src="https://burked9.github.io/hba/images/thumbs/misneach.jpg" alt="No. 1 Misneach at Banagher" />
+                </a>
+<figcaption>No. 1 Misneach at Banagher</figcaption>            </figure>
+
+            <div class="infobox-section">
+                <h2 class="infobox-heading">Technical Specifications</h2>
+                <dl class="specs-dl">
+<dt>Registration</dt><dd>No. 1</dd><dt>Built By</dt><dd>Vickers (Ireland) Ltd</dd><dt>Year Built</dt><dd>1877</dd><dt>Construction</dt><dd>Riveted Iron</dd><dt>Length</dt><dd>60' 8"</dd><dt>Beam</dt><dd>13'</dd><dt>Draft</dt><dd>4' 6"</dd><dt>Payload</dt><dd>48 tons</dd><dt>Weighed</dt><dd>Killaloe 1900</dd><dt>Engine</dt><dd>Allis Chalmers 6 cylinder BUDA</dd><dt>Home Base</dt><dd>Hazelhatch</dd>                </dl>
+            </div>
+
+            <div class="infobox-provenance">
+                <h3>Archival Provenance</h3>
+                <p>Recorded: <strong>08 Oct 2008</strong><br>Last Updated: <strong>04 Dec 2010</strong></p>
+                <p><a href="https://web.archive.org/web/20171101115224/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=111&Itemid=64&limit=1&limitstart=0" target="_blank" rel="noopener">View Wayback Snapshot &nearr;</a></p>
+            </div>
+        </aside>
+
+        <div class="vessel-narrative entry-content">
+            <p>The Chairman of the Grand Canal Company, William Digges La Touche announced the order of two new iron trading boats on August 10th 1877.These boats were delivered in 1878 at a cost of £820. More iron boats were then ordered to take advantage of the then low cost of iron.</p>
 <p>The design and construction of the first two iron trading boats No.1 &amp; No.2 was similar. A riveted structure with hatters felt between the joints. A characteristic of the iron 3/8inch cladding was the tendency to crack on heavy impact. Modern steel will bend and absorb an impact. A number of riveted patches were to be found on the hull, especially towards the stern. This was an indication of heavy use during its working life.</p>
 <p>The earliest recorded weight for No.1 boat was at Killaloe Ballast office on the 30th of May 1900.Weights were added and the draft measured. At 48 tons she was down 4ft-6ins in the water. On board when weighed were 1 anchor chain,4 covers,5 ropes,2 tiller handles,3 skids, 10 rumors, 8 hatches,3 trippers,1 cork fender,1 rope fender,2 poles, and 1 boat hook. While this boat is numbered No.1 it wasn’t the first boat on the Canal, but the start of a new numbering system and the first of a new set of iron boats purchased by the Grand Canal Company (GCC).</p>
 <p>The boat had no engine but was drawn by a horse. Every bridge on the canal system carries evidence of the horse drawn towline as it wore a groove into the limestone buttress. These boats carried wool, corn, wheat, beer, spirits and other goods with a crew of 3 and 1 horse. Horses were changed and rested at various stations along the canal. Hazelhatch was the first such station from Dublin and the stables and associated buildings still exist today. With the introduction of the motor boats,No.1 was retired from trading service in 1928,but was retained for canal engineering uses. The sides of her were cut low to make shovelling the podelling clay easier from the boat.</p>
@@ -176,35 +139,76 @@
 <p>Eventually Pomeroy was sold as it badly needed extensive repairs. Much of the bow, stern and hull had to have the plating replaced. The conversion design and most of the work were done by the new owners and No.1 was renamed Misneach which is the Gaelic for 'Courage'.</p>
 <p>In the early 80 ’s the boat got its first engine installed. It was an Allis Chalmers 6 cylinder BUDA that previously saw service driving an air moving unit at a Roadstone gypsum mine in the 1950 ’s.Also added was a 2 inch diameter stainless steel propeller shaft and 24 x 32 inch propeller which were liberated from the Clondalkin Paper Mill on its closure. These had been previously used to mix the pulp from which the paper was made.</p>
 <p>The antique Oak and Scots Pine used for the interior of the boat saw previous incarnations in the old Jameson Distillery, Dublin. On a warm day, the spirits from the old oak casks are known to give off the vapours.</p>
-<p><img alt="Horse Drawn Funeral Cortege 1960s" src="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-1-horse-drawn-funeral-late-60-s.jpg" title="Horse Drawn Funeral Cortege 1960s"><br>
-<em>Horse Drawn Funeral Cortege 1960s</em></p>
-<p><img alt="Stern of Horse Boat No 1 before regeneration" src="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-1-misneach-stem.jpg" title="Stern of Horse Boat No 1 before regeneration"><br>
-<em>Stern of Horse Boat No 1 before regeneration</em></p>
-<p><img alt="Misneach in 1980 - photo taken by Mike Clarke" src="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-4-w-misneach-in-1980-photo-by-mike-clarke.jpg" title="Misneach in 1980 - photo taken by Mike Clarke"><br>
-<em>Misneach in 1980 - photo taken by Mike Clarke</em></p>
-<p><img alt="Misneach in 1980 - photo taken by Mike Clarke" src="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-4-w-misneach-photo-taken-by-mike-clarke-in-1980-2.jpg" title="Misneach in 1980 - photo taken by Mike Clarke"><br>
-<em>Misneach in 1980 - photo taken by Mike Clarke</em></p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-1-horse-drawn-funeral-late-60-s.jpg" data-lightbox="vessel-misneach" data-title="Horse Drawn Funeral Cortege 1960s"><img src="https://burked9.github.io/hba/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-1-horse-drawn-funeral-late-60-s.jpg" alt="Horse Drawn Funeral Cortege 1960s" loading="lazy" /></a><figcaption>Horse Drawn Funeral Cortege 1960s</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-1-misneach-stem.jpg" data-lightbox="vessel-misneach" data-title="Stern of Horse Boat No 1 before regeneration"><img src="https://burked9.github.io/hba/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-1-misneach-stem.jpg" alt="Stern of Horse Boat No 1 before regeneration" loading="lazy" /></a><figcaption>Stern of Horse Boat No 1 before regeneration</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-4-w-misneach-in-1980-photo-by-mike-clarke.jpg" data-lightbox="vessel-misneach" data-title="Misneach in 1980 - photo taken by Mike Clarke"><img src="https://burked9.github.io/hba/images/thumbs/old-barges-regenerated-recent-photos-4-w-misneach-in-1980-photo-by-mike-clarke.jpg" alt="Misneach in 1980 - photo taken by Mike Clarke" loading="lazy" /></a><figcaption>Misneach in 1980 - photo taken by Mike Clarke</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-4-w-misneach-photo-taken-by-mike-clarke-in-1980-2.jpg" data-lightbox="vessel-misneach" data-title="Misneach in 1980 - photo taken by Mike Clarke"><img src="https://burked9.github.io/hba/images/thumbs/old-barges-regenerated-recent-photos-4-w-misneach-photo-taken-by-mike-clarke-in-1980-2.jpg" alt="Misneach in 1980 - photo taken by Mike Clarke" loading="lazy" /></a><figcaption>Misneach in 1980 - photo taken by Mike Clarke</figcaption></figure>
+</div>
+
 <hr>
 <p>The following taken from the Freemans Journal in August 1877, mentions an order for two new boats for the Grand Canal Company.</p>
-<p><img alt="" src="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-1-misneach-gcc-report-of-two-new-boats-freemans-journal-1877.jpg"></p>
-<hr>
-<h3>Earlier Archived Editions (2004–2007 Static Website)</h3>
-<ul>
-<li><a href="https://burked9.github.io/hba/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw1misneach/index.html">Spring 2007: vesselsCMCW1Misneach (<code>HBASiteSpring2007__vesselsCMCW1Misneach.htm</code>)</a></li>
-</ul>
-<hr>
-<p><em>Archival Provenance: Preserved from the Heritage Boat Association CMS (<code>Article ID 111</code>), last updated 2010-12-04. <a href="https://web.archive.org/web/20171101115224/http://heritageboatassociation.ie/cms/index.php?option=com_content&amp;task=view&amp;id=111&amp;Itemid=64&amp;limit=1&amp;limitstart=0">View Wayback Machine Snapshot &nearr;</a></em></p>
+
+            <div class="citation-box">
+                <div class="citation-header">
+                    <strong>Cite This Archival Record</strong>
+                    <button type="button" class="btn-copy" onclick="copyCitation()">Copy Citation</button>
+                </div>
+                <p id="citationText">Heritage Boat Association Archive, "Misneach - Horse Boat 1 - Dublin 1878" (CMS Record #111, last updated 04 December 2010), preserved from heritageboatassociation.ie via the Internet Archive.</p>
+            </div>
         </div>
-    </article>
+    </div>
+
+    <nav class="prev-next-nav" aria-label="Adjacent vessels">
+        <div class="prev-link">
+            <a href="https://burked9.github.io/hba/archive/vessels/horse-boats/enterprize-lagan-lighter-portadown-c1890/index.html">
+                <span class="pn-dir">&larr; Previous Vessel</span>
+                <span class="pn-title">Enterprize - Lagan Lighter - Portadown c1890</span>
+            </a>
+        </div>
+        <div class="next-link">
+        </div>
+    </nav>
 </div>
+
+<script>
+function copyCitation() {
+    var txt = document.getElementById('citationText').innerText;
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).then(function() {
+            var btn = document.querySelector('.btn-copy');
+            btn.textContent = 'Copied!';
+            setTimeout(function() { btn.textContent = 'Copy Citation'; }, 1800);
+        });
+    }
+}
+</script>
     </main>
 
     <footer class="site-footer">
-        <div class="l-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <p>&copy; 2001–2026 Heritage Boat Association Archive. Celebrating &amp; Preserving Ireland's Floating Heritage.</p>
-            <a href="https://burked9.github.io/hba/pages/admin.html" style="color: #ccc; text-decoration: none; font-size: 1.2rem;" title="Admin Portal">⚙️</a>
+        <div class="l-container footer-inner">
+            <div>
+                <p class="footer-copy">&copy; 2001–2026 Heritage Boat Association Archive. Original vessel histories &amp; photography credited to HBA members &amp; contributors.</p>
+                <p class="footer-links">
+                    <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/search.html">Full-Text Search</a> &middot;
+                    <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/about.html">About</a>
+                </p>
+            </div>
+            <a href="https://burked9.github.io/hba/pages/admin.html" class="admin-gear" title="Admin Roadmap">⚙️</a>
         </div>
     </footer>
+
+    <script>
+        function toggleMobileNav() {
+            var nav = document.getElementById('mainNav');
+            var btn = document.getElementById('navToggle');
+            var open = nav.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+    </script>
+
     <!-- Lightbox2 JS -->
     <script>
         if (typeof window.jQuery === 'undefined') {
@@ -212,6 +216,17 @@
         } else {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"><\/script>');
         }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.lightbox) {
+                lightbox.option({
+                    'resizeDuration': 180,
+                    'wrapAround': true,
+                    'fadeDuration': 200
+                });
+            }
+        });
     </script>
 </body>
 

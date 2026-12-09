@@ -4,87 +4,62 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>49M - Ye Iron Lung - GCC Canal Boat - Dublin 1928 - Heritage Boat Association Archive</title>
-    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=2" />
+    <title>49M - Ye Iron Lung - GCC Canal Boat - Dublin 1928 — Heritage Boat Association Archive</title>
+    <meta name="description" content="At the end of her working life she was bought at auction in Shannon Harbour by the Anchor Hotel at Ballyleague (Lanesboro). Converted as a houseboat she provided..." />
+    <meta property="og:site_name" content="Heritage Boat Association Archive" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="49M - Ye Iron Lung - GCC Canal Boat - Dublin 1928 — Heritage Boat Association Archive" />
+    <meta property="og:description" content="At the end of her working life she was bought at auction in Shannon Harbour by the Anchor Hotel at Ballyleague (Lanesboro). Converted as a houseboat she provided..." />
+    <meta property="og:image" content="https://burked9.github.io/hba/images/vessels/49m.jpg" />
+
+    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=3" />
+
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
+
     <!-- Lightbox2 CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
-    <style>
-        :root {
-            --font-main: 'Geist', sans-serif;
-        }
-        body {
-            background-image: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.96)), url('https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        /* Quick Navigation Sidebar */
-        #quick-nav {
-            position: fixed;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 1000;
-        }
-        #quick-nav a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.9);
-            color: #333;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: all 0.2s ease;
-            border: 1px solid #eee;
-        }
-        #quick-nav a:hover {
-            background-color: #333;
-            color: #fff;
-            transform: scale(1.1);
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Floating Quick Navigation Sidebar -->
-    <nav id="quick-nav">
+    <!-- Floating Quick Navigation Sidebar (desktop wide screens only) -->
+    <nav id="quick-nav" aria-label="Quick sections">
         <a href="https://burked9.github.io/hba/" title="Home">Ho</a>
-        <a href="https://burked9.github.io/hba/pages/about.html" title="About">Ab</a>
         <a href="https://burked9.github.io/hba/archive/vessels/index.html" title="All Vessels">Ve</a>
         <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html" title="Grand Canal Boats">GC</a>
         <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html" title="Bye-Trader Boats">BT</a>
         <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html" title="Steam Boats">St</a>
-        <a href="https://burked9.github.io/hba/pages/archive.html" title="Full Archive">Ar</a>
+        <a href="https://burked9.github.io/hba/pages/search.html" title="Search Archive">Sr</a>
+        <a href="https://burked9.github.io/hba/archive/snapshots/index.html" title="Archival Snapshots">Sn</a>
     </nav>
 
-    <div class="l-container">
-        <header class="l-site-head">
-            <a href="https://burked9.github.io/hba/" class="site-title" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
-                <img src="https://burked9.github.io/hba/images/vessels/b-72m.jpg" alt="HBA Logo" style="height: 64px; width: auto; border-radius: 6px; border: 1px solid #ddd;">
-                Heritage Boat Association Archive
+    <!-- Full-Width Canal Navy Header Bar -->
+    <header class="site-header-bar">
+        <div class="l-container l-site-head">
+            <a href="https://burked9.github.io/hba/" class="site-brand">
+                <img src="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="brand-crest">
+                <span class="brand-text">
+                    <span class="brand-title">Heritage Boat Association Archive</span>
+                    <span class="brand-tagline">Ireland's Inland Waterways Floating Heritage</span>
+                </span>
             </a>
 
-            <nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileNav()">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="mainNav" class="main-nav" aria-label="Primary navigation">
                 <ul class="l-navigation">
                     <li><a href="https://burked9.github.io/hba/">Home</a></li>
-                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                     <li class="dropdown">
                         <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="dropbtn">Vessels ▾</a>
                         <div class="dropdown-content">
+                            <a href="https://burked9.github.io/hba/archive/vessels/index.html"><strong>All 11 Categories (105)</strong></a>
+                            <div class="dropdown-divider"></div>
                             <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats (41)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">Bye-Trader Boats (9)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/index.html">Royal Canal Floats (4)</a>
@@ -93,84 +68,68 @@
                             <a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/index.html">Wooden Boats (6)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">Dutch Barges (3)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/other-vessels/index.html">Other Vessels (9)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/index.html">Modern Barges (1)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards &amp; Engines (7)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/boat-photos/index.html">Boat Photo Galleries (5)</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots (2004–2026)</a>
                         </div>
                     </li>
+                    <li><a href="https://burked9.github.io/hba/pages/search.html">Search</a></li>
                     <li><a href="https://burked9.github.io/hba/pages/archive.html">Archive</a></li>
-                    <li><a href="https://burked9.github.io/hba/category/news.html">News & Articles</a></li>
+                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                 </ul>
             </nav>
-        </header>
-    </div>
+        </div>
+    </header>
 
     <main>
-<div class="l-container" style="padding-top: 20px; padding-bottom: 66px;">
-    <article class="page">
-        <header>
-            <h1 class="h1" style="font-size: 2.3rem; margin-bottom: 18px;">49M - Ye Iron Lung - GCC Canal Boat - Dublin 1928</h1>
-        </header>
-        <div class="entry-content">
-            <p><a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">&larr; Back to Grand Canal Boats</a> | <a href="https://burked9.github.io/hba/archive/vessels/index.html">&larr; Master Vessels Register</a></p>
-<p><img alt="49M at Ballycommon in May 2006" src="https://burked9.github.io/hba/images/vessels/49m.jpg">
-<em>49M at Ballycommon in May 2006</em></p>
-<h3>Technical Details</h3>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Specification</th>
-<th style="text-align: left;">Detail</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>Registration / Name</strong></td>
-<td style="text-align: left;">49M</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Category</strong></td>
-<td style="text-align: left;">Grand Canal Boats</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Built By</strong></td>
-<td style="text-align: left;">Vickers (Ireland) Ltd</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Year Built</strong></td>
-<td style="text-align: left;">1928</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Construction</strong></td>
-<td style="text-align: left;">Riveted Steel</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Length</strong></td>
-<td style="text-align: left;">61' 6"</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Beam</strong></td>
-<td style="text-align: left;">13' 2"</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Payload</strong></td>
-<td style="text-align: left;">62 tons</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Draft</strong></td>
-<td style="text-align: left;">4' 6.25"</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Weighed</strong></td>
-<td style="text-align: left;">Killaloe 1928</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Engine</strong></td>
-<td style="text-align: left;">Bolinder E Type, 15 HP Atlantic Marine Engine BMC 6Cyl Diesel</td>
-</tr>
-</tbody>
-</table>
-<hr>
-<h3>Vessel History</h3>
-<p>At the end of her working life she was bought at auction in Shannon Harbour by the Anchor Hotel at Ballyleague (Lanesboro). Converted as a houseboat she provided living accommodation for workers constructing Rinenna (Shannon Airport).  </p>
+<div class="l-container page-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://burked9.github.io/hba/">Home</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats</a> &rsaquo;
+        <span>49M</span>
+    </nav>
+
+    <header class="vessel-page-header">
+        <div class="vessel-title-row">
+            <h1 class="vessel-h1">49M - Ye Iron Lung - GCC Canal Boat - Dublin 1928</h1>
+            <div class="vessel-badges">
+<span class="pill-navy">Grand Canal Boats</span><span class="pill-slate">Built 1928</span><span class="pill-slate">Vickers (Ireland) Ltd</span>            </div>
+        </div>
+
+        <div class="edition-switcher" role="navigation" aria-label="Archived editions">
+            <span class="edition-label">Archived Editions:</span>
+            <span class="edition-pill is-active">Canonical (2008–2017)</span>
+                    <a href="https://burked9.github.io/hba/archive/vessels/early-archive-2004-2007/vessels49m/index.html" class="edition-pill">2004 Static Edition</a>
+        </div>
+    </header>
+
+
+    <div class="vessel-detail-layout">
+        <aside class="vessel-infobox">
+            <figure class="infobox-hero">
+                <a href="https://burked9.github.io/hba/images/vessels/49m.jpg" data-lightbox="vessel-49m" data-title="49M at Ballycommon in May 2006">
+                    <img src="https://burked9.github.io/hba/images/thumbs/49m.jpg" alt="49M at Ballycommon in May 2006" />
+                </a>
+<figcaption>49M at Ballycommon in May 2006</figcaption>            </figure>
+
+            <div class="infobox-section">
+                <h2 class="infobox-heading">Technical Specifications</h2>
+                <dl class="specs-dl">
+<dt>Registration</dt><dd>49M</dd><dt>Built By</dt><dd>Vickers (Ireland) Ltd</dd><dt>Year Built</dt><dd>1928</dd><dt>Construction</dt><dd>Riveted Steel</dd><dt>Length</dt><dd>61' 6"</dd><dt>Beam</dt><dd>13' 2"</dd><dt>Draft</dt><dd>4' 6.25"</dd><dt>Payload</dt><dd>62 tons</dd><dt>Weighed</dt><dd>Killaloe 1928</dd><dt>Engine</dt><dd>Bolinder E Type, 15 HP Atlantic Marine Engine BMC 6Cyl Diesel</dd><dt>Home Base</dt><dd>Athlone</dd>                </dl>
+            </div>
+
+            <div class="infobox-provenance">
+                <h3>Archival Provenance</h3>
+                <p>Recorded: <strong>21 Sep 2008</strong><br>Last Updated: <strong>03 Dec 2010</strong></p>
+                <p><a href="https://web.archive.org/web/20171031001029/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=84&Itemid=64" target="_blank" rel="noopener">View Wayback Snapshot &nearr;</a></p>
+            </div>
+        </aside>
+
+        <div class="vessel-narrative entry-content">
+            <p>At the end of her working life she was bought at auction in Shannon Harbour by the Anchor Hotel at Ballyleague (Lanesboro). Converted as a houseboat she provided living accommodation for workers constructing Rinenna (Shannon Airport).  </p>
 <p>The 49M returned to Lanesboro and was advertised for sale or rent. At this time she was painted white with light blue and was named the St. Mary. In the summer of 1961 Sean Fitzsimons hired the St. Mary for two weeks to do the Shannon boat rally. Following a great holiday Sean and John Connon decided to buy the barge between them for a figure believed to be £620.00.   </p>
 <p>They took possession of the barge on St. Stephens Day 1961 when it was delivered to Athlone and tied by one rope to the railings behind the library without fuel. The plan at this stage was to bring the 49M to Dublin and work on her there, she was duly brought down to Shannon Harbour for the Dublin trip, but that winter was so severe the canal had frozen over. The barge eventually made St. James's Harbour in March of 1962. It is one of the very few barges ever to return to the now defunct Guinness Harbour after being sold into private hands.</p>
 <p>Sean and John felt that the harbour was not as safe as they had hoped for the renovations and moved back down the canal to the 12th lock where alterations were made to the layout of the cabins and toilet. A pot bellied stove was also installed in the lounge. The chimney for this went through the superstructure of the top deck and was surrounded by a small barrel. It was in the late 1950's and early 1960's that the now familiar aluminium kegs were replacing the old wooden beer barrels. These somehow got the nickname of iron lungs; also lung is the Irish name for ship and as the St. Mary was not considered a suitable name for the barge she was subsequently renamed "Ye Iron Lung':</p>
@@ -178,34 +137,78 @@
 <p>Over the years various work has been done on the 'Lung: When first bought she had an 'Atlantic' marine diesel engine fitted. Apparently the gearbox was so big that the engine was side mounted. This was later changed and a BMC 6-cylinder bus engine was installed, it is still this type of engine today but we believe it is probably on its second bus.   </p>
 <p>Sean once bought a second hand double decker and stripped out any parts he could for the barge. Aluminium panels were Used for the side superstructure. The large windows were installed in the lounge, with the raised level of this and the amount of light allowed in there is a great feeling of space during the day, and plenty of room for a hooley at night. Also some of the bus seating was used for a time and could double for beds when the crew exceeded the twelve bunks she had up until very recently. The engine was taken out and used as previously mentioned. Sean then managed to sell the remaining windows and chassis and still made a profit on the deal.   </p>
 <p>Having owned the barge for 40 years Sean found it was becoming too much without regular crew and decided to sell it in 2001. With his usual canniness he felt that by selling it to family he would have the best of both worlds, get rid of the responsibility but still enjoy use of the barge, hence he sold it to his nephew Andy Fitzsimons, the current owner.</p>
-<p><img alt="49M towing the boat Inistiog with members of Synnott &amp; McGarry family on board in Aug 1942" src="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-49m-towing-inistiog-aug-1942-from-meelick-to-portumna.jpg" title="49M towing the boat Inistiog with members of Synnott &amp; McGarry family on board in Aug 1942"><br>
-<em>49M towing the boat Inistiog with members of Synnott &amp; McGarry family on board in Aug 1942</em></p>
-<p><img alt="49M Ye Iron Lung self catering barge in 1960s" src="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-49m-self-catering-1960s.jpg" title="49M Ye Iron Lung self catering barge in 1960s"><br>
-<em>49M Ye Iron Lung self catering barge in 1960s</em></p>
-<p><img alt="49M Brochure for self catering holidays from 1960s" src="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-49m-brochure-for-ye-iron-lung-1960s.jpg" title="49M Brochure for self catering holidays from 1960s"><br>
-<em>49M Brochure for self catering holidays from 1960s</em></p>
-<p><img alt="49M &amp; 68M below the bridge at Athy 2005" src="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-2-w-49m-68m-athy-05-pm.jpg" title="49M &amp; 68M below the bridge at Athy 2005"><br>
-<em>49M &amp; 68M below the bridge at Athy 2005</em></p>
-<p><img alt="50th Shannon Rally 2010" src="https://burked9.github.io/hba/images/vessels/event-photos-2010-shannon-rally-50-w05-shannon-rally-ab-jul-2010-163.jpg" title="50th Shannon Rally 2010"><br>
-<em>50th Shannon Rally 2010</em></p>
-<hr>
-<h3>Earlier Archived Editions (2004–2007 Static Website)</h3>
-<ul>
-<li><a href="https://burked9.github.io/hba/archive/vessels/early-archive-2004-2007/vessels49m/index.html">Vessel 49M (<code>vessels49M.htm</code>)</a></li>
-</ul>
-<hr>
-<p><em>Archival Provenance: Preserved from the Heritage Boat Association CMS (<code>Article ID 84</code>), last updated 2010-12-03. <a href="https://web.archive.org/web/20171031001029/http://heritageboatassociation.ie/cms/index.php?option=com_content&amp;task=view&amp;id=84&amp;Itemid=64">View Wayback Machine Snapshot &nearr;</a></em></p>
-        </div>
-    </article>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-49m-towing-inistiog-aug-1942-from-meelick-to-portumna.jpg" data-lightbox="vessel-49m-ye-iron-lung" data-title="49M towing the boat Inistiog with members of Synnott &amp; McGarry family on board in Aug 1942"><img src="https://burked9.github.io/hba/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-49m-towing-inistiog-aug-1942-from-meelick-to-portumna.jpg" alt="49M towing the boat Inistiog with members of Synnott &amp; McGarry family on board in Aug 1942" loading="lazy" /></a><figcaption>49M towing the boat Inistiog with members of Synnott &amp; McGarry family on board in Aug 1942</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-49m-self-catering-1960s.jpg" data-lightbox="vessel-49m-ye-iron-lung" data-title="49M Ye Iron Lung self catering barge in 1960s"><img src="https://burked9.github.io/hba/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-49m-self-catering-1960s.jpg" alt="49M Ye Iron Lung self catering barge in 1960s" loading="lazy" /></a><figcaption>49M Ye Iron Lung self catering barge in 1960s</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-49m-brochure-for-ye-iron-lung-1960s.jpg" data-lightbox="vessel-49m-ye-iron-lung" data-title="49M Brochure for self catering holidays from 1960s"><img src="https://burked9.github.io/hba/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-49m-brochure-for-ye-iron-lung-1960s.jpg" alt="49M Brochure for self catering holidays from 1960s" loading="lazy" /></a><figcaption>49M Brochure for self catering holidays from 1960s</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-2-w-49m-68m-athy-05-pm.jpg" data-lightbox="vessel-49m-ye-iron-lung" data-title="49M &amp; 68M below the bridge at Athy 2005"><img src="https://burked9.github.io/hba/images/thumbs/old-barges-regenerated-recent-photos-2-w-49m-68m-athy-05-pm.jpg" alt="49M &amp; 68M below the bridge at Athy 2005" loading="lazy" /></a><figcaption>49M &amp; 68M below the bridge at Athy 2005</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/event-photos-2010-shannon-rally-50-w05-shannon-rally-ab-jul-2010-163.jpg" data-lightbox="vessel-49m-ye-iron-lung" data-title="50th Shannon Rally 2010"><img src="https://burked9.github.io/hba/images/thumbs/event-photos-2010-shannon-rally-50-w05-shannon-rally-ab-jul-2010-163.jpg" alt="50th Shannon Rally 2010" loading="lazy" /></a><figcaption>50th Shannon Rally 2010</figcaption></figure>
 </div>
+
+            <div class="citation-box">
+                <div class="citation-header">
+                    <strong>Cite This Archival Record</strong>
+                    <button type="button" class="btn-copy" onclick="copyCitation()">Copy Citation</button>
+                </div>
+                <p id="citationText">Heritage Boat Association Archive, "49M - Ye Iron Lung - GCC Canal Boat - Dublin 1928" (CMS Record #84, last updated 03 December 2010), preserved from heritageboatassociation.ie via the Internet Archive.</p>
+            </div>
+        </div>
+    </div>
+
+    <nav class="prev-next-nav" aria-label="Adjacent vessels">
+        <div class="prev-link">
+            <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/48m-cluaine-uaine-bheag/index.html">
+                <span class="pn-dir">&larr; Previous Vessel</span>
+                <span class="pn-title">48M - Cluaine Uaine Bheag - GCC Canal Boat - Dublin 1928</span>
+            </a>
+        </div>
+        <div class="next-link">
+            <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/50m-venus/index.html">
+                <span class="pn-dir">Next Vessel &rarr;</span>
+                <span class="pn-title">50M - Venus - GCC Canal Boat - Dublin 1928</span>
+            </a>
+        </div>
+    </nav>
+</div>
+
+<script>
+function copyCitation() {
+    var txt = document.getElementById('citationText').innerText;
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).then(function() {
+            var btn = document.querySelector('.btn-copy');
+            btn.textContent = 'Copied!';
+            setTimeout(function() { btn.textContent = 'Copy Citation'; }, 1800);
+        });
+    }
+}
+</script>
     </main>
 
     <footer class="site-footer">
-        <div class="l-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <p>&copy; 2001–2026 Heritage Boat Association Archive. Celebrating &amp; Preserving Ireland's Floating Heritage.</p>
-            <a href="https://burked9.github.io/hba/pages/admin.html" style="color: #ccc; text-decoration: none; font-size: 1.2rem;" title="Admin Portal">⚙️</a>
+        <div class="l-container footer-inner">
+            <div>
+                <p class="footer-copy">&copy; 2001–2026 Heritage Boat Association Archive. Original vessel histories &amp; photography credited to HBA members &amp; contributors.</p>
+                <p class="footer-links">
+                    <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/search.html">Full-Text Search</a> &middot;
+                    <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/about.html">About</a>
+                </p>
+            </div>
+            <a href="https://burked9.github.io/hba/pages/admin.html" class="admin-gear" title="Admin Roadmap">⚙️</a>
         </div>
     </footer>
+
+    <script>
+        function toggleMobileNav() {
+            var nav = document.getElementById('mainNav');
+            var btn = document.getElementById('navToggle');
+            var open = nav.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+    </script>
+
     <!-- Lightbox2 JS -->
     <script>
         if (typeof window.jQuery === 'undefined') {
@@ -213,6 +216,17 @@
         } else {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"><\/script>');
         }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.lightbox) {
+                lightbox.option({
+                    'resizeDuration': 180,
+                    'wrapAround': true,
+                    'fadeDuration': 200
+                });
+            }
+        });
     </script>
 </body>
 

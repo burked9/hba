@@ -4,87 +4,62 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>96E - The Enterprise - Bye Trader - Dublin 1922 - Heritage Boat Association Archive</title>
-    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=2" />
+    <title>96E - The Enterprise - Bye Trader - Dublin 1922 — Heritage Boat Association Archive</title>
+    <meta name="description" content="The Enterprise built in 1922 at Ringsend Dockyard Company, was originally called 98B and was operated as a motor boat by Patrick Farrell. She was later sold in 1930..." />
+    <meta property="og:site_name" content="Heritage Boat Association Archive" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="96E - The Enterprise - Bye Trader - Dublin 1922 — Heritage Boat Association Archive" />
+    <meta property="og:description" content="The Enterprise built in 1922 at Ringsend Dockyard Company, was originally called 98B and was operated as a motor boat by Patrick Farrell. She was later sold in 1930..." />
+    <meta property="og:image" content="https://burked9.github.io/hba/images/vessels/96e.jpg" />
+
+    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=3" />
+
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
+
     <!-- Lightbox2 CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
-    <style>
-        :root {
-            --font-main: 'Geist', sans-serif;
-        }
-        body {
-            background-image: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.96)), url('https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        /* Quick Navigation Sidebar */
-        #quick-nav {
-            position: fixed;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 1000;
-        }
-        #quick-nav a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.9);
-            color: #333;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: all 0.2s ease;
-            border: 1px solid #eee;
-        }
-        #quick-nav a:hover {
-            background-color: #333;
-            color: #fff;
-            transform: scale(1.1);
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Floating Quick Navigation Sidebar -->
-    <nav id="quick-nav">
+    <!-- Floating Quick Navigation Sidebar (desktop wide screens only) -->
+    <nav id="quick-nav" aria-label="Quick sections">
         <a href="https://burked9.github.io/hba/" title="Home">Ho</a>
-        <a href="https://burked9.github.io/hba/pages/about.html" title="About">Ab</a>
         <a href="https://burked9.github.io/hba/archive/vessels/index.html" title="All Vessels">Ve</a>
         <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html" title="Grand Canal Boats">GC</a>
         <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html" title="Bye-Trader Boats">BT</a>
         <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html" title="Steam Boats">St</a>
-        <a href="https://burked9.github.io/hba/pages/archive.html" title="Full Archive">Ar</a>
+        <a href="https://burked9.github.io/hba/pages/search.html" title="Search Archive">Sr</a>
+        <a href="https://burked9.github.io/hba/archive/snapshots/index.html" title="Archival Snapshots">Sn</a>
     </nav>
 
-    <div class="l-container">
-        <header class="l-site-head">
-            <a href="https://burked9.github.io/hba/" class="site-title" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
-                <img src="https://burked9.github.io/hba/images/vessels/b-72m.jpg" alt="HBA Logo" style="height: 64px; width: auto; border-radius: 6px; border: 1px solid #ddd;">
-                Heritage Boat Association Archive
+    <!-- Full-Width Canal Navy Header Bar -->
+    <header class="site-header-bar">
+        <div class="l-container l-site-head">
+            <a href="https://burked9.github.io/hba/" class="site-brand">
+                <img src="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="brand-crest">
+                <span class="brand-text">
+                    <span class="brand-title">Heritage Boat Association Archive</span>
+                    <span class="brand-tagline">Ireland's Inland Waterways Floating Heritage</span>
+                </span>
             </a>
 
-            <nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileNav()">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="mainNav" class="main-nav" aria-label="Primary navigation">
                 <ul class="l-navigation">
                     <li><a href="https://burked9.github.io/hba/">Home</a></li>
-                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                     <li class="dropdown">
                         <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="dropbtn">Vessels ▾</a>
                         <div class="dropdown-content">
+                            <a href="https://burked9.github.io/hba/archive/vessels/index.html"><strong>All 11 Categories (105)</strong></a>
+                            <div class="dropdown-divider"></div>
                             <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats (41)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">Bye-Trader Boats (9)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/index.html">Royal Canal Floats (4)</a>
@@ -93,85 +68,63 @@
                             <a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/index.html">Wooden Boats (6)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">Dutch Barges (3)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/other-vessels/index.html">Other Vessels (9)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/index.html">Modern Barges (1)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards &amp; Engines (7)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/boat-photos/index.html">Boat Photo Galleries (5)</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots (2004–2026)</a>
                         </div>
                     </li>
+                    <li><a href="https://burked9.github.io/hba/pages/search.html">Search</a></li>
                     <li><a href="https://burked9.github.io/hba/pages/archive.html">Archive</a></li>
-                    <li><a href="https://burked9.github.io/hba/category/news.html">News & Articles</a></li>
+                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                 </ul>
             </nav>
-        </header>
-    </div>
+        </div>
+    </header>
 
     <main>
-<div class="l-container" style="padding-top: 20px; padding-bottom: 66px;">
-    <article class="page">
-        <header>
-            <h1 class="h1" style="font-size: 2.3rem; margin-bottom: 18px;">96E - The Enterprise - Bye Trader - Dublin 1922</h1>
-        </header>
-        <div class="entry-content">
-            <p><a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">&larr; Back to Bye-Trader Boats</a> | <a href="https://burked9.github.io/hba/archive/vessels/index.html">&larr; Master Vessels Register</a></p>
-<p><img alt="96E Enterprise Banagher July 2006" src="https://burked9.github.io/hba/images/vessels/96e.jpg">
-<em>96E Enterprise Banagher July 2006</em></p>
-<h3>Technical Details</h3>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Specification</th>
-<th style="text-align: left;">Detail</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>Registration / Name</strong></td>
-<td style="text-align: left;">96E</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Category</strong></td>
-<td style="text-align: left;">Bye-Trader Boats</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Built By</strong></td>
-<td style="text-align: left;">Ringsend Dockyard Co.</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Year Built</strong></td>
-<td style="text-align: left;">1922</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Construction</strong></td>
-<td style="text-align: left;">Riveted Steel</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Length</strong></td>
-<td style="text-align: left;">61'3"</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Beam</strong></td>
-<td style="text-align: left;">13' 3"</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Payload</strong></td>
-<td style="text-align: left;">50 tons</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Draft</strong></td>
-<td style="text-align: left;">4'1"</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Weighed</strong></td>
-<td style="text-align: left;">Killaloe 1927</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Engine</strong></td>
-<td style="text-align: left;">Bolinder E Type 15hp</td>
-</tr>
-</tbody>
-</table>
-<hr>
-<h3>Vessel History</h3>
-<p><img alt="96E Enterprise Banagher July 2006" src="https://burked9.github.io/hba/images/vessels/96e.jpg" title="96E Enterprise Banagher July 2006"></p>
-<p>The Enterprise built in 1922 at Ringsend Dockyard Company, was originally called 98B and was operated as a motor boat by Patrick Farrell. She was later sold in 1930 to Mrs C Farrell, who named her The Enterprise. She was used as a general trading boat on the Grand Canal.</p>
+<div class="l-container page-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://burked9.github.io/hba/">Home</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">Bye-Trader Boats</a> &rsaquo;
+        <span>96E</span>
+    </nav>
+
+    <header class="vessel-page-header">
+        <div class="vessel-title-row">
+            <h1 class="vessel-h1">96E - The Enterprise - Bye Trader - Dublin 1922</h1>
+            <div class="vessel-badges">
+<span class="pill-navy">Bye-Trader Boats</span><span class="pill-slate">Built 1922</span><span class="pill-slate">Ringsend Dockyard Co.</span>            </div>
+        </div>
+
+    </header>
+
+
+    <div class="vessel-detail-layout">
+        <aside class="vessel-infobox">
+            <figure class="infobox-hero">
+                <a href="https://burked9.github.io/hba/images/vessels/96e.jpg" data-lightbox="vessel-96e" data-title="96E Enterprise Banagher July 2006">
+                    <img src="https://burked9.github.io/hba/images/thumbs/96e.jpg" alt="96E Enterprise Banagher July 2006" />
+                </a>
+<figcaption>96E Enterprise Banagher July 2006</figcaption>            </figure>
+
+            <div class="infobox-section">
+                <h2 class="infobox-heading">Technical Specifications</h2>
+                <dl class="specs-dl">
+<dt>Registration</dt><dd>96E</dd><dt>Built By</dt><dd>Ringsend Dockyard Co.</dd><dt>Year Built</dt><dd>1922</dd><dt>Construction</dt><dd>Riveted Steel</dd><dt>Length</dt><dd>61'3"</dd><dt>Beam</dt><dd>13' 3"</dd><dt>Draft</dt><dd>4'1"</dd><dt>Payload</dt><dd>50 tons</dd><dt>Weighed</dt><dd>Killaloe 1927</dd><dt>Engine</dt><dd>Bolinder E Type 15hp</dd>                </dl>
+            </div>
+
+            <div class="infobox-provenance">
+                <h3>Archival Provenance</h3>
+                <p>Recorded: <strong>02 Nov 2008</strong><br>Last Updated: <strong>11 Feb 2011</strong></p>
+                <p><a href="https://web.archive.org/web/20171031001813/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=132&Itemid=64" target="_blank" rel="noopener">View Wayback Snapshot &nearr;</a></p>
+            </div>
+        </aside>
+
+        <div class="vessel-narrative entry-content">
+            <p>The Enterprise built in 1922 at Ringsend Dockyard Company, was originally called 98B and was operated as a motor boat by Patrick Farrell. She was later sold in 1930 to Mrs C Farrell, who named her The Enterprise. She was used as a general trading boat on the Grand Canal.</p>
 <p>The CIE Maintenance Department bought 98B from the Farrells in January 1955 with the intention of using her as a gravel boat. But this did not happen and she was instead used for general cargo duties and given the number 53M. (The previous boat numbered 53M was at the same time moved to Maintenance and became 93E). From talking to the boatmen they say the reason this happened was because when CIE acquired 98B she was in great condition, as the Farrells always minded her. Also, the existing 53M was a small boat and an odd size, so somebody decided to swap them around and put the smaller boat into maintenance.</p>
 <p>While operating as 53M she was supposed to have been used to break the ice in Portarlington Harbour in 1955, as no other boats could move. As the traffic on the canal was dying down at that time it's not known if she worked after that.</p>
 <p>In 1959, she was transferred to the Canal Maintenance section and re-numbered 96E. Christy Daly operated her as a gravel boat right up to 1973 when the Bolinder engine was removed and replaced with a Lister 29hp air cooled diesel engine. She continued in service until 1981. After that the engine was removed and she was left to eventually sink in the maintenance yard in Tullamore Harbour.</p>
@@ -194,33 +147,80 @@
 <p>Since its inception The Enterprise along with its faithful crew has entertained all who have come across her.</p>
 <p><strong>Crew Included-</strong> <br>
 Peter O'Farrell when she was 98B. One of her first crews with CIE was Tom McGrath with his sons Larry and Paddy. Then Pat Doyle and one of his sons took over. Andy and Abie Maloney with Tick Donnelan had her over the winter of 57-58.</p>
-<p><img alt="41M &amp; 96E in Tullamore 1980 - photo by Mike Clarke" src="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-4-w-41m-96e-in-tullamore-photo-by-mike-clarke-1980.jpg" title="41M &amp; 96E in Tullamore 1980 - photo by Mike Clarke"><br>
-<em>41M &amp; 96E in Tullamore 1980 - photo by Mike Clarke</em></p>
-<p><img alt="96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke" src="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-4-w-enterprise-54m-tullamore-1980-photo-by-mike-clarke.jpg" title="96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke"><br>
-<em>96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke</em></p>
-<p><img alt="96E Enterprise in 1993 before regeneration as The Floating Theatre" src="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-96e-enterprise.jpg" title="96E Enterprise in 1993 before regeneration as The Floating Theatre"><br>
-<em>96E Enterprise in 1993 before regeneration as The Floating Theatre</em></p>
-<p><img alt="96E The Enterprise on the Grand Canal Barrow Line May 2003" src="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-w-96e-enterprise-barrow-line-may-03.jpg" title="96E The Enterprise on the Grand Canal Barrow Line May 2003"><br>
-<em>96E The Enterprise on the Grand Canal Barrow Line May 2003</em></p>
-<p><img alt="96E at Jamestown 2006" src="https://burked9.github.io/hba/images/vessels/hba-events-w-hba-jamestown-jul-06-rl-5.jpg" title="96E at Jamestown 2006"><br>
-<em>96E at Jamestown 2006</em></p>
-<p><img alt="96E Enterprise" src="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-2-w-96e-enterprise-09110038.jpg" title="96E Enterprise"><br>
-<em>96E Enterprise</em></p>
-<p><img alt="96E Enterprise" src="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-2-w-96e-enterprise-09110040.jpg" title="96E Enterprise"><br>
-<em>96E Enterprise</em></p>
-<hr>
-<p><em>Archival Provenance: Preserved from the Heritage Boat Association CMS (<code>Article ID 132</code>), last updated 2011-02-11. <a href="https://web.archive.org/web/20171031001813/http://heritageboatassociation.ie/cms/index.php?option=com_content&amp;task=view&amp;id=132&amp;Itemid=64">View Wayback Machine Snapshot &nearr;</a></em></p>
-        </div>
-    </article>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-4-w-41m-96e-in-tullamore-photo-by-mike-clarke-1980.jpg" data-lightbox="vessel-96e-the-enterprise" data-title="41M &amp; 96E in Tullamore 1980 - photo by Mike Clarke"><img src="https://burked9.github.io/hba/images/thumbs/old-barges-regenerated-recent-photos-4-w-41m-96e-in-tullamore-photo-by-mike-clarke-1980.jpg" alt="41M &amp; 96E in Tullamore 1980 - photo by Mike Clarke" loading="lazy" /></a><figcaption>41M &amp; 96E in Tullamore 1980 - photo by Mike Clarke</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-4-w-enterprise-54m-tullamore-1980-photo-by-mike-clarke.jpg" data-lightbox="vessel-96e-the-enterprise" data-title="96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke"><img src="https://burked9.github.io/hba/images/thumbs/old-barges-regenerated-recent-photos-4-w-enterprise-54m-tullamore-1980-photo-by-mike-clarke.jpg" alt="96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke" loading="lazy" /></a><figcaption>96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/then-b-w-photos-taken-in-the-1900s-w-96e-enterprise.jpg" data-lightbox="vessel-96e-the-enterprise" data-title="96E Enterprise in 1993 before regeneration as The Floating Theatre"><img src="https://burked9.github.io/hba/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-96e-enterprise.jpg" alt="96E Enterprise in 1993 before regeneration as The Floating Theatre" loading="lazy" /></a><figcaption>96E Enterprise in 1993 before regeneration as The Floating Theatre</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-w-96e-enterprise-barrow-line-may-03.jpg" data-lightbox="vessel-96e-the-enterprise" data-title="96E The Enterprise on the Grand Canal Barrow Line May 2003"><img src="https://burked9.github.io/hba/images/thumbs/old-barges-regenerated-recent-photos-w-96e-enterprise-barrow-line-may-03.jpg" alt="96E The Enterprise on the Grand Canal Barrow Line May 2003" loading="lazy" /></a><figcaption>96E The Enterprise on the Grand Canal Barrow Line May 2003</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/hba-events-w-hba-jamestown-jul-06-rl-5.jpg" data-lightbox="vessel-96e-the-enterprise" data-title="96E at Jamestown 2006"><img src="https://burked9.github.io/hba/images/thumbs/hba-events-w-hba-jamestown-jul-06-rl-5.jpg" alt="96E at Jamestown 2006" loading="lazy" /></a><figcaption>96E at Jamestown 2006</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-2-w-96e-enterprise-09110038.jpg" data-lightbox="vessel-96e-the-enterprise" data-title="96E Enterprise"><img src="https://burked9.github.io/hba/images/thumbs/old-barges-regenerated-recent-photos-2-w-96e-enterprise-09110038.jpg" alt="96E Enterprise" loading="lazy" /></a><figcaption>96E Enterprise</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-2-w-96e-enterprise-09110040.jpg" data-lightbox="vessel-96e-the-enterprise" data-title="96E Enterprise"><img src="https://burked9.github.io/hba/images/thumbs/old-barges-regenerated-recent-photos-2-w-96e-enterprise-09110040.jpg" alt="96E Enterprise" loading="lazy" /></a><figcaption>96E Enterprise</figcaption></figure>
 </div>
+
+            <div class="citation-box">
+                <div class="citation-header">
+                    <strong>Cite This Archival Record</strong>
+                    <button type="button" class="btn-copy" onclick="copyCitation()">Copy Citation</button>
+                </div>
+                <p id="citationText">Heritage Boat Association Archive, "96E - The Enterprise - Bye Trader - Dublin 1922" (CMS Record #132, last updated 11 February 2011), preserved from heritageboatassociation.ie via the Internet Archive.</p>
+            </div>
+        </div>
+    </div>
+
+    <nav class="prev-next-nav" aria-label="Adjacent vessels">
+        <div class="prev-link">
+            <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/95b/index.html">
+                <span class="pn-dir">&larr; Previous Vessel</span>
+                <span class="pn-title">95B - Bye Trader - Portadown 1919</span>
+            </a>
+        </div>
+        <div class="next-link">
+            <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/103b-snipe/index.html">
+                <span class="pn-dir">Next Vessel &rarr;</span>
+                <span class="pn-title">103B - Snipe - Bye Trader - Dublin 1928</span>
+            </a>
+        </div>
+    </nav>
+</div>
+
+<script>
+function copyCitation() {
+    var txt = document.getElementById('citationText').innerText;
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).then(function() {
+            var btn = document.querySelector('.btn-copy');
+            btn.textContent = 'Copied!';
+            setTimeout(function() { btn.textContent = 'Copy Citation'; }, 1800);
+        });
+    }
+}
+</script>
     </main>
 
     <footer class="site-footer">
-        <div class="l-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <p>&copy; 2001–2026 Heritage Boat Association Archive. Celebrating &amp; Preserving Ireland's Floating Heritage.</p>
-            <a href="https://burked9.github.io/hba/pages/admin.html" style="color: #ccc; text-decoration: none; font-size: 1.2rem;" title="Admin Portal">⚙️</a>
+        <div class="l-container footer-inner">
+            <div>
+                <p class="footer-copy">&copy; 2001–2026 Heritage Boat Association Archive. Original vessel histories &amp; photography credited to HBA members &amp; contributors.</p>
+                <p class="footer-links">
+                    <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/search.html">Full-Text Search</a> &middot;
+                    <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/about.html">About</a>
+                </p>
+            </div>
+            <a href="https://burked9.github.io/hba/pages/admin.html" class="admin-gear" title="Admin Roadmap">⚙️</a>
         </div>
     </footer>
+
+    <script>
+        function toggleMobileNav() {
+            var nav = document.getElementById('mainNav');
+            var btn = document.getElementById('navToggle');
+            var open = nav.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+    </script>
+
     <!-- Lightbox2 JS -->
     <script>
         if (typeof window.jQuery === 'undefined') {
@@ -228,6 +228,17 @@ Peter O'Farrell when she was 98B. One of her first crews with CIE was Tom McGrat
         } else {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"><\/script>');
         }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.lightbox) {
+                lightbox.option({
+                    'resizeDuration': 180,
+                    'wrapAround': true,
+                    'fadeDuration': 200
+                });
+            }
+        });
     </script>
 </body>
 

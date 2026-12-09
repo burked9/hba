@@ -4,87 +4,62 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bolinder Engine and the Grand Canal Company - Heritage Boat Association Archive</title>
-    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=2" />
+    <title>Bolinder Engine and the Grand Canal Company — Heritage Boat Association Archive</title>
+    <meta name="description" content="The Grand Canal Company had long been aware of the problems of transportation on a mixed navigation of canal, river and lake. The existing fleet was mainly..." />
+    <meta property="og:site_name" content="Heritage Boat Association Archive" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Bolinder Engine and the Grand Canal Company — Heritage Boat Association Archive" />
+    <meta property="og:description" content="The Grand Canal Company had long been aware of the problems of transportation on a mixed navigation of canal, river and lake. The existing fleet was mainly..." />
+    <meta property="og:image" content="https://burked9.github.io/hba/images/vessels/bollinderengine.jpg" />
+
+    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=3" />
+
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
+
     <!-- Lightbox2 CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
-    <style>
-        :root {
-            --font-main: 'Geist', sans-serif;
-        }
-        body {
-            background-image: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.96)), url('https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        /* Quick Navigation Sidebar */
-        #quick-nav {
-            position: fixed;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 1000;
-        }
-        #quick-nav a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.9);
-            color: #333;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: all 0.2s ease;
-            border: 1px solid #eee;
-        }
-        #quick-nav a:hover {
-            background-color: #333;
-            color: #fff;
-            transform: scale(1.1);
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Floating Quick Navigation Sidebar -->
-    <nav id="quick-nav">
+    <!-- Floating Quick Navigation Sidebar (desktop wide screens only) -->
+    <nav id="quick-nav" aria-label="Quick sections">
         <a href="https://burked9.github.io/hba/" title="Home">Ho</a>
-        <a href="https://burked9.github.io/hba/pages/about.html" title="About">Ab</a>
         <a href="https://burked9.github.io/hba/archive/vessels/index.html" title="All Vessels">Ve</a>
         <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html" title="Grand Canal Boats">GC</a>
         <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html" title="Bye-Trader Boats">BT</a>
         <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html" title="Steam Boats">St</a>
-        <a href="https://burked9.github.io/hba/pages/archive.html" title="Full Archive">Ar</a>
+        <a href="https://burked9.github.io/hba/pages/search.html" title="Search Archive">Sr</a>
+        <a href="https://burked9.github.io/hba/archive/snapshots/index.html" title="Archival Snapshots">Sn</a>
     </nav>
 
-    <div class="l-container">
-        <header class="l-site-head">
-            <a href="https://burked9.github.io/hba/" class="site-title" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
-                <img src="https://burked9.github.io/hba/images/vessels/b-72m.jpg" alt="HBA Logo" style="height: 64px; width: auto; border-radius: 6px; border: 1px solid #ddd;">
-                Heritage Boat Association Archive
+    <!-- Full-Width Canal Navy Header Bar -->
+    <header class="site-header-bar">
+        <div class="l-container l-site-head">
+            <a href="https://burked9.github.io/hba/" class="site-brand">
+                <img src="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="brand-crest">
+                <span class="brand-text">
+                    <span class="brand-title">Heritage Boat Association Archive</span>
+                    <span class="brand-tagline">Ireland's Inland Waterways Floating Heritage</span>
+                </span>
             </a>
 
-            <nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileNav()">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="mainNav" class="main-nav" aria-label="Primary navigation">
                 <ul class="l-navigation">
                     <li><a href="https://burked9.github.io/hba/">Home</a></li>
-                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                     <li class="dropdown">
                         <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="dropbtn">Vessels ▾</a>
                         <div class="dropdown-content">
+                            <a href="https://burked9.github.io/hba/archive/vessels/index.html"><strong>All 11 Categories (105)</strong></a>
+                            <div class="dropdown-divider"></div>
                             <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats (41)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">Bye-Trader Boats (9)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/index.html">Royal Canal Floats (4)</a>
@@ -93,54 +68,73 @@
                             <a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/index.html">Wooden Boats (6)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">Dutch Barges (3)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/other-vessels/index.html">Other Vessels (9)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/index.html">Modern Barges (1)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards &amp; Engines (7)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/boat-photos/index.html">Boat Photo Galleries (5)</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots (2004–2026)</a>
                         </div>
                     </li>
+                    <li><a href="https://burked9.github.io/hba/pages/search.html">Search</a></li>
                     <li><a href="https://burked9.github.io/hba/pages/archive.html">Archive</a></li>
-                    <li><a href="https://burked9.github.io/hba/category/news.html">News & Articles</a></li>
+                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                 </ul>
             </nav>
-        </header>
-    </div>
+        </div>
+    </header>
 
     <main>
-<div class="l-container" style="padding-top: 20px; padding-bottom: 66px;">
-    <article class="page">
-        <header>
-            <h1 class="h1" style="font-size: 2.3rem; margin-bottom: 18px;">Bolinder Engine and the Grand Canal Company</h1>
-        </header>
-        <div class="entry-content">
-            <p><a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">&larr; Back to Boatyards, Boatbuilders and Engines</a> | <a href="https://burked9.github.io/hba/archive/vessels/index.html">&larr; Master Vessels Register</a></p>
-<p><img alt="Bolinder engine" src="https://burked9.github.io/hba/images/vessels/bollinderengine.jpg">
-<em>Bolinder engine</em></p>
-<h3>Technical Details</h3>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Specification</th>
-<th style="text-align: left;">Detail</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;"><strong>Registration / Name</strong></td>
-<td style="text-align: left;">Bolinder Engine and the Grand Canal Company</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Category</strong></td>
-<td style="text-align: left;">Boatyards, Boatbuilders and Engines</td>
-</tr>
-<tr>
-<td style="text-align: left;"><strong>Built By</strong></td>
-<td style="text-align: left;">Ringsend Dockyard Company</td>
-</tr>
-</tbody>
-</table>
-<hr>
-<h3>Vessel History</h3>
-<p>The Grand Canal Company had long been aware of the problems of transportation on a mixed navigation of canal, river and lake. The existing fleet was mainly horse-drawn boats with a number of steam tugs which towed them across lakes and along the Shannon, with some attempts to tow trains of barges over long sections of canal. When internal combustion oil engines became available, the GCC bought a 4 cylinder Scott Sterling engine in 1910 which they installed in a barge in May, but it was not a success. The following year they purchased and installed four Bolinder engines. A trial trip was carried out in July 1911 and was reported to be "very satisfactory". More engines were ordered and by 1914 twentyeight former horse barges had been converted.</p>
-<p><img alt="Bolinder engine" src="https://burked9.github.io/hba/images/vessels/bollinderengine.jpg" title="Bolinder engine"><br>
-<em>Bolinder engine</em></p>
+<div class="l-container page-shell">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://burked9.github.io/hba/">Home</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &rsaquo;
+        <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards, Boatbuilders and Engines</a> &rsaquo;
+        <span>Bolinder Engine and the Grand Canal Company</span>
+    </nav>
+
+    <header class="vessel-page-header">
+        <div class="vessel-title-row">
+            <h1 class="vessel-h1">Bolinder Engine and the Grand Canal Company</h1>
+            <div class="vessel-badges">
+<span class="pill-navy">Boatyards, Boatbuilders and Engines</span><span class="pill-slate">Ringsend Dockyard Company</span>            </div>
+        </div>
+
+        <div class="edition-switcher" role="navigation" aria-label="Archived editions">
+            <span class="edition-label">Archived Editions:</span>
+            <span class="edition-pill is-active">Canonical (2008–2017)</span>
+                    <a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/bolinder-engine-and-the-grand-canal-company/index.html" class="edition-pill">2020–2026 WordPress</a>
+                    <a href="https://burked9.github.io/hba/archive/vessels/wordpress-2020-2026/essential-grid-bolinder-display-units-feb-2011/index.html" class="edition-pill">2020–2026 WordPress</a>
+        </div>
+    </header>
+
+
+    <div class="vessel-detail-layout">
+        <aside class="vessel-infobox">
+            <figure class="infobox-hero">
+                <a href="https://burked9.github.io/hba/images/vessels/bollinderengine.jpg" data-lightbox="vessel-bolinder-engine-and-the-grand-canal-company" data-title="Bolinder engine">
+                    <img src="https://burked9.github.io/hba/images/thumbs/bollinderengine.jpg" alt="Bolinder engine" />
+                </a>
+<figcaption>Bolinder engine</figcaption>            </figure>
+
+            <div class="infobox-section">
+                <h2 class="infobox-heading">Technical Specifications</h2>
+                <dl class="specs-dl">
+<dt>Registration</dt><dd>Bolinder Engine and the Grand Canal Company</dd><dt>Built By</dt><dd>Ringsend Dockyard Company</dd><dt>Construction</dt><dd>Steel</dd><dt>Length</dt><dd>60'</dd><dt>Beam</dt><dd>13'</dd><dt>Engine</dt><dd>Bolinder</dd>                </dl>
+            </div>
+
+            <div class="infobox-provenance">
+                <h3>Archival Provenance</h3>
+                <p>Recorded: <strong>08 Oct 2008</strong><br>Last Updated: <strong>04 Dec 2010</strong></p>
+                <p><a href="https://web.archive.org/web/20120207000847/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=113&Itemid=64" target="_blank" rel="noopener">View Wayback Snapshot &nearr;</a></p>
+            </div>
+        </aside>
+
+        <div class="vessel-narrative entry-content">
+            <p>The Grand Canal Company had long been aware of the problems of transportation on a mixed navigation of canal, river and lake. The existing fleet was mainly horse-drawn boats with a number of steam tugs which towed them across lakes and along the Shannon, with some attempts to tow trains of barges over long sections of canal. When internal combustion oil engines became available, the GCC bought a 4 cylinder Scott Sterling engine in 1910 which they installed in a barge in May, but it was not a success. The following year they purchased and installed four Bolinder engines. A trial trip was carried out in July 1911 and was reported to be "very satisfactory". More engines were ordered and by 1914 twentyeight former horse barges had been converted.</p>
+<div class="single-photo-wrap">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/bollinderengine.jpg" data-lightbox="vessel-bolinder-engine-and-the-grand-canal-company" data-title="Bolinder engine"><img src="https://burked9.github.io/hba/images/vessels/bollinderengine.jpg" alt="Bolinder engine" loading="lazy" /></a><figcaption>Bolinder engine</figcaption></figure>
+</div>
+
 <p>The Bolinder Company</p>
 <p>The Bolinder Company was founded in Stockholm, by the teenage brothers Karl and Jean Bolinder, in 1832. They first produced components for steam engines, railways and sawmill machinery but later developed their first internal combustion engine, a four-stroke hot bulb, in 1893. In 1903 E. A. Rundlof invented the two-stroke, crank case scavenge hot bulb engine and passed it on to the Bolinders, who developed their range of semi-diesels from this - and the legend was born. The engines were so reliable and durable that they were used in barges throughout the world and Bolinder became synonymous with barge engines.</p>
 <p>The engines installed by the Grand Canal Company in 1911 were the 1908 E-type single-cylinder 8.35-litre direct reversing engines (invariably 15bhp). These were in continuous use in the fleet until CIE removed the last working Bolinder's from its maintenance boats in the mid-seventies. Consequently the E-type is known as the Irish engine. B boats eventually numbered up to 133B but a lot ofthese were former GCC boats that had been sold off. Most bye-traders followed the GCC lead and converted to engines.</p>
@@ -158,25 +152,76 @@ There was no reverse gear. To put the engine into reverse it was necessary to pu
 So on to Shannon Harbour at about 4 mph, reaching Limerick in around four and a half days. But that was in the early 1950s and, while hot bulb handling was transformed subsequently by bottled propane/butane gas, in Ireland the Bolinder - with its unique sound - is going the way of the Corncrake. At present there are only four boats - 45M, 50M, 75M and 78M - that retain their original engines and all of them featured on this site.</p>
 <p>In Britain, where canal heritage is cherished, the Bolinders are highly prized. Reconditioned and restored engines are frequently reinstalled in traditional narrowboats, attracting much attention at rallies, and Volvo (who acquired the Bolinder Company) present an annual trophy for the best-kept engine.</p>
 <p>© 2006 by the Heritage Boat Association</p>
-<p><img alt="Bolinder-Munktell" src="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-bolinder-munktell.jpg" title="Bolinder-Munktell"><br>
-<em>Bolinder-Munktell</em></p>
-<p><img alt="Bolinder Jan 2009" src="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-bolinder-engine-2-jan-2009.jpg" title="Bolinder Jan 2009"><br>
-<em>Bolinder Jan 2009</em></p>
-<p><img alt="45M powered by a Bolinder E Type 15hp, arriving at Banagher 2006" src="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-4-w-45m-arriving-at-banagher-for-boatmans-reunion-2006-gb.jpg" title="45M powered by a Bolinder E Type 15hp, arriving at Banagher 2006"><br>
-<em>45M powered by a Bolinder E Type 15hp, arriving at Banagher 2006</em></p>
-<hr>
-<p><em>Archival Provenance: Preserved from the Heritage Boat Association CMS (<code>Article ID 113</code>), last updated 2010-12-04. <a href="https://web.archive.org/web/20120207000847/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&amp;task=view&amp;id=113&amp;Itemid=64">View Wayback Machine Snapshot &nearr;</a></em></p>
-        </div>
-    </article>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-bolinder-munktell.jpg" data-lightbox="vessel-bolinder-engine-and-the-grand-canal-company" data-title="Bolinder-Munktell"><img src="https://burked9.github.io/hba/images/thumbs/engines-dry-docks-tlc-w-bolinder-munktell.jpg" alt="Bolinder-Munktell" loading="lazy" /></a><figcaption>Bolinder-Munktell</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/engines-dry-docks-tlc-w-bolinder-engine-2-jan-2009.jpg" data-lightbox="vessel-bolinder-engine-and-the-grand-canal-company" data-title="Bolinder Jan 2009"><img src="https://burked9.github.io/hba/images/thumbs/engines-dry-docks-tlc-w-bolinder-engine-2-jan-2009.jpg" alt="Bolinder Jan 2009" loading="lazy" /></a><figcaption>Bolinder Jan 2009</figcaption></figure>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/old-barges-regenerated-recent-photos-4-w-45m-arriving-at-banagher-for-boatmans-reunion-2006-gb.jpg" data-lightbox="vessel-bolinder-engine-and-the-grand-canal-company" data-title="45M powered by a Bolinder E Type 15hp, arriving at Banagher 2006"><img src="https://burked9.github.io/hba/images/thumbs/old-barges-regenerated-recent-photos-4-w-45m-arriving-at-banagher-for-boatmans-reunion-2006-gb.jpg" alt="45M powered by a Bolinder E Type 15hp, arriving at Banagher 2006" loading="lazy" /></a><figcaption>45M powered by a Bolinder E Type 15hp, arriving at Banagher 2006</figcaption></figure>
 </div>
+
+            <div class="citation-box">
+                <div class="citation-header">
+                    <strong>Cite This Archival Record</strong>
+                    <button type="button" class="btn-copy" onclick="copyCitation()">Copy Citation</button>
+                </div>
+                <p id="citationText">Heritage Boat Association Archive, "Bolinder Engine and the Grand Canal Company" (CMS Record #113, last updated 04 December 2010), preserved from heritageboatassociation.ie via the Internet Archive.</p>
+            </div>
+        </div>
+    </div>
+
+    <nav class="prev-next-nav" aria-label="Adjacent vessels">
+        <div class="prev-link">
+            <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/bolinder-display-units-feb-2011/index.html">
+                <span class="pn-dir">&larr; Previous Vessel</span>
+                <span class="pn-title">Bolinder display units - Feb 2011</span>
+            </a>
+        </div>
+        <div class="next-link">
+            <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/report-to-gcc-directors-on-screw-steam-boats-1852/index.html">
+                <span class="pn-dir">Next Vessel &rarr;</span>
+                <span class="pn-title">Report to GCC Directors on Screw Steam Boats - 1852</span>
+            </a>
+        </div>
+    </nav>
+</div>
+
+<script>
+function copyCitation() {
+    var txt = document.getElementById('citationText').innerText;
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).then(function() {
+            var btn = document.querySelector('.btn-copy');
+            btn.textContent = 'Copied!';
+            setTimeout(function() { btn.textContent = 'Copy Citation'; }, 1800);
+        });
+    }
+}
+</script>
     </main>
 
     <footer class="site-footer">
-        <div class="l-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <p>&copy; 2001–2026 Heritage Boat Association Archive. Celebrating &amp; Preserving Ireland's Floating Heritage.</p>
-            <a href="https://burked9.github.io/hba/pages/admin.html" style="color: #ccc; text-decoration: none; font-size: 1.2rem;" title="Admin Portal">⚙️</a>
+        <div class="l-container footer-inner">
+            <div>
+                <p class="footer-copy">&copy; 2001–2026 Heritage Boat Association Archive. Original vessel histories &amp; photography credited to HBA members &amp; contributors.</p>
+                <p class="footer-links">
+                    <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/search.html">Full-Text Search</a> &middot;
+                    <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/about.html">About</a>
+                </p>
+            </div>
+            <a href="https://burked9.github.io/hba/pages/admin.html" class="admin-gear" title="Admin Roadmap">⚙️</a>
         </div>
     </footer>
+
+    <script>
+        function toggleMobileNav() {
+            var nav = document.getElementById('mainNav');
+            var btn = document.getElementById('navToggle');
+            var open = nav.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+    </script>
+
     <!-- Lightbox2 JS -->
     <script>
         if (typeof window.jQuery === 'undefined') {
@@ -184,6 +229,17 @@ So on to Shannon Harbour at about 4 mph, reaching Limerick in around four and a 
         } else {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"><\/script>');
         }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.lightbox) {
+                lightbox.option({
+                    'resizeDuration': 180,
+                    'wrapAround': true,
+                    'fadeDuration': 200
+                });
+            }
+        });
     </script>
 </body>
 

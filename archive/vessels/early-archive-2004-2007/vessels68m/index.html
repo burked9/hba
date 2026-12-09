@@ -4,87 +4,62 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vessel 68M (2004–2007 Early Archive) - Heritage Boat Association Archive</title>
-    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/images/vessels/b-72m.jpg">
-    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=2" />
+    <title>Vessel 68M (2004–2007 Edition) — Heritage Boat Association Archive</title>
+    <meta name="description" content="Vessels 68Minternalcorridorview 68M Bar/Entrance/Sitting view towards the stern Vessels 68Minternalkitchena 68M Kitchen/Dining/Sitting View towards the Bow..." />
+    <meta property="og:site_name" content="Heritage Boat Association Archive" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vessel 68M (2004–2007 Edition) — Heritage Boat Association Archive" />
+    <meta property="og:description" content="Vessels 68Minternalcorridorview 68M Bar/Entrance/Sitting view towards the stern Vessels 68Minternalkitchena 68M Kitchen/Dining/Sitting View towards the Bow..." />
+    <meta property="og:image" content="https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg" />
+
+    <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="apple-touch-icon" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
+    <link rel="stylesheet" href="https://burked9.github.io/hba/theme/css/style.css?v=3" />
+
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap" rel="stylesheet">
+
     <!-- Lightbox2 CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
-    <style>
-        :root {
-            --font-main: 'Geist', sans-serif;
-        }
-        body {
-            background-image: linear-gradient(rgba(255,255,255,0.88), rgba(255,255,255,0.96)), url('https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        /* Quick Navigation Sidebar */
-        #quick-nav {
-            position: fixed;
-            right: 20px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            z-index: 1000;
-        }
-        #quick-nav a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background-color: rgba(255, 255, 255, 0.9);
-            color: #333;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 600;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: all 0.2s ease;
-            border: 1px solid #eee;
-        }
-        #quick-nav a:hover {
-            background-color: #333;
-            color: #fff;
-            transform: scale(1.1);
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Floating Quick Navigation Sidebar -->
-    <nav id="quick-nav">
+    <!-- Floating Quick Navigation Sidebar (desktop wide screens only) -->
+    <nav id="quick-nav" aria-label="Quick sections">
         <a href="https://burked9.github.io/hba/" title="Home">Ho</a>
-        <a href="https://burked9.github.io/hba/pages/about.html" title="About">Ab</a>
         <a href="https://burked9.github.io/hba/archive/vessels/index.html" title="All Vessels">Ve</a>
         <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html" title="Grand Canal Boats">GC</a>
         <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html" title="Bye-Trader Boats">BT</a>
         <a href="https://burked9.github.io/hba/archive/vessels/steam-boats/index.html" title="Steam Boats">St</a>
-        <a href="https://burked9.github.io/hba/pages/archive.html" title="Full Archive">Ar</a>
+        <a href="https://burked9.github.io/hba/pages/search.html" title="Search Archive">Sr</a>
+        <a href="https://burked9.github.io/hba/archive/snapshots/index.html" title="Archival Snapshots">Sn</a>
     </nav>
 
-    <div class="l-container">
-        <header class="l-site-head">
-            <a href="https://burked9.github.io/hba/" class="site-title" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
-                <img src="https://burked9.github.io/hba/images/vessels/b-72m.jpg" alt="HBA Logo" style="height: 64px; width: auto; border-radius: 6px; border: 1px solid #ddd;">
-                Heritage Boat Association Archive
+    <!-- Full-Width Canal Navy Header Bar -->
+    <header class="site-header-bar">
+        <div class="l-container l-site-head">
+            <a href="https://burked9.github.io/hba/" class="site-brand">
+                <img src="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="brand-crest">
+                <span class="brand-text">
+                    <span class="brand-title">Heritage Boat Association Archive</span>
+                    <span class="brand-tagline">Ireland's Inland Waterways Floating Heritage</span>
+                </span>
             </a>
 
-            <nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileNav()">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="mainNav" class="main-nav" aria-label="Primary navigation">
                 <ul class="l-navigation">
                     <li><a href="https://burked9.github.io/hba/">Home</a></li>
-                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                     <li class="dropdown">
                         <a href="https://burked9.github.io/hba/archive/vessels/index.html" class="dropbtn">Vessels ▾</a>
                         <div class="dropdown-content">
+                            <a href="https://burked9.github.io/hba/archive/vessels/index.html"><strong>All 11 Categories (105)</strong></a>
+                            <div class="dropdown-divider"></div>
                             <a href="https://burked9.github.io/hba/archive/vessels/grand-canal-boats/index.html">Grand Canal Boats (41)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/bye-trader-boats/index.html">Bye-Trader Boats (9)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/royal-canal-floats/index.html">Royal Canal Floats (4)</a>
@@ -93,37 +68,52 @@
                             <a href="https://burked9.github.io/hba/archive/vessels/wooden-barges-and-boats/index.html">Wooden Boats (6)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/dutch-barges/index.html">Dutch Barges (3)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/other-vessels/index.html">Other Vessels (9)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/modern-barges-and-boats/index.html">Modern Barges (1)</a>
                             <a href="https://burked9.github.io/hba/archive/vessels/boatyards-boatbuilders-and-engines/index.html">Boatyards &amp; Engines (7)</a>
+                            <a href="https://burked9.github.io/hba/archive/vessels/boat-photos/index.html">Boat Photo Galleries (5)</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots (2004–2026)</a>
                         </div>
                     </li>
+                    <li><a href="https://burked9.github.io/hba/pages/search.html">Search</a></li>
                     <li><a href="https://burked9.github.io/hba/pages/archive.html">Archive</a></li>
-                    <li><a href="https://burked9.github.io/hba/category/news.html">News & Articles</a></li>
+                    <li><a href="https://burked9.github.io/hba/pages/about.html">About</a></li>
                 </ul>
             </nav>
-        </header>
-    </div>
+        </div>
+    </header>
 
     <main>
-<div class="l-container" style="padding-top: 20px; padding-bottom: 66px;">
+<div class="l-container page-shell">
     <article class="page">
-        <header>
-            <h1 class="h1" style="font-size: 2.3rem; margin-bottom: 18px;">Vessel 68M (2004–2007 Early Archive)</h1>
+        <header class="page-header">
+            <h1 class="page-h1">Vessel 68M (2004–2007 Edition)</h1>
         </header>
         <div class="entry-content">
-            <p><a href="https://burked9.github.io/hba/archive/vessels/early-archive-2004-2007/index.html">&larr; Back to 2004–2007 Static Website Archive</a> | <a href="https://burked9.github.io/hba/archive/vessels/index.html">&larr; Master Vessels Register</a></p>
-<blockquote>
-<p><strong>Archival Note:</strong> This page was preserved from the early static HTML edition of <code>heritageboatassociation.ie</code> (2004–2007 era, original file: <code>vessels68M.htm</code>).</p>
-</blockquote>
-<p><img alt="Vessels 68Minternalcorridorview" src="https://burked9.github.io/hba/images/vessels/vessels-68minternalcorridorview.jpg">
-68M Bar/Entrance/Sitting view towards
+            <nav class="breadcrumb">
+  <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &rsaquo;
+  <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &rsaquo;
+  <a href="https://burked9.github.io/hba/archive/vessels/early-archive-2004-2007/index.html">2004–2007 Static Edition</a>
+</nav>
+
+<div class="archival-notice">
+  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels68M.htm</code>).
+</div>
+
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/vessels-68minternalcorridorview.jpg" data-lightbox="early-vessels68m" data-title="Vessels 68Minternalcorridorview"><img src="https://burked9.github.io/hba/images/vessels/vessels-68minternalcorridorview.jpg" alt="Vessels 68Minternalcorridorview" loading="lazy" /></a><figcaption>Vessels 68Minternalcorridorview</figcaption></figure>
+
+<p>68M Bar/Entrance/Sitting view towards
 the stern</p>
-<p><img alt="Vessels 68Minternalkitchena" src="https://burked9.github.io/hba/images/vessels/vessels-68minternalkitchena.jpg"></p>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/vessels-68minternalkitchena.jpg" data-lightbox="early-vessels68m" data-title="Vessels 68Minternalkitchena"><img src="https://burked9.github.io/hba/images/vessels/vessels-68minternalkitchena.jpg" alt="Vessels 68Minternalkitchena" loading="lazy" /></a><figcaption>Vessels 68Minternalkitchena</figcaption></figure>
+
 <p>68M Kitchen/Dining/Sitting View towards the Bow</p>
-<p><strong>History Of Canal Boat  68M</strong>
-<img alt="68Old Ballycommongc1980" src="https://burked9.github.io/hba/images/vessels/68old-ballycommongc1980.jpg">
-<strong>68M, Ballycommon c. 1980</strong></p>
-<p><img alt="Vessels 68Mballycmmlockapr2004" src="https://burked9.github.io/hba/images/vessels/vessels-68mballycmmlockapr2004.jpg">
-<strong>68M, Ballycommon Lock 2004</strong></p>
+<p><strong>History Of Canal Boat  68M</strong></p>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/68old-ballycommongc1980.jpg" data-lightbox="early-vessels68m" data-title="68Old Ballycommongc1980"><img src="https://burked9.github.io/hba/images/vessels/68old-ballycommongc1980.jpg" alt="68Old Ballycommongc1980" loading="lazy" /></a><figcaption>68Old Ballycommongc1980</figcaption></figure>
+
+<p><strong>68M, Ballycommon c. 1980</strong></p>
+<figure class="archive-figure"><a href="https://burked9.github.io/hba/images/vessels/vessels-68mballycmmlockapr2004.jpg" data-lightbox="early-vessels68m" data-title="Vessels 68Mballycmmlockapr2004"><img src="https://burked9.github.io/hba/images/vessels/vessels-68mballycmmlockapr2004.jpg" alt="Vessels 68Mballycmmlockapr2004" loading="lazy" /></a><figcaption>Vessels 68Mballycmmlockapr2004</figcaption></figure>
+
+<p><strong>68M, Ballycommon Lock 2004</strong></p>
 <p><strong>Built by : Vickers (Ireland) Ltd.
 Year : 1936.
 Length : 61ft 6in
@@ -148,13 +138,13 @@ engine man and Tom "Mocus" Farrell (Ballytegue) deck hand.</p>
 <p>When the canal finally closed in 1960, CIE sold most of the boats
 off at auction for as little as 100 Pounds, but they kept 68M.</p>
 <p>68M however had a second lease of life as a canal maintenance
-gravel boat when she operated as such from the early 1960s to the
-late 1970s. Technically when she worked as a gravel boat on
+gravel boat when she operated as such from the early 1960’s to the
+late 1970’s. Technically when she worked as a gravel boat on
 maintenance of the canal she should have been re numbered to an "E"
-(Engineering) boat, we presume this didnt happen as all commercial
+(Engineering) boat, we presume this didn’t happen as all commercial
 activity had ceased on the canals by then. Willy Anger, Tommy "Skranny"
 Kelly (Rathdangan) and Kit Moran (Robertstown) were the crew that
-worked her during the 1970s. Its believed that sometime before she
+worked her during the 1970’s. Its believed that sometime before she
 finished as a work boat the original fifteen-horse power Bollinder
 engine was replaced by a sixty-horse power Lister air-cooled diesel
 engine. The Bollinder was subsequently sold and ended up in the
@@ -197,18 +187,18 @@ interior fitting out.</p>
 <p>Over the past few years 68M has been to Dublin twice, the first
 time was to attend the World Canal Conference and the
 <a href="HBAformationIWAIAUTUMN01.pdf">official launch of the HBA</a>.
-Its been to Limerick a number of times, as well as the Erne, Boyle
+It’s been to Limerick a number of times, as well as the Erne, Boyle
 &amp; Lough Allen just to mention a few destinations.</p>
 <p>The M Boats are often incorrectly referred to as Guinness boats,
 but having a like for the stuff myself the interior is full of
 Guinness memorabilia. A keg of draught is kept aboard a few times a
-year and if that wasnt enough a few years ago we painted her Black
+year and if that wasn’t enough a few years ago we painted her Black
 and Cream.</p>
-<p>**Whats Living Heritage?</p>
+<p>**What’s Living Heritage?</p>
 <p>"Taking something that is finished its useful working life,
-something thats destined for the scrap heap and giving it a new
+something that’s destined for the scrap heap and giving it a new
 life while recognising its initial importance to our heritage"**</p>
-<p>This work couldnt have been completed without the thorough
+<p>This work couldn’t have been completed without the thorough
 dedication of family, neighbours and friends, so I hope you (and
 history) will judge that is was a job well done by all concerned.</p>
 <p>Gerry Burke Skipper
@@ -222,20 +212,20 @@ later. Dick Kearney moved on to 68M as a greaser in 1939, at that
 time the crew were Paddy Connolly (Killina), Tom Hilbert (Ballyteague)
 and Gannon Melia (Ticknevin). Later on Dick moved to 35M and the
 next time he was back on 68M Amby Dwyer (Newcastle), Tom Doonican (Pollagh)
-and Banagher Tom (Tom Carroll) were the crew. Banagher Jack (Toms
+and Banagher Tom (Tom Carroll) were the crew. Banagher Jack (Tom’s
 brother) also worked on 68M for a while, as did Jack Kearney (Dicks
 brother). "Baker" Sheridan (Littletown) was Skipper in the early
-40ts after that Gannon Melia was skipper from circ 1943-44 to
+40’ts after that Gannon Melia was skipper from circ 1943-44 to
 1946-47. Paddy Kearney (Dicks brother) and Bill Cox worked on her
 after that circ 1947. Anthony Donoghue (Allenwood/Killaloe) was
 skipper when Tom Nolan took over from him around 1948. At that time
-Peter Brien was engine man (driver) and Toms brother Paddy was deck
+Peter Brien was engine man (driver) and Tom’s brother Paddy was deck
 hand. Tom stayed in charge of her until circ 1953 when he went to
 skipper 54M. When Tom left his brother Paddy took over as skipper
 and his other brother Jack joined as deckhand. Peter Brien left in
 late 54 and Tommy Anderson (Allenwood/Carlow) replaced him as engine
 man. Paddy Nolan was skipper for about eighteen months until he left
-and was replaced by "Gurkyman" (Peter) Anderson (Tommys brother).
+and was replaced by "Gurkyman" (Peter) Anderson (Tommy’s brother).
 Around 1955 Paddy Doherty (Graiguenamagh) and his two sons John &amp;
 Paddy took 68M and they crewed her until she was laid up with all
 the other CIE boats when Canal operations were halted in Christmas
@@ -251,11 +241,29 @@ Farrell (Ballytegue) was deck hand.</p>
     </main>
 
     <footer class="site-footer">
-        <div class="l-container" style="display: flex; justify-content: space-between; align-items: center;">
-            <p>&copy; 2001–2026 Heritage Boat Association Archive. Celebrating &amp; Preserving Ireland's Floating Heritage.</p>
-            <a href="https://burked9.github.io/hba/pages/admin.html" style="color: #ccc; text-decoration: none; font-size: 1.2rem;" title="Admin Portal">⚙️</a>
+        <div class="l-container footer-inner">
+            <div>
+                <p class="footer-copy">&copy; 2001–2026 Heritage Boat Association Archive. Original vessel histories &amp; photography credited to HBA members &amp; contributors.</p>
+                <p class="footer-links">
+                    <a href="https://burked9.github.io/hba/archive/vessels/index.html">Vessels Register</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/search.html">Full-Text Search</a> &middot;
+                    <a href="https://burked9.github.io/hba/archive/snapshots/index.html">Archival Snapshots</a> &middot;
+                    <a href="https://burked9.github.io/hba/pages/about.html">About</a>
+                </p>
+            </div>
+            <a href="https://burked9.github.io/hba/pages/admin.html" class="admin-gear" title="Admin Roadmap">⚙️</a>
         </div>
     </footer>
+
+    <script>
+        function toggleMobileNav() {
+            var nav = document.getElementById('mainNav');
+            var btn = document.getElementById('navToggle');
+            var open = nav.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+    </script>
+
     <!-- Lightbox2 JS -->
     <script>
         if (typeof window.jQuery === 'undefined') {
@@ -263,6 +271,17 @@ Farrell (Ballytegue) was deck hand.</p>
         } else {
             document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"><\/script>');
         }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.lightbox) {
+                lightbox.option({
+                    'resizeDuration': 180,
+                    'wrapAround': true,
+                    'fadeDuration': 200
+                });
+            }
+        });
     </script>
 </body>
 
