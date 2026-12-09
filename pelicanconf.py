@@ -40,5 +40,4 @@ SOCIAL = ()
 DEFAULT_PAGINATION = False
 
 # Static paths
-STATIC_PATHS = ['images', 'audio', 'js', 'data', 'extra/CNAME']
-EXTRA_PATH_METADATA = {'extra/CNAME': {'path': 'CNAME'}}
+STATIC_PATHS = ['images', 'audio', 'js', 'data']
