@@ -42,80 +42,28 @@ Joe Treacy.
 
 Photos are from Victor Henry, Ben and Joe Treacy.
 
-[
+<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
-](http://heritageboatassociation.ie/cms/images/stories/EOS-SOS_Dec2011/EOS meal Dec_ 11 VH.JPG "<b>EOS meal Dec_ 11 VH.JPG</b>")
-
-[
+<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
-](http://heritageboatassociation.ie/cms/images/stories/EOS-SOS_Dec2011/EOS meal Dec_11 VH.JPG "<b>EOS meal Dec_11 VH.JPG</b>")
-
-[
+<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
-](http://heritageboatassociation.ie/cms/images/stories/EOS-SOS_Dec2011/Effin Bridge Dec_ 11 JT (2).JPG "<b>Effin Bridge Dec_ 11 JT (2).JPG</b>")
-
-[
+<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
-](http://heritageboatassociation.ie/cms/images/stories/EOS-SOS_Dec2011/Effin Bridge Dec_ 11 JT (3).JPG "<b>Effin Bridge Dec_ 11 JT (3).JPG</b>")
-
-[
+<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
-](http://heritageboatassociation.ie/cms/images/stories/EOS-SOS_Dec2011/Effin Bridge Dec_ 11 JT.JPG "<b>Effin Bridge Dec_ 11 JT.JPG</b>")
-
-[
+<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
-](http://heritageboatassociation.ie/cms/images/stories/EOS-SOS_Dec2011/SOS brunch Dec_ 11 JT 003.JPG "<b>SOS brunch Dec_ 11 JT 003.JPG</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/EOS-SOS_Dec2011/SOS brunch Dec_ 11 JT 005.JPG "<b>SOS brunch Dec_ 11 JT 005.JPG</b>")
-
-[
-
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/EOS-SOS_Dec2011/SOS brunch Dec_ 11 JT 007.JPG "<b>SOS brunch Dec_ 11 JT 007.JPG</b>")
-
-[
-
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/EOS-SOS_Dec2011/SOS walk Dec_ 11 BT (2).JPG "<b>SOS walk Dec_ 11 BT (2).JPG</b>")
-
-[
-
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/EOS-SOS_Dec2011/SOS walk Dec_ 11 BT (3).JPG "<b>SOS walk Dec_ 11 BT (3).JPG</b>")
-
-[
-
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/EOS-SOS_Dec2011/SOS walk Dec_ 11 BT (4).JPG "<b>SOS walk Dec_ 11 BT (4).JPG</b>")
-
-[
-
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/EOS-SOS_Dec2011/SOS walk Dec_ 11 BT (5).JPG "<b>SOS walk Dec_ 11 BT (5).JPG</b>")
-
-[
-
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-491" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/EOS-SOS_Dec2011/SOS walk Dec_ 11 BT.JPG "<b>SOS walk Dec_ 11 BT.JPG</b>")

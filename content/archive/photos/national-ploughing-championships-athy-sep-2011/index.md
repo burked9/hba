@@ -22,7 +22,6 @@ Summary: The National Ploughing Championships is a spectacle that has to be seen
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
 
-<div class="photo-gallery-grid is-wide-grid">
 The National Ploughing Championships is a spectacle that has to be seen to be believed. Besides the ploughing, there is something of interest for everyone.
 
 Thousands and thousands of people were in attendance (official figure 190,000) with those with a waterways interest represented by Waterways Ireland, the Inland Waterways Association of Ireland and the Heritage Boat Association.
@@ -33,63 +32,15 @@ Photos by Conor Nolan
 
 [Double click on the image displayed to see a larger picture. Use the right and left arrow on your keyboard or your mouse, to view the next or previous image. Loading may take a few seconds.]
 
-[
-
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-470" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2011 - National Ploughing Championships at Athy/W 18091424 moored up CN.jpg "<b>W 18091424 moored up CN.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-470" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2011 - National Ploughing Championships at Athy/W 18091425 moored up CN.jpg "<b>W 18091425 moored up CN.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-470" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2011 - National Ploughing Championships at Athy/W 18091432 Isolde approaching moorings CN.jpg "<b>W 18091432 Isolde approaching moorings CN.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-470" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2011 - National Ploughing Championships at Athy/W 18091432 moored up CN.jpg "<b>W 18091432 moored up CN.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-470" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2011 - National Ploughing Championships at Athy/W 18091651 flags flying from 4B and 53M.jpg "<b>W 18091651 flags flying from 4B and 53M.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-470" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2011 - National Ploughing Championships at Athy/W 18091656 moored up CN.jpg "<b>W 18091656 moored up CN.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-470" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2011 - National Ploughing Championships at Athy/W 21091338 another kind of heritage CN.jpg "<b>W 21091338 another kind of heritage CN.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-470" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2011 - National Ploughing Championships at Athy/W 21091641 Bolinder story Buoys and Weed Cutting Boat on the WI stand.jpg "<b>W 21091641 Bolinder story Buoys and Weed Cutting Boat on the WI stand.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-470" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2011 - National Ploughing Championships at Athy/W 21091648 something for everyone CN.jpg "<b>W 21091648 something for everyone CN.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-470" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2011 - National Ploughing Championships at Athy/W 21091803 view from wheelhouse as people start to leave CN.jpg "<b>W 21091803 view from wheelhouse as people start to leave CN.jpg</b>")
 </div>

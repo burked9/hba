@@ -32,50 +32,18 @@ Sincere thanks to the Irish Working Horse Association and especially David Burto
 
 Some photos of the day,
 
-[
+<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-525" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-525" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
-](http://heritageboatassociation.ie/cms/images/stories/Towing_a_Horse_Boat/DSC_0123.JPG "<b>DSC_0123.JPG</b>")
-
-[
+<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-525" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-525" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
-](http://heritageboatassociation.ie/cms/images/stories/Towing_a_Horse_Boat/DSC_0135.JPG "<b>DSC_0135.JPG</b>")
-
-[
+<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-525" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-525" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
-](http://heritageboatassociation.ie/cms/images/stories/Towing_a_Horse_Boat/DSC_0137.JPG "<b>DSC_0137.JPG</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-525" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
-](http://heritageboatassociation.ie/cms/images/stories/Towing_a_Horse_Boat/DSC_0192.JPG "<b>DSC_0192.JPG</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-525" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Towing_a_Horse_Boat/DSC_0194.JPG "<b>DSC_0194.JPG</b>")
-
-[
-
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-525" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Towing_a_Horse_Boat/DSC_0204.JPG "<b>DSC_0204.JPG</b>")
-
-[
-
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-525" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Towing_a_Horse_Boat/DSC_0209.JPG "<b>DSC_0209.JPG</b>")
-
-[
-
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-525" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Towing_a_Horse_Boat/Phizzfest 1 012.JPG "<b>Phizzfest 1 012.JPG</b>")

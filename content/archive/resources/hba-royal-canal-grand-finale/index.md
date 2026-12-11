@@ -22,11 +22,7 @@ Summary: “THE BIG BOATS HAVE ARRIVED” Barge line-up Grand Finale update and 
 
 **“THE BIG BOATS HAVE ARRIVED”**
 
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-resources-563" data-title="Barge line-up"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge line-up" loading="lazy" /></a><figcaption>Barge line-up</figcaption></figure>
-
-]({filename}/archive/resources/hba-royal-canal-week-2/index.md)
 
 **[Grand Finale update and photos]({filename}/archive/resources/hba-royal-canal-grand-finale/index.md)**
 

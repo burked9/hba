@@ -24,44 +24,16 @@ A group of boats were invited to sample a newly charted and marked area below th
 
 This quiet mooring will no doubt be used again.
 
-[
+<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-596" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-596" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
-](http://heritageboatassociation.ie/cms/images/stories/Meelick Visit/Meelick 007.JPG "<b>Meelick 007.JPG</b>")
-
-[
+<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-596" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-596" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
-](http://heritageboatassociation.ie/cms/images/stories/Meelick Visit/Meelick 013.JPG "<b>Meelick 013.JPG</b>")
-
-[
+<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-596" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-596" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
 
-](http://heritageboatassociation.ie/cms/images/stories/Meelick Visit/Meelick 019.JPG "<b>Meelick 019.JPG</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-596" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Meelick Visit/Meelick 020.JPG "<b>Meelick 020.JPG</b>")
-
-[
-
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-596" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Meelick Visit/Meelick 021.JPG "<b>Meelick 021.JPG</b>")
-
-[
-
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-596" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Meelick Visit/Meelick 022.JPG "<b>Meelick 022.JPG</b>")
-
-[
-
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-596" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Meelick Visit/Meelick 024.JPG "<b>Meelick 024.JPG</b>")

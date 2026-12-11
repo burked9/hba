@@ -28,12 +28,6 @@ These books are available to buy at the [IWAI Online Shop](http://shop.iwai.ie/c
 
 Please click on the cover images to discover more information about each book.
 
-[
-
 <figure class="archive-figure"><a href="{static}/images/archive/publications/fine-lines-clear-water-w-flcw-book-cover.jpg" data-lightbox="p4-publications-658" data-title="Fine Lines Cover"><img src="{static}/images/archive/publications/fine-lines-clear-water-w-flcw-book-cover.jpg" alt="Fine Lines Cover" loading="lazy" /></a><figcaption>Fine Lines Cover</figcaption></figure>
 
-](index.php?option=com_content&task=view&id=258&Itemid=42)[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/coolmetalclearwaterb.gif" data-lightbox="p4-publications-658" data-title="Cool Metal Clear Water cover"><img src="{static}/images/vessels/coolmetalclearwaterb.gif" alt="Cool Metal Clear Water cover" loading="lazy" /></a><figcaption>Cool Metal Clear Water cover</figcaption></figure>
-
-](index.php?option=com_content&task=view&id=12&Itemid=42)

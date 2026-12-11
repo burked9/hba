@@ -22,11 +22,7 @@ Summary: “THE BIG BOATS ARE COMING” Image Week 1 update and photos Itinerary
 
 **“THE BIG BOATS ARE COMING”**
 
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-resources-547" data-title="Image"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Image" loading="lazy" /></a><figcaption>Image</figcaption></figure>
-
-]({filename}/archive/resources/hba-royal-canal-week-1/index.md)
 
 [**Week 1 update and photos**]({filename}/archive/resources/hba-royal-canal-week-1/index.md)
 

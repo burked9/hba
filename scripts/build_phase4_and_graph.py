@@ -444,9 +444,14 @@ def extract_joomla_phase4(soup: BeautifulSoup, media_lookup: dict, id_to_url: di
         tok = f"P4LBTOKEN{tc}END"
         tc += 1
         lightbox_blocks[tok] = build_lightbox_figure(src, cap, group_id, use_thumb=is_photo_gallery)
+        # If img is directly inside an <a> with no meaningful text, replace the <a> so markdownify doesn't split [tok](url)
+        parent_a = img.find_parent("a")
         p_r = soup.new_tag("p")
         p_r.string = tok
-        img.replace_with(p_r)
+        if parent_a and not parent_a.get_text(strip=True):
+            parent_a.replace_with(p_r)
+        else:
+            img.replace_with(p_r)
 
     # Rewrite internal Joomla links & local document PDF/DOC links
     for a in body_table.find_all("a"):
@@ -475,7 +480,22 @@ def extract_joomla_phase4(soup: BeautifulSoup, media_lookup: dict, id_to_url: di
     md_body = re.sub(r"\n{3,}", "\n\n", md_body).strip()
 
     if is_photo_gallery and '<figure class="archive-figure">' in md_body and 'class="photo-gallery-grid"' not in md_body:
-        md_body = '<div class="photo-gallery-grid is-wide-grid">\n' + md_body + '\n</div>'
+        # Wrap only consecutive <figure> blocks so prose paragraphs keep full Markdown parsing
+        lines_out = []
+        fig_buf = []
+        for ln in md_body.splitlines():
+            if ln.strip().startswith('<figure class="archive-figure">'):
+                fig_buf.append(ln.strip())
+            elif not ln.strip() and fig_buf:
+                continue
+            else:
+                if fig_buf:
+                    lines_out.append('<div class="photo-gallery-grid is-wide-grid">\n' + "\n".join(fig_buf) + '\n</div>\n')
+                    fig_buf = []
+                lines_out.append(ln)
+        if fig_buf:
+            lines_out.append('<div class="photo-gallery-grid is-wide-grid">\n' + "\n".join(fig_buf) + '\n</div>')
+        md_body = re.sub(r"\n{3,}", "\n\n", "\n".join(lines_out)).strip()
 
     return heading, md_body, c_date, m_date, embedded_photos, expected_imgs, missing_imgs
 
@@ -547,6 +567,7 @@ def main():
             "Publications & References",
             "Technical & Waterways Resources",
             "Historical News",
+            "Historical News & Rally Reports (2001–2017)",
             "Archival Documents",
         )
     ]

@@ -20,11 +20,7 @@ Summary: luanfest logo HBA Event Programme (new event - Art in Athlone) Lecture 
   <a href="https://web.archive.org/web/20171029085510/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=566&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
 </div>
 
-[
-
 <figure class="archive-figure"><a href="{static}/images/archive/news/event-athlone2013-luanfest-logo.jpg" data-lightbox="p4-news-566" data-title="luanfest logo"><img src="{static}/images/archive/news/event-athlone2013-luanfest-logo.jpg" alt="luanfest logo" loading="lazy" /></a><figcaption>luanfest logo</figcaption></figure>
-
-]({filename}/archive/news/hba-athlone-updated/index.md)
 
 **[HBA Event Programme]({filename}/archive/news/hba-athlone-programme/index.md)** (new event - [Art in Athlone]({filename}/archive/news/art-in-athlone/index.md))**[Lecture Programme]({filename}/archive/news/hba-athlone-lecture-programme/index.md)**  
 **[Official *Luan Fest* website](http://athlone.ie/luanfest)**

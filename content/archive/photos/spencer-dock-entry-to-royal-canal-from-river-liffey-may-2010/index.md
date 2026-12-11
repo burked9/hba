@@ -22,7 +22,6 @@ Summary: On Friday afternoon May 14 2010, a small fleet of Heritage Boats, led b
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
 
-<div class="photo-gallery-grid is-wide-grid">
 On Friday afternoon May 14 2010, a small fleet of Heritage Boats, led by *The Rambler* entered Spencer Dock, the entry point to the Royal Canal from the River Liffey. This symbolic event announced the formal opening of the Royal Canal Navigation later this summer.
 
 The lead boat *The Rambler was* built in 1875 by the Midland & Great Western Railway Company, worked commercially on the Royal Canal carrying passengers and towing cargo vessels for many decades. It is fitting therefore that she was the first boat back into Spencer Dock after its refurbishment with many people from the RCAG on board. She was accompanied by Canal Boat *4E*, originally a horse drawn boat which also worked on the Royal Canal. Three other boats 68M, 72M and Nieuwe Zorgen, representing the Grand Canal, Shannon and International Heritage fleets accompanied them.
@@ -35,99 +34,21 @@ Photos by Paul Martin and Conor Nolan
 
 [Double click on the image displayed to see a larger picture. Use the right and left arrow on your keyboard or your mouse, to view the next or previous image. Loading may take a few seconds.]
 
-[
-
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W00 RCAG Representatives on Rambler PM May 14 2010 4404.jpg "<b>W00 RCAG Representatives on Rambler PM May 14 2010 4404.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W00 Rambler on the Liffey CN May 14 2010.jpg "<b>W00 Rambler on the Liffey CN May 14 2010.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W00 Rambler outside Conference Centre CN May 14 2010.jpg "<b>W00 Rambler outside Conference Centre CN May 14 2010.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W01 4E approaching Spencer Lock CN May 14 2010.jpg "<b>W01 4E approaching Spencer Lock CN May 14 2010.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W01 Rambler entering Spencer Lock CN May 14 2010.jpg "<b>W01 Rambler entering Spencer Lock CN May 14 2010.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W01 Rambler the Royal Canal Steamer entering Spencer Dock PM May 14 2010 4409.jpg "<b>W01 Rambler the Royal Canal Steamer entering Spencer Dock PM May 14 2010 4409.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W01 View of Spencer Lock from Liffey CN May 14 2010.jpg "<b>W01 View of Spencer Lock from Liffey CN May 14 2010.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W02 72M entering Spencer Dock PM May 14 2010 4429.jpg "<b>W02 72M entering Spencer Dock PM May 14 2010 4429.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W02 HBA Flag in front of Conference Centre PM May 14 2010 4465.jpg "<b>W02 HBA Flag in front of Conference Centre PM May 14 2010 4465.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W02 Ian Bath RCAG PM May 14 2010 4454.jpg "<b>W02 Ian Bath RCAG PM May 14 2010 4454.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W02 Mark in Control Box PM May 14 2010 4461.jpg "<b>W02 Mark in Control Box PM May 14 2010 4461.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W02 Three Heritage Boats in Spencer Dock PM May 14 2010 4434.jpg "<b>W02 Three Heritage Boats in Spencer Dock PM May 14 2010 4434.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W02 Three Heritage Boats in Spencer Lock CN May 14 2010.jpg "<b>W02 Three Heritage Boats in Spencer Lock CN May 14 2010.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W04 Heritage Boats in Spencer Dock PM May 14 2010 4466.jpg "<b>W04 Heritage Boats in Spencer Dock PM May 14 2010 4466.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W04 In Spencer Dock CN May 14 2010.jpg "<b>W04 In Spencer Dock CN May 14 2010.jpg</b>")
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-306" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Photos 2010 - Spencer Dock Entry May 2010/W05 Skippers of Rambler and 72M CN May 14 2010.jpg "<b>W05 Skippers of Rambler and 72M CN May 14 2010.jpg</b>")
 </div>

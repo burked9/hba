@@ -24,26 +24,36 @@ Summary: Dscf2244 The gang inspect the new paint job on the Lung! Dscf2247 1 Hea
 
 <div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/dscf2244.jpg" data-lightbox="p4-photos-63" data-title="Dscf2244"><img src="{static}/images/thumbs/archive/photos/dscf2244.jpg" alt="Dscf2244" loading="lazy" /></a><figcaption>Dscf2244</figcaption></figure>
+</div>
 
 The gang inspect the new paint job on the Lung!
 
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/dscf2247-1.jpg" data-lightbox="p4-photos-63" data-title="Dscf2247 1"><img src="{static}/images/thumbs/archive/photos/dscf2247-1.jpg" alt="Dscf2247 1" loading="lazy" /></a><figcaption>Dscf2247 1</figcaption></figure>
+</div>
 
 Heavy Metal meets earth dam!
 
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/dscf2249-1.jpg" data-lightbox="p4-photos-63" data-title="Dscf2249 1"><img src="{static}/images/thumbs/archive/photos/dscf2249-1.jpg" alt="Dscf2249 1" loading="lazy" /></a><figcaption>Dscf2249 1</figcaption></figure>
+</div>
 
 Joe and Ben from 4E receive their awards for 'Best Assisters', they helped everybody!
 
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/dscf2253.jpg" data-lightbox="p4-photos-63" data-title="Dscf2253"><img src="{static}/images/thumbs/archive/photos/dscf2253.jpg" alt="Dscf2253" loading="lazy" /></a><figcaption>Dscf2253</figcaption></figure>
+</div>
 
 Bernadette makes presentation to our local lockkeeper Jimmy to thank all of the WI staff for their great help on the Float to the Fleagh under the most difficult of conditions.
 
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/dscf2260.jpg" data-lightbox="p4-photos-63" data-title="Dscf2260"><img src="{static}/images/thumbs/archive/photos/dscf2260.jpg" alt="Dscf2260" loading="lazy" /></a><figcaption>Dscf2260</figcaption></figure>
+</div>
 
 Daniel is eighteen, he can now legally eat as much cake as he likes!
 
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/dscf2266.jpg" data-lightbox="p4-photos-63" data-title="Dscf2266"><img src="{static}/images/thumbs/archive/photos/dscf2266.jpg" alt="Dscf2266" loading="lazy" /></a><figcaption>Dscf2266</figcaption></figure>
+</div>
 
 Waiting for a bridge (dam) to open!
-</div>

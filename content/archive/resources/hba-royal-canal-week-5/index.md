@@ -22,11 +22,7 @@ Summary: “THE BIG BOATS ARE COMING” Barge line-up Week 5 update and photos W
 
 **“THE BIG BOATS ARE COMING”**
 
-[
-
 <figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-resources-557" data-title="Barge line-up"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge line-up" loading="lazy" /></a><figcaption>Barge line-up</figcaption></figure>
-
-]({filename}/archive/resources/hba-royal-canal-week-2/index.md)
 
 [**Week 5 update and photos**]({filename}/archive/resources/hba-royal-canal-week-5/index.md)
 

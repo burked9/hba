@@ -32,14 +32,6 @@ The logo of the Heritage Boat Association is a Viking longboat with oars. The "s
 
 **Some press cuttings from The Impartial Reporter (click image to enlarge in new window)**
 
-[
-
 <figure class="archive-figure"><a href="{static}/images/archive/news/event-erne-2014-diffdrums12.jpg" data-lightbox="p4-news-613" data-title="Event Erne 2014 Diffdrums12"><img src="{static}/images/archive/news/event-erne-2014-diffdrums12.jpg" alt="Event Erne 2014 Diffdrums12" loading="lazy" /></a><figcaption>Event Erne 2014 Diffdrums12</figcaption></figure>
 
-](http://heritageboatassociation.ie/cms/images/stories/Event Erne 2014/DiffDrums12.jpg)
-
-[
-
 <figure class="archive-figure"><a href="{static}/images/archive/news/event-erne-2014-diffdrums34.jpg" data-lightbox="p4-news-613" data-title="Event Erne 2014 Diffdrums34"><img src="{static}/images/archive/news/event-erne-2014-diffdrums34.jpg" alt="Event Erne 2014 Diffdrums34" loading="lazy" /></a><figcaption>Event Erne 2014 Diffdrums34</figcaption></figure>
-
-](http://heritageboatassociation.ie/cms/images/stories/Event Erne 2014/DiffDrums34.jpg)

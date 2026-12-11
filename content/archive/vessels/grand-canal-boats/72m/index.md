@@ -5,7 +5,7 @@ Slug: archive/vessels/grand-canal-boats/72m
 Save_as: archive/vessels/grand-canal-boats/72m/index.html
 URL: archive/vessels/grand-canal-boats/72m/index.html
 Template: vessel_detail
-Crossref_Count: 77
+Crossref_Count: 76
 Summary: 72M was one of eight new boats the Grand Canal Company commissioned from Vickers in 1936. After a productive working life on the canal it was sold off at auction by...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -63,7 +63,7 @@ Johnny and Mick Donoghue and Anthony Kennedy were in 75M. Their engine bed was b
 
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
-### Also Appears Elsewhere in the Archive (77)
+### Also Appears Elsewhere in the Archive (76)
 <p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>72M</strong>:</p>
 <div class="photo-gallery-grid">
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-aqualegia-72m-68m-limerick-jul-08-1.jpg" data-lightbox="crossref-72m" data-title="Limerick 2008 — from 68M - The Lora Marie - GCC Canal Boat - Dublin 1936"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-aqualegia-72m-68m-limerick-jul-08-1.jpg" alt="Limerick 2008" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/grand-canal-boats/68m-the-lora-marie/index.md">68M - The Lora Marie - GCC Canal Boat - Dublin 1936</a></figcaption></figure>
@@ -90,5 +90,5 @@ Johnny and Mick Donoghue and Anthony Kennedy were in 75M. Their engine bed was b
 <li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/press-release-three-sisters-celebrating-the-navigation-english-gaeilge-apr-/index.md"><strong>Press Release - Three Sisters - celebrating the navigation - English/Gaeilge - Apr 2011</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-04-08)</span></li>
 <li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/apr-2011-updates/index.md"><strong>Apr 2011 - updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-04-03)</span></li>
 </ul>
-<p><a href="../../../../pages/search.html?q=72M">See all 29 articles mentioning 72M &rarr;</a></p>
+<p><a href="../../../../pages/search.html?q=72M">See all 28 articles mentioning 72M &rarr;</a></p>
 <!-- CROSSREF_END -->
