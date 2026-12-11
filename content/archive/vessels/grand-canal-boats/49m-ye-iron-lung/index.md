@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/49m-ye-iron-lung
 Save_as: archive/vessels/grand-canal-boats/49m-ye-iron-lung/index.html
 URL: archive/vessels/grand-canal-boats/49m-ye-iron-lung/index.html
 Template: vessel_detail
+Crossref_Count: 7
 Summary: At the end of her working life she was bought at auction in Shannon Harbour by the Anchor Hotel at Ballyleague (Lanesboro). Converted as a houseboat she provided...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 84
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=84&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001029/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=84&Itemid=64
 Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vessels49m/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 48M - Cluaine Uaine Bheag - GCC Canal Boat - Dublin 1928
 Prev_URL: /archive/vessels/grand-canal-boats/48m-cluaine-uaine-bheag/index.html
 Next_Title: 50M - Venus - GCC Canal Boat - Dublin 1928
@@ -55,3 +58,21 @@ Having owned the barge for 40 years Sean found it was becoming too much without 
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-49m-68m-athy-05-pm.jpg" data-lightbox="vessel-49m-ye-iron-lung" data-title="49M &amp; 68M below the bridge at Athy 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-49m-68m-athy-05-pm.jpg" alt="49M &amp; 68M below the bridge at Athy 2005" loading="lazy" /></a><figcaption>49M &amp; 68M below the bridge at Athy 2005</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/event-photos-2010-shannon-rally-50-w05-shannon-rally-ab-jul-2010-163.jpg" data-lightbox="vessel-49m-ye-iron-lung" data-title="50th Shannon Rally 2010"><img src="{static}/images/thumbs/event-photos-2010-shannon-rally-50-w05-shannon-rally-ab-jul-2010-163.jpg" alt="50th Shannon Rally 2010" loading="lazy" /></a><figcaption>50th Shannon Rally 2010</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (7)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>49M</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-49m-at-ballycommon-aug-08.jpg" data-lightbox="crossref-49m-ye-iron-lung" data-title="49M Ye Iron Lung at Ballycommon Aug 2008 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-49m-at-ballycommon-aug-08.jpg" alt="49M Ye Iron Lung at Ballycommon Aug 2008" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-49m-self-catering-1960s.jpg" data-lightbox="crossref-49m-ye-iron-lung" data-title="49M Ye Iron Lung in the 1960s — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-49m-self-catering-1960s.jpg" alt="49M Ye Iron Lung in the 1960s" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-49m-68m-athy-05-pm.jpg" data-lightbox="crossref-49m-ye-iron-lung" data-title="Athy 2005 — from HBA On the Move - East &amp; West, North &amp; South - 2001 to 2008"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-49m-68m-athy-05-pm.jpg" alt="Athy 2005" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/hba-on-the-move-east-west-north-south-2001-to-2008/index.md">HBA On the Move - East &amp; West, North &amp; South - 2001 to 2008</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/float-to-the-fleadh-2008-w-49m-ye-iron-lung-johanna-tullamore-2008-bagw-2.jpg" data-lightbox="crossref-49m-ye-iron-lung" data-title="49M Ye Iron Lung &amp; Johanna — from Float to the Fleadh in Tullamore - Aug 2008"><img src="{static}/images/thumbs/archive/photos/float-to-the-fleadh-2008-w-49m-ye-iron-lung-johanna-tullamore-2008-bagw-2.jpg" alt="49M Ye Iron Lung &amp; Johanna" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/float-to-the-fleadh-in-tullamore-aug-2008/index.md">Float to the Fleadh in Tullamore - Aug 2008</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/float-to-the-fleadh-2008-w-49m-ye-iron-lung-tullamore-2008-bagw-4.jpg" data-lightbox="crossref-49m-ye-iron-lung" data-title="49M Ye Iron Lung — from Float to the Fleadh in Tullamore - Aug 2008"><img src="{static}/images/thumbs/archive/photos/float-to-the-fleadh-2008-w-49m-ye-iron-lung-tullamore-2008-bagw-4.jpg" alt="49M Ye Iron Lung" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/float-to-the-fleadh-in-tullamore-aug-2008/index.md">Float to the Fleadh in Tullamore - Aug 2008</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/l-erne-visit-2014-week-4/index.md"><strong>L. Erne Visit 2014 - Week 4</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2014-09-01)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/float-to-the-fleadh-in-tullamore-aug-2008/index.md"><strong>Float to the Fleadh in Tullamore - Aug 2008</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2008-09-04)</span></li>
+</ul>
+<!-- CROSSREF_END -->

@@ -5,6 +5,7 @@ Slug: archive/vessels/horse-boats/misneach
 Save_as: archive/vessels/horse-boats/misneach/index.html
 URL: archive/vessels/horse-boats/misneach/index.html
 Template: vessel_detail
+Crossref_Count: 1
 Summary: The Chairman of the Grand Canal Company, William Digges La Touche announced the order of two new iron trading boats on August 10th 1877.These boats were delivered...
 Vessel_Category: Horse Boats
 Vessel_Category_Slug: horse-boats
@@ -27,6 +28,8 @@ Article_ID: 111
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=111&Itemid=64&limit=1&limitstart=0
 Wayback_URL: https://web.archive.org/web/20171101115224/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=111&Itemid=64&limit=1&limitstart=0
 Alternate_Editions: Spring 2007 Draft|/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw1misneach/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Enterprize - Lagan Lighter - Portadown c1890
 Prev_URL: /archive/vessels/horse-boats/enterprize-lagan-lighter-portadown-c1890/index.html
 Next_Title: 
@@ -62,3 +65,13 @@ The antique Oak and Scots Pine used for the interior of the boat saw previous in
 ---
 
 The following taken from the Freemans Journal in August 1877, mentions an order for two new boats for the Grand Canal Company.
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (1)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>No. 1</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-1-misneach-in-banagher.jpg" data-lightbox="crossref-misneach" data-title="No 1 Misneach at Banagher — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-1-misneach-in-banagher.jpg" alt="No 1 Misneach at Banagher" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+</div>
+<!-- CROSSREF_END -->

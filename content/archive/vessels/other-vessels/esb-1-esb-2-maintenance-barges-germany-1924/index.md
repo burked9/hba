@@ -27,6 +27,8 @@ Article_ID: 184
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=184&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031041830/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=184&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Dukers - Northwich - 1948 to 1952
 Prev_URL: /archive/vessels/other-vessels/dukers-northwich-1948-to-1952/index.html
 Next_Title: Ferry King - Passenger Steam Boat - Gosport 1918

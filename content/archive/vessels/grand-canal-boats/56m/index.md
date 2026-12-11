@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/56m
 Save_as: archive/vessels/grand-canal-boats/56m/index.html
 URL: archive/vessels/grand-canal-boats/56m/index.html
 Template: vessel_detail
+Crossref_Count: 1
 Summary: In Shannon Harbour with Charlie Bishop In the late 1960's Ronnie Gallagher was offered the barge for £100 but he had to salvage her himself. She was laden with sand...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 81
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=81&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001201/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=81&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 54M - Aiseiri - GCC Canal Boat - Dublin 1928
 Prev_URL: /archive/vessels/grand-canal-boats/54m-aiseiri/index.html
 Next_Title: 57M - Maid of Allen - GCC Canal Boat - Dublin 1928
@@ -45,3 +48,13 @@ They later sold 56M on to George and Eileen Leonard a retired couple. It was onl
 **Crew included-**   
   
 The "Bishop" (Tom) Whelan was in charge of 56M around 1947-48 before he took out 66M. 56M was operated as a "Hack Boat" when two brothers, Jack and Jim Bolff hired her out from the GCC for around two years that was circ 1949-50. Other people to work her were Chiny Thompson, Tom Bowers, Bert Conroy and Tom Connolly.
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (1)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>56M</strong>:</p>
+<ul class="crossref-list">
+<li><span class="cat-tag">Publications &amp; References</span> <a href="{filename}/archive/publications/court-of-inquiry-working-conditions-on-the-canals-lakes-and-rivers-of-irela/index.md"><strong>Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-02-22)</span></li>
+</ul>
+<!-- CROSSREF_END -->

@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/32e
 Save_as: archive/vessels/grand-canal-boats/32e/index.html
 URL: archive/vessels/grand-canal-boats/32e/index.html
 Template: vessel_detail
+Crossref_Count: 3
 Summary: A boatman takes the tiller of 45M, adopts the stance, and takes a trip down memory 'canal' - taken at the boatman's reunion, Banagher 2006 32E was built as 32M by...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 126
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=126&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000527/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=126&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 31M - GCC Canal Boat - Dublin 1925
 Prev_URL: /archive/vessels/grand-canal-boats/31m/index.html
 Next_Title: 34M - Whistler - GCC Canal Boat - Dublin 1926
@@ -41,3 +44,17 @@ Her hull profile caused difficulties with steering from the start, making her an
 A "portacabin" was installed as crew accommodation in the hold which was covered over with steel to make it vandal proof.
 
 32E has not been used as a dredger for quite some time and currently lies under water at the Waterways Ireland Maintenance Depot in Tullamore Harbour. The Priestman dredger has long since gone.
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (3)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>32E</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/archive/news/hulls-32e-gb-meath-20140516.jpg" data-lightbox="crossref-32e" data-title="Hulls 32E Gb Meath 20140516 — from Surplus Boats Re-floated (update 3)"><img src="{static}/images/thumbs/archive/news/hulls-32e-gb-meath-20140516.jpg" alt="Hulls 32E Gb Meath 20140516" loading="lazy" /></a><figcaption><a href="{filename}/archive/news/surplus-boats-re-floated-update-3/index.md">Surplus Boats Re-floated (update 3)</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/surplus-boats-re-floated-update-3/index.md"><strong>Surplus Boats Re-floated (update 3)</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2014-05-21)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/wi-disposal-of-surplus-workboats/index.md"><strong>WI - Disposal of surplus workboats</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-12-12)</span></li>
+</ul>
+<!-- CROSSREF_END -->

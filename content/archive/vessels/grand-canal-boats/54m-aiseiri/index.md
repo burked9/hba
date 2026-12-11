@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/54m-aiseiri
 Save_as: archive/vessels/grand-canal-boats/54m-aiseiri/index.html
 URL: archive/vessels/grand-canal-boats/54m-aiseiri/index.html
 Template: vessel_detail
+Crossref_Count: 4
 Summary: 54M after conversion on the River Barrow At that time Johnny Dunne and Paddy Doyle were both working aboard the engineering boat 91E which was originally built in...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 80
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=80&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001234/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=80&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 52M - The Eustace - GCC Canal Boat - Dublin 1928
 Prev_URL: /archive/vessels/grand-canal-boats/52m-the-eustace/index.html
 Next_Title: 56M - GCC Canal Boat - Dublin 1928
@@ -50,3 +53,18 @@ It is alleged that Dick Kearney with his uncle Martin and Jim Nevin managed to g
 <div class="single-photo-wrap">
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-enterprise-54m-tullamore-1980-photo-by-mike-clarke.jpg" data-lightbox="vessel-54m-aiseiri" data-title="96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-enterprise-54m-tullamore-1980-photo-by-mike-clarke.jpg" alt="96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke" loading="lazy" /></a><figcaption>96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (4)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>54M</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-enterprise-54m-tullamore-1980-photo-by-mike-clarke.jpg" data-lightbox="crossref-54m-aiseiri" data-title="96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke — from 96E - The Enterprise - Bye Trader - Dublin 1922"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-enterprise-54m-tullamore-1980-photo-by-mike-clarke.jpg" alt="96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/bye-trader-boats/96e-the-enterprise/index.md">96E - The Enterprise - Bye Trader - Dublin 1922</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-54m-aiseiri-may-03.jpg" data-lightbox="crossref-54m-aiseiri" data-title="54M Aiseiri 2003 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-54m-aiseiri-may-03.jpg" alt="54M Aiseiri 2003" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/event-photos-2009-w-ploughing-aiseiri-athy-sep-2009-cn.jpg" data-lightbox="crossref-54m-aiseiri" data-title="WI barge Aiseiri moored near entrance to Ploughing championships in Athy — from Athy &amp; Dublin - reported news on waterways - Sep 2009"><img src="{static}/images/thumbs/archive/news/event-photos-2009-w-ploughing-aiseiri-athy-sep-2009-cn.jpg" alt="WI barge Aiseiri moored near entrance to Ploughing championships in Athy" loading="lazy" /></a><figcaption><a href="{filename}/archive/news/athy-dublin-reported-news-on-waterways-sep-2009/index.md">Athy &amp; Dublin - reported news on waterways - Sep 2009</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/athy-dublin-reported-news-on-waterways-sep-2009/index.md"><strong>Athy &amp; Dublin - reported news on waterways - Sep 2009</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-09-09)</span></li>
+</ul>
+<!-- CROSSREF_END -->

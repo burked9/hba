@@ -27,6 +27,8 @@ Article_ID: 150
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=150&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000157/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=150&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Barge Lines
 Prev_URL: /archive/vessels/boat-photos/barge-lines/index.html
 Next_Title: Barges, Boats & Bridges

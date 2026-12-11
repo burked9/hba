@@ -27,6 +27,8 @@ Article_ID: 114
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=114&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003112/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=114&Itemid=64
 Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vessels2dabu/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 112B - Terrapin - Horse Boat 21 - Portadown 1873
 Prev_URL: /archive/vessels/horse-boats/112b-terrapin/index.html
 Next_Title: Enterprize - Lagan Lighter - Portadown c1890

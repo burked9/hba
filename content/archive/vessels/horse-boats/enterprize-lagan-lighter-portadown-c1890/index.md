@@ -27,6 +27,8 @@ Article_ID: 402
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=402&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002904/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=402&Itemid=64
 Alternate_Editions: 2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-enterprize-lagan-lighter-portadown-c1890/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Dabu - Horse Boat 2 - Dublin 1878
 Prev_URL: /archive/vessels/horse-boats/dabu/index.html
 Next_Title: Misneach - Horse Boat 1 - Dublin 1878

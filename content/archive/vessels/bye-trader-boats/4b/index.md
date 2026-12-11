@@ -5,6 +5,7 @@ Slug: archive/vessels/bye-trader-boats/4b
 Save_as: archive/vessels/bye-trader-boats/4b/index.html
 URL: archive/vessels/bye-trader-boats/4b/index.html
 Template: vessel_detail
+Crossref_Count: 35
 Summary: 4B on Lough Derg 2007 4B was built in Portadown for Sir John Purser Griffith of the Leinster Carbonising Turf Company in Turraun, Co. Offaly and was first weighed...
 Vessel_Category: Bye-Trader Boats
 Vessel_Category_Slug: bye-trader-boats
@@ -27,6 +28,8 @@ Article_ID: 202
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=202&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001657/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=202&Itemid=64
 Alternate_Editions: 2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-4b-bye-trader-portadown-1912/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 
 Prev_URL: 
 Next_Title: 31B - Williams & Woods - Bye-Trader - Portadown 1910
@@ -68,3 +71,36 @@ Ian Johnson purchased her in 1972 and brought her back up the river Barrow and a
 <figure class="archive-figure"><a href="{static}/images/vessels/ej-s-pictures-of-4b-w-4b-at-triathelon-in-athy-ej-jun-2010.jpg" data-lightbox="vessel-4b" data-title="4B at Tri-Athy 2010"><img src="{static}/images/thumbs/ej-s-pictures-of-4b-w-4b-at-triathelon-in-athy-ej-jun-2010.jpg" alt="4B at Tri-Athy 2010" loading="lazy" /></a><figcaption>4B at Tri-Athy 2010</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-4b-hba-2010-cic-jt-003.jpg" data-lightbox="vessel-4b" data-title="4B HBA CIC 2010"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-4b-hba-2010-cic-jt-003.jpg" alt="4B HBA CIC 2010" loading="lazy" /></a><figcaption>4B HBA CIC 2010</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (35)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>4B</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-4b-on-river-suck-jun-07.jpg" data-lightbox="crossref-4b" data-title="4B on River Suck 2007 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-4b-on-river-suck-jun-07.jpg" alt="4B on River Suck 2007" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/goggin-collection-knocknagow-other-photos-bw-4b-arriving-limerick-dscf6976.jpg" data-lightbox="crossref-4b" data-title="4B arriving in Limerick 2008 — from Barges, Boats &amp; Bridges"><img src="{static}/images/thumbs/goggin-collection-knocknagow-other-photos-bw-4b-arriving-limerick-dscf6976.jpg" alt="4B arriving in Limerick 2008" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-bridges/index.md">Barges, Boats &amp; Bridges</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/w-photo-uploads-eol-w-4b-green-out-blue-in-mar-08.jpg" data-lightbox="crossref-4b" data-title="4B Green Out Blue In Mar 2008 — from Dry Docks, Engines &amp; TLC"><img src="{static}/images/thumbs/w-photo-uploads-eol-w-4b-green-out-blue-in-mar-08.jpg" alt="4B Green Out Blue In Mar 2008" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/dry-docks-engines-tlc/index.md">Dry Docks, Engines &amp; TLC</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/engines-dry-docks-tlc-w-4b-wheelhouse-removed-winter-09-10-ej.jpg" data-lightbox="crossref-4b" data-title="4B wheelhouse removed Winter 09 10 — from Dry Docks, Engines &amp; TLC"><img src="{static}/images/thumbs/engines-dry-docks-tlc-w-4b-wheelhouse-removed-winter-09-10-ej.jpg" alt="4B wheelhouse removed Winter 09 10" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/dry-docks-engines-tlc/index.md">Dry Docks, Engines &amp; TLC</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/engines-dry-docks-tlc-w-4b-new-wheelhouse-progress-apr-2010-ej.jpg" data-lightbox="crossref-4b" data-title="4B new wheelhouse in progress Apr 2010 — from Dry Docks, Engines &amp; TLC"><img src="{static}/images/thumbs/engines-dry-docks-tlc-w-4b-new-wheelhouse-progress-apr-2010-ej.jpg" alt="4B new wheelhouse in progress Apr 2010" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/dry-docks-engines-tlc/index.md">Dry Docks, Engines &amp; TLC</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/memories/event-photos-2009-wb4-74m-72m-4b-dscf1237.jpg" data-lightbox="crossref-4b" data-title="74M, 72M &amp; 4B — from Parade of Light Flotilla to Ballinasloe LDR - Jul 2009"><img src="{static}/images/thumbs/archive/memories/event-photos-2009-wb4-74m-72m-4b-dscf1237.jpg" alt="74M, 72M &amp; 4B" loading="lazy" /></a><figcaption><a href="{filename}/archive/memories/parade-of-light-flotilla-to-ballinasloe-ldr-jul-2009/index.md">Parade of Light Flotilla to Ballinasloe LDR - Jul 2009</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/ballycommon-2004-plus-w-johanna-aqualegia-68m-4b-74m-magnet-ballycommon-2007-pm-21.jpg" data-lightbox="crossref-4b" data-title="Johanna Aqualegia 68M 74M Magnet 4B Alamo Ballycommon 2007 — from Ballycommon and the Kilbeggan Line of the Grand Canal - 2001 to 2007"><img src="{static}/images/thumbs/archive/news/ballycommon-2004-plus-w-johanna-aqualegia-68m-4b-74m-magnet-ballycommon-2007-pm-21.jpg" alt="Johanna Aqualegia 68M 74M Magnet 4B Alamo Ballycommon 2007" loading="lazy" /></a><figcaption><a href="{filename}/archive/memories/ballycommon-and-the-kilbeggan-line-of-the-grand-canal-2001-to-2007/index.md">Ballycommon and the Kilbeggan Line of the Grand Canal - 2001 to 2007</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/winter-2009-2010-w-4b-sans-wheelhouse-at-athy-in-snow-dec-2009-ej.jpg" data-lightbox="crossref-4b" data-title="4B without wheelhouse at Ardreigh Athy — from Winter 2009 - 2010"><img src="{static}/images/thumbs/archive/photos/winter-2009-2010-w-4b-sans-wheelhouse-at-athy-in-snow-dec-2009-ej.jpg" alt="4B without wheelhouse at Ardreigh Athy" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/winter-2009-2010/index.md">Winter 2009 - 2010</a></figcaption></figure>
+</div>
+<p><a href="../../../../pages/search.html?q=4B&amp;tab=photos" class="btn-secondary">View all 20 photographs of 4B across the archive &rarr;</a></p>
+<ul class="crossref-list">
+<li><span class="cat-tag">Crew Memories &amp; Oral Histories</span> <a href="{filename}/archive/memories/40th-anniversary-of-the-raising-of-45m/index.md"><strong>40th Anniversary of the Raising of 45M</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2015-11-02)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/december-2012-updates/index.md"><strong>December 2012 Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2012-12-05)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/november-2012-updates/index.md"><strong>November 2012 Updates.</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2012-11-03)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/daingean-heritage-day/index.md"><strong>Daingean Heritage Day</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2012-07-02)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/grand-canal-clean-up/index.md"><strong>Grand Canal Clean-up</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2012-04-21)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/national-ploughing-championships-athy-sep-2011/index.md"><strong>National Ploughing Championships - Athy - Sep 2011</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-09-25)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/hba-conquers-the-pill-a-journey-to-piltown-in-county-kilkenny-aug-2011/index.md"><strong>HBA conquers the Pill - a journey to Piltown in County Kilkenny - Aug 2011</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-08-28)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/press-release-fifty-years-on-return-of-barges-to-piltown-co-kilkenny-aug-20/index.md"><strong>Press Release - Fifty Years on return of barges to Piltown, Co Kilkenny - Aug 2011</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-08-24)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/jun-2010-updates/index.md"><strong>Jun 2010 - Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-06-03)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/winter-2009-2010/index.md"><strong>Winter 2009 - 2010</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-01-06)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/athy-dublin-reported-news-on-waterways-sep-2009/index.md"><strong>Athy &amp; Dublin - reported news on waterways - Sep 2009</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-09-09)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/tullamore-float-to-the-fleadh-aug-2009/index.md"><strong>Tullamore - Float to the Fleadh - Aug 2009</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-08-22)</span></li>
+</ul>
+<p><a href="../../../../pages/search.html?q=4B">See all 15 articles mentioning 4B &rarr;</a></p>
+<!-- CROSSREF_END -->

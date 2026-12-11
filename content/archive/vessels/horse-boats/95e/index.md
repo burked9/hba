@@ -5,6 +5,7 @@ Slug: archive/vessels/horse-boats/95e
 Save_as: archive/vessels/horse-boats/95e/index.html
 URL: archive/vessels/horse-boats/95e/index.html
 Template: vessel_detail
+Crossref_Count: 3
 Summary: 95E was built by Cummings and Ellis of Inverkeithing, Scotland in 1895. She was purchased by the Grand Canal Company (GCC) and operated under the name Old Grey. On...
 Vessel_Category: Horse Boats
 Vessel_Category_Slug: horse-boats
@@ -27,6 +28,8 @@ Article_ID: 367
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=367&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002944/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=367&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 92E - Horse Boat 66 - Dublin 1905
 Prev_URL: /archive/vessels/horse-boats/92e/index.html
 Next_Title: 108B - Bowler - Horse Boat 17 - Cork 1898
@@ -55,3 +58,17 @@ We are hopeful that she can be saved and Old Grey given a new lease of life and 
 <div class="single-photo-wrap">
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" data-lightbox="vessel-95e" data-title="95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" alt="95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009" loading="lazy" /></a><figcaption>95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (3)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>95E</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" data-lightbox="crossref-95e" data-title="92E in the foreground with 95E behind her in Tullamore Harbour 2009 — from 92E - Horse Boat 66 - Dublin 1905"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" alt="92E in the foreground with 95E behind her in Tullamore Harbour 2009" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/horse-boats/92e/index.md">92E - Horse Boat 66 - Dublin 1905</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/surplus-boats-re-floated-update-3/index.md"><strong>Surplus Boats Re-floated (update 3)</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2014-05-21)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/wi-disposal-of-surplus-workboats/index.md"><strong>WI - Disposal of surplus workboats</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-12-12)</span></li>
+</ul>
+<!-- CROSSREF_END -->

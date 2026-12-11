@@ -27,6 +27,8 @@ Article_ID: 406
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=406&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031041844/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=406&Itemid=64
 Alternate_Editions: 2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/bolinder-engine-and-the-grand-canal-company/index.html;;2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-bolinder-display-units-feb-2011/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Boatyards & Boatbuilders III - Cork, Drogheda, Portadown & Waterford
 Prev_URL: /archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-iii-cork-drogheda-portadown-waterford/index.html
 Next_Title: Bolinder Engine and the Grand Canal Company

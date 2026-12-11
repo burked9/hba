@@ -27,6 +27,8 @@ Article_ID: 98
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=98&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000706/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=98&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 72M - GCC Canal Boat - Dublin 1936
 Prev_URL: /archive/vessels/grand-canal-boats/72m/index.html
 Next_Title: 74M - GCC Canal Boat - Dublin 1936

@@ -27,6 +27,8 @@ Article_ID: 201
 Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=201&Itemid=64
 Wayback_URL: https://web.archive.org/web/20120510122332/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=201&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Boatyards & Boatbuilders II - Dublin
 Prev_URL: /archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-ii-dublin/index.html
 Next_Title: Bolinder display units - Feb 2011

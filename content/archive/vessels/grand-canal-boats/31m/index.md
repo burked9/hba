@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/31m
 Save_as: archive/vessels/grand-canal-boats/31m/index.html
 URL: archive/vessels/grand-canal-boats/31m/index.html
 Template: vessel_detail
+Crossref_Count: 3
 Summary: 31M was built in 1925 for the Grand Canal Company (GCC) by the Ringsend Dockyard Company for £1,100. It was the first boat of the new series of purpose built...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 115
 Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=115&Itemid=64
 Wayback_URL: https://web.archive.org/web/20120510122328/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=115&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 
 Prev_URL: 
 Next_Title: 32E - GCC Canal Boat - Dublin 1926
@@ -57,3 +60,17 @@ The boat was returned to Waterways Ireland in 2003. She is currently tied to the
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-31m-bow.jpg" data-lightbox="vessel-31m" data-title="Bow with over-plated portholes"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-31m-bow.jpg" alt="Bow with over-plated portholes" loading="lazy" /></a><figcaption>Bow with over-plated portholes</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-31m-may-08-eol.jpg" data-lightbox="vessel-31m" data-title="31M May 2008"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-w-31m-may-08-eol.jpg" alt="31M May 2008" loading="lazy" /></a><figcaption>31M May 2008</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (3)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>31M</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-31m-sep-06-dscf0118a.jpg" data-lightbox="crossref-31m" data-title="31M Grand Canal 2006 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-31m-sep-06-dscf0118a.jpg" alt="31M Grand Canal 2006" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/wi-disposal-of-surplus-workboats/index.md"><strong>WI - Disposal of surplus workboats</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-12-12)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/feb-2011-updates/index.md"><strong>Feb 2011 - Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-02-01)</span></li>
+</ul>
+<!-- CROSSREF_END -->

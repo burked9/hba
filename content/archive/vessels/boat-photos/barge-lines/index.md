@@ -27,6 +27,8 @@ Article_ID: 138
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=138&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171030235752/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=138&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 
 Prev_URL: 
 Next_Title: Barges & Boats Regenerated - Before & After Photographs

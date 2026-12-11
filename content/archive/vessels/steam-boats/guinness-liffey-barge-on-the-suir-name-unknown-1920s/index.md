@@ -27,6 +27,8 @@ Article_ID: 220
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=220&Itemid=64
 Wayback_URL: https://web.archive.org/web/20160322102607/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=220&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Coolawn - Steamer - Portadown 1898 (remains)
 Prev_URL: /archive/vessels/steam-boats/coolawn/index.html
 Next_Title: Guinness Liffey Barges - Belfast, Dublin, Preston 1873 to 1931

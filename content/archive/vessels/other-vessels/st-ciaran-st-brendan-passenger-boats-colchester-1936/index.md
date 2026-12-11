@@ -27,6 +27,8 @@ Article_ID: 180
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=180&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031041812/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=180&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Shannon Princess I - Cruise Boat - Netherlands 1923
 Prev_URL: /archive/vessels/other-vessels/shannon-princess-i-cruise-boat-netherlands-1923/index.html
 Next_Title: 

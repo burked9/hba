@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/50m-venus
 Save_as: archive/vessels/grand-canal-boats/50m-venus/index.html
 URL: archive/vessels/grand-canal-boats/50m-venus/index.html
 Template: vessel_detail
+Crossref_Count: 6
 Summary: The barge numbered 50M (formerly Grand Canal Company and CIE) was bought at the CIE auction on 8 June 1960 by Charles Tottenham, on behalf of himself and his...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 19
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=19&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001635/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=19&Itemid=64
 Alternate_Editions: 2006 Book Draft|/archive/vessels/early-archive-2004-2007/vesselscmcwp4050mok/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 49M - Ye Iron Lung - GCC Canal Boat - Dublin 1928
 Prev_URL: /archive/vessels/grand-canal-boats/49m-ye-iron-lung/index.html
 Next_Title: 51M - Carpenters Boat - GCC Canal Boat - Dublin 1928
@@ -56,3 +59,20 @@ She is still very much part of the Tottenham family but unfortunately, less time
 <figure class="archive-figure"><a href="{static}/images/vessels/w-photo-uploads-eol-w-50m-bollinder-removal-1.jpg" data-lightbox="vessel-50m-venus" data-title="50M Venus 2008 removal of Bolinder"><img src="{static}/images/thumbs/w-photo-uploads-eol-w-50m-bollinder-removal-1.jpg" alt="50M Venus 2008 removal of Bolinder" loading="lazy" /></a><figcaption>50M Venus 2008 removal of Bolinder</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/w-photo-uploads-eol-w-50m-bolinder-removal-2.jpg" data-lightbox="vessel-50m-venus" data-title="50M Venus 2008 removal of Bolinder"><img src="{static}/images/thumbs/w-photo-uploads-eol-w-50m-bolinder-removal-2.jpg" alt="50M Venus 2008 removal of Bolinder" loading="lazy" /></a><figcaption>50M Venus 2008 removal of Bolinder</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (6)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>50M</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-50m-venus-leaving-dromineer-1963-pic4.jpg" data-lightbox="crossref-50m-venus" data-title="50M Venus leaving Dromineer 1963 — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-50m-venus-leaving-dromineer-1963-pic4.jpg" alt="50M Venus leaving Dromineer 1963" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/w-photo-uploads-eol-w-50m-bolinder-removal-2.jpg" data-lightbox="crossref-50m-venus" data-title="50M Venus 2008 Refurbishment WIP — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/w-photo-uploads-eol-w-50m-bolinder-removal-2.jpg" alt="50M Venus 2008 Refurbishment WIP" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/w-photo-uploads-eol-w-50m-venus-pic2.jpg" data-lightbox="crossref-50m-venus" data-title="50M Venus — from Barges, Boats &amp; Bridges"><img src="{static}/images/thumbs/w-photo-uploads-eol-w-50m-venus-pic2.jpg" alt="50M Venus" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-bridges/index.md">Barges, Boats &amp; Bridges</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/w-photo-uploads-eol-w-50m-bollinder-removal-1.jpg" data-lightbox="crossref-50m-venus" data-title="50M Refurbishment 2008 Removal of Bolinder — from Dry Docks, Engines &amp; TLC"><img src="{static}/images/thumbs/w-photo-uploads-eol-w-50m-bollinder-removal-1.jpg" alt="50M Refurbishment 2008 Removal of Bolinder" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/dry-docks-engines-tlc/index.md">Dry Docks, Engines &amp; TLC</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/publications/then-b-w-photos-taken-in-the-1900s-cw-50m-leaving-james-st-harbour-shortall-collection.jpg" data-lightbox="crossref-50m-venus" data-title="50M loaded leaving St James Harbour Dublin - photo from the Shortall Collection — from Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935"><img src="{static}/images/thumbs/archive/publications/then-b-w-photos-taken-in-the-1900s-cw-50m-leaving-james-st-harbour-shortall-collection.jpg" alt="50M loaded leaving St James Harbour Dublin - photo from the Shortall Collection" loading="lazy" /></a><figcaption><a href="{filename}/archive/publications/court-of-inquiry-working-conditions-on-the-canals-lakes-and-rivers-of-irela/index.md">Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Publications &amp; References</span> <a href="{filename}/archive/publications/court-of-inquiry-working-conditions-on-the-canals-lakes-and-rivers-of-irela/index.md"><strong>Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-02-22)</span></li>
+</ul>
+<!-- CROSSREF_END -->

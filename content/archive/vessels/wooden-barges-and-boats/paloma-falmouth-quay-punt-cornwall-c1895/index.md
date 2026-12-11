@@ -5,6 +5,7 @@ Slug: archive/vessels/wooden-barges-and-boats/paloma-falmouth-quay-punt-cornwall
 Save_as: archive/vessels/wooden-barges-and-boats/paloma-falmouth-quay-punt-cornwall-c1895/index.html
 URL: archive/vessels/wooden-barges-and-boats/paloma-falmouth-quay-punt-cornwall-c1895/index.html
 Template: vessel_detail
+Crossref_Count: 3
 Summary: Pat Henry bought Paloma in 1971 when I was 4-years-old. He had come across her in the old coal harbour in Dun Laoghaire and fell in love with her lines. She is a...
 Vessel_Category: Wooden Barges and Boats
 Vessel_Category_Slug: wooden-barges-and-boats
@@ -27,6 +28,8 @@ Article_ID: 416
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=416&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002651/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=416&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: G-Boats - Carlow, Dublin, Shannon Harbour 1939 - 1945
 Prev_URL: /archive/vessels/wooden-barges-and-boats/g-boats-carlow-dublin-shannon-harbour-1939-1945/index.html
 Next_Title: Santa Cristina - Pleasure Yacht - Suffolk Broads 1961
@@ -71,3 +74,17 @@ We had lots of different engines in her over the years. The earlier ones were pe
 Paloma was in our family for 30 years and now rests in Shannon Harbour. Because of her, my two sisters and I have all ended up with our own boats and a great love of boating and the boating lifestyle. Paloma will always have a special place in our hearts.
 
 © Victor Henry - 2010
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (3)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Paloma</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-paloma-under-sail-4.jpg" data-lightbox="crossref-paloma-falmouth-quay-punt-cornwall-c1895" data-title="Paloma on Shannon — from Boat Lines"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-paloma-under-sail-4.jpg" alt="Paloma on Shannon" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/boat-lines/index.md">Boat Lines</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/paloma-falmouth-quay-punt-1895-abandoned-wi-notice-38-2011-apr-2011/index.md"><strong>Paloma - Falmouth Quay Punt 1895 - abandoned - WI Notice 38/2011 - Apr 2011</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-04-19)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/apr-2011-updates/index.md"><strong>Apr 2011 - updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-04-03)</span></li>
+</ul>
+<!-- CROSSREF_END -->

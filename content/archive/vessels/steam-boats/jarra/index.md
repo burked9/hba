@@ -5,6 +5,7 @@ Slug: archive/vessels/steam-boats/jarra
 Save_as: archive/vessels/steam-boats/jarra/index.html
 URL: archive/vessels/steam-boats/jarra/index.html
 Template: vessel_detail
+Crossref_Count: 1
 Summary: The Jarra was previously known as the "Naas" and was built with her sister the "Athy" during 1895 in Chepstow, Gwent, in South Wales. Chepstow is a town on the...
 Vessel_Category: Steam Boats
 Vessel_Category_Slug: steam-boats
@@ -27,6 +28,8 @@ Article_ID: 147
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=147&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002510/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=147&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Guinness Liffey Barges - Belfast, Dublin, Preston 1873 to 1931
 Prev_URL: /archive/vessels/steam-boats/guinness-liffey-barges-belfast-dublin-preston-1873-to-1931/index.html
 Next_Title: Little Knocknagow - Steam Tug - Lanarkshire c1890
@@ -49,3 +52,13 @@ John McNamara sold the boat to David Coyle in 1991 and for the following few yea
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-jarra-3-100-0620.jpg" data-lightbox="vessel-jarra" data-title="Jarra [Naas]"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-jarra-3-100-0620.jpg" alt="Jarra [Naas]" loading="lazy" /></a><figcaption>Jarra [Naas]</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-jarra-for-web-page.jpg" data-lightbox="vessel-jarra" data-title="Jarra on River Shannon"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-jarra-for-web-page.jpg" alt="Jarra on River Shannon" loading="lazy" /></a><figcaption>Jarra on River Shannon</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (1)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Jarra</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-jarra-for-web-page.jpg" data-lightbox="crossref-jarra" data-title="Jarra on the Shannon — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-jarra-for-web-page.jpg" alt="Jarra on the Shannon" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+</div>
+<!-- CROSSREF_END -->

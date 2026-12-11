@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/71m
 Save_as: archive/vessels/grand-canal-boats/71m/index.html
 URL: archive/vessels/grand-canal-boats/71m/index.html
 Template: vessel_detail
+Crossref_Count: 4
 Summary: Built by Vickers 71M was one ofthe last batch of M barges delivered to the Grand Canal Company in 1937. She, like the other M barges, carried general cargo...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 96
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=96&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000744/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=96&Itemid=64
 Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vessels71m/index.html;;2004 Static Edition|/archive/vessels/early-archive-2004-2007/vessels71mlargephotos/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 70M - Lady Avalon - GCC Canal Boat - Dublin 1936
 Prev_URL: /archive/vessels/grand-canal-boats/70m-lady-avalon/index.html
 Next_Title: 72M - GCC Canal Boat - Dublin 1936
@@ -55,3 +58,18 @@ Other crew members that were supposed to have worked on her were Mick Conroy, Bi
 <figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg" data-lightbox="vessel-71m" data-title="70M &amp; 71M at Lowtown"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg" alt="70M &amp; 71M at Lowtown" loading="lazy" /></a><figcaption>70M &amp; 71M at Lowtown</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-71m-guinness9-1.jpg" data-lightbox="vessel-71m" data-title="71M in James Street Harbour"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-71m-guinness9-1.jpg" alt="71M in James Street Harbour" loading="lazy" /></a><figcaption>71M in James Street Harbour</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (4)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>71M</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg" data-lightbox="crossref-71m" data-title="70M &amp; 71M in Lowtown — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg" alt="70M &amp; 71M in Lowtown" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-grand-finale/index.md"><strong>HBA Royal Canal - Grand Finale</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-04-30)</span></li>
+<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-week-1/index.md"><strong>HBA Royal Canal - Week 1</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-03-13)</span></li>
+<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-week-3/index.md"><strong>HBA Royal Canal - Week 3</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-03-13)</span></li>
+</ul>
+<!-- CROSSREF_END -->

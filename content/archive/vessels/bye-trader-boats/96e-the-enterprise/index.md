@@ -5,6 +5,7 @@ Slug: archive/vessels/bye-trader-boats/96e-the-enterprise
 Save_as: archive/vessels/bye-trader-boats/96e-the-enterprise/index.html
 URL: archive/vessels/bye-trader-boats/96e-the-enterprise/index.html
 Template: vessel_detail
+Crossref_Count: 4
 Summary: The Enterprise built in 1922 at Ringsend Dockyard Company, was originally called 98B and was operated as a motor boat by Patrick Farrell. She was later sold in 1930...
 Vessel_Category: Bye-Trader Boats
 Vessel_Category_Slug: bye-trader-boats
@@ -27,6 +28,8 @@ Article_ID: 132
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=132&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001813/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=132&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 95B - Bye Trader - Portadown 1919
 Prev_URL: /archive/vessels/bye-trader-boats/95b/index.html
 Next_Title: 103B - Snipe - Bye Trader - Dublin 1928
@@ -62,3 +65,16 @@ Peter O'Farrell when she was 98B. One of her first crews with CIE was Tom McGrat
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-96e-enterprise-09110038.jpg" data-lightbox="vessel-96e-the-enterprise" data-title="96E Enterprise"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-96e-enterprise-09110038.jpg" alt="96E Enterprise" loading="lazy" /></a><figcaption>96E Enterprise</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-96e-enterprise-09110040.jpg" data-lightbox="vessel-96e-the-enterprise" data-title="96E Enterprise"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-96e-enterprise-09110040.jpg" alt="96E Enterprise" loading="lazy" /></a><figcaption>96E Enterprise</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (4)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>96E</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-41m-96e-in-tullamore-photo-by-mike-clarke-1980.jpg" data-lightbox="crossref-96e-the-enterprise" data-title="41M &amp; 96E in Tullamore 1980 - photo by Mike Clarke — from 41M - GCC Canal Boat - Dublin 1927"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-41m-96e-in-tullamore-photo-by-mike-clarke-1980.jpg" alt="41M &amp; 96E in Tullamore 1980 - photo by Mike Clarke" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/grand-canal-boats/41m/index.md">41M - GCC Canal Boat - Dublin 1927</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-enterprise-54m-tullamore-1980-photo-by-mike-clarke.jpg" data-lightbox="crossref-96e-the-enterprise" data-title="96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke — from 54M - Aiseiri - GCC Canal Boat - Dublin 1928"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-enterprise-54m-tullamore-1980-photo-by-mike-clarke.jpg" alt="96E &amp; 54M in Tullamore 1980 - photo by Mike Clarke" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/grand-canal-boats/54m-aiseiri/index.md">54M - Aiseiri - GCC Canal Boat - Dublin 1928</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-96e-enterprise.jpg" data-lightbox="crossref-96e-the-enterprise" data-title="96E Enterprise — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-96e-enterprise.jpg" alt="96E Enterprise" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-96e-enterprise-barrow-line-may-03.jpg" data-lightbox="crossref-96e-the-enterprise" data-title="96E Enterprise on Barrow Line May 2003 — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-96e-enterprise-barrow-line-may-03.jpg" alt="96E Enterprise on Barrow Line May 2003" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+</div>
+<!-- CROSSREF_END -->

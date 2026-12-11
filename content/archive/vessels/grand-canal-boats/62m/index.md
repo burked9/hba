@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/62m
 Save_as: archive/vessels/grand-canal-boats/62m/index.html
 URL: archive/vessels/grand-canal-boats/62m/index.html
 Template: vessel_detail
+Crossref_Count: 4
 Summary: 62M was built for the Grand Canal Company and went straight away as a workboat on the Canal, Barrow and river Shannon carrying general cargos. In 19S1 her crew were...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 91
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=91&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000850/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=91&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 61M - An Murrough - GCC Canal Boat - Dublin 1929
 Prev_URL: /archive/vessels/grand-canal-boats/61m-an-murrough/index.html
 Next_Title: 63M - GCC Canal Boat - Dublin 1930
@@ -58,3 +61,16 @@ Many thanks to Senan McEvoy for his help in putting this together.
 <figure class="archive-figure"><a href="{static}/images/vessels/clare-library-collection-w-62m-killaloe-dry-dock-1991-khc-cl-00004648.jpg" data-lightbox="vessel-62m" data-title="62M Killaloe Dry Dock 1991 Clare Library Collection"><img src="{static}/images/thumbs/clare-library-collection-w-62m-killaloe-dry-dock-1991-khc-cl-00004648.jpg" alt="62M Killaloe Dry Dock 1991 Clare Library Collection" loading="lazy" /></a><figcaption>62M Killaloe Dry Dock 1991 Clare Library Collection</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-62m-esb-boat-may-06.jpg" data-lightbox="vessel-62m" data-title="62M ESB May 2006"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-62m-esb-boat-may-06.jpg" alt="62M ESB May 2006" loading="lazy" /></a><figcaption>62M ESB May 2006</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (4)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>62M</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-knocknagow-with-62m.jpg" data-lightbox="crossref-62m" data-title="Knocknagow with 62M — from Little Knocknagow - Steam Tug - Lanarkshire c1890"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-6-w-knocknagow-with-62m.jpg" alt="Knocknagow with 62M" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/steam-boats/little-knocknagow/index.md">Little Knocknagow - Steam Tug - Lanarkshire c1890</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-62m-esb-boat-may-06.jpg" data-lightbox="crossref-62m" data-title="62M ESB Boat 2006 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-62m-esb-boat-may-06.jpg" alt="62M ESB Boat 2006" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-62m.jpg" data-lightbox="crossref-62m" data-title="62M — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-62m.jpg" alt="62M" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/clare-library-collection-w-62m-killaloe-dry-dock-1991-khc-cl-00004647.jpg" data-lightbox="crossref-62m" data-title="62M in Killaloe Dry Dock 1991 from Clare Library Collection — from Dry Docks, Engines &amp; TLC"><img src="{static}/images/thumbs/clare-library-collection-w-62m-killaloe-dry-dock-1991-khc-cl-00004647.jpg" alt="62M in Killaloe Dry Dock 1991 from Clare Library Collection" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/dry-docks-engines-tlc/index.md">Dry Docks, Engines &amp; TLC</a></figcaption></figure>
+</div>
+<!-- CROSSREF_END -->

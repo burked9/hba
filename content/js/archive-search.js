@@ -1,11 +1,33 @@
-/* HBA Archive Full-Text Client-Side Search */
+/* HBA Archive Full-Text & 1,896+ Photograph Client-Side Search */
 (function () {
-  var INDEX = [];
+  var ARTICLES = [];
+  var PHOTOS = null;
+  var PHOTOS_LOADING = false;
+  var ACTIVE_TAB = 'articles';
+
   var inputEl = document.getElementById('archiveSearchInput');
   var catEl = document.getElementById('archiveSearchCategory');
   var countEl = document.getElementById('searchStatusCount');
   var resultsEl = document.getElementById('searchResults');
+  var tabArtBtn = document.getElementById('tabArticles');
+  var tabPhotoBtn = document.getElementById('tabPhotos');
+  var tabArtCount = document.getElementById('tabArticlesCount');
+  var tabPhotoCount = document.getElementById('tabPhotosCount');
   if (!inputEl || !catEl || !countEl || !resultsEl) return;
+
+  var VESSEL_CATS = {
+    'Grand Canal Boats': 1,
+    'Bye-Trader Boats': 1,
+    'Royal Canal Floats': 1,
+    'Steam Boats': 1,
+    'Horse Boats': 1,
+    'Wooden Barges and Boats': 1,
+    'Dutch Motor and Sailing Barges': 1,
+    'Other Vessels': 1,
+    'Modern Barges and Boats': 1,
+    'Boatyards, Boatbuilders and Engines': 1,
+    'Boat Photos': 1
+  };
 
   function escapeHtml(s) {
     return (s || '')
@@ -13,6 +35,16 @@
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;');
+  }
+
+  function highlight(text, terms) {
+    var escaped = escapeHtml(text);
+    terms.forEach(function (t) {
+      if (t.length < 2) return;
+      var re = new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+      escaped = escaped.replace(re, '<mark>$1</mark>');
+    });
+    return escaped;
   }
 
   function buildSnippet(item, terms) {
@@ -33,35 +65,26 @@
       var end = Math.min(hay.length, idx + 195);
       excerpt = (start > 0 ? '…' : '') + hay.slice(start, end).trim() + (end < hay.length ? '…' : '');
     }
-    var escaped = escapeHtml(excerpt);
-    terms.forEach(function (t) {
-      if (t.length < 2) return;
-      var re = new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
-      escaped = escaped.replace(re, '<mark>$1</mark>');
-    });
-    return escaped;
+    return highlight(excerpt, terms);
   }
 
-  function render() {
-    var q = inputEl.value.trim().toLowerCase();
+  function renderArticles(terms) {
     var cat = catEl.value;
-    var terms = q ? q.split(/\s+/).filter(Boolean) : [];
-
     var matches = [];
-    for (var i = 0; i < INDEX.length; i++) {
-      var item = INDEX[i];
+    for (var i = 0; i < ARTICLES.length; i++) {
+      var item = ARTICLES[i];
       var isStatic = item.category === '2004–2007 Static Edition';
-      if (cat === '__canonical__' && isStatic) continue;
-      if (cat && cat !== '__canonical__' && item.category !== cat) continue;
+      if (cat === '__vessels__' && !VESSEL_CATS[item.category]) continue;
+      if (cat && cat !== '__vessels__' && item.category !== cat) continue;
 
       if (!terms.length) {
         if (!cat && isStatic) continue;
-        matches.push({ item: item, score: isStatic ? 1 : 10 });
+        matches.push({ item: item, score: VESSEL_CATS[item.category] ? 20 : 10 });
         continue;
       }
 
       var ok = true;
-      var score = isStatic ? 0 : 10;
+      var score = VESSEL_CATS[item.category] ? 15 : (isStatic ? 2 : 10);
       var titleL = (item.title || '').toLowerCase();
       var regL = (item.reg || '').toLowerCase();
       for (var j = 0; j < terms.length; j++) {
@@ -70,8 +93,8 @@
           ok = false;
           break;
         }
-        if (regL === t) score += 40;
-        else if (titleL.indexOf(t) !== -1) score += 20;
+        if (regL === t) score += 50;
+        else if (titleL.indexOf(t) !== -1) score += 25;
         else score += 5;
       }
       if (ok) matches.push({ item: item, score: score });
@@ -81,21 +104,24 @@
       return b.score - a.score;
     });
 
+    if (tabArtCount) tabArtCount.textContent = terms.length || cat ? String(matches.length) : String(ARTICLES.length);
+
     if (!terms.length && !cat) {
-      countEl.textContent = INDEX.length + ' records indexed (showing top 25 canonical)';
+      countEl.textContent = ARTICLES.length + ' records indexed (showing top 30)';
     } else {
       countEl.textContent = matches.length + (matches.length === 1 ? ' match' : ' matches');
     }
 
     if (!matches.length) {
+      resultsEl.className = 'search-results-list';
       resultsEl.innerHTML =
-        '<div class="archival-notice">No archived vessel records matched <strong>' +
+        '<div class="archival-notice">No archived vessels or articles matched <strong>' +
         escapeHtml(inputEl.value) +
-        '</strong>. Try a shorter hull number (e.g. <code>61M</code>), surname, waterway, or engine name.</div>';
+        '</strong>. Try switching to the <strong>Photographs</strong> tab or using a shorter term.</div>';
       return;
     }
 
-    var cap = terms.length || cat ? 80 : 25;
+    var cap = terms.length || cat ? 90 : 30;
     var html = [];
     for (var k = 0; k < Math.min(matches.length, cap); k++) {
       var it = matches[k].item;
@@ -120,7 +146,127 @@
         '</a>'
       );
     }
+    resultsEl.className = 'search-results-list';
     resultsEl.innerHTML = html.join('');
+  }
+
+  function renderPhotos(terms) {
+    if (!PHOTOS) {
+      countEl.textContent = 'Loading 1,896 photographs...';
+      ensurePhotosLoaded();
+      return;
+    }
+    var matches = [];
+    for (var i = 0; i < PHOTOS.length; i++) {
+      var p = PHOTOS[i];
+      var ok = true;
+      for (var j = 0; j < terms.length; j++) {
+        if ((p.search || '').indexOf(terms[j]) === -1) {
+          ok = false;
+          break;
+        }
+      }
+      if (ok) matches.push(p);
+    }
+
+    if (tabPhotoCount) tabPhotoCount.textContent = terms.length ? String(matches.length) : String(PHOTOS.length);
+    countEl.textContent = terms.length
+      ? matches.length + (matches.length === 1 ? ' matching photograph' : ' matching photographs')
+      : PHOTOS.length + ' captioned photographs (showing first 48)';
+
+    if (!matches.length) {
+      resultsEl.className = 'search-results-list';
+      resultsEl.innerHTML =
+        '<div class="archival-notice">No captioned photographs matched <strong>' +
+        escapeHtml(inputEl.value) +
+        '</strong>. Try a harbour name (e.g. <code>Belleek</code>, <code>Sallins</code>, <code>Killaloe</code>) or hull number (e.g. <code>76M</code>, <code>72M</code>, <code>4B</code>).</div>';
+      return;
+    }
+
+    var cap = terms.length ? 96 : 48;
+    var figs = [];
+    for (var k = 0; k < Math.min(matches.length, cap); k++) {
+      var ph = matches[k];
+      var fullHref = '..' + ph.full;
+      var thumbHref = '..' + ph.thumb;
+      var srcHref = '..' + ph.source_url;
+      var titleAttr = escapeHtml((ph.caption || '') + ' — ' + (ph.source_title || ''));
+      figs.push(
+        '<figure class="archive-figure">' +
+          '<a href="' + escapeHtml(fullHref) + '" data-lightbox="search-photos" data-title="' + titleAttr + '">' +
+            '<img src="' + escapeHtml(thumbHref) + '" alt="' + escapeHtml(ph.caption) + '" loading="lazy" />' +
+          '</a>' +
+          '<figcaption>' +
+            '<div>' + highlight(ph.caption, terms) + '</div>' +
+            '<div style="margin-top:4px;font-size:0.76rem;">' +
+              '<a href="' + escapeHtml(srcHref) + '">' + escapeHtml(ph.source_title) + ' &rarr;</a>' +
+            '</div>' +
+          '</figcaption>' +
+        '</figure>'
+      );
+    }
+    resultsEl.className = 'photo-gallery-grid is-wide-grid';
+    resultsEl.innerHTML = figs.join('');
+  }
+
+  function ensurePhotosLoaded() {
+    if (PHOTOS || PHOTOS_LOADING) return;
+    PHOTOS_LOADING = true;
+    fetch('../data/photos_index.json')
+      .then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      })
+      .then(function (data) {
+        PHOTOS = data;
+        PHOTOS_LOADING = false;
+        if (tabPhotoCount) tabPhotoCount.textContent = String(PHOTOS.length);
+        render();
+      })
+      .catch(function () {
+        PHOTOS_LOADING = false;
+        countEl.textContent = 'Photo index unavailable';
+      });
+  }
+
+  function setTab(tab) {
+    ACTIVE_TAB = tab === 'photos' ? 'photos' : 'articles';
+    if (tabArtBtn) {
+      tabArtBtn.classList.toggle('is-active', ACTIVE_TAB === 'articles');
+      tabArtBtn.setAttribute('aria-selected', ACTIVE_TAB === 'articles' ? 'true' : 'false');
+    }
+    if (tabPhotoBtn) {
+      tabPhotoBtn.classList.toggle('is-active', ACTIVE_TAB === 'photos');
+      tabPhotoBtn.setAttribute('aria-selected', ACTIVE_TAB === 'photos' ? 'true' : 'false');
+    }
+    catEl.style.display = ACTIVE_TAB === 'articles' ? '' : 'none';
+    if (ACTIVE_TAB === 'photos' && !PHOTOS) ensurePhotosLoaded();
+    render();
+  }
+
+  function render() {
+    var q = inputEl.value.trim().toLowerCase();
+    var terms = q ? q.split(/\s+/).filter(Boolean) : [];
+    if (ACTIVE_TAB === 'photos') {
+      renderPhotos(terms);
+    } else {
+      renderArticles(terms);
+      if (PHOTOS && tabPhotoCount) {
+        if (!terms.length) {
+          tabPhotoCount.textContent = String(PHOTOS.length);
+        } else {
+          var pc = 0;
+          for (var i = 0; i < PHOTOS.length; i++) {
+            var ok = true;
+            for (var j = 0; j < terms.length; j++) {
+              if ((PHOTOS[i].search || '').indexOf(terms[j]) === -1) { ok = false; break; }
+            }
+            if (ok) pc++;
+          }
+          tabPhotoCount.textContent = String(pc);
+        }
+      }
+    }
   }
 
   window.runQuickSearch = function (term) {
@@ -129,6 +275,8 @@
     inputEl.focus();
   };
 
+  if (tabArtBtn) tabArtBtn.addEventListener('click', function () { setTab('articles'); });
+  if (tabPhotoBtn) tabPhotoBtn.addEventListener('click', function () { setTab('photos'); });
   inputEl.addEventListener('input', render);
   catEl.addEventListener('change', render);
 
@@ -138,11 +286,14 @@
       return r.json();
     })
     .then(function (data) {
-      INDEX = data;
+      ARTICLES = data;
       var params = new URLSearchParams(window.location.search);
       var initQ = params.get('q');
+      var initTab = params.get('tab');
       if (initQ) inputEl.value = initQ;
-      render();
+      setTab(initTab === 'photos' ? 'photos' : 'articles');
+      // Quietly warm photo counts in background
+      ensurePhotosLoaded();
     })
     .catch(function () {
       countEl.textContent = 'Index unavailable';

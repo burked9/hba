@@ -5,6 +5,7 @@ Slug: archive/vessels/dutch-barges/paradijs-vogel-dutch-hevelaak-netherlands-191
 Save_as: archive/vessels/dutch-barges/paradijs-vogel-dutch-hevelaak-netherlands-1911/index.html
 URL: archive/vessels/dutch-barges/paradijs-vogel-dutch-hevelaak-netherlands-1911/index.html
 Template: vessel_detail
+Crossref_Count: 3
 Summary: Built in 1911 as a steel "hevelaak" sailing barge. Paradijs Vogel arriving in Grand Canal Docks Dublin May 2010 Previous Names: "Acht Gebroeders" 1911-1926...
 Vessel_Category: Dutch Motor and Sailing Barges
 Vessel_Category_Slug: dutch-barges
@@ -27,6 +28,8 @@ Article_ID: 287
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=287&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003256/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=287&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Nieuwe Zorgen - Skutsje Tjalk - Netherlands - 1904
 Prev_URL: /archive/vessels/dutch-barges/nieuwe-zorgen-skutsje-tjalk-netherlands-1904/index.html
 Next_Title: 
@@ -103,3 +106,17 @@ The gutted interior for a major refit in 2007
 Paradijs is 16m long by 3.5m wide by 0.8m, approx 29 tons with a max speed of 18kph.
 
 Today “Paradijs Vogel” (Bird of Paradise) is a leisure boat cruising the inland waterways of Ireland.
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (3)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Paradijs Vogel</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/archive/photos/winter-2009-2010-w-winter-jan-2010-r-ellis-17.jpg" data-lightbox="crossref-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title="Paradijs Vogel on Naas Line of Grand Canal — from Winter 2009 - 2010"><img src="{static}/images/thumbs/archive/photos/winter-2009-2010-w-winter-jan-2010-r-ellis-17.jpg" alt="Paradijs Vogel on Naas Line of Grand Canal" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/winter-2009-2010/index.md">Winter 2009 - 2010</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-week-5/index.md"><strong>HBA Royal Canal - Week 5</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-04-15)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/winter-2009-2010/index.md"><strong>Winter 2009 - 2010</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-01-06)</span></li>
+</ul>
+<!-- CROSSREF_END -->

@@ -5,6 +5,7 @@ Slug: archive/vessels/steam-boats/guinness-liffey-barges-belfast-dublin-preston-
 Save_as: archive/vessels/steam-boats/guinness-liffey-barges-belfast-dublin-preston-1873-to-1931/index.html
 URL: archive/vessels/steam-boats/guinness-liffey-barges-belfast-dublin-preston-1873-to-1931/index.html
 Template: vessel_detail
+Crossref_Count: 16
 Summary: One cannot discuss Inland Waterways’ barges without reference to the Guinness barges that plied their cargo on the one mile run from St James Street Quay on the...
 Vessel_Category: Steam Boats
 Vessel_Category_Slug: steam-boats
@@ -27,6 +28,8 @@ Article_ID: 181
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=181&Itemid=64&limit=1&limitstart=0
 Wayback_URL: https://web.archive.org/web/20171101115210/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=181&Itemid=64&limit=1&limitstart=0
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Guinness Liffey Barge - on the Suir - Name Unknown - 1920s
 Prev_URL: /archive/vessels/steam-boats/guinness-liffey-barge-on-the-suir-name-unknown-1920s/index.html
 Next_Title: Jarra - Steamer - Chepstow 1895
@@ -104,6 +107,24 @@ The above extract highlights the dedication and commitment to duty that was char
 
 (continued on next page)
 
----
 
-
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (16)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Guinness Liffey Barges</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/archive/photos/then-guinness-barges-on-the-liffey-w-guiness-barge-55.jpg" data-lightbox="crossref-guinness-liffey-barges-belfast-dublin-preston-1873-to-1931" data-title="Then Guinness Barges On The Liffey W Guiness Barge 55 — from Guinness Liffey Barges in Dublin - 1900s"><img src="{static}/images/thumbs/archive/photos/then-guinness-barges-on-the-liffey-w-guiness-barge-55.jpg" alt="Then Guinness Barges On The Liffey W Guiness Barge 55" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/guinness-liffey-barges-in-dublin-1900s/index.md">Guinness Liffey Barges in Dublin - 1900s</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-barge-5.jpg" data-lightbox="crossref-guinness-liffey-barges-belfast-dublin-preston-1873-to-1931" data-title="Then Guinness Barges On The Liffey W Guinness Barge 5 — from Guinness Liffey Barges in Dublin - 1900s"><img src="{static}/images/thumbs/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-barge-5.jpg" alt="Then Guinness Barges On The Liffey W Guinness Barge 5" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/guinness-liffey-barges-in-dublin-1900s/index.md">Guinness Liffey Barges in Dublin - 1900s</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-barge-7.jpg" data-lightbox="crossref-guinness-liffey-barges-belfast-dublin-preston-1873-to-1931" data-title="Then Guinness Barges On The Liffey W Guinness Barge 7 — from Guinness Liffey Barges in Dublin - 1900s"><img src="{static}/images/thumbs/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-barge-7.jpg" alt="Then Guinness Barges On The Liffey W Guinness Barge 7" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/guinness-liffey-barges-in-dublin-1900s/index.md">Guinness Liffey Barges in Dublin - 1900s</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-barge-ha-penny-bridge.jpg" data-lightbox="crossref-guinness-liffey-barges-belfast-dublin-preston-1873-to-1931" data-title="Guinness Barge at Halfpenny Bridge — from Guinness Liffey Barges in Dublin - 1900s"><img src="{static}/images/thumbs/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-barge-ha-penny-bridge.jpg" alt="Guinness Barge at Halfpenny Bridge" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/guinness-liffey-barges-in-dublin-1900s/index.md">Guinness Liffey Barges in Dublin - 1900s</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-barge-liffey-1910.jpg" data-lightbox="crossref-guinness-liffey-barges-belfast-dublin-preston-1873-to-1931" data-title="Guinness Barge Liffey 1910? — from Guinness Liffey Barges in Dublin - 1900s"><img src="{static}/images/thumbs/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-barge-liffey-1910.jpg" alt="Guinness Barge Liffey 1910?" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/guinness-liffey-barges-in-dublin-1900s/index.md">Guinness Liffey Barges in Dublin - 1900s</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-barge-6.jpg" data-lightbox="crossref-guinness-liffey-barges-belfast-dublin-preston-1873-to-1931" data-title="Then Guinness Barges On The Liffey W Guinness Barge 6 — from Guinness Liffey Barges in Dublin - 1900s"><img src="{static}/images/thumbs/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-barge-6.jpg" alt="Then Guinness Barges On The Liffey W Guinness Barge 6" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/guinness-liffey-barges-in-dublin-1900s/index.md">Guinness Liffey Barges in Dublin - 1900s</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-guinness-barges-on-the-liffey-w-guinness-barge-57.jpg" data-lightbox="crossref-guinness-liffey-barges-belfast-dublin-preston-1873-to-1931" data-title="Then Guinness Barges On The Liffey W Guinness Barge 57 — from Guinness Liffey Barges in Dublin - 1900s"><img src="{static}/images/thumbs/then-guinness-barges-on-the-liffey-w-guinness-barge-57.jpg" alt="Then Guinness Barges On The Liffey W Guinness Barge 57" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/guinness-liffey-barges-in-dublin-1900s/index.md">Guinness Liffey Barges in Dublin - 1900s</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-lowering-the-funnel.jpg" data-lightbox="crossref-guinness-liffey-barges-belfast-dublin-preston-1873-to-1931" data-title="Lowering the Funnel — from Guinness Liffey Barges in Dublin - 1900s"><img src="{static}/images/thumbs/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-lowering-the-funnel.jpg" alt="Lowering the Funnel" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/guinness-liffey-barges-in-dublin-1900s/index.md">Guinness Liffey Barges in Dublin - 1900s</a></figcaption></figure>
+</div>
+<p><a href="../../../../pages/search.html?q=Guinness%20Liffey%20Barges&amp;tab=photos" class="btn-secondary">View all 14 photographs of Guinness Liffey Barges across the archive &rarr;</a></p>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/regeneration-of-guinness-barges-temporary-setback-jan-2009/index.md"><strong>Regeneration of Guinness Barges - Temporary Setback? - Jan 2009</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-01-25)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/guinness-liffey-barges-in-dublin-1900s/index.md"><strong>Guinness Liffey Barges in Dublin - 1900s</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2008-11-13)</span></li>
+</ul>
+<!-- CROSSREF_END -->

@@ -27,6 +27,8 @@ Article_ID: 189
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=189&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031042206/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=189&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 
 Prev_URL: 
 Next_Title: Boatyards & Boatbuilders II - Dublin

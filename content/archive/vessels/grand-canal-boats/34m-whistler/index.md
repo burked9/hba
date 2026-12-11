@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/34m-whistler
 Save_as: archive/vessels/grand-canal-boats/34m-whistler/index.html
 URL: archive/vessels/grand-canal-boats/34m-whistler/index.html
 Template: vessel_detail
+Crossref_Count: 1
 Summary: 34M was built by the Ringsend Dockyard Company in 1927 and weighed in Killaloe on the 22nd of February 1928. In the 1930's and the early 40's Paddy Pender...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 116
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=116&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000547/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=116&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 32E - GCC Canal Boat - Dublin 1926
 Prev_URL: /archive/vessels/grand-canal-boats/32e/index.html
 Next_Title: 35M - GCC Canal Boat - Dublin 1926
@@ -41,3 +44,13 @@ Some of the cargos that were mentioned were bulk wheat, sugar and sugar beet, su
 34M was later sold off at auction by CIE. She was used by Martin Winston as a ferry craft to Illaunmore on Lough Derg for a number of years, Martin Winston sold her to David Coote around 1975. In 1976 David swapped 34M with Donnacha Kennedy for 45M. Donnacha had previously converted a number of boats known as "Weaver Boats" (40M, 42M & 47M) and converted 34M to similar specifications with felt roofs, and ship lapped superstructures.
 
 It is believed that she was used for a short while as a hire boat before being sold to Louis Smith. Louis used her on the Shannon as a pleasure boat for a while before selling her to Michael Hodgins who after a few years sold her around 1999 to her present owner. 34M currently lies in Shannon Harbour.
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (1)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>34M</strong>:</p>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/banagher-st-patricks-day-parade/index.md"><strong>Banagher, St. Patricks Day Parade.</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2012-02-27)</span></li>
+</ul>
+<!-- CROSSREF_END -->

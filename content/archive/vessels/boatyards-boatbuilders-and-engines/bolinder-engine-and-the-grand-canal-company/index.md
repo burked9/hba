@@ -27,6 +27,8 @@ Article_ID: 113
 Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=113&Itemid=64
 Wayback_URL: https://web.archive.org/web/20120207000847/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=113&Itemid=64
 Alternate_Editions: 2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/bolinder-engine-and-the-grand-canal-company/index.html;;2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-bolinder-display-units-feb-2011/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Bolinder display units - Feb 2011
 Prev_URL: /archive/vessels/boatyards-boatbuilders-and-engines/bolinder-display-units-feb-2011/index.html
 Next_Title: Report to GCC Directors on Screw Steam Boats - 1852

@@ -27,6 +27,8 @@ Article_ID: 410
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=410&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002335/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=410&Itemid=64
 Alternate_Editions: Spring 2007 Draft|/archive/vessels/early-archive-2004-2007/spring2007-vesselslittleknockknocknagow/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Jarra - Steamer - Chepstow 1895
 Prev_URL: /archive/vessels/steam-boats/jarra/index.html
 Next_Title: Phoenix - Steam Yacht - Waterford 1872

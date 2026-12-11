@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/52m-the-eustace
 Save_as: archive/vessels/grand-canal-boats/52m-the-eustace/index.html
 URL: archive/vessels/grand-canal-boats/52m-the-eustace/index.html
 Template: vessel_detail
+Crossref_Count: 7
 Summary: 52M was built for the Grand Canal Company in 1928 by Vickers in Dublin. Company boats had different crews on and off but we know that Michael and John Connolly from...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 83
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=83&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001129/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=83&Itemid=64
 Alternate_Editions: 2006 Book Draft|/archive/vessels/early-archive-2004-2007/vesselscmcwp4452m/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 51M - Carpenters Boat - GCC Canal Boat - Dublin 1928
 Prev_URL: /archive/vessels/grand-canal-boats/51m-carpenters-boat/index.html
 Next_Title: 54M - Aiseiri - GCC Canal Boat - Dublin 1928
@@ -48,3 +51,21 @@ Sadly the level of business wasn't sufficient to keep the operation going so the
 
 **Crew Included-**   
 We know Michael and John Connolly from Graiguenamagh, with Matt Duggan, worked on her at one time. In February 1942 52M was taken out by Paddy Connolly Shannon Harbour as skipper with his brothers, Tom as engine man, Joe as deckhand and Jim Nevin as greaser. Another crew were Mick McDonnagh with Bert Conroy and Tim Lehanin from Robertstown.
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (7)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>52M</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-52m-eustace-at-robertstown-apr-02.jpg" data-lightbox="crossref-52m-the-eustace" data-title="52M Eustace Robertstown 2002 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-52m-eustace-at-robertstown-apr-02.jpg" alt="52M Eustace Robertstown 2002" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/old-barges-regenerated-recent-photos-4-w-dabu-52m-4e-35m-68m-robertstown-2001.jpg" data-lightbox="crossref-52m-the-eustace" data-title="Dabu 52M 35M 68M Robertstown 2001 — from Launch of the HBA, Dublin - 2001"><img src="{static}/images/thumbs/archive/news/old-barges-regenerated-recent-photos-4-w-dabu-52m-4e-35m-68m-robertstown-2001.jpg" alt="Dabu 52M 35M 68M Robertstown 2001" loading="lazy" /></a><figcaption><a href="{filename}/archive/memories/launch-of-the-hba-dublin-2001/index.md">Launch of the HBA, Dublin - 2001</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/2011-events-1-pr-buttons-and-pics-cw-52m-laden-shortall-collection.jpg" data-lightbox="crossref-52m-the-eustace" data-title="52M pictured in New Ross - photo from the Shortall Collection — from Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935"><img src="{static}/images/thumbs/archive/news/2011-events-1-pr-buttons-and-pics-cw-52m-laden-shortall-collection.jpg" alt="52M pictured in New Ross - photo from the Shortall Collection" loading="lazy" /></a><figcaption><a href="{filename}/archive/publications/court-of-inquiry-working-conditions-on-the-canals-lakes-and-rivers-of-irela/index.md">Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/publications/then-b-w-photos-taken-in-the-1900s-cw-raising-of-52m-near-parteen-bridge-limerick-11a.jpg" data-lightbox="crossref-52m-the-eustace" data-title="Raising 52M near Parteen Bridge in Limerick — from Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935"><img src="{static}/images/thumbs/archive/publications/then-b-w-photos-taken-in-the-1900s-cw-raising-of-52m-near-parteen-bridge-limerick-11a.jpg" alt="Raising 52M near Parteen Bridge in Limerick" loading="lazy" /></a><figcaption><a href="{filename}/archive/publications/court-of-inquiry-working-conditions-on-the-canals-lakes-and-rivers-of-irela/index.md">Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/publications/then-b-w-photos-taken-in-the-1900s-cw-raising-of-52m-near-parteen-bridge-after-slippage-occurred-11c.jpg" data-lightbox="crossref-52m-the-eustace" data-title="Raising 52M near Parteen Bridge Limerick.  This photo was taken shortly after a slippage occurred — from Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935"><img src="{static}/images/thumbs/archive/publications/then-b-w-photos-taken-in-the-1900s-cw-raising-of-52m-near-parteen-bridge-after-slippage-occurred-11c.jpg" alt="Raising 52M near Parteen Bridge Limerick.  This photo was taken shortly after a slippage occurred" loading="lazy" /></a><figcaption><a href="{filename}/archive/publications/court-of-inquiry-working-conditions-on-the-canals-lakes-and-rivers-of-irela/index.md">Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/boatmen-s-reunion-graiguenamanagh-may-2011/index.md"><strong>Boatmen&#x27;s Reunion - Graiguenamanagh - May 2011</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-05-13)</span></li>
+<li><span class="cat-tag">Publications &amp; References</span> <a href="{filename}/archive/publications/court-of-inquiry-working-conditions-on-the-canals-lakes-and-rivers-of-irela/index.md"><strong>Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-02-22)</span></li>
+</ul>
+<!-- CROSSREF_END -->

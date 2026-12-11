@@ -27,6 +27,8 @@ Article_ID: 86
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=86&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000950/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=86&Itemid=64
 Alternate_Editions: 2006 Book Draft|/archive/vessels/early-archive-2004-2007/vesselscmcwp347mok/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 45M - GCC Canal Boat - Dublin 1928
 Prev_URL: /archive/vessels/grand-canal-boats/45m/index.html
 Next_Title: 48M - Cluaine Uaine Bheag - GCC Canal Boat - Dublin 1928

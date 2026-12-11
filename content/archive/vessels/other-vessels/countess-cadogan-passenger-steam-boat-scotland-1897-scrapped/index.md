@@ -27,6 +27,8 @@ Article_ID: 218
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=218&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031041702/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=218&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Burscough II (Black Prince) - Leeds & Liverpool Barge - Northwich - 1933
 Prev_URL: /archive/vessels/other-vessels/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html
 Next_Title: Dukers - Northwich - 1948 to 1952

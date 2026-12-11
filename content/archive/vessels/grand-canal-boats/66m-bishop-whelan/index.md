@@ -27,6 +27,8 @@ Article_ID: 93
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=93&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000831/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=93&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 63M - GCC Canal Boat - Dublin 1930
 Prev_URL: /archive/vessels/grand-canal-boats/63m/index.html
 Next_Title: 67M - Seano - GCC Canal Boat - Dublin 1936

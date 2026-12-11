@@ -5,6 +5,7 @@ Slug: archive/vessels/other-vessels/dukers-northwich-1948-to-1952
 Save_as: archive/vessels/other-vessels/dukers-northwich-1948-to-1952/index.html
 URL: archive/vessels/other-vessels/dukers-northwich-1948-to-1952/index.html
 Template: vessel_detail
+Crossref_Count: 2
 Summary: The Battle Creek Toasted Corn Flakes Company, now known as Kellogg’s, was incorporated in the US in 1906. In 1938 the company set up a production plant in...
 Vessel_Category: Other Vessels
 Vessel_Category_Slug: other-vessels
@@ -27,6 +28,8 @@ Article_ID: 246
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=246&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003513/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=246&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Countess Cadogan - Passenger Steam Boat - Scotland 1897 (scrapped)
 Prev_URL: /archive/vessels/other-vessels/countess-cadogan-passenger-steam-boat-scotland-1897-scrapped/index.html
 Next_Title: ESB 1 & ESB 2 - Maintenance Barges - Germany 1924
@@ -92,3 +95,14 @@ EOL 2009
 </div>
 
 [Ship Canal photos Barmere 1](http://shipcanal.photos.me.uk/p60143651.html) [Ship Canal photos Barmere 2](http://shipcanal.photos.me.uk/p60143719.html) Hhere are two photos of Barmere, one of the 'Mere' class dumb barges towed by the Dukers. This was taken at Spike Island Widnes by J Eyres in 1948.
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (2)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Dukers</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-parcastle-and-other-dukers-last-day-of-trade-1974.jpg" data-lightbox="crossref-dukers-northwich-1948-to-1952" data-title="Parcastle and other Dukers on their last day of trading to Kellogs 1974 — from J D McFaul (Parcastle) - Duker - Northwich - 1952"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-parcastle-and-other-dukers-last-day-of-trade-1974.jpg" alt="Parcastle and other Dukers on their last day of trading to Kellogs 1974" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/other-vessels/j-d-mcfaul-parcastle-duker-northwich-1952/index.md">J D McFaul (Parcastle) - Duker - Northwich - 1952</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-parcastle-and-other-dukers-at-frodsham-in-1975.jpg" data-lightbox="crossref-dukers-northwich-1948-to-1952" data-title="Dukers moored up in 1975 — from J D McFaul (Parcastle) - Duker - Northwich - 1952"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-parcastle-and-other-dukers-at-frodsham-in-1975.jpg" alt="Dukers moored up in 1975" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/other-vessels/j-d-mcfaul-parcastle-duker-northwich-1952/index.md">J D McFaul (Parcastle) - Duker - Northwich - 1952</a></figcaption></figure>
+</div>
+<!-- CROSSREF_END -->

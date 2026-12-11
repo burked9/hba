@@ -5,6 +5,7 @@ Slug: archive/vessels/other-vessels/lough-neagh-sand-barges-various
 Save_as: archive/vessels/other-vessels/lough-neagh-sand-barges-various/index.html
 URL: archive/vessels/other-vessels/lough-neagh-sand-barges-various/index.html
 Template: vessel_detail
+Crossref_Count: 2
 Summary: The largest commercial enterprise working on Lough Neagh, which is also the most significant commercial inland waterway activity on the island, is the sand...
 Vessel_Category: Other Vessels
 Vessel_Category_Slug: other-vessels
@@ -27,6 +28,8 @@ Article_ID: 183
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=183&Itemid=64%20
 Wayback_URL: https://web.archive.org/web/20171101045322/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=183&Itemid=64%20
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: J D McFaul (Parcastle) - Duker - Northwich - 1952
 Prev_URL: /archive/vessels/other-vessels/j-d-mcfaul-parcastle-duker-northwich-1952/index.html
 Next_Title: Shannon Princess I - Cruise Boat - Netherlands 1923
@@ -47,3 +50,14 @@ The majority of the barges working on Lough Neagh today are Dutch barges bought 
 The Sand Barge Fleet on Neagh today consists of the Norman and the Bay Shore at Emersons, the Tramp and Fairhead at Lagans, the Libertas and Lennie at Mulhollands, the Delcapo at Walls, the Sandpiper, the Tredagh and the Gylfie at RMC.
 
 Scotts of Toomebridge have the largest purpose-built fleet; six identical barges, 120’6” by 19’3” and all loaded and discharged by pump. They were built to a size to fit the locks on the Lower Bann, Bann-Max, by James W Cook Limited in Wivenhoe, Essex. They are the William James built in 1968, Rams Island and Coney Island in the early 70s, and Sandy Bay, Ballyronan and Toomebridge. Two other barges of this class, the Lough Neagh and the Ballyginniff were blown up with sadly, the loss of three lives, during the 1970s.
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (2)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Lough Neagh</strong>:</p>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/may-2010-updates/index.md"><strong>May 2010 Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-05-03)</span></li>
+<li><span class="cat-tag">Publications &amp; References</span> <a href="{filename}/archive/publications/fine-lines-clear-water-hba-publication/index.md"><strong>Fine Lines - Clear Water - HBA Publication</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-12-02)</span></li>
+</ul>
+<!-- CROSSREF_END -->

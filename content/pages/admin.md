@@ -1,32 +1,49 @@
-Title: Admin Portal & Archival Status
-Date: 2026-12-10
+Title: Admin Portal &amp; Archival Status
+Date: 2026-12-11
 Slug: admin
 Template: page
-Summary: Archival ingestion status, completed milestones, active downloads, and master To-Do list for the Friends of Floating Heritage HBA Archive.
+Summary: Archival ingestion status, QA parity verification, completed Phase 1–4 milestones, and upcoming Master To-Do list for the Friends of Floating Heritage Archive.
 
 ## Completed Phases &amp; Milestones
 
 ### [x] Phase 1: Complete 41 Grand Canal Boats
 - Downloaded all 41 Grand Canal M-Boat articles + Page 2 of `68M` + 143 photographs.
-- Extracted Technical Details tables and narratives into Pelican Markdown and `content/data/vessels_registry.json`.
 
 ### [x] Phase 2: All Other Vessels (52 Vessels across 8 Categories)
-- Downloaded Bye-Trader Boats (9), Royal Canal Floats (4), Steam Boats (10), Wooden Barges &amp; Boats (6), Horse Boats (10), Dutch Barges (3), Other Vessels (9), and Modern Barges (1) + 536 remaining vessel photographs (**679 photos total**).
+- Downloaded Bye-Trader Boats (9), Royal Canal Floats (4), Steam Boats (10), Wooden Barges &amp; Boats (6), Horse Boats (10), Dutch Barges (3), Other Vessels (9), and Modern Barges (1) + 536 photographs (**679 vessel photos total**).
 
 ### [x] Phase 3: Boatyards, Photos &amp; Alternate Era Editions
-- Archived Boatyards, Boatbuilders &amp; Engines (7), Boat Photos (5), 32 early 2004–2007 static HTML pages, and 42 WordPress 2020–2026 vessel/grid pages.
+- Archived Boatyards, Boatbuilders &amp; Engines (7), Boat Photos (5), 32 early 2004–2007 static HTML pages, and 42 WordPress 2020–2026 vessel/grid captures (with 26 raw stubs tucked in the Archival Snapshots sub-drawer).
 
-### [x] 20-Point UX, Design, Data &amp; Repository Overhaul
-- Canal Navy (`#13294b`) header bar &amp; authentic HBA crest logo/favicon; dedicated two-column `vessel_detail.html` with sticky Technical Specifications infobox, Edition Switcher, Prev/Next navigation, Lightbox2 on 130 pages, 457 Pillow 480px thumbnails, Full-Text Search (137 records), Archival Snapshots Sub-Drawer, and SHA-256 HDD-dump ingest pipeline (`scripts/ingest_dump.py`).
+### [x] 20-Point UX, Design &amp; Data Overhaul
+- Canal Navy (`#13294b`) header bar &amp; authentic HBA crest logo/favicon; dedicated two-column `vessel_detail.html` with sticky Technical Specifications infobox, Edition Switcher, Prev/Next links, Lightbox2 zoom, 480px Pillow thumbnails, and SHA-256 HDD-dump ingest pipeline (`scripts/ingest_dump.py`).
 
-### [x] Phase 4 HTML &amp; Standalone Documents Downloaded
-- Downloaded all **400** remaining Joomla articles &amp; continuations (Memories, Publications, Resources, Event Photo Galleries, Latest News), **154** remaining WordPress pages, and all **18 / 18** standalone PDF &amp; Word documents (`content/documents/`) with **0 failures**.
+### [x] Recovered External Website #1: `homepage.eircom.net/~barge76m/`
+- Downloaded all **117 files** (0 failures): Lorna Baker&rsquo;s complete June 2001 history + **97 full-size photos** across 9 Summer 2003 voyage albums.
+- Promoted to our reusable **Rank #1 Full-Width Preserved Skipper Site** template (`/archive/vessels/grand-canal-boats/76m/barge76m-site/`) linked from `76M`&rsquo;s top Vessel Tab Bar with interactive album filter pills.
+
+### [x] To-Do #1 — Full Phase 4 Integration, 1,031 Embedded Photos &amp; Unified Entity Graph
+- Downloaded all **1,031 / 1,031** Wayback-available Phase 4 photographs (`0` failures; `1,006` unique new files organized under `content/images/archive/{photos,news,publications,memories,about}/`, `24` SHA-256 deduplicated against existing vessel photos).
+- Integrated **393 Phase 4 Joomla articles** + **18 standalone PDF/Word documents**:
+  - **Event Photo Galleries:** `72` full-width Lightbox2 galleries
+  - **Crew Memories &amp; Oral Histories:** `29` articles
+  - **Publications &amp; References:** `25` articles (multi-page continuations stitched)
+  - **Technical &amp; Waterways Resources:** `14` articles
+  - **Historical News &amp; Rally Reports (2001–2017):** `253` articles (searchable/year-filterable)
+  - **Archival Documents Library:** `18` PDFs &amp; Word docs (`1935 GCC Court of Inquiry`, `Floating Heritage on the Barrow`, etc.)
+- **QA Parity Audit:** All `393 / 393` articles passed `100%` image-count parity (`rendered_figures + missing_from_wayback == original_html_images`) — downloadable QA checklist at [`phase4_qa_audit.csv`]({static}/data/phase4_qa_audit.csv).
+- **Rank #1 + Rank #2 Unified Cross-Archive Graph:** Indexed **1,896 captioned photographs** (`photos_index.json`) and **548 full-text records** (`search_index.json`); added live **Photographs Tab** in Search; auto-injected **"Also Appears Elsewhere"** cross-references onto **66 / 105** vessels; launched **Explore by Waterway, Builder &amp; Era** discovery hub (`/archive/explore/`).
 
 ---
 
-## Active &amp; Upcoming Master To-Do List
+## Upcoming Master To-Do List
 
-- [ ] **Immediate Priority — `homepage.eircom.net/~barge76m/`:** Download `history.html`, all 9 voyage caption pages, and all **97 full-size photos** via `scripts/08_fetch_barge76m.py`, and integrate directly into the **76M** vessel page.
-- [ ] **To-Do #1 — Phase 4 Photographs (1,030 images) &amp; Site Integration:** Download and SHA-256 deduplicate all 1,030 embedded Phase 4 photographs into organized `content/images/archive/<section>/` folders via `scripts/09_fetch_phase4_images.py`, embed deterministically into Phase 4 Pelican pages + Full-Text Search, and verify 100% image-count parity with a QA audit report.
-- [ ] **To-Do #2 — Third-Party Photo Dump Ingestion:** Match, SHA-256 deduplicate, and upload user-supplied third-party photo dump alongside scraped archival images via `raw_archive/hdd_dump/` and `scripts/ingest_dump.py`.
-- [ ] **To-Do #3 — External Bonus Sites Audit:** Scan all archived HTML/Markdown across the entire repository for external heritage boat websites (e.g. `murrough.org`, other `homepage.eircom.net/~...` pages, club sites), check the Wayback Machine for each one, and archive surviving sites.
+- [ ] **To-Do #2 — Third-Party Photo Dump Ingestion &amp; Holding Vessel Pages:**
+  - Ingest user-supplied photo dump where filenames contain boat names.
+  - Run automatic **fuzzy vessel-name matching** against `vessels_registry.json`, SHA-256 deduplicating against existing images.
+  - Generate a list of newly discovered vessels that now have photographs but no vessel page yet, and **auto-populate Holding Vessel Pages** (`Status: Holding Record — Photo Preserved, History Needed`).
+- [ ] **To-Do #2b — Mine Published Books, Handbooks &amp; Index Pages:**
+  - Extract vessel references, histories, and indexes from user-supplied physical/PDF handbooks and waterways books to flesh out holding vessel pages and enrich existing profiles.
+- [ ] **To-Do #3 — External Bonus Websites Audit (`bargehibernia.net` + Site-Wide Link Scan):**
+  - Re-query Wayback Machine CDX for **`bargehibernia.net`** (*Hibernia* floatel) once Internet Archive exits brief maintenance.
+  - Scan all archived HTML/Markdown across the entire repository for other extinct external boat websites (e.g., `murrough.org`, other `homepage.eircom.net/~...` pages) and check Wayback Machine for each one.

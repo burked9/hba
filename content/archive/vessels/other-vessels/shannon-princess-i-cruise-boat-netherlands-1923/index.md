@@ -27,6 +27,8 @@ Article_ID: 217
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=217&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031041721/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=217&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Lough Neagh - Sand Barges - Various
 Prev_URL: /archive/vessels/other-vessels/lough-neagh-sand-barges-various/index.html
 Next_Title: St Ciaran & St Brendan- Passenger Boats - Colchester 1936 &

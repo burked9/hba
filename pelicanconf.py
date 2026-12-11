@@ -1,4 +1,4 @@
-AUTHOR = 'Heritage Boat Association Archive'
+AUTHOR = 'Friends of Floating Heritage'
 SITENAME = 'Heritage Boat Association Archive'
 SITEURL = ''
 
@@ -18,13 +18,14 @@ TRANSLATION_FEED_ATOM = None
 AUTHOR_FEED_ATOM = None
 AUTHOR_FEED_RSS = None
 
-# Navigation (zero 404 links; News will be added when Phase 4 is imported)
+# Navigation (zero 404 links; full Phase 1-4 + Explore + Search)
 DISPLAY_PAGES_ON_MENU = False
 MENUITEMS = (
     ('Home', '/'),
     ('Vessels', '/archive/vessels/index.html'),
-    ('Search', '/pages/search.html'),
     ('Archive', '/pages/archive.html'),
+    ('Explore', '/archive/explore/index.html'),
+    ('Search', '/pages/search.html'),
     ('About', '/pages/about.html'),
 )
 
@@ -40,4 +41,4 @@ SOCIAL = ()
 DEFAULT_PAGINATION = False
 
 # Static paths
-STATIC_PATHS = ['images', 'audio', 'js', 'data']
+STATIC_PATHS = ['images', 'audio', 'js', 'data', 'documents']

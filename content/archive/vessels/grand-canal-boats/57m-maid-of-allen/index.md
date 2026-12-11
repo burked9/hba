@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/57m-maid-of-allen
 Save_as: archive/vessels/grand-canal-boats/57m-maid-of-allen/index.html
 URL: archive/vessels/grand-canal-boats/57m-maid-of-allen/index.html
 Template: vessel_detail
+Crossref_Count: 1
 Summary: 57M was built for the Grand Canal Company in 1928 and was worked moving general cargo between Dublin, the Shannon and the Barrow for over 32 years. When the...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 79
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=79&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001343/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=79&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 56M - GCC Canal Boat - Dublin 1928
 Prev_URL: /archive/vessels/grand-canal-boats/56m/index.html
 Next_Title: 58M - GCC Canal Boat - Dublin 1929
@@ -47,3 +50,13 @@ While crews continuously swapped between boats, we do know that in 1937 Paddy Co
 <figure class="archive-figure"><a href="{static}/images/vessels/vessels-w-57m-in-2011-1.jpg" data-lightbox="vessel-57m-maid-of-allen" data-title="57M in 2011"><img src="{static}/images/vessels/vessels-w-57m-in-2011-1.jpg" alt="57M in 2011" loading="lazy" /></a><figcaption>57M in 2011</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/vessels-w-57m-in-2011-2.jpg" data-lightbox="vessel-57m-maid-of-allen" data-title=""><img src="{static}/images/vessels/vessels-w-57m-in-2011-2.jpg" alt="" loading="lazy" /></a></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (1)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>57M</strong>:</p>
+<ul class="crossref-list">
+<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/l-erne-visit-2014-week-4/index.md"><strong>L. Erne Visit 2014 - Week 4</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2014-09-01)</span></li>
+</ul>
+<!-- CROSSREF_END -->

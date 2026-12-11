@@ -27,6 +27,8 @@ Article_ID: 499
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=499&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003229/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=499&Itemid=64
 Alternate_Editions: 2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-bona-spes-sailing-tjalk-1908/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 
 Prev_URL: 
 Next_Title: Nieuwe Zorgen - Skutsje Tjalk - Netherlands - 1904

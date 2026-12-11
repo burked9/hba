@@ -28,6 +28,18 @@
             </div>
         </div>
 
+        {% if page.companion_site_url or page.crossref_count %}
+        <div class="vessel-tabs" role="navigation" aria-label="Vessel archive views">
+            <span class="vessel-tab is-active">Overview &amp; History</span>
+            {% if page.companion_site_url %}
+            <a href="{{ SITEURL }}{{ page.companion_site_url }}" class="vessel-tab">{{ page.companion_site_label or 'Preserved External Site' }}</a>
+            {% endif %}
+            {% if page.crossref_count %}
+            <a href="#appears-elsewhere" class="vessel-tab">Appears Elsewhere ({{ page.crossref_count }})</a>
+            {% endif %}
+        </div>
+        {% endif %}
+
         {% if page.alternate_editions %}
         <div class="edition-switcher" role="navigation" aria-label="Archived editions">
             <span class="edition-label">Archived Editions:</span>
@@ -98,7 +110,7 @@
                     <strong>Cite This Archival Record</strong>
                     <button type="button" class="btn-copy" onclick="copyCitation()">Copy Citation</button>
                 </div>
-                <p id="citationText">Heritage Boat Association Archive, "{{ page.title }}" (CMS Record #{{ page.article_id }}, last updated {{ page.modified | strftime('%d %B %Y') if page.modified else page.date | strftime('%d %B %Y') }}), preserved from heritageboatassociation.ie via the Internet Archive.</p>
+                <p id="citationText">Friends of Floating Heritage / HBA Digital Archive, "{{ page.title }}" (CMS Record #{{ page.article_id }}, last updated {{ page.modified | strftime('%d %B %Y') if page.modified else page.date | strftime('%d %B %Y') }}), preserved from heritageboatassociation.ie via the Internet Archive.</p>
             </div>
         </div>
     </div>

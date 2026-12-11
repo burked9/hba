@@ -5,6 +5,7 @@ Slug: archive/vessels/steam-boats/the-rambler
 Save_as: archive/vessels/steam-boats/the-rambler/index.html
 URL: archive/vessels/steam-boats/the-rambler/index.html
 Template: vessel_detail
+Crossref_Count: 26
 Summary: The Rambler on the Liffey May 2010 Nineteenth Century The Rambler was one of five steamers purchased by the Midland Great Western Railway (MGWR) between 1876 and...
 Vessel_Category: Steam Boats
 Vessel_Category_Slug: steam-boats
@@ -27,6 +28,8 @@ Article_ID: 134
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=134&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002602/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=134&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: The Fox - Steam Tug - Drogheda 1865
 Prev_URL: /archive/vessels/steam-boats/the-fox/index.html
 Next_Title: 
@@ -88,3 +91,36 @@ The Rambler in May 2010 on the River Liffey when she led the way through the Flo
 <figure class="archive-figure"><a href="{static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-outside-conference-centre-cn-may-14-2010.jpg" data-lightbox="vessel-the-rambler" data-title="The Rambler outside Conference Centre 2010"><img src="{static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w00-rambler-outside-conference-centre-cn-may-14-2010.jpg" alt="The Rambler outside Conference Centre 2010" loading="lazy" /></a><figcaption>The Rambler outside Conference Centre 2010</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w01-rambler-entering-spencer-lock-cn-may-14-2010.jpg" data-lightbox="vessel-the-rambler" data-title=""><img src="{static}/images/vessels/event-photos-2010-spencer-dock-entry-may-2010-w01-rambler-entering-spencer-lock-cn-may-14-2010.jpg" alt="" loading="lazy" /></a></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (26)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>The Rambler</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/engines-dry-docks-tlc-w-the-rambler-in-howth-feb-2011-by-paul-martin-6.jpg" data-lightbox="crossref-the-rambler" data-title="The Rambler in Howth Feb 2011  photo by Paul Martin — from Dry Docks, Engines &amp; TLC"><img src="{static}/images/thumbs/engines-dry-docks-tlc-w-the-rambler-in-howth-feb-2011-by-paul-martin-6.jpg" alt="The Rambler in Howth Feb 2011  photo by Paul Martin" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/dry-docks-engines-tlc/index.md">Dry Docks, Engines &amp; TLC</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/engines-dry-docks-tlc-w-the-rambler-in-howth-feb-2011-by-paul-martin-7.jpg" data-lightbox="crossref-the-rambler" data-title="The Rambler in Howth Feb 2011 - photo by Paul Martin — from Dry Docks, Engines &amp; TLC"><img src="{static}/images/thumbs/engines-dry-docks-tlc-w-the-rambler-in-howth-feb-2011-by-paul-martin-7.jpg" alt="The Rambler in Howth Feb 2011 - photo by Paul Martin" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/dry-docks-engines-tlc/index.md">Dry Docks, Engines &amp; TLC</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/engines-dry-docks-tlc-w-the-rambler-in-howth-feb-2011-by-paul-martin-8.jpg" data-lightbox="crossref-the-rambler" data-title="The Rambler in Howth Feb 2011 - photo by Paul Martin — from Dry Docks, Engines &amp; TLC"><img src="{static}/images/thumbs/engines-dry-docks-tlc-w-the-rambler-in-howth-feb-2011-by-paul-martin-8.jpg" alt="The Rambler in Howth Feb 2011 - photo by Paul Martin" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/dry-docks-engines-tlc/index.md">Dry Docks, Engines &amp; TLC</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="crossref-the-rambler" data-title="Cms Mambots Content Plugin Jw Sig Showthumb — from The Rambler and The Royal - May - July 2011"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/the-rambler-and-the-royal-may-july-2011/index.md">The Rambler and The Royal - May - July 2011</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/event-photos-2011-the-rambler-and-the-royal-b-the-rambler-and-the-connons-on-the-royal-june-2011.jpg" data-lightbox="crossref-the-rambler" data-title="The Rambler And The Royal B The Rambler And The Connons On The Royal June 2011 — from June 2011 Updates"><img src="{static}/images/thumbs/archive/news/event-photos-2011-the-rambler-and-the-royal-b-the-rambler-and-the-connons-on-the-royal-june-2011.jpg" alt="The Rambler And The Royal B The Rambler And The Connons On The Royal June 2011" loading="lazy" /></a><figcaption><a href="{filename}/archive/news/june-2011-updates/index.md">June 2011 Updates</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/old-barges-regenerated-recent-photos-5-w-rambler-img-7416.jpg" data-lightbox="crossref-the-rambler" data-title="Rambler Img 7416 — from The Rambler - 133 years on - Dublin Feb 2011"><img src="{static}/images/thumbs/archive/news/old-barges-regenerated-recent-photos-5-w-rambler-img-7416.jpg" alt="Rambler Img 7416" loading="lazy" /></a><figcaption><a href="{filename}/archive/news/the-rambler-133-years-on-dublin-feb-2011/index.md">The Rambler - 133 years on - Dublin Feb 2011</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/old-barges-regenerated-recent-photos-5-w-rambler-img-7433.jpg" data-lightbox="crossref-the-rambler" data-title="Rambler Img 7433 — from The Rambler - 133 years on - Dublin Feb 2011"><img src="{static}/images/thumbs/archive/news/old-barges-regenerated-recent-photos-5-w-rambler-img-7433.jpg" alt="Rambler Img 7433" loading="lazy" /></a><figcaption><a href="{filename}/archive/news/the-rambler-133-years-on-dublin-feb-2011/index.md">The Rambler - 133 years on - Dublin Feb 2011</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/old-barges-regenerated-recent-photos-5-w-rambler-img-7434.jpg" data-lightbox="crossref-the-rambler" data-title="Rambler Img 7434 — from The Rambler - 133 years on - Dublin Feb 2011"><img src="{static}/images/thumbs/archive/news/old-barges-regenerated-recent-photos-5-w-rambler-img-7434.jpg" alt="Rambler Img 7434" loading="lazy" /></a><figcaption><a href="{filename}/archive/news/the-rambler-133-years-on-dublin-feb-2011/index.md">The Rambler - 133 years on - Dublin Feb 2011</a></figcaption></figure>
+</div>
+<p><a href="../../../../pages/search.html?q=The%20Rambler&amp;tab=photos" class="btn-secondary">View all 10 photographs of The Rambler across the archive &rarr;</a></p>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/july-2012-updates/index.md"><strong>July 2012 Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2012-07-02)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/shannon-harbour-rally-41/index.md"><strong>Shannon Harbour Rally 41</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2012-06-06)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/the-saffer-i-met/index.md"><strong>The Saffer I met</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2012-01-30)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/end-of-season-start-of-season-december-2011/index.md"><strong>End of Season / Start of Season December 2011</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-12-31)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/nov-2011-updates/index.md"><strong>Nov 2011 - updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-11-04)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/october-2011-updates/index.md"><strong>October 2011 - Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-10-03)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/july-2011-updates/index.md"><strong>July 2011 Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-07-06)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/june-2011-updates/index.md"><strong>June 2011 Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-06-01)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/the-rambler-recreating-her-travels-on-royal-canal-june-2011/index.md"><strong>The Rambler recreating her travels on Royal Canal - June 2011</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-05-30)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/the-rambler-and-the-royal-may-july-2011/index.md"><strong>The Rambler and The Royal - May - July 2011</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-05-23)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/may-2011-updates/index.md"><strong>May 2011 Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-05-02)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/the-rambler-133-years-on-dublin-feb-2011/index.md"><strong>The Rambler - 133 years on - Dublin Feb 2011</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-03-02)</span></li>
+</ul>
+<p><a href="../../../../pages/search.html?q=The%20Rambler">See all 16 articles mentioning The Rambler &rarr;</a></p>
+<!-- CROSSREF_END -->

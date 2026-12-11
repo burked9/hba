@@ -27,6 +27,8 @@ Article_ID: 152
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=152&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171030195540/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=152&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Boat Lines
 Prev_URL: /archive/vessels/boat-photos/boat-lines/index.html
 Next_Title: 

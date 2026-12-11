@@ -5,6 +5,7 @@ Slug: archive/vessels/steam-boats/the-fox
 Save_as: archive/vessels/steam-boats/the-fox/index.html
 URL: archive/vessels/steam-boats/the-fox/index.html
 Template: vessel_detail
+Crossref_Count: 6
 Summary: Passing Fox today, snugly secured alongside in Athlone, it's difficult to believe that she is over 140 years old. Yet she was built in 1865, by Grendons of...
 Vessel_Category: Steam Boats
 Vessel_Category_Slug: steam-boats
@@ -27,6 +28,8 @@ Article_ID: 146
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=146&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002520/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=146&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: The Bat - Steam Tug - Drogheda 1866
 Prev_URL: /archive/vessels/steam-boats/the-bat/index.html
 Next_Title: The Rambler - Steam Yacht - Stony Stratford 1878
@@ -59,3 +62,20 @@ There's not much one can add to that - except to say that if Dinny is looking do
 <div class="single-photo-wrap">
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-fox-chang-sha-74m-athlone-06-rl.jpg" data-lightbox="vessel-the-fox" data-title="The Fox, Chang Sha &amp; 74M Athlone 2006"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-w-fox-chang-sha-74m-athlone-06-rl.jpg" alt="The Fox, Chang Sha &amp; 74M Athlone 2006" loading="lazy" /></a><figcaption>The Fox, Chang Sha &amp; 74M Athlone 2006</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (6)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>The Fox</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-fox-chang-sha-74m-athlone-06-rl.jpg" data-lightbox="crossref-the-fox" data-title="The Fox, Chang Sha &amp; 74M Athlone 2006 — from Chang Sha - Steam Yacht - Scotland 1846"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-fox-chang-sha-74m-athlone-06-rl.jpg" alt="The Fox, Chang Sha &amp; 74M Athlone 2006" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/steam-boats/chang-sha/index.md">Chang Sha - Steam Yacht - Scotland 1846</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-sid-shine-and-teddy-knight-at-sh-hbr-rally-2009-bjg.jpg" data-lightbox="crossref-the-fox" data-title="Guest of Honour Syd Shine of the Fox with Commodore Teddy Knight of 36B Miranda — from Shannon - Athlone, Derg, Shannon Hbr &amp; LDR - Jun/Jul 2009"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-sid-shine-and-teddy-knight-at-sh-hbr-rally-2009-bjg.jpg" alt="Guest of Honour Syd Shine of the Fox with Commodore Teddy Knight of 36B Miranda" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/shannon-athlone-derg-shannon-hbr-ldr-jun-jul-2009/index.md">Shannon - Athlone, Derg, Shannon Hbr &amp; LDR - Jun/Jul 2009</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/foxdepart2016-foxfarewell.jpg" data-lightbox="crossref-the-fox" data-title="Farewell to The Fox — from Fox leaving Athlone - June 2016"><img src="{static}/images/thumbs/archive/news/foxdepart2016-foxfarewell.jpg" alt="Farewell to The Fox" loading="lazy" /></a><figcaption><a href="{filename}/archive/news/fox-leaving-athlone-june-2016/index.md">Fox leaving Athlone - June 2016</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/january-2017-updates/index.md"><strong>January 2017 - Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2017-01-19)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/fox-leaving-athlone-june-2016/index.md"><strong>Fox leaving Athlone - June 2016</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2016-06-08)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/shannon-athlone-derg-shannon-hbr-ldr-jun-jul-2009/index.md"><strong>Shannon - Athlone, Derg, Shannon Hbr &amp; LDR - Jun/Jul 2009</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-06-30)</span></li>
+</ul>
+<!-- CROSSREF_END -->

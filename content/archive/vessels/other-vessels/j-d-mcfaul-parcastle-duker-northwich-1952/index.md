@@ -27,6 +27,8 @@ Article_ID: 360
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=360&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003359/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=360&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Ferry King - Passenger Steam Boat - Gosport 1918
 Prev_URL: /archive/vessels/other-vessels/ferry-king-passenger-steam-boat-gosport-1918/index.html
 Next_Title: Lough Neagh - Sand Barges - Various

@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/79m
 Save_as: archive/vessels/grand-canal-boats/79m/index.html
 URL: archive/vessels/grand-canal-boats/79m/index.html
 Template: vessel_detail
+Crossref_Count: 4
 Summary: 79M was the last boat built for the Grand Canal Company and went into service in 1939. She was built to maximum dimensions for locks on the Grand Canal and measured...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 186
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=186&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000447/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=186&Itemid=64
 Alternate_Editions: 2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-79m-gcc-canal-boat-dublin-1939/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 78M - GCC Canal Boat - Dublin 1939
 Prev_URL: /archive/vessels/grand-canal-boats/78m/index.html
 Next_Title: 
@@ -61,3 +64,18 @@ In the 1980s after the Bord of Works took over the running of the canal, there w
 <div class="single-photo-wrap">
 <figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-68m-37m-79m-in-banagher.jpg" data-lightbox="vessel-79m" data-title="At Banagher Bridge"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-68m-37m-79m-in-banagher.jpg" alt="At Banagher Bridge" loading="lazy" /></a><figcaption>At Banagher Bridge</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (4)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>79M</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-6-w-68m-37m-79m-in-banagher.jpg" data-lightbox="crossref-79m" data-title="68M 37M and 79M at Banagher Bridge in 1950s — from 68M - The Lora Marie - GCC Canal Boat - Dublin 1936"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-6-w-68m-37m-79m-in-banagher.jpg" alt="68M 37M and 79M at Banagher Bridge in 1950s" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/grand-canal-boats/68m-the-lora-marie/index.md">68M - The Lora Marie - GCC Canal Boat - Dublin 1936</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-68m-37m-79m-in-banagher.jpg" data-lightbox="crossref-79m" data-title="37M 68M 79M at Banagher Bridge — from Barges, Boats &amp; Bridges"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-68m-37m-79m-in-banagher.jpg" alt="37M 68M 79M at Banagher Bridge" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-bridges/index.md">Barges, Boats &amp; Bridges</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/surplus-boats-re-floated-update-3/index.md"><strong>Surplus Boats Re-floated (update 3)</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2014-05-21)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/wi-disposal-of-surplus-workboats/index.md"><strong>WI - Disposal of surplus workboats</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-12-12)</span></li>
+</ul>
+<!-- CROSSREF_END -->

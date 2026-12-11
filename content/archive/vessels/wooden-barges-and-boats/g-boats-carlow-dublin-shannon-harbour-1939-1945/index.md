@@ -27,6 +27,8 @@ Article_ID: 124
 Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=124&Itemid=64
 Wayback_URL: https://web.archive.org/web/20120326122723/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=124&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Cirrus - Motor Yacht - Chester 1928
 Prev_URL: /archive/vessels/wooden-barges-and-boats/cirrus-motor-yacht-chester-1928/index.html
 Next_Title: Paloma - Falmouth Quay Punt - Cornwall c1895

@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/51m-carpenters-boat
 Save_as: archive/vessels/grand-canal-boats/51m-carpenters-boat/index.html
 URL: archive/vessels/grand-canal-boats/51m-carpenters-boat/index.html
 Template: vessel_detail
+Crossref_Count: 16
 Summary: 51M was built by Vickers (Ireland) in 1928. It was one of the series of purpose built motorised (M) boats built by the Grand Canal Company (GCC) in the 1920’s and...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 72
 Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=72&Itemid=64
 Wayback_URL: https://web.archive.org/web/20100610090545/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=72&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 50M - Venus - GCC Canal Boat - Dublin 1928
 Prev_URL: /archive/vessels/grand-canal-boats/50m-venus/index.html
 Next_Title: 52M - The Eustace - GCC Canal Boat - Dublin 1928
@@ -81,3 +84,30 @@ In 1994 51M played a starring role in the RTE production of 'Mission Top Secret'
 </div>
 
 Technical Details:
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (16)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>51M</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/event-photos-2010-51m-reenactment-w16-53m-ballycommon-eol-jun-2010.jpg" data-lightbox="crossref-51m-carpenters-boat" data-title="53M at Ballycommon Jun 2010 — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/event-photos-2010-51m-reenactment-w16-53m-ballycommon-eol-jun-2010.jpg" alt="53M at Ballycommon Jun 2010" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="crossref-51m-carpenters-boat" data-title="Cms Mambots Content Plugin Jw Sig Showthumb — from The Leaving of Dublin - reenactment of 51M&#x27;s 1960 journey - May 2010"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/the-leaving-of-dublin-reenactment-of-51m-s-1960-journey-may-2010/index.md">The Leaving of Dublin - reenactment of 51M&#x27;s 1960 journey - May 2010</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2010-w-51m-tullamore-11th-june-pic-1.jpg" data-lightbox="crossref-51m-carpenters-boat" data-title="51M Tullamore 11th June Pic 1 — from The Leaving of Dublin - reenactment of 51M&#x27;s 1960 journey - May 2010"><img src="{static}/images/thumbs/archive/photos/event-photos-2010-w-51m-tullamore-11th-june-pic-1.jpg" alt="51M Tullamore 11th June Pic 1" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/the-leaving-of-dublin-reenactment-of-51m-s-1960-journey-may-2010/index.md">The Leaving of Dublin - reenactment of 51M&#x27;s 1960 journey - May 2010</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/grand-canal-docks-in-dublin-2w-51m-three-angles-aqualegia-grand-canal-basin-mar-2008-1.jpg" data-lightbox="crossref-51m-carpenters-boat" data-title="Grand Canal Docks Inner Basin Mar 2008 — from Dublin - the Grand Canal Docks - 2004 &amp; 2008"><img src="{static}/images/thumbs/archive/photos/grand-canal-docks-in-dublin-2w-51m-three-angles-aqualegia-grand-canal-basin-mar-2008-1.jpg" alt="Grand Canal Docks Inner Basin Mar 2008" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/dublin-the-grand-canal-docks-2004-2008/index.md">Dublin - the Grand Canal Docks - 2004 &amp; 2008</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/old-barges-regenerated-recent-photos-3-w-51m-grand-canal-inner-basin-nov-2008-dscf0790.jpg" data-lightbox="crossref-51m-carpenters-boat" data-title="51M moored outside the WI Visitor Centre Nov 2008 — from Dublin - the Grand Canal Docks - 2004 &amp; 2008"><img src="{static}/images/thumbs/archive/photos/old-barges-regenerated-recent-photos-3-w-51m-grand-canal-inner-basin-nov-2008-dscf0790.jpg" alt="51M moored outside the WI Visitor Centre Nov 2008" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/dublin-the-grand-canal-docks-2004-2008/index.md">Dublin - the Grand Canal Docks - 2004 &amp; 2008</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/old-barges-regenerated-recent-photos-5-w03-51m-reenactment-pm-may-19-2010-1.jpg" data-lightbox="crossref-51m-carpenters-boat" data-title="W03 51M Reenactment Pm May 19 2010 1 — from 51M in Offaly on Grand Canal over holiday weekend"><img src="{static}/images/thumbs/archive/news/old-barges-regenerated-recent-photos-5-w03-51m-reenactment-pm-may-19-2010-1.jpg" alt="W03 51M Reenactment Pm May 19 2010 1" loading="lazy" /></a><figcaption><a href="{filename}/archive/news/51m-in-offaly-on-grand-canal-over-holiday-weekend/index.md">51M in Offaly on Grand Canal over holiday weekend</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-hba-logo.jpg" data-lightbox="crossref-51m-carpenters-boat" data-title="Buttons HBA Logo — from Press Release - 50 Years On - 51M recreates her historic voyage"><img src="{static}/images/thumbs/archive/news/buttons-hba-logo.jpg" alt="Buttons HBA Logo" loading="lazy" /></a><figcaption><a href="{filename}/archive/news/press-release-50-years-on-51m-recreates-her-historic-voyage/index.md">Press Release - 50 Years On - 51M recreates her historic voyage</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Publications &amp; References</span> <a href="{filename}/archive/publications/court-of-inquiry-working-conditions-on-the-canals-lakes-and-rivers-of-irela/index.md"><strong>Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-02-22)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/hba-celebrates-arthur-s-day-in-limerick-sep-2010/index.md"><strong>HBA celebrates Arthur&#x27;s Day in Limerick - Sep 2010</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-09-27)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/press-release-arthur-s-day-68m-completes-historic-voyage-sep-2010/index.md"><strong>Press Release - Arthur&#x27;s Day - 68M completes historic voyage Sep 2010</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-09-17)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/51m-in-offaly-on-grand-canal-over-holiday-weekend/index.md"><strong>51M in Offaly on Grand Canal over holiday weekend</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-06-04)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/jun-2010-updates/index.md"><strong>Jun 2010 - Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-06-03)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/51m-journeys-westward-along-the-grand-canal/index.md"><strong>51M journeys westward along the Grand Canal</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-05-31)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/the-leaving-of-dublin-reenactment-of-51m-s-1960-journey-may-2010/index.md"><strong>The Leaving of Dublin - reenactment of 51M&#x27;s 1960 journey - May 2010</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-05-19)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/press-release-50-years-on-51m-recreates-her-historic-voyage/index.md"><strong>Press Release - 50 Years On - 51M recreates her historic voyage</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-05-17)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/may-2010-updates/index.md"><strong>May 2010 Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-05-03)</span></li>
+</ul>
+<!-- CROSSREF_END -->

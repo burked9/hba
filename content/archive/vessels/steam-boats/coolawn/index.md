@@ -27,6 +27,8 @@ Article_ID: 145
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=145&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002528/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=145&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Chang Sha - Steam Yacht - Scotland 1846
 Prev_URL: /archive/vessels/steam-boats/chang-sha/index.html
 Next_Title: Guinness Liffey Barge - on the Suir - Name Unknown - 1920s

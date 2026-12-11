@@ -5,16 +5,16 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{% block title %}{{ SITENAME }}{% endblock %}</title>
-    <meta name="description" content="{% block meta_description %}Digital preservation archive of the Heritage Boat Association: historic Irish inland waterways vessels, Grand Canal M-Boats, Bye-Traders, Royal Canal Floats, Steamers, and Horse Boats.{% endblock %}" />
+    <meta name="description" content="{% block meta_description %}Digital preservation archive initiated by Friends of Floating Heritage: historic Irish inland waterways vessels, Grand Canal M-Boats, Bye-Traders, Royal Canal Floats, Steamers, Horse Boats, memories, and photo galleries.{% endblock %}" />
     <meta property="og:site_name" content="{{ SITENAME }}" />
     <meta property="og:type" content="{% block og_type %}website{% endblock %}" />
     <meta property="og:title" content="{% block og_title %}{{ SITENAME }}{% endblock %}" />
-    <meta property="og:description" content="{% block og_description %}Digital preservation archive of Ireland's historic inland waterways vessels compiled by the Heritage Boat Association.{% endblock %}" />
+    <meta property="og:description" content="{% block og_description %}Digital preservation archive of Ireland's historic inland waterways vessels, oral histories, and photo collections.{% endblock %}" />
     <meta property="og:image" content="{% block og_image %}{{ SITEURL }}/images/vessels/b-barge-line-up-2003.jpg{% endblock %}" />
 
     <link rel="icon" type="image/jpeg" href="{{ SITEURL }}/theme/images/hba-crest-small.jpg">
     <link rel="apple-touch-icon" href="{{ SITEURL }}/theme/images/hba-crest-small.jpg">
-    <link rel="stylesheet" href="{{ SITEURL }}/theme/css/style.css?v=3" />
+    <link rel="stylesheet" href="{{ SITEURL }}/theme/css/style.css?v=4" />
 
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,12 +29,12 @@
     <!-- Floating Quick Navigation Sidebar (desktop wide screens only) -->
     <nav id="quick-nav" aria-label="Quick sections">
         <a href="{{ SITEURL }}/" title="Home">Ho</a>
-        <a href="{{ SITEURL }}/archive/vessels/index.html" title="All Vessels">Ve</a>
-        <a href="{{ SITEURL }}/archive/vessels/grand-canal-boats/index.html" title="Grand Canal Boats">GC</a>
-        <a href="{{ SITEURL }}/archive/vessels/bye-trader-boats/index.html" title="Bye-Trader Boats">BT</a>
-        <a href="{{ SITEURL }}/archive/vessels/steam-boats/index.html" title="Steam Boats">St</a>
-        <a href="{{ SITEURL }}/pages/search.html" title="Search Archive">Sr</a>
-        <a href="{{ SITEURL }}/archive/snapshots/index.html" title="Archival Snapshots">Sn</a>
+        <a href="{{ SITEURL }}/archive/vessels/index.html" title="Vessels Register">Ve</a>
+        <a href="{{ SITEURL }}/archive/explore/index.html" title="Explore by Place & Builder">Ex</a>
+        <a href="{{ SITEURL }}/archive/photos/index.html" title="Event Photo Galleries">Ph</a>
+        <a href="{{ SITEURL }}/archive/memories/index.html" title="Crew Memories">Me</a>
+        <a href="{{ SITEURL }}/archive/documents/index.html" title="PDF Documents Library">Do</a>
+        <a href="{{ SITEURL }}/pages/search.html" title="Search Archive & Photos">Sr</a>
     </nav>
 
     <!-- Full-Width Canal Navy Header Bar -->
@@ -57,7 +57,7 @@
                     {% for title, link in MENUITEMS %}
                     {% if title == 'Vessels' %}
                     <li class="dropdown">
-                        <a href="{{ SITEURL }}{{ link }}" class="dropbtn">Vessels ▾</a>
+                        <a href="{{ SITEURL }}{{ link }}" class="dropbtn">Vessels &#9662;</a>
                         <div class="dropdown-content">
                             <a href="{{ SITEURL }}/archive/vessels/index.html"><strong>All 11 Categories (105)</strong></a>
                             <div class="dropdown-divider"></div>
@@ -74,6 +74,23 @@
                             <a href="{{ SITEURL }}/archive/vessels/boat-photos/index.html">Boat Photo Galleries (5)</a>
                             <div class="dropdown-divider"></div>
                             <a href="{{ SITEURL }}/archive/snapshots/index.html">Archival Snapshots (2004–2026)</a>
+                        </div>
+                    </li>
+                    {% elif title == 'Archive' %}
+                    <li class="dropdown">
+                        <a href="{{ SITEURL }}{{ link }}" class="dropbtn">Archive &#9662;</a>
+                        <div class="dropdown-content">
+                            <a href="{{ SITEURL }}/pages/archive.html"><strong>Archive Hub</strong></a>
+                            <div class="dropdown-divider"></div>
+                            <a href="{{ SITEURL }}/archive/photos/index.html">Event Photo Galleries (72)</a>
+                            <a href="{{ SITEURL }}/archive/memories/index.html">Crew Memories &amp; Oral Histories (29)</a>
+                            <a href="{{ SITEURL }}/archive/publications/index.html">Publications &amp; References (25)</a>
+                            <a href="{{ SITEURL }}/archive/resources/index.html">Technical Resources (14)</a>
+                            <a href="{{ SITEURL }}/archive/news/index.html">Historical News &amp; Rallies (254)</a>
+                            <a href="{{ SITEURL }}/archive/documents/index.html">Archival Documents Library (18 PDFs)</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="{{ SITEURL }}/archive/explore/index.html">Explore by Waterway, Builder &amp; Era</a>
+                            <a href="{{ SITEURL }}/archive/snapshots/index.html">Earlier Website Snapshots (2004–2026)</a>
                         </div>
                     </li>
                     {% else %}
@@ -93,11 +110,14 @@
     <footer class="site-footer">
         <div class="l-container footer-inner">
             <div>
-                <p class="footer-copy">&copy; 2001–2026 {{ SITENAME }}. Original vessel histories &amp; photography credited to HBA members &amp; contributors.</p>
+                <p class="footer-copy">Initiated by <strong>Friends of Floating Heritage</strong> &middot; Digital preservation archive (2001–2026). Contact <a href="mailto:barge77m@gmail.com">barge77m@gmail.com</a> for removals or submissions.</p>
                 <p class="footer-links">
-                    <a href="{{ SITEURL }}/archive/vessels/index.html">Vessels Register</a> &middot;
-                    <a href="{{ SITEURL }}/pages/search.html">Full-Text Search</a> &middot;
-                    <a href="{{ SITEURL }}/archive/snapshots/index.html">Archival Snapshots</a> &middot;
+                    <a href="{{ SITEURL }}/archive/vessels/index.html">Vessels</a> &middot;
+                    <a href="{{ SITEURL }}/archive/explore/index.html">Explore</a> &middot;
+                    <a href="{{ SITEURL }}/archive/photos/index.html">Photo Galleries</a> &middot;
+                    <a href="{{ SITEURL }}/archive/memories/index.html">Memories</a> &middot;
+                    <a href="{{ SITEURL }}/archive/documents/index.html">Documents</a> &middot;
+                    <a href="{{ SITEURL }}/pages/search.html">Search</a> &middot;
                     <a href="{{ SITEURL }}/pages/about.html">About</a>
                 </p>
             </div>

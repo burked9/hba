@@ -27,6 +27,8 @@ Article_ID: 153
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=153&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171030195239/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=153&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Barges & Boats Regenerated - Before & After Photographs
 Prev_URL: /archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.html
 Next_Title: Boat Lines

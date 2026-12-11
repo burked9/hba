@@ -27,6 +27,8 @@ Article_ID: 198
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=198&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031042109/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=198&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Boatyards & Boatbuilders I - Norfolk & Suffolk Broads
 Prev_URL: /archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-i-norfolk-suffolk-broads/index.html
 Next_Title: Boatyards & Boatbuilders III - Cork, Drogheda, Portadown & Waterford

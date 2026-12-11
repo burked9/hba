@@ -215,94 +215,192 @@ def make_thumbnail(img_rel_path: str, max_width: int = 480) -> str:
     return f"/images/thumbs/{thumb_rel.as_posix()}"
 
 
-def build_barge76m_section() -> tuple[str, int]:
-    """Build the preserved homepage.eircom.net/~barge76m/ history & 9 Summer 2003 photo albums for 76M."""
+def fix_mojibake(text: str) -> str:
+    """Repair occasional UTF-8-decoded-as-latin1 sequences (e.g. 'FÃ¡ilte' -> 'Fáilte')."""
+    if not text:
+        return text
+    if any(tok in text for tok in ("Ã¡", "Ã©", "Ã­", "Ã³", "Ãº", "Ã", "â€", "Â£", "Â©", "Â½", "Â¾", "Â¼")):
+        try:
+            return text.encode("latin-1").decode("utf-8")
+        except Exception:
+            pass
+    return text
+
+
+def build_barge76m_companion(vessel_folder: Path) -> tuple[str, int, list]:
+    """
+    Build:
+      1. A concise restored history + CTA block for the 76M main vessel dossier, AND
+      2. A dedicated full-width Preserved Skipper Website tribute sub-page at
+         content/archive/vessels/grand-canal-boats/76m/barge76m-site/index.md
+         with interactive Album Filter Pills and 97 Lightbox2 photographs.
+    Returns (summary_md_for_76m, photo_total, photo_records_for_index).
+    """
     raw_dir = BASE_DIR / "raw_archive" / "external_sites" / "barge76m"
     img_dir = IMG_VESSELS_DIR / "barge76m"
     if not raw_dir.exists() or not img_dir.exists():
-        return "", 0
+        return "", 0, []
 
     albums = [
-        ("1-flour-delivery", "1. Flour Delivery — Summer 2003"),
-        ("2-battle-bridge", "2. Battle Bridge — Summer 2003"),
-        ("3-trial-bay", "3. Trial Bay — Summer 2003"),
-        ("4-ardoyne-enniskillen", "4. Ardoyne & Enniskillen — Summer 2003"),
-        ("5-general-s-quay", "5. General's Quay — Summer 2003"),
-        ("6-lustybeg", "6. Lustybeg — Summer 2003"),
-        ("7-belleek", "7. Belleek — Summer 2003"),
-        ("8-ditty-erne-yacht-club", "8. Ditty Erne Yacht Club — Summer 2003"),
-        ("9-kerry-achill", "9. Kerry & Achill — Summer 2003"),
+        ("1-flour-delivery", "Flour Delivery", "Flour Delivery — Summer 2003"),
+        ("2-battle-bridge", "Battle Bridge", "Battle Bridge — Summer 2003"),
+        ("3-trial-bay", "Trial Bay", "Trial Bay — Summer 2003"),
+        ("4-ardoyne-enniskillen", "Ardoyne & Enniskillen", "Ardoyne & Enniskillen — Summer 2003"),
+        ("5-general-s-quay", "General's Quay", "General's Quay — Summer 2003"),
+        ("6-lustybeg", "Lustybeg", "Lustybeg — Summer 2003"),
+        ("7-belleek", "Belleek", "Belleek — Summer 2003"),
+        ("8-ditty-erne-yacht-club", "Ditty Erne Yacht Club", "Ditty Erne Yacht Club — Summer 2003"),
+        ("9-kerry-achill", "Kerry & Achill", "Kerry & Achill — Summer 2003"),
     ]
 
     def _num_sort(p: Path):
         m = re.search(r"(\d+)$", p.stem)
         return (int(m.group(1)) if m else 9999, p.name)
 
-    parts = [
-        '<hr id="preserved-barge76m-site" />',
-        '## Preserved External Website: `homepage.eircom.net/~barge76m/` (2001–2004)',
-        '<div class="archival-notice"><strong>Recovered Off-Site Archive:</strong> The original personal website of Barge 76M (<em>"76M\'s Website — Summer 2003 in Pictures"</em>), previously hosted on Eircom\'s now-retired <code>homepage.eircom.net/~barge76m/</code>, was recovered in full from the Internet Archive (2004 &amp; Nov 2024 snapshots) and preserved below — including the complete June 2001 history by <strong>Lorna Baker</strong> and all <strong>97 original photographs</strong>.</div>',
-    ]
+    sub_url = "/archive/vessels/grand-canal-boats/76m/barge76m-site/index.html"
+    photo_records = []
+    marina_rel = "/images/vessels/barge76m/marina-limerick.jpg"
+    marina_thumb = make_thumbnail(marina_rel)
+    if (img_dir / "marina-limerick.jpg").exists():
+        photo_records.append({
+            "thumb": marina_thumb,
+            "full": marina_rel,
+            "caption": "76M at Marina Limerick (homepage.eircom.net/~barge76m/ backdrop, 2003)",
+            "source_title": "76M — Preserved ~barge76m Website (Lorna Baker)",
+            "source_url": sub_url,
+            "section": "Preserved Skipper Site",
+            "album": "Homepage",
+            "year": "2003",
+        })
 
-    photo_total = 0
-    marina = img_dir / "marina-limerick.jpg"
-    if marina.exists():
-        marina_rel = "/images/vessels/barge76m/marina-limerick.jpg"
-        marina_fig = build_lightbox_figure(
-            marina_rel,
-            "76M at Marina Limerick (homepage.eircom.net/~barge76m/ homepage backdrop)",
-            "vessel-76m-barge76m",
-            use_thumb=False,
-        )
-        parts.append(f'<div class="single-photo-wrap">{marina_fig}</div>')
-        photo_total += 1
+    pill_buttons = []
+    all_figs = []
+    album_total = 0
 
-    parts.append("""### Complete 76M History Continuation (Lorna Baker, June 2001)
-
-*The HBA CMS page above truncated the closing paragraphs of Lorna Baker's June 2001 account from `~barge76m/history.html`. The full concluding text and technical note are preserved verbatim below:*
-
-> The Barge was purchased in the early 1980's by the previous owner Captain Jack Bagnall who very carefully converted her over a 14-year period to a beautiful cruising home. Our Family purchased the Barge in 1997 and have travelled as far as Belleek, Killaloe and Edenderry over those years.
->
-> For those technically minded the vital statistics are:
->
-> - **Length:** 60 feet
-> - **Beam:** 13 feet 2 inches
-> - **Depth:** 3 feet 8 inches
-> - **Weight:** 78 tonnes *(per our bathroom scales!)*
-> - **Engine:** 120hp 6 cylinder Ford D series
-> - **Steering:** Internal/hydraulic
->
-> — **Lorna Baker, June 2001**
-
-### Summer 2003 Voyage Photo Albums (96 Photographs)
-
-Click any album below to expand its thumbnail grid, and click any photograph to view full-resolution in Lightbox2:
-""")
-
-    for idx, (folder_slug, album_title) in enumerate(albums):
+    for folder_slug, short_name, full_title in albums:
         a_dir = img_dir / folder_slug
         if not a_dir.exists():
             continue
         imgs = sorted(a_dir.glob("*.jpg"), key=_num_sort)
         if not imgs:
             continue
-        photo_total += len(imgs)
-        figs = []
+        album_total += len(imgs)
+        pill_buttons.append(
+            f'<button type="button" class="album-pill" data-album="{folder_slug}">{html_lib.escape(short_name)} ({len(imgs)})</button>'
+        )
         for i_num, imf in enumerate(imgs, 1):
             rel = f"/images/vessels/barge76m/{folder_slug}/{imf.name}"
-            cap = f"{album_title} — Photo {i_num} of {len(imgs)} ({imf.stem.replace('-', ' ').title()})"
-            figs.append(build_lightbox_figure(rel, cap, f"vessel-76m-{folder_slug}", use_thumb=True))
-        open_attr = " open" if idx == 0 else ""
-        parts.append(
-            f'<details class="archival-drawer" style="margin-bottom: 14px;"{open_attr}>\n'
-            f'  <summary><strong>{html_lib.escape(album_title)}</strong> ({len(imgs)} photographs)</summary>\n'
-            f'  <div class="drawer-body">\n'
-            f'    <div class="photo-gallery-grid">\n'
-            + "\n".join(figs)
-            + '\n    </div>\n  </div>\n</details>'
-        )
+            thumb = make_thumbnail(rel)
+            cap = f"76M — {full_title} (Photo {i_num} of {len(imgs)})"
+            safe_cap = html_lib.escape(cap, quote=True)
+            all_figs.append(
+                f'<figure class="archive-figure" data-album="{folder_slug}">'
+                f'<a href="{{static}}{rel}" data-lightbox="barge76m-gallery" data-title="{safe_cap}">'
+                f'<img src="{{static}}{thumb}" alt="{safe_cap}" loading="lazy" />'
+                f'</a><figcaption><strong>{html_lib.escape(short_name)}</strong> &middot; Photo {i_num}</figcaption></figure>'
+            )
+            photo_records.append({
+                "thumb": thumb,
+                "full": rel,
+                "caption": cap,
+                "source_title": f"76M — ~barge76m ({full_title})",
+                "source_url": f"{sub_url}?album={folder_slug}",
+                "section": "Preserved Skipper Site",
+                "album": short_name,
+                "year": "2003",
+            })
 
-    return "\n\n".join(parts), photo_total
+    # Write dedicated full-width Tribute & Gallery sub-page
+    sub_dir = vessel_folder / "barge76m-site"
+    sub_dir.mkdir(parents=True, exist_ok=True)
+    sub_md = f"""Title: 76M — Preserved Skipper Website (~barge76m, 2001–2004)
+Date: 2003-08-01
+Slug: archive/vessels/grand-canal-boats/76m/barge76m-site
+Save_as: archive/vessels/grand-canal-boats/76m/barge76m-site/index.html
+URL: archive/vessels/grand-canal-boats/76m/barge76m-site/index.html
+Template: page
+Summary: Recovered external website of Grand Canal barge 76M (homepage.eircom.net/~barge76m/), preserving Lorna Baker's June 2001 history and 97 Summer 2003 voyage photographs across 9 Irish waterways albums.
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="{{filename}}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
+  <a href="{{filename}}/archive/vessels/grand-canal-boats/index.md">Grand Canal Boats</a> &rsaquo;
+  <a href="{{filename}}/archive/vessels/grand-canal-boats/76m/index.md">76M</a> &rsaquo;
+  <span>Preserved Site: ~barge76m</span>
+</nav>
+
+<div class="vessel-tabs" role="navigation" aria-label="76M archive views">
+  <a href="{{filename}}/archive/vessels/grand-canal-boats/76m/index.md" class="vessel-tab">&larr; Overview &amp; History</a>
+  <span class="vessel-tab is-active">Preserved Site: ~barge76m ({len(photo_records)} Photos)</span>
+</div>
+
+<div class="tribute-banner">
+  <div class="tribute-banner-text">
+    <span class="pill-navy">Recovered Skipper Website</span>
+    <h2>&ldquo;76M&rsquo;s Website — Summer 2003 in Pictures&rdquo;</h2>
+    <p>Originally published by <strong>Lorna Baker</strong> on Eircom&rsquo;s now-retired <code>homepage.eircom.net/~barge76m/</code> (2001&ndash;2004). Recovered in full from Internet Archive snapshots (Nov 2004 &amp; Nov 2024) as a lasting tribute to 76M and her crew.</p>
+  </div>
+  <figure class="tribute-hero-fig">
+    <a href="{{static}}{marina_rel}" data-lightbox="barge76m-gallery" data-title="76M at Marina Limerick (homepage.eircom.net/~barge76m/ backdrop)">
+      <img src="{{static}}{marina_thumb}" alt="76M at Marina Limerick" />
+    </a>
+    <figcaption>Marina Limerick (original site backdrop)</figcaption>
+  </figure>
+</div>
+
+### 76M&rsquo;s History (Lorna Baker, June 2001)
+
+> The Barge 76M was built for the Grand Canal Company in 1937 at the Ringsend Dockyard Company in Dublin. She is one of the last Barges built in the M series which stopped at 79M. From records available it appears she was half an inch wider than all earlier barges, at 13 feet 2 inches, in an effort to increase cargo space. Subsequently the last 3 Barges were a further inch wider allowing an extra row of Guinness Kegs to be stored.
+>
+> In the early 1940&rsquo;s the Barge was worked by the Cross-Family from Robertstown. Other Bargemen who worked her at that time included Tommy Bowers and Jack Connolly from Derrymullen. Towards the end of her working life she seemed to have spent time on the Barrow in the hands of the Bolger Family from Graiguenamanagh. The crew then included Jim, John, Lawlor and Seamus Bolger. At one point in the tenure of the Bolger&rsquo;s it seemed that the Barge might be passed on to Matt Smullen and his father, but this never happened.
+>
+> The Grand Canal&rsquo;s fate as a transport route was sealed in November 1959 with the announcement from CIE of its withdrawal from trading. It closed to trade on 1 January 1960 and according to Canal Records 76M was the last cargo boat to leave Edenderry Harbour.
+>
+> The Barge was purchased in the early 1980&rsquo;s by the previous owner Captain Jack Bagnall who very carefully converted her over a 14-year period to a beautiful cruising home. Our Family purchased the Barge in 1997 and have travelled as far as Belleek, Killaloe and Edenderry over those years.
+>
+> For those technically minded the vital statistics are: **Length** 60 feet &middot; **Beam** 13 feet 2 inches &middot; **Depth** 3 feet 8 inches &middot; **Weight** 78 tonnes *(per our bathroom scales!)* &middot; **Engine** 120hp 6 cylinder Ford D series &middot; **Steering** Internal/hydraulic.
+>
+> — **Lorna Baker, June 2001**
+
+### Summer 2003 Voyage Photo Albums ({album_total} Photographs)
+
+<div class="album-filter-bar" id="albumFilterBar">
+  <button type="button" class="album-pill is-active" data-album="all">All Albums ({album_total})</button>
+  {"".join(pill_buttons)}
+</div>
+<p class="filter-count" id="albumFilterCount" style="display:inline-block;margin-bottom:18px;">Showing {album_total} of {album_total} photographs</p>
+
+<div class="photo-gallery-grid is-wide-grid" id="companionPhotoGrid">
+{chr(10).join(all_figs)}
+</div>
+
+<script src="{{static}}/js/gallery-filter.js" defer></script>
+"""
+    (sub_dir / "index.md").write_text(sub_md, encoding="utf-8")
+
+    # Concise restored continuation + CTA card for main 76M vessel dossier
+    summary_md = f"""<hr id="preserved-barge76m-site" />
+
+### Restored Continuation from 76M&rsquo;s Website (Lorna Baker, June 2001)
+
+*The original HBA CMS entry above truncated the closing paragraphs of Lorna Baker&rsquo;s June 2001 account on `homepage.eircom.net/~barge76m/history.html`. The full ending is preserved verbatim below:*
+
+> Our Family purchased the Barge in 1997 and have travelled as far as Belleek, Killaloe and Edenderry over those years.
+>
+> For those technically minded the vital statistics are: Length 60 feet, Beam 13 feet 2 inches, Depth 3 feet 8 inches, Weight 78 tonnes *(per our bathroom scales!)*, Engine 120hp 6 cylinder Ford D series, Steering Internal/hydraulic.
+>
+> — **Lorna Baker, June 2001**
+
+<div class="companion-cta-card">
+  <img src="{{static}}{marina_thumb}" alt="76M at Marina Limerick" loading="lazy" />
+  <div class="companion-cta-body">
+    <span class="pill-navy">Preserved Skipper Website &middot; 97 Photographs</span>
+    <h3>Explore 76M&rsquo;s Recovered Website (Summer 2003 in Pictures)</h3>
+    <p>Browse all 9 voyage photo albums recovered from <code>homepage.eircom.net/~barge76m/</code> — Flour Delivery, Battle Bridge, Trial Bay, Ardoyne &amp; Enniskillen, General&rsquo;s Quay, Lustybeg, Belleek, Ditty Erne Yacht Club, and Kerry &amp; Achill.</p>
+    <a href="{{filename}}/archive/vessels/grand-canal-boats/76m/barge76m-site/index.md" class="btn-primary">Open Full-Width Photo Tribute (97 Photos) &rarr;</a>
+  </div>
+</div>"""
+
+    return summary_md, len(photo_records), photo_records
 
 
 def polish_narrative_text(md_text: str) -> str:
@@ -751,10 +849,22 @@ Summary: {summary}
                     "url": e_url,
                 })
 
-    # Pass 3: Parse WordPress 2020-2026 pages (separating substantive pages from raw stubs/duplicates)
+    # Pass 3: Parse WordPress 2020-2026 VESSEL & GRID pages only (separating substantive pages from raw stubs/duplicates)
     wp_out_dir = VESSELS_ARCHIVE_DIR / "wordpress-2020-2026"
+    if wp_out_dir.exists():
+        import shutil
+        shutil.rmtree(wp_out_dir)
     wp_out_dir.mkdir(parents=True, exist_ok=True)
     local_vessel_imgs = sorted(p.name for p in IMG_VESSELS_DIR.glob("*.*"))
+
+    def is_wp_vessel_file(stem: str) -> bool:
+        s = stem.lower()
+        return (
+            s == "vessels"
+            or s.startswith("vessels__")
+            or s.startswith("essential_grid")
+            or s in ("features__vessels", "uk-vessels", "bolinder-engine-and-the-grand-canal-company")
+        )
 
     def match_wp_local_img(src_url: str):
         fname = Path(urllib.parse.unquote(src_url.split("?")[0])).name.lower()
@@ -772,6 +882,8 @@ Summary: {summary}
     wp_by_reg = {}
 
     for wf in sorted(WP_DIR.glob("*.html")):
+        if not is_wp_vessel_file(wf.stem):
+            continue
         soup = BeautifulSoup(wf.read_text(encoding="utf-8", errors="replace"), "html.parser")
         title_tag = soup.find("title")
         wtitle = " ".join(title_tag.get_text().split()) if title_tag else wf.stem
@@ -842,6 +954,7 @@ Summary: {plain_excerpt(w_md, 160)}
 
     # Pass 4: Parse all 105 Canonical Joomla Vessels with Prev/Next, Edition Switcher, Lightbox2 & Thumbs
     all_registry = []
+    vessels_photos_raw = []
     make_thumbnail("/images/vessels/b-barge-line-up-2003.jpg")
     make_thumbnail("/images/vessels/b-72m.jpg")
 
@@ -854,20 +967,29 @@ Summary: {plain_excerpt(w_md, 160)}
         for idx, item in enumerate(items):
             aid = item["article_id"]
             html_file = CMS_ART_DIR / f"item_64_id_{aid}.html"
-            soup = BeautifulSoup(html_file.read_text(encoding="utf-8"), "html.parser")
+            soup = BeautifulSoup(fix_mojibake(html_file.read_text(encoding="utf-8", errors="replace")), "html.parser")
             group_id = f"vessel-{item['slug']}"
             specs, md_body, c_date, m_date, img_info = extract_joomla_article(
                 soup, media_lookup, id_to_url, group_id=group_id, is_photo_gallery=is_photo_cat
             )
             hero_img, hero_caption, gallery = img_info
 
+            # Stitch any multi-page continuations (page2 or limitstart1..N)
+            cont_files = []
             p2_file = CMS_ART_DIR / f"item_64_id_{aid}_page2.html"
             if p2_file.exists():
-                soup2 = BeautifulSoup(p2_file.read_text(encoding="utf-8"), "html.parser")
+                cont_files.append(p2_file)
+            for cf in sorted(CMS_ART_DIR.glob(f"item_64_id_{aid}_limitstart*.html")):
+                if p2_file.exists() and cf.name.endswith("limitstart1.html"):
+                    continue  # already included via page2
+                cont_files.append(cf)
+            for cf in cont_files:
+                soup2 = BeautifulSoup(fix_mojibake(cf.read_text(encoding="utf-8", errors="replace")), "html.parser")
                 _, md_body2, _, _, img_info2 = extract_joomla_article(
                     soup2, media_lookup, id_to_url, group_id=group_id, is_photo_gallery=is_photo_cat
                 )
-                md_body = f"{md_body}\n\n---\n\n{md_body2}"
+                if md_body2.strip():
+                    md_body = f"{md_body}\n\n---\n\n{md_body2}"
                 gallery.extend(img_info2[2])
 
             if not hero_img and gallery:
@@ -912,23 +1034,55 @@ Summary: {plain_excerpt(w_md, 160)}
                             seen_alt_urls.add(wv["url"])
                             alt_editions.append(wv)
 
-            # Enrich 76M with recovered external website homepage.eircom.net/~barge76m/
+            v_dir = cat_folder / item["slug"]
+            v_dir.mkdir(parents=True, exist_ok=True)
+
+            # Rank #1: Dedicated full-width Preserved Skipper Website sub-page for 76M (~barge76m)
             extra_photos = 0
+            companion_site_label = ""
+            companion_site_url = ""
             if reg_num == "76M" and cat_slug == "grand-canal-boats":
-                b76_md, extra_photos = build_barge76m_section()
+                b76_md, extra_photos, b76_photos = build_barge76m_companion(v_dir)
                 if b76_md:
                     md_body = md_body.replace(
                         "76M has a website! - <http://homepage.eircom.net/~barge76m/>",
-                        "76M had a dedicated personal website (`homepage.eircom.net/~barge76m/`) — **[jump to the recovered 2001–2004 history & 97 voyage photographs below ↓](#preserved-barge76m-site)**.",
+                        "76M had a dedicated personal website (`homepage.eircom.net/~barge76m/`) — **[explore the full recovered 2001–2004 site & 97 voyage photographs →]({filename}/archive/vessels/grand-canal-boats/76m/barge76m-site/index.md)**.",
                     )
                     md_body = md_body.replace(
                         "[for more up to date history visit the 76M Website!](http://homepage.eircom.net/~barge76m/)",
-                        "[read the recovered continuation & Summer 2003 photo albums below ↓](#preserved-barge76m-site)",
+                        "[read the recovered continuation below & browse all 97 photos →]({filename}/archive/vessels/grand-canal-boats/76m/barge76m-site/index.md)",
                     )
                     md_body = md_body + "\n\n" + b76_md
-                    alt_editions.append({
-                        "label": "2001–2004 ~barge76m Site (97 Photos)",
-                        "url": "/archive/vessels/grand-canal-boats/76m/index.html#preserved-barge76m-site",
+                    companion_site_label = f"Preserved Site: ~barge76m ({extra_photos} Photos)"
+                    companion_site_url = "/archive/vessels/grand-canal-boats/76m/barge76m-site/index.html"
+                    vessels_photos_raw.extend(b76_photos)
+
+            # Record all vessel photos for the unified Photo & Entity Index
+            seen_v_photos = set()
+            if hero_img:
+                seen_v_photos.add(hero_img)
+                vessels_photos_raw.append({
+                    "thumb": make_thumbnail(hero_img),
+                    "full": hero_img,
+                    "caption": hero_caption or item["title"],
+                    "source_title": item["title"],
+                    "source_url": item["url"],
+                    "section": cinfo["name"],
+                    "album": reg_num,
+                    "year": specs.get("year_built", ""),
+                })
+            for g in gallery:
+                if g["src"] not in seen_v_photos:
+                    seen_v_photos.add(g["src"])
+                    vessels_photos_raw.append({
+                        "thumb": make_thumbnail(g["src"]),
+                        "full": g["src"],
+                        "caption": g["caption"] or f"{item['title']} — {Path(g['src']).stem.replace('-', ' ').title()}",
+                        "source_title": item["title"],
+                        "source_url": item["url"],
+                        "section": cinfo["name"],
+                        "album": reg_num,
+                        "year": specs.get("year_built", ""),
                     })
 
             final_hero = hero_img or "/images/vessels/b-barge-line-up-2003.jpg"
@@ -1028,6 +1182,8 @@ Summary: {plain_excerpt(w_md, 160)}
                 f"Original_URL: {orig_u}",
                 f"Wayback_URL: {wb_public}",
                 f"Alternate_Editions: {editions_meta}",
+                f"Companion_Site_Label: {companion_site_label}",
+                f"Companion_Site_URL: {companion_site_url}",
                 f"Prev_Title: {prev_item['title'] if prev_item else ''}",
                 f"Prev_URL: {prev_item['url'] if prev_item else ''}",
                 f"Next_Title: {next_item['title'] if next_item else ''}",
@@ -1236,9 +1392,10 @@ Summary: Browse all 105 historic vessels, boatyards, and photo collections of Ir
 </div>
 """, encoding="utf-8")
 
-    # Save single-source-of-truth JSON registry & full-text search index
+    # Save single-source-of-truth JSON registry, base search index & vessels photo list
     (DATA_DIR / "vessels_registry.json").write_text(json.dumps(all_registry, indent=2), encoding="utf-8")
     (DATA_DIR / "search_index.json").write_text(json.dumps(search_index, separators=(",", ":")), encoding="utf-8")
+    (DATA_DIR / "vessels_photos_raw.json").write_text(json.dumps(vessels_photos_raw, separators=(",", ":")), encoding="utf-8")
 
     # Generate searchable homepage Roll Call table (`theme/templates/vessels_table.html`)
     table_rows = []

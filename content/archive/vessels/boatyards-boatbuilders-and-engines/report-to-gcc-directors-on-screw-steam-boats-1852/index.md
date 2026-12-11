@@ -27,6 +27,8 @@ Article_ID: 205
 Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=205&Itemid=64
 Wayback_URL: https://web.archive.org/web/20120510122348/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=205&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Bolinder Engine and the Grand Canal Company
 Prev_URL: /archive/vessels/boatyards-boatbuilders-and-engines/bolinder-engine-and-the-grand-canal-company/index.html
 Next_Title: Surviving Working Boats on Irish Inland Waterways - Cool Metal - Clear Water

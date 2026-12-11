@@ -5,6 +5,7 @@ Slug: archive/vessels/other-vessels/burscough-ii-black-prince-leeds-liverpool-ba
 Save_as: archive/vessels/other-vessels/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html
 URL: archive/vessels/other-vessels/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html
 Template: vessel_detail
+Crossref_Count: 2
 Summary: Burscough II on the Bridgewater Canal at Astley Green Colliery in 1972 by Mike Clarke Burscough II, also known in Ireland as ‘The Liverpool’, is a 72 foot Leeds and...
 Vessel_Category: Other Vessels
 Vessel_Category_Slug: other-vessels
@@ -27,6 +28,8 @@ Article_ID: 393
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=393&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003342/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=393&Itemid=64
 Alternate_Editions: 2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 
 Prev_URL: 
 Next_Title: Countess Cadogan - Passenger Steam Boat - Scotland 1897 (scrapped)
@@ -79,3 +82,14 @@ Claymore - Yarwoods 1949, 72ft dumb boat
 <div class="single-photo-wrap">
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-ambush-by-e-paget-tomlinson-1958-at-mill-in-burscough.jpg" data-lightbox="vessel-burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933" data-title="Ambush in 1958 outside the Ainscough Mill in Burscough photo by Edward Paget-Tomlinson"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-ambush-by-e-paget-tomlinson-1958-at-mill-in-burscough.jpg" alt="Ambush in 1958 outside the Ainscough Mill in Burscough photo by Edward Paget-Tomlinson" loading="lazy" /></a><figcaption>Ambush in 1958 outside the Ainscough Mill in Burscough photo by Edward Paget-Tomlinson</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (2)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Burscough II (Black Prince)</strong>:</p>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/mar-2011-updates/index.md"><strong>Mar 2011 - updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-03-02)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/feb-2011-updates/index.md"><strong>Feb 2011 - Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-02-01)</span></li>
+</ul>
+<!-- CROSSREF_END -->

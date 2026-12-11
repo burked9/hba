@@ -5,6 +5,7 @@ Slug: archive/vessels/wooden-barges-and-boats/snocat-shamrock-catamaran-hamble-s
 Save_as: archive/vessels/wooden-barges-and-boats/snocat-shamrock-catamaran-hamble-southampton-1960/index.html
 URL: archive/vessels/wooden-barges-and-boats/snocat-shamrock-catamaran-hamble-southampton-1960/index.html
 Template: vessel_detail
+Crossref_Count: 11
 Summary: Lough Erne 2006 Snocat’s Pedigree Snocat (pronounced snow-cat) was designed by Bill O’Brien who was famous for many ocean going, racing and pleasurecraft,...
 Vessel_Category: Wooden Barges and Boats
 Vessel_Category_Slug: wooden-barges-and-boats
@@ -27,6 +28,8 @@ Article_ID: 418
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=418&Itemid=64%20
 Wayback_URL: https://web.archive.org/web/20171101011028/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=418&Itemid=64%20
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Santa Cristina - Pleasure Yacht - Suffolk Broads 1961
 Prev_URL: /archive/vessels/wooden-barges-and-boats/santa-cristina-pleasure-yacht-suffolk-broads-1961/index.html
 Next_Title: Vicki May - Gentleman's Motor Cruiser - Norfolk Broads 1930
@@ -81,3 +84,25 @@ In the summer 0f 2008 I finally got to bring her down to Limerick and Foynes. Th
 <figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-lough-key.jpg" data-lightbox="vessel-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="Lough Key"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-snocat-lough-key.jpg" alt="Lough Key" loading="lazy" /></a><figcaption>Lough Key</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-2005-monasterevan-bagw.jpg" data-lightbox="vessel-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="Monasterevin"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-snocat-2005-monasterevan-bagw.jpg" alt="Monasterevin" loading="lazy" /></a><figcaption>Monasterevin</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (11)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Snocat</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-34b-dabu-snocat.jpg" data-lightbox="crossref-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="34B Dabu SnoCat — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-34b-dabu-snocat.jpg" alt="34B Dabu SnoCat" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-2005-monasterevan-bagw.jpg" data-lightbox="crossref-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="SnoCat at Monasterevan 2005 — from Barges, Boats &amp; Bridges"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-snocat-2005-monasterevan-bagw.jpg" alt="SnoCat at Monasterevan 2005" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-bridges/index.md">Barges, Boats &amp; Bridges</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-snocat-vicki-may-blackslee-cheekpoint-2005-pm-18.jpg" data-lightbox="crossref-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="SnoCat VickiMay Blackslee Cheekpoint 2005 — from Barges, Boats &amp; Bridges"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-snocat-vicki-may-blackslee-cheekpoint-2005-pm-18.jpg" alt="SnoCat VickiMay Blackslee Cheekpoint 2005" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-bridges/index.md">Barges, Boats &amp; Bridges</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-moonriver-vickimay-dabu-34b-snocat-pm-dscf1621.jpg" data-lightbox="crossref-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="Moon River, Vicki May, Dabu, 31B, Sno Cat on Barrow 2005 — from Boat Lines"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-moonriver-vickimay-dabu-34b-snocat-pm-dscf1621.jpg" alt="Moon River, Vicki May, Dabu, 31B, Sno Cat on Barrow 2005" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/boat-lines/index.md">Boat Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/winter-2009-2010-w-winter-jan-2010-r-ellis-3.jpg" data-lightbox="crossref-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="Snocat at Leinster Mills — from Winter 2009 - 2010"><img src="{static}/images/thumbs/archive/photos/winter-2009-2010-w-winter-jan-2010-r-ellis-3.jpg" alt="Snocat at Leinster Mills" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/winter-2009-2010/index.md">Winter 2009 - 2010</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/shannon-estuary-2008-picture-gallery-7w2-snocat-on-the-abbey-river-limerick-2008-img-0409.jpg" data-lightbox="crossref-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="SnoCat on the Abbey River — from Shannon Estuary - Ardnacrusha to Loop Head - Aug 2008"><img src="{static}/images/thumbs/archive/photos/shannon-estuary-2008-picture-gallery-7w2-snocat-on-the-abbey-river-limerick-2008-img-0409.jpg" alt="SnoCat on the Abbey River" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/shannon-estuary-ardnacrusha-to-loop-head-aug-2008/index.md">Shannon Estuary - Ardnacrusha to Loop Head - Aug 2008</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/shannon-estuary-2008-picture-gallery-18w3-snocat-shannon-estuary-2008-dscf7020.jpg" data-lightbox="crossref-snocat-shamrock-catamaran-hamble-southampton-1960" data-title="SnoCat in Shannon Estuary — from Shannon Estuary - Ardnacrusha to Loop Head - Aug 2008"><img src="{static}/images/thumbs/archive/photos/shannon-estuary-2008-picture-gallery-18w3-snocat-shannon-estuary-2008-dscf7020.jpg" alt="SnoCat in Shannon Estuary" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/shannon-estuary-ardnacrusha-to-loop-head-aug-2008/index.md">Shannon Estuary - Ardnacrusha to Loop Head - Aug 2008</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/apr-2011-updates/index.md"><strong>Apr 2011 - updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-04-03)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/easter-in-eden-edenderry-festival-apr-2010/index.md"><strong>Easter in Eden - Edenderry Festival - Apr 2010</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-04-04)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/winter-2009-2010/index.md"><strong>Winter 2009 - 2010</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-01-06)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/shannon-estuary-ardnacrusha-to-loop-head-aug-2008/index.md"><strong>Shannon Estuary - Ardnacrusha to Loop Head - Aug 2008</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2008-11-06)</span></li>
+</ul>
+<!-- CROSSREF_END -->

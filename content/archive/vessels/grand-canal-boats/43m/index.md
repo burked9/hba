@@ -27,6 +27,8 @@ Article_ID: 88
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=88&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000935/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=88&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 42M - GCC Canal Boat - Dublin 1928
 Prev_URL: /archive/vessels/grand-canal-boats/42m/index.html
 Next_Title: 44M - Sandpiper - GCC Canal Boat - Dublin 1928

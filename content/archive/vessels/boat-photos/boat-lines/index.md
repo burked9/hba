@@ -27,6 +27,8 @@ Article_ID: 151
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=151&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171030195800/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=151&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Barges, Boats & Bridges
 Prev_URL: /archive/vessels/boat-photos/barges-boats-bridges/index.html
 Next_Title: Dry Docks, Engines & TLC

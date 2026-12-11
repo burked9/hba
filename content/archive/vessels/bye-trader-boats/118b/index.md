@@ -5,6 +5,7 @@ Slug: archive/vessels/bye-trader-boats/118b
 Save_as: archive/vessels/bye-trader-boats/118b/index.html
 URL: archive/vessels/bye-trader-boats/118b/index.html
 Template: vessel_detail
+Crossref_Count: 2
 Summary: At work in Waterford harbour during 1950s 118B was the last motor canal boat built by William McMillan of the Ringsend Dockyard Company in 1939. She is of a similar...
 Vessel_Category: Bye-Trader Boats
 Vessel_Category_Slug: bye-trader-boats
@@ -27,6 +28,8 @@ Article_ID: 123
 Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=123&Itemid=64
 Wayback_URL: https://web.archive.org/web/20170516041332/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=123&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 107B - Bye Trader - Dublin 1929
 Prev_URL: /archive/vessels/bye-trader-boats/107b/index.html
 Next_Title: Fox - Bye Trader - Dublin 1937
@@ -51,3 +54,14 @@ The current owner purchased her in 2004 and immediately set about removing the c
 
   
 At Rahan, Co. Offaly, in 2012
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (2)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>118B</strong>:</p>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/hba-events-for-2016/index.md"><strong>HBA Events for 2016</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2016-01-22)</span></li>
+<li><span class="cat-tag">Crew Memories &amp; Oral Histories</span> <a href="{filename}/archive/memories/40th-anniversary-of-the-raising-of-45m/index.md"><strong>40th Anniversary of the Raising of 45M</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2015-11-02)</span></li>
+</ul>
+<!-- CROSSREF_END -->

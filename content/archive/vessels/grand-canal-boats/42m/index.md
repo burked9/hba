@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/42m
 Save_as: archive/vessels/grand-canal-boats/42m/index.html
 URL: archive/vessels/grand-canal-boats/42m/index.html
 Template: vessel_detail
+Crossref_Count: 3
 Summary: 42M was retired when the Canal ceased commercial operations in December 1959 and was sold off at auction by CIE in 1960. It was later bought by Donnacha Kennedy...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 71
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view%20&id=71&Itemid=64
 Wayback_URL: https://web.archive.org/web/20201108110858/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view%20&id=71&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 41M - GCC Canal Boat - Dublin 1927
 Prev_URL: /archive/vessels/grand-canal-boats/41m/index.html
 Next_Title: 43M - GCC Canal Boat - Dublin 1928
@@ -45,3 +48,17 @@ During a long and produtive life as a commerial boat she was crewed by some very
 <div class="single-photo-wrap">
 <figure class="archive-figure"><a href="{static}/images/vessels/buttons-ww-42m-edenderry-harbour.jpg" data-lightbox="vessel-42m" data-title="Edenderry Harbour"><img src="{static}/images/vessels/buttons-ww-42m-edenderry-harbour.jpg" alt="Edenderry Harbour" loading="lazy" /></a><figcaption>Edenderry Harbour</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (3)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>42M</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-42m-oct-05.jpg" data-lightbox="crossref-42m" data-title="42M 2005 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-42m-oct-05.jpg" alt="42M 2005" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Crew Memories &amp; Oral Histories</span> <a href="{filename}/archive/memories/raising-the-45m-updated/index.md"><strong>Raising the 45M (updated)</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2015-01-06)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/the-raising-of-45m-june-1975/index.md"><strong>The raising of 45M - June 1975</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-11-15)</span></li>
+</ul>
+<!-- CROSSREF_END -->

@@ -5,6 +5,7 @@ Slug: archive/vessels/bye-trader-boats/31b-williams-woods
 Save_as: archive/vessels/bye-trader-boats/31b-williams-woods/index.html
 URL: archive/vessels/bye-trader-boats/31b-williams-woods/index.html
 Template: vessel_detail
+Crossref_Count: 25
 Summary: 31B was built in Northern Ireland, circa 1910, for D. E. Williams Ltd. of Tullamore. She was weighed in Killaloe in 1912 and traded on the Grand Canal and River...
 Vessel_Category: Bye-Trader Boats
 Vessel_Category_Slug: bye-trader-boats
@@ -27,6 +28,8 @@ Article_ID: 15
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=15&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002024/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=15&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 4B - Bye Trader - Portadown 1912
 Prev_URL: /archive/vessels/bye-trader-boats/4b/index.html
 Next_Title: 42B - The Snark - Bye Trader - Portadown 1913
@@ -80,3 +83,32 @@ The summer of 2006 was spent on the Erne system while in 2007 the Williams & Woo
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-31b-on-way-to-naas-dec-2009-pm-dscf3895.jpg" data-lightbox="vessel-31b-williams-woods" data-title="31B on way to Naas Dec 2009"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-31b-on-way-to-naas-dec-2009-pm-dscf3895.jpg" alt="31B on way to Naas Dec 2009" loading="lazy" /></a><figcaption>31B on way to Naas Dec 2009</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-31b-williams-woods.jpg" data-lightbox="vessel-31b-williams-woods" data-title="Williams &amp; Woods"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-31b-williams-woods.jpg" alt="Williams &amp; Woods" loading="lazy" /></a><figcaption>Williams &amp; Woods</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (25)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>31B</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-31b-williams-woods-may-2005-bg.jpg" data-lightbox="crossref-31b-williams-woods" data-title="31B Williams &amp; Woods on the Barrow 2005 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-31b-williams-woods-may-2005-bg.jpg" alt="31B Williams &amp; Woods on the Barrow 2005" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-31b-circular-line.jpg" data-lightbox="crossref-31b-williams-woods" data-title="31B on the Circular Line Dublin — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-31b-circular-line.jpg" alt="31B on the Circular Line Dublin" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-31b-2003.jpg" data-lightbox="crossref-31b-williams-woods" data-title="31B in 2003 — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-31b-2003.jpg" alt="31B in 2003" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-68m-tight-bridge-barrow-2005.jpg" data-lightbox="crossref-31b-williams-woods" data-title="31B &amp; 68M on Barrow 2005 — from Barges, Boats &amp; Bridges"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-68m-tight-bridge-barrow-2005.jpg" alt="31B &amp; 68M on Barrow 2005" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-bridges/index.md">Barges, Boats &amp; Bridges</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-recent-photos-w-moonriver-vickimay-dabu-34b-snocat-pm-dscf1621.jpg" data-lightbox="crossref-31b-williams-woods" data-title="Moon River, Vicki May, Dabu, 31B, Sno Cat on Barrow 2005 — from Boat Lines"><img src="{static}/images/thumbs/boats-regenerated-recent-photos-w-moonriver-vickimay-dabu-34b-snocat-pm-dscf1621.jpg" alt="Moon River, Vicki May, Dabu, 31B, Sno Cat on Barrow 2005" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/boat-lines/index.md">Boat Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-31b-williams-woods-barrow-may-2005-bg.jpg" data-lightbox="crossref-31b-williams-woods" data-title="31B Williams &amp; Woods on the Barrow 2005 — from Barrow Lament of 31B - ditty - 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-31b-williams-woods-barrow-may-2005-bg.jpg" alt="31B Williams &amp; Woods on the Barrow 2005" loading="lazy" /></a><figcaption><a href="{filename}/archive/memories/barrow-lament-of-31b-ditty-2005/index.md">Barrow Lament of 31B - ditty - 2005</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/old-barges-regenerated-recent-photos-w-hba-nore-05-pm.jpg" data-lightbox="crossref-31b-williams-woods" data-title="31B followed by Dabu and Vicki May heading up River Nore 2005 — from The Best &#x27;Til Last - Inistioge on River Nore - 2005"><img src="{static}/images/thumbs/archive/news/old-barges-regenerated-recent-photos-w-hba-nore-05-pm.jpg" alt="31B followed by Dabu and Vicki May heading up River Nore 2005" loading="lazy" /></a><figcaption><a href="{filename}/archive/memories/the-best-til-last-inistioge-on-river-nore-2005/index.md">The Best &#x27;Til Last - Inistioge on River Nore - 2005</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/winter-2009-2010-w-31b-through-the-locks-dec-2009-dscf1536.jpg" data-lightbox="crossref-31b-williams-woods" data-title="31B approaching lock on way to Naas Dec 2009 — from Winter 2009 - 2010"><img src="{static}/images/thumbs/archive/photos/winter-2009-2010-w-31b-through-the-locks-dec-2009-dscf1536.jpg" alt="31B approaching lock on way to Naas Dec 2009" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/winter-2009-2010/index.md">Winter 2009 - 2010</a></figcaption></figure>
+</div>
+<p><a href="../../../../pages/search.html?q=31B&amp;tab=photos" class="btn-secondary">View all 16 photographs of 31B across the archive &rarr;</a></p>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/the-saffer-i-met/index.md"><strong>The Saffer I met</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2012-01-30)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/dec-2011-updates/index.md"><strong>Dec 2011 - updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-12-18)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/feb-2011-updates/index.md"><strong>Feb 2011 - Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-02-01)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/winter-2009-2010/index.md"><strong>Winter 2009 - 2010</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-01-06)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/tullamore-float-to-the-fleadh-aug-2009/index.md"><strong>Tullamore - Float to the Fleadh - Aug 2009</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-08-22)</span></li>
+<li><span class="cat-tag">Crew Memories &amp; Oral Histories</span> <a href="{filename}/archive/memories/barrow-lament-of-31b-ditty-2005/index.md"><strong>Barrow Lament of 31B - ditty - 2005</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-02-16)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/lough-erne-ulster-canal-summer-2003/index.md"><strong>Lough Erne &amp; Ulster Canal - Summer 2003</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-02-12)</span></li>
+<li><span class="cat-tag">Crew Memories &amp; Oral Histories</span> <a href="{filename}/archive/memories/hba-and-the-year-of-the-barrow-2007/index.md"><strong>HBA and the Year of the Barrow - 2007</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-02-11)</span></li>
+<li><span class="cat-tag">Crew Memories &amp; Oral Histories</span> <a href="{filename}/archive/memories/bring-us-back-a-parrot-barrow-to-bagenalstown-2005/index.md"><strong>Bring us back a Parrot - Barrow to Bagenalstown - 2005</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-01-21)</span></li>
+</ul>
+<!-- CROSSREF_END -->

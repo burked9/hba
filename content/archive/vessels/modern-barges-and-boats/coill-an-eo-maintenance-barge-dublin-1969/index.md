@@ -27,6 +27,8 @@ Article_ID: 182
 Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=182&Itemid=64
 Wayback_URL: https://web.archive.org/web/20100301143603/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=182&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 
 Prev_URL: 
 Next_Title: 

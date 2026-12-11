@@ -27,6 +27,8 @@ Article_ID: 136
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=136&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002113/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=136&Itemid=64
 Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.html;;2020–2026 WordPress|/archive/vessels/wordpress-2020-2026/essential-grid-float-no-3-royal-canal-late-1800s/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Float No. 1 - Royal Canal - 1890
 Prev_URL: /archive/vessels/royal-canal-floats/float-no-1/index.html
 Next_Title: Float No. 15 and 16 - Royal Canal - late 1800s (remains)

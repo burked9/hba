@@ -5,6 +5,7 @@ Slug: archive/vessels/horse-boats/4e
 Save_as: archive/vessels/horse-boats/4e/index.html
 URL: archive/vessels/horse-boats/4e/index.html
 Template: vessel_detail
+Crossref_Count: 54
 Summary: The Canal Boat which presently carries the number 4E has an interesting and varied history. She started her working life as Horse Boat Number 53 on the Grand Canal...
 Vessel_Category: Horse Boats
 Vessel_Category_Slug: horse-boats
@@ -27,6 +28,8 @@ Article_ID: 125
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=125&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002947/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=125&Itemid=64
 Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vessels4e/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 
 Prev_URL: 
 Next_Title: 34B - Horse Boat - Shannon Harbour 1896
@@ -90,3 +93,36 @@ In August 2011 a longstanding wish came true when 4E travelled the Royal Canal f
 <figure class="archive-figure"><a href="{static}/images/vessels/hba-events-w-hba-jamestown-jul-06-rl-2.jpg" data-lightbox="vessel-4e" data-title="4E Jamestown 2006"><img src="{static}/images/thumbs/hba-events-w-hba-jamestown-jul-06-rl-2.jpg" alt="4E Jamestown 2006" loading="lazy" /></a><figcaption>4E Jamestown 2006</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/4e.jpg" data-lightbox="vessel-4e" data-title="4E"><img src="{static}/images/thumbs/4e.jpg" alt="4E" loading="lazy" /></a><figcaption>4E</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (54)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>4E</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/grand-canal-offaly-kildare-dublin-27w-95b-36m-dabu-4e-edenderry-may-03-bg-02.jpg" data-lightbox="crossref-4e" data-title="95B, 36M and HB2 Dabu Edenderry 2003 — from 95B - Bye Trader - Portadown 1919"><img src="{static}/images/thumbs/grand-canal-offaly-kildare-dublin-27w-95b-36m-dabu-4e-edenderry-may-03-bg-02.jpg" alt="95B, 36M and HB2 Dabu Edenderry 2003" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/bye-trader-boats/95b/index.md">95B - Bye Trader - Portadown 1919</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/grand-canal-offaly-kildare-dublin-34w-95b-ladyjane-4e-daingean-jun-04-bg-06.jpg" data-lightbox="crossref-4e" data-title="95B Lady Jane 4E Daingean 2004 — from 95B - Bye Trader - Portadown 1919"><img src="{static}/images/thumbs/grand-canal-offaly-kildare-dublin-34w-95b-ladyjane-4e-daingean-jun-04-bg-06.jpg" alt="95B Lady Jane 4E Daingean 2004" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/bye-trader-boats/95b/index.md">95B - Bye Trader - Portadown 1919</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-4e-35m-03-ls.jpg" data-lightbox="crossref-4e" data-title="4E &amp; 35M 2003 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-4e-35m-03-ls.jpg" alt="4E &amp; 35M 2003" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-4e-thru-a-lock-barrow-2005.jpg" data-lightbox="crossref-4e" data-title="4E on the Barrow 2005 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-4e-thru-a-lock-barrow-2005.jpg" alt="4E on the Barrow 2005" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/old-barges-regenerated-recent-photos-4-w-4e-68m-35m-dabu-salins-2001.jpg" data-lightbox="crossref-4e" data-title="35M Dabu 68M 4E Sallins 2001 — from Launch of the HBA, Dublin - 2001"><img src="{static}/images/thumbs/archive/news/old-barges-regenerated-recent-photos-4-w-4e-68m-35m-dabu-salins-2001.jpg" alt="35M Dabu 68M 4E Sallins 2001" loading="lazy" /></a><figcaption><a href="{filename}/archive/memories/launch-of-the-hba-dublin-2001/index.md">Launch of the HBA, Dublin - 2001</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/old-barges-regenerated-recent-photos-4-w-dabu-52m-4e-35m-68m-robertstown-2001.jpg" data-lightbox="crossref-4e" data-title="Dabu 52M 35M 68M Robertstown 2001 — from Launch of the HBA, Dublin - 2001"><img src="{static}/images/thumbs/archive/news/old-barges-regenerated-recent-photos-4-w-dabu-52m-4e-35m-68m-robertstown-2001.jpg" alt="Dabu 52M 35M 68M Robertstown 2001" loading="lazy" /></a><figcaption><a href="{filename}/archive/memories/launch-of-the-hba-dublin-2001/index.md">Launch of the HBA, Dublin - 2001</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/ballycommon-2002-images-w-hba-4e-dabu-68m-35m-ballycommon-2001-jt.jpg" data-lightbox="crossref-4e" data-title="4E Dabu 68M &amp; 35M Ballycommon 2001 — from Ballycommon and the Kilbeggan Line of the Grand Canal - 2001 to 2007"><img src="{static}/images/thumbs/archive/news/ballycommon-2002-images-w-hba-4e-dabu-68m-35m-ballycommon-2001-jt.jpg" alt="4E Dabu 68M &amp; 35M Ballycommon 2001" loading="lazy" /></a><figcaption><a href="{filename}/archive/memories/ballycommon-and-the-kilbeggan-line-of-the-grand-canal-2001-to-2007/index.md">Ballycommon and the Kilbeggan Line of the Grand Canal - 2001 to 2007</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/ballycommon-2002-images-w-hba-4e-dabu-68m-35m-ballycommon-2001-jt-2.jpg" data-lightbox="crossref-4e" data-title="4E Dabu 68M &amp; 35M Ballycommon 2001 — from Ballycommon and the Kilbeggan Line of the Grand Canal - 2001 to 2007"><img src="{static}/images/thumbs/archive/news/ballycommon-2002-images-w-hba-4e-dabu-68m-35m-ballycommon-2001-jt-2.jpg" alt="4E Dabu 68M &amp; 35M Ballycommon 2001" loading="lazy" /></a><figcaption><a href="{filename}/archive/memories/ballycommon-and-the-kilbeggan-line-of-the-grand-canal-2001-to-2007/index.md">Ballycommon and the Kilbeggan Line of the Grand Canal - 2001 to 2007</a></figcaption></figure>
+</div>
+<p><a href="../../../../pages/search.html?q=4E&amp;tab=photos" class="btn-secondary">View all 25 photographs of 4E across the archive &rarr;</a></p>
+<ul class="crossref-list">
+<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/l-erne-visit-2014-week-5/index.md"><strong>L. Erne Visit 2014 - Week 5.</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2014-09-01)</span></li>
+<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-grand-finale/index.md"><strong>HBA Royal Canal - Grand Finale</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-04-30)</span></li>
+<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-week-7/index.md"><strong>HBA Royal Canal - Week 7</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-04-29)</span></li>
+<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-week-6/index.md"><strong>HBA Royal Canal - Week 6</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-04-22)</span></li>
+<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-week-5/index.md"><strong>HBA Royal Canal - Week 5</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-04-15)</span></li>
+<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-week-1/index.md"><strong>HBA Royal Canal - Week 1</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-03-13)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/towing-a-horse-boat/index.md"><strong>Towing a Horse Boat</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2012-09-06)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/daingean-heritage-day/index.md"><strong>Daingean Heritage Day</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2012-07-02)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/the-saffer-i-met/index.md"><strong>The Saffer I met</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2012-01-30)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/dec-2011-updates/index.md"><strong>Dec 2011 - updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-12-18)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/royal-canal-celebrations-opening-to-shannon-oct-2010/index.md"><strong>Royal Canal celebrations - opening to Shannon - Oct 2010</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-10-06)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/sep-2010-updates/index.md"><strong>Sep 2010 Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-09-02)</span></li>
+</ul>
+<p><a href="../../../../pages/search.html?q=4E">See all 29 articles mentioning 4E &rarr;</a></p>
+<!-- CROSSREF_END -->

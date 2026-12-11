@@ -27,6 +27,8 @@ Article_ID: 122
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=122&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001844/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=122&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 118B - Bye Trader - Dublin 1939
 Prev_URL: /archive/vessels/bye-trader-boats/118b/index.html
 Next_Title: 

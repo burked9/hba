@@ -5,6 +5,7 @@ Slug: archive/vessels/royal-canal-floats/float-no-1
 Save_as: archive/vessels/royal-canal-floats/float-no-1/index.html
 URL: archive/vessels/royal-canal-floats/float-no-1/index.html
 Template: vessel_detail
+Crossref_Count: 1
 Summary: Prior to our custodianship of the beauty - early 2004 - before: .. 31/12/13: Update ---- Hi again anyone looking here. Am conscious have not done any round up for...
 Vessel_Category: Royal Canal Floats
 Vessel_Category_Slug: royal-canal-floats
@@ -27,6 +28,8 @@ Article_ID: 135
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=135&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002128/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=135&Itemid=64
 Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 
 Prev_URL: 
 Next_Title: Float No. 3 - Royal Canal - late 1800's
@@ -265,3 +268,13 @@ Final review of 2012:
 Stopped updating this 'blog'. Once past 12th lock, kind of private trip for just the boat herself, just this time round. Had a great time bringing her back to her roots. Met fabulous people all along the way. All the communities involved, looked and said 'is that the boat that used to be on the Canal here'. Very humbling. Got a contact for possible portholes, from a floating lightship, and chased it up. Knelt at the altar of the Royal over the few months. Got out onto the Shannon. Went to Jamestown for the huge event. Hung around Lough Key for most of August. Fab weather, company and chilling out. Had to go back to work late Aug for one of us. So headed back down with others, and was on the pancake snack raft coming over Ree - various other reports on that. John and the children eventually got into Tullamore the night before school started. Had to put the immersion on for hours for hot showers galore and washing machine did not know what hit it!
 
 Will be in touch.....
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (1)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Float No. 1</strong>:</p>
+<ul class="crossref-list">
+<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-week-2/index.md"><strong>HBA Royal Canal - Week 2</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-03-13)</span></li>
+</ul>
+<!-- CROSSREF_END -->

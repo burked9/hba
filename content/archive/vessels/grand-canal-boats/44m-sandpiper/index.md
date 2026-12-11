@@ -27,6 +27,8 @@ Article_ID: 87
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=87&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000944/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=87&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 43M - GCC Canal Boat - Dublin 1928
 Prev_URL: /archive/vessels/grand-canal-boats/43m/index.html
 Next_Title: 45M - GCC Canal Boat - Dublin 1928

@@ -5,6 +5,7 @@ Slug: archive/vessels/other-vessels/ferry-king-passenger-steam-boat-gosport-1918
 Save_as: archive/vessels/other-vessels/ferry-king-passenger-steam-boat-gosport-1918/index.html
 URL: archive/vessels/other-vessels/ferry-king-passenger-steam-boat-gosport-1918/index.html
 Template: vessel_detail
+Crossref_Count: 1
 Summary: Ferry King is not a well known name on Irish waters. But if you ask any Waterford person in their mid-forties about the Clonmel Bar on board the Crystal Rose, you...
 Vessel_Category: Other Vessels
 Vessel_Category_Slug: other-vessels
@@ -27,6 +28,8 @@ Article_ID: 338
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=338&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003426/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=338&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: ESB 1 & ESB 2 - Maintenance Barges - Germany 1924
 Prev_URL: /archive/vessels/other-vessels/esb-1-esb-2-maintenance-barges-germany-1924/index.html
 Next_Title: J D McFaul (Parcastle) - Duker - Northwich - 1952
@@ -77,3 +80,13 @@ Old Ship Picture Gallery at [Ferry King 01](http://www.photoship.co.uk/JAlbum%20
 <figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-in-2005-mb.jpg" data-lightbox="vessel-ferry-king-passenger-steam-boat-gosport-1918" data-title="Ferry King in 2005"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-ferry-king-in-2005-mb.jpg" alt="Ferry King in 2005" loading="lazy" /></a><figcaption>Ferry King in 2005</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-ferry-king-floating-in-2006-mb.jpg" data-lightbox="vessel-ferry-king-passenger-steam-boat-gosport-1918" data-title="Ferry King in 2006"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-ferry-king-floating-in-2006-mb.jpg" alt="Ferry King in 2006" loading="lazy" /></a><figcaption>Ferry King in 2006</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (1)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Ferry King</strong>:</p>
+<ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/sep-2010-updates/index.md"><strong>Sep 2010 Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-09-02)</span></li>
+</ul>
+<!-- CROSSREF_END -->

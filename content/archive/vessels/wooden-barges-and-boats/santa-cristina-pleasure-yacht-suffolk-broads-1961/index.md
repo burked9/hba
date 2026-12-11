@@ -5,6 +5,7 @@ Slug: archive/vessels/wooden-barges-and-boats/santa-cristina-pleasure-yacht-suff
 Save_as: archive/vessels/wooden-barges-and-boats/santa-cristina-pleasure-yacht-suffolk-broads-1961/index.html
 URL: archive/vessels/wooden-barges-and-boats/santa-cristina-pleasure-yacht-suffolk-broads-1961/index.html
 Template: vessel_detail
+Crossref_Count: 1
 Summary: Santa Cristina on Lough Ree 2005 In July 1998 we acquired Santa Cristina, a 35.5 foot Broads Cruiser built in 1961 by Leo Robinson on Oulton Broad near Lowestoft....
 Vessel_Category: Wooden Barges and Boats
 Vessel_Category_Slug: wooden-barges-and-boats
@@ -27,6 +28,8 @@ Article_ID: 187
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=187&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002711/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=187&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Paloma - Falmouth Quay Punt - Cornwall c1895
 Prev_URL: /archive/vessels/wooden-barges-and-boats/paloma-falmouth-quay-punt-cornwall-c1895/index.html
 Next_Title: Snocat - Shamrock Catamaran - Hamble, Southampton 1960
@@ -64,3 +67,13 @@ Santa Cristina is now moored in Carrick on Shannon Boat Club contrasting with th
 <div class="single-photo-wrap">
 <figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-santa-cristina-recama-reg-cert-1961.jpg" data-lightbox="vessel-santa-cristina-pleasure-yacht-suffolk-broads-1961" data-title="Certificate of Registry"><img src="{static}/images/vessels/boats-regenerated-old-photos-w-santa-cristina-recama-reg-cert-1961.jpg" alt="Certificate of Registry" loading="lazy" /></a><figcaption>Certificate of Registry</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (1)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Santa Cristina</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/boats-regenerated-old-photos-w-b-w-santa-cristina-recama.jpg" data-lightbox="crossref-santa-cristina-pleasure-yacht-suffolk-broads-1961" data-title="L.A. Robinson Boatyard in the 1960s — from Boatyards &amp; Boatbuilders I - Norfolk &amp; Suffolk Broads"><img src="{static}/images/thumbs/boats-regenerated-old-photos-w-b-w-santa-cristina-recama.jpg" alt="L.A. Robinson Boatyard in the 1960s" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-i-norfolk-suffolk-broads/index.md">Boatyards &amp; Boatbuilders I - Norfolk &amp; Suffolk Broads</a></figcaption></figure>
+</div>
+<!-- CROSSREF_END -->

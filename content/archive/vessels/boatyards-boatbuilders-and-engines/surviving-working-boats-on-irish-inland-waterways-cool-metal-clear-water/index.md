@@ -27,6 +27,8 @@ Article_ID: 112
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=112&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031042150/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=112&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Report to GCC Directors on Screw Steam Boats - 1852
 Prev_URL: /archive/vessels/boatyards-boatbuilders-and-engines/report-to-gcc-directors-on-screw-steam-boats-1852/index.html
 Next_Title: 

@@ -27,6 +27,8 @@ Article_ID: 148
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=148&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002505/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=148&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Little Knocknagow - Steam Tug - Lanarkshire c1890
 Prev_URL: /archive/vessels/steam-boats/little-knocknagow/index.html
 Next_Title: The Bat - Steam Tug - Drogheda 1866

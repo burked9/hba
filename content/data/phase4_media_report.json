@@ -1,0 +1,107 @@
+{
+  "total_phase4_articles_scanned": 405,
+  "downloaded_new_unique": 1,
+  "deduplicated_against_existing": 0,
+  "skipped_already_on_disk": 0,
+  "failed_count": 0,
+  "missing_from_wayback_cdx_count": 32,
+  "failed": [],
+  "missing_from_wayback_cdx": {
+    "/images/iwai-circle-logo-150h.jpg": [
+      "item_35_id_225.html"
+    ],
+    "/images/hba-150h.jpg": [
+      "item_35_id_225.html"
+    ],
+    "/images/iws2009.jpg": [
+      "item_35_id_225.html"
+    ],
+    "/images/cooley-150h.jpg": [
+      "item_35_id_225.html"
+    ],
+    "/cms/mambots/editors/fckeditor/editor/filemanager/browser/default/browser.html": [
+      "item_35_id_501.html"
+    ],
+    "/hiwb/boatgallery/barges/neptune2004trentlock-1.jpg": [
+      "item_35_id_554.html"
+    ],
+    "/cms/images/basin/heritageday.jpg": [
+      "item_35_id_690.html"
+    ],
+    "/cms/images/stories/andym.jpg": [
+      "item_35_id_694.html"
+    ],
+    "/cms/images/stories/fp17-barrow2025/c20.jpg": [
+      "item_35_id_699.html"
+    ],
+    "/notessa/repository/7273854012058250882/1127/2078335414745667.jpg": [
+      "item_42_id_209.html"
+    ],
+    "/images/3761/5181/75112/guidelines_for_taking_image.jpg": [
+      "item_42_id_209.html"
+    ],
+    "/cms/images/stories/display/sportsgear.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/d1000008.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/canoebridge.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/d1000009.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/d1000011.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/d1000007.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/d1000005.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/newrugbygear.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/boys.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/engine.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/harbour.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/d1000001.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/d1000002.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/bridgeview.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/d1000006.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/d1000015.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/d1000051.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/d1000014.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/stories/display/d1000010.jpg": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/calsmall.png": [
+      "item_43_id_50.html"
+    ],
+    "/cms/images/banners/banner9.jpg": [
+      "item_43_id_50.html"
+    ]
+  }
+}

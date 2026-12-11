@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/63m
 Save_as: archive/vessels/grand-canal-boats/63m/index.html
 URL: archive/vessels/grand-canal-boats/63m/index.html
 Template: vessel_detail
+Crossref_Count: 1
 Summary: She was built for the Grand Canal Company and operated as a trading boat on the Canal, Shannon and the Barrow until the CIE closed up operations in 1959. In the...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 92
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=92&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000838/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=92&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 62M - GCC Canal Boat - Dublin 1929
 Prev_URL: /archive/vessels/grand-canal-boats/62m/index.html
 Next_Title: 66M - Bishop Whelan - GCC Canal Boat - Dublin 1936
@@ -41,3 +44,13 @@ In 1990 Ken sold her on to Derg Line cruisers in Killaloe where she was used in 
 **Crew included -**
 
 Christy"Nigger" Cross was Skipper on her at one stage with Jack "Flinter" Bagnell as deckman and "Banagher" Jack was engineman. Joe Connolly from Shannon Harbour was engineman on her for a short while also. In 1947 Tom Maloney and Sam Cox.
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (1)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>63M</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-62m-esb-being-raised-by-63m-1986-cnv00002.jpg" data-lightbox="crossref-63m" data-title="62M being raised by 63M in 1986 — from 62M - GCC Canal Boat - Dublin 1929"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-62m-esb-being-raised-by-63m-1986-cnv00002.jpg" alt="62M being raised by 63M in 1986" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/grand-canal-boats/62m/index.md">62M - GCC Canal Boat - Dublin 1929</a></figcaption></figure>
+</div>
+<!-- CROSSREF_END -->

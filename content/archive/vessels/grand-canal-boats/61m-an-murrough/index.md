@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/61m-an-murrough
 Save_as: archive/vessels/grand-canal-boats/61m-an-murrough/index.html
 URL: archive/vessels/grand-canal-boats/61m-an-murrough/index.html
 Template: vessel_detail
+Crossref_Count: 3
 Summary: William Macmillan of the Ringsend Dockyard Company built the 61M in 1929. She was then delivered to Killaloe by Harry Moran to be measured and weighed by Dennis...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 13
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=13&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001650/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=13&Itemid=64
 Alternate_Editions: Spring 2007 Draft|/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw61manmurrough/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 60M - Eureka - GCC Canal Boat - Dublin 1929
 Prev_URL: /archive/vessels/grand-canal-boats/60m-eureka/index.html
 Next_Title: 62M - GCC Canal Boat - Dublin 1929
@@ -108,3 +111,15 @@ An Murrough’s Home Port is Salmon Harbour situated in Dromineer Bay and since 
 <figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-61m-64m-athlone-wool-mills-working-scan100003.jpg" data-lightbox="vessel-61m-an-murrough" data-title="61M &amp; 64M with a load for the Athlone Woollen Mills"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-61m-64m-athlone-wool-mills-working-scan100003.jpg" alt="61M &amp; 64M with a load for the Athlone Woollen Mills" loading="lazy" /></a><figcaption>61M &amp; 64M with a load for the Athlone Woollen Mills</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-61-m-approaching-lady-c-bridge-2005-jl.jpg" data-lightbox="vessel-61m-an-murrough" data-title="61M approaching Lady Craigavon Bridge 2006"><img src="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-61-m-approaching-lady-c-bridge-2005-jl.jpg" alt="61M approaching Lady Craigavon Bridge 2006" loading="lazy" /></a><figcaption>61M approaching Lady Craigavon Bridge 2006</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (3)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>61M</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-61m-64m-with-load-for-athlone-wool-mills10003.jpg" data-lightbox="crossref-61m-an-murrough" data-title="61M and 64M Athlone — from Boatyards &amp; Boatbuilders II - Dublin"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-61m-64m-with-load-for-athlone-wool-mills10003.jpg" alt="61M and 64M Athlone" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boatyards-boatbuilders-and-engines/boatyards-boatbuilders-ii-dublin/index.md">Boatyards &amp; Boatbuilders II - Dublin</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-61m-scan10001.jpg" data-lightbox="crossref-61m-an-murrough" data-title="61M — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-61m-scan10001.jpg" alt="61M" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-61-m-approaching-lady-c-bridge-2005-jl.jpg" data-lightbox="crossref-61m-an-murrough" data-title="61M approaching Lady C Bridge 2005 — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-61-m-approaching-lady-c-bridge-2005-jl.jpg" alt="61M approaching Lady C Bridge 2005" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+</div>
+<!-- CROSSREF_END -->

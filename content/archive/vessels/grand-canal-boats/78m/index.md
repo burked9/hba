@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/78m
 Save_as: archive/vessels/grand-canal-boats/78m/index.html
 URL: archive/vessels/grand-canal-boats/78m/index.html
 Template: vessel_detail
+Crossref_Count: 1
 Summary: 78M in Graiguenamanagh 78M was built as part of the Grand Canal Company's new motorised fleet in 1939 by Ringsend Dockyard Company. Ringsend boats were fondly...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 74
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=74&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001411/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=74&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 77M - GCC Canal Boat - Dublin 1937
 Prev_URL: /archive/vessels/grand-canal-boats/77m/index.html
 Next_Title: 79M - GCC Canal Boat - Dublin 1939
@@ -56,3 +59,13 @@ Paddy brought 78M to Graiguenamanagh where he has kept the original Bolinder and
 <figure class="archive-figure"><a href="{static}/images/vessels/clare-library-collection-w-tommy-lawlor-w-barge-1950s-khc-cl-00004593-1.jpg" data-lightbox="vessel-78m" data-title="Tommy Lawlor 1950s from Clare Library Collection"><img src="{static}/images/vessels/clare-library-collection-w-tommy-lawlor-w-barge-1950s-khc-cl-00004593-1.jpg" alt="Tommy Lawlor 1950s from Clare Library Collection" loading="lazy" /></a><figcaption>Tommy Lawlor 1950s from Clare Library Collection</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/clare-library-collection-w-tommy-lawlor-friend-w-barge-1950s-khc-cl-00004594.jpg" data-lightbox="vessel-78m" data-title="Tommy Lawlor &amp; Another 1950s from Clare Library Collection"><img src="{static}/images/vessels/clare-library-collection-w-tommy-lawlor-friend-w-barge-1950s-khc-cl-00004594.jpg" alt="Tommy Lawlor &amp; Another 1950s from Clare Library Collection" loading="lazy" /></a><figcaption>Tommy Lawlor &amp; Another 1950s from Clare Library Collection</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (1)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>78M</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg" data-lightbox="crossref-78m" data-title="78M Graiguenamanagh 2006 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg" alt="78M Graiguenamanagh 2006" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+</div>
+<!-- CROSSREF_END -->

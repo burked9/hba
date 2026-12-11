@@ -5,6 +5,7 @@ Slug: archive/vessels/grand-canal-boats/36m
 Save_as: archive/vessels/grand-canal-boats/36m/index.html
 URL: archive/vessels/grand-canal-boats/36m/index.html
 Template: vessel_detail
+Crossref_Count: 6
 Summary: 36M was built in 1927 at Ringsend Dockyard Company for the Grand Canal Company. Her Engine was a Bolinder like many others and she plied the Grand Canal and river...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -27,6 +28,8 @@ Article_ID: 101
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=101&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031000616/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=101&Itemid=64
 Alternate_Editions: 
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: 35M - GCC Canal Boat - Dublin 1926
 Prev_URL: /archive/vessels/grand-canal-boats/35m/index.html
 Next_Title: 39M - Caoife - GCC Canal Boat - Dublin 1927
@@ -56,3 +59,20 @@ In 1947 Paddy Connolly (Martin's brother) was in the St. James and he swapped on
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-36m-dublin-1980-taken-by-mike-clarke.jpg" data-lightbox="vessel-36m" data-title="36M in Dublin 1980 photo taken by Mike Clarke"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-36m-dublin-1980-taken-by-mike-clarke.jpg" alt="36M in Dublin 1980 photo taken by Mike Clarke" loading="lazy" /></a><figcaption>36M in Dublin 1980 photo taken by Mike Clarke</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-36m-1981-vicarstown.jpg" data-lightbox="vessel-36m" data-title="36M in Vicarstown on the Barrow Line of the Grand Canal in 1981"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-36m-1981-vicarstown.jpg" alt="36M in Vicarstown on the Barrow Line of the Grand Canal in 1981" loading="lazy" /></a><figcaption>36M in Vicarstown on the Barrow Line of the Grand Canal in 1981</figcaption></figure>
 </div>
+
+
+<!-- CROSSREF_START -->
+<hr id="appears-elsewhere" />
+### Also Appears Elsewhere in the Archive (6)
+<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>36M</strong>:</p>
+<div class="photo-gallery-grid">
+<figure class="archive-figure"><a href="{static}/images/vessels/grand-canal-offaly-kildare-dublin-27w-95b-36m-dabu-4e-edenderry-may-03-bg-02.jpg" data-lightbox="crossref-36m" data-title="95B, 36M and HB2 Dabu Edenderry 2003 — from 95B - Bye Trader - Portadown 1919"><img src="{static}/images/thumbs/grand-canal-offaly-kildare-dublin-27w-95b-36m-dabu-4e-edenderry-may-03-bg-02.jpg" alt="95B, 36M and HB2 Dabu Edenderry 2003" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/bye-trader-boats/95b/index.md">95B - Bye Trader - Portadown 1919</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-36m-jun-03.jpg" data-lightbox="crossref-36m" data-title="36M Grand Canal 2003 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-36m-jun-03.jpg" alt="36M Grand Canal 2003" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-36m-1957-courtesy-of-through-the-locks.jpg" data-lightbox="crossref-36m" data-title="36M in 1957 — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-36m-1957-courtesy-of-through-the-locks.jpg" alt="36M in 1957" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/grand-canal-offaly-kildare-dublin-26w-36m-edenderry-may-03-bg-04.jpg" data-lightbox="crossref-36m" data-title="36M moored in Edenderry 2003 — from Grand Canal - Offaly, Kildare &amp; Dublin - 2001 to 2004"><img src="{static}/images/thumbs/archive/photos/grand-canal-offaly-kildare-dublin-26w-36m-edenderry-may-03-bg-04.jpg" alt="36M moored in Edenderry 2003" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/grand-canal-offaly-kildare-dublin-2001-to-2004/index.md">Grand Canal - Offaly, Kildare &amp; Dublin - 2001 to 2004</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/grand-canal-docks-in-dublin-w-o-36m-siobhan-john-celebrating-opening-of-moorings-gb-2004.jpg" data-lightbox="crossref-36m" data-title="36M Crew celebraing the opening of the Moorings GCD 2004 — from Dublin - the Grand Canal Docks - 2004 &amp; 2008"><img src="{static}/images/thumbs/archive/photos/grand-canal-docks-in-dublin-w-o-36m-siobhan-john-celebrating-opening-of-moorings-gb-2004.jpg" alt="36M Crew celebraing the opening of the Moorings GCD 2004" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/dublin-the-grand-canal-docks-2004-2008/index.md">Dublin - the Grand Canal Docks - 2004 &amp; 2008</a></figcaption></figure>
+</div>
+<ul class="crossref-list">
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/grand-canal-offaly-kildare-dublin-2001-to-2004/index.md"><strong>Grand Canal - Offaly, Kildare &amp; Dublin - 2001 to 2004</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2008-12-19)</span></li>
+</ul>
+<!-- CROSSREF_END -->

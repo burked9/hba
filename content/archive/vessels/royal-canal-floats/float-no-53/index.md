@@ -27,6 +27,8 @@ Article_ID: 133
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=133&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031002323/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=133&Itemid=64
 Alternate_Editions: 2004 Static Edition|/archive/vessels/early-archive-2004-2007/vesselsfloatnumberonercc/index.html
+Companion_Site_Label: 
+Companion_Site_URL: 
 Prev_Title: Float No. 15 and 16 - Royal Canal - late 1800s (remains)
 Prev_URL: /archive/vessels/royal-canal-floats/float-no-15-and-16/index.html
 Next_Title: 
