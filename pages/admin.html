@@ -5,11 +5,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Admin Portal & Archival Status — Heritage Boat Association Archive</title>
-    <meta name="description" content="Archival ingestion status, completed UX/data milestones, and remaining Phase 4 scraping tasks for the HBA Archive." />
+    <meta name="description" content="Archival ingestion status, completed milestones, active downloads, and master To-Do list for the Friends of Floating Heritage HBA Archive." />
     <meta property="og:site_name" content="Heritage Boat Association Archive" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Admin Portal & Archival Status — Heritage Boat Association Archive" />
-    <meta property="og:description" content="Archival ingestion status, completed UX/data milestones, and remaining Phase 4 scraping tasks for the HBA Archive." />
+    <meta property="og:description" content="Archival ingestion status, completed milestones, active downloads, and master To-Do list for the Friends of Floating Heritage HBA Archive." />
     <meta property="og:image" content="https://burked9.github.io/hba/images/vessels/b-barge-line-up-2003.jpg" />
 
     <link rel="icon" type="image/jpeg" href="https://burked9.github.io/hba/theme/images/hba-crest-small.jpg">
@@ -93,34 +93,32 @@
             <h2>Completed Phases &amp; Milestones</h2>
 <h3>[x] Phase 1: Complete 41 Grand Canal Boats</h3>
 <ul>
-<li>Downloaded all 41 Grand Canal M-Boat articles + Page 2 of <code>68M</code>.</li>
-<li>Downloaded all 143 unique photographs from the Wayback Machine.</li>
+<li>Downloaded all 41 Grand Canal M-Boat articles + Page 2 of <code>68M</code> + 143 photographs.</li>
 <li>Extracted Technical Details tables and narratives into Pelican Markdown and <code>content/data/vessels_registry.json</code>.</li>
 </ul>
 <h3>[x] Phase 2: All Other Vessels (52 Vessels across 8 Categories)</h3>
 <ul>
-<li>Downloaded Bye-Trader Boats (9), Royal Canal Floats (4), Steam Boats (10), Wooden Barges &amp; Boats (6), Horse Boats (10), Dutch Barges (3), Other Vessels (9), and Modern Barges (1).</li>
-<li>Downloaded all 536 remaining vessel &amp; static era images (<strong>679 full-resolution archival images total</strong>).</li>
+<li>Downloaded Bye-Trader Boats (9), Royal Canal Floats (4), Steam Boats (10), Wooden Barges &amp; Boats (6), Horse Boats (10), Dutch Barges (3), Other Vessels (9), and Modern Barges (1) + 536 remaining vessel photographs (<strong>679 photos total</strong>).</li>
 </ul>
 <h3>[x] Phase 3: Boatyards, Photos &amp; Alternate Era Editions</h3>
 <ul>
-<li>Archived Boatyards, Boatbuilders &amp; Engines (7) and Boat Photos (5).</li>
-<li>Archived all 77 static HTML pages from the 2004–2007 era (<code>raw_archive/static_2004_2007/</code>) and converted 32 early vessel pages with cross-links to the canonical vessel profiles.</li>
-<li>Archived all 42 WordPress vessel &amp; regional overview pages from the 2020–2026 era.</li>
+<li>Archived Boatyards, Boatbuilders &amp; Engines (7), Boat Photos (5), 32 early 2004–2007 static HTML pages, and 42 WordPress 2020–2026 vessel/grid pages.</li>
 </ul>
-<h3>[x] UX, Design, Data &amp; Repository Overhaul (20-Point Upgrade)</h3>
+<h3>[x] 20-Point UX, Design, Data &amp; Repository Overhaul</h3>
 <ul>
-<li><strong>Canal Navy Header &amp; Authentic HBA Crest</strong> (<code>#13294b</code> header bar, embroidered crest logo &amp; favicon, crisp white &amp; cool-slate surfaces, zero broken nav links, responsive mobile hamburger drawer).</li>
-<li><strong>Dedicated Two-Column Vessel Template (<code>vessel_detail.html</code>)</strong> with sticky Technical Specifications infobox, top Edition Switcher pills, Prev/Next vessel links, one-click Copy Citation box, and full-width Lightbox2 gallery mode for Boat Photos.</li>
-<li><strong>Full-Text Search &amp; Instant Table Filters</strong> powered by <code>content/data/search_index.json</code> (137 indexed records) + filterable Master Roll Call on homepage and category pages.</li>
-<li><strong>Natural Hull-Number Sorting</strong> (<code>31M, 32E, 34M… 79M</code>, <code>4B, 31B, 34B… 107B</code>), <strong>457 Pillow 480px Web Thumbnails</strong>, <strong>Prose Spec Extraction</strong> (raising engine coverage to 78%, construction to 68%, year built to 84%), and <strong>Archival Snapshots Sub-Drawer</strong> separating 26 raw WordPress stubs into a collapsible drawer.</li>
-<li><strong>HDD-Dump Readiness:</strong> Consolidated <code>content/data/</code>, archived legacy scripts in <code>scripts/legacy/</code>, added <code>scripts/ingest_dump.py</code> (SHA-256 deduplicator) and <code>raw_archive/hdd_dump/</code> staging area.</li>
+<li>Canal Navy (<code>#13294b</code>) header bar &amp; authentic HBA crest logo/favicon; dedicated two-column <code>vessel_detail.html</code> with sticky Technical Specifications infobox, Edition Switcher, Prev/Next navigation, Lightbox2 on 130 pages, 457 Pillow 480px thumbnails, Full-Text Search (137 records), Archival Snapshots Sub-Drawer, and SHA-256 HDD-dump ingest pipeline (<code>scripts/ingest_dump.py</code>).</li>
+</ul>
+<h3>[x] Phase 4 HTML &amp; Standalone Documents Downloaded</h3>
+<ul>
+<li>Downloaded all <strong>400</strong> remaining Joomla articles &amp; continuations (Memories, Publications, Resources, Event Photo Galleries, Latest News), <strong>154</strong> remaining WordPress pages, and all <strong>18 / 18</strong> standalone PDF &amp; Word documents (<code>content/documents/</code>) with <strong>0 failures</strong>.</li>
 </ul>
 <hr>
-<h2>Remaining Work</h2>
-<h3>[ ] Phase 4: Remaining Website Sections &amp; Documents (Saved Until Last)</h3>
+<h2>Active &amp; Upcoming Master To-Do List</h2>
 <ul>
-<li>Run <code>python3 scripts/07_fetch_phase4_all.py</code> when ready to download the remaining Memories, Publications, Resources, Photo Galleries, Latest News, and 18 standalone PDF/Word documents from the Internet Archive.</li>
+<li>[ ] <strong>Immediate Priority — <code>homepage.eircom.net/~barge76m/</code>:</strong> Download <code>history.html</code>, all 9 voyage caption pages, and all <strong>97 full-size photos</strong> via <code>scripts/08_fetch_barge76m.py</code>, and integrate directly into the <strong>76M</strong> vessel page.</li>
+<li>[ ] <strong>To-Do #1 — Phase 4 Photographs (1,030 images) &amp; Site Integration:</strong> Download and SHA-256 deduplicate all 1,030 embedded Phase 4 photographs into organized <code>content/images/archive/&lt;section&gt;/</code> folders via <code>scripts/09_fetch_phase4_images.py</code>, embed deterministically into Phase 4 Pelican pages + Full-Text Search, and verify 100% image-count parity with a QA audit report.</li>
+<li>[ ] <strong>To-Do #2 — Third-Party Photo Dump Ingestion:</strong> Match, SHA-256 deduplicate, and upload user-supplied third-party photo dump alongside scraped archival images via <code>raw_archive/hdd_dump/</code> and <code>scripts/ingest_dump.py</code>.</li>
+<li>[ ] <strong>To-Do #3 — External Bonus Sites Audit:</strong> Scan all archived HTML/Markdown across the entire repository for external heritage boat websites (e.g. <code>murrough.org</code>, other <code>homepage.eircom.net/~...</code> pages, club sites), check the Wayback Machine for each one, and archive surviving sites.</li>
 </ul>
         </div>
     </article>
