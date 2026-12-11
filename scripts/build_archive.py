@@ -194,12 +194,13 @@ def make_thumbnail(img_rel_path: str, max_width: int = 480) -> str:
     """Generate a fast web-optimized JPEG thumbnail in content/images/thumbs/ via Pillow."""
     if not img_rel_path or not img_rel_path.startswith("/images/vessels/"):
         return img_rel_path
-    fname = Path(img_rel_path).name
-    src_file = IMG_VESSELS_DIR / fname
+    rel_sub = Path(img_rel_path[len("/images/vessels/"):])
+    src_file = IMG_VESSELS_DIR / rel_sub
     if not src_file.exists():
         return img_rel_path
-    thumb_name = Path(fname).stem + ".jpg"
-    thumb_file = THUMBS_DIR / thumb_name
+    thumb_rel = rel_sub.with_suffix(".jpg")
+    thumb_file = THUMBS_DIR / thumb_rel
+    thumb_file.parent.mkdir(parents=True, exist_ok=True)
     if not thumb_file.exists():
         try:
             with Image.open(src_file) as im:
@@ -211,7 +212,97 @@ def make_thumbnail(img_rel_path: str, max_width: int = 480) -> str:
                 im.save(thumb_file, "JPEG", quality=82, optimize=True)
         except Exception:
             return img_rel_path
-    return f"/images/thumbs/{thumb_name}"
+    return f"/images/thumbs/{thumb_rel.as_posix()}"
+
+
+def build_barge76m_section() -> tuple[str, int]:
+    """Build the preserved homepage.eircom.net/~barge76m/ history & 9 Summer 2003 photo albums for 76M."""
+    raw_dir = BASE_DIR / "raw_archive" / "external_sites" / "barge76m"
+    img_dir = IMG_VESSELS_DIR / "barge76m"
+    if not raw_dir.exists() or not img_dir.exists():
+        return "", 0
+
+    albums = [
+        ("1-flour-delivery", "1. Flour Delivery — Summer 2003"),
+        ("2-battle-bridge", "2. Battle Bridge — Summer 2003"),
+        ("3-trial-bay", "3. Trial Bay — Summer 2003"),
+        ("4-ardoyne-enniskillen", "4. Ardoyne & Enniskillen — Summer 2003"),
+        ("5-general-s-quay", "5. General's Quay — Summer 2003"),
+        ("6-lustybeg", "6. Lustybeg — Summer 2003"),
+        ("7-belleek", "7. Belleek — Summer 2003"),
+        ("8-ditty-erne-yacht-club", "8. Ditty Erne Yacht Club — Summer 2003"),
+        ("9-kerry-achill", "9. Kerry & Achill — Summer 2003"),
+    ]
+
+    def _num_sort(p: Path):
+        m = re.search(r"(\d+)$", p.stem)
+        return (int(m.group(1)) if m else 9999, p.name)
+
+    parts = [
+        '<hr id="preserved-barge76m-site" />',
+        '## Preserved External Website: `homepage.eircom.net/~barge76m/` (2001–2004)',
+        '<div class="archival-notice"><strong>Recovered Off-Site Archive:</strong> The original personal website of Barge 76M (<em>"76M\'s Website — Summer 2003 in Pictures"</em>), previously hosted on Eircom\'s now-retired <code>homepage.eircom.net/~barge76m/</code>, was recovered in full from the Internet Archive (2004 &amp; Nov 2024 snapshots) and preserved below — including the complete June 2001 history by <strong>Lorna Baker</strong> and all <strong>97 original photographs</strong>.</div>',
+    ]
+
+    photo_total = 0
+    marina = img_dir / "marina-limerick.jpg"
+    if marina.exists():
+        marina_rel = "/images/vessels/barge76m/marina-limerick.jpg"
+        marina_fig = build_lightbox_figure(
+            marina_rel,
+            "76M at Marina Limerick (homepage.eircom.net/~barge76m/ homepage backdrop)",
+            "vessel-76m-barge76m",
+            use_thumb=False,
+        )
+        parts.append(f'<div class="single-photo-wrap">{marina_fig}</div>')
+        photo_total += 1
+
+    parts.append("""### Complete 76M History Continuation (Lorna Baker, June 2001)
+
+*The HBA CMS page above truncated the closing paragraphs of Lorna Baker's June 2001 account from `~barge76m/history.html`. The full concluding text and technical note are preserved verbatim below:*
+
+> The Barge was purchased in the early 1980's by the previous owner Captain Jack Bagnall who very carefully converted her over a 14-year period to a beautiful cruising home. Our Family purchased the Barge in 1997 and have travelled as far as Belleek, Killaloe and Edenderry over those years.
+>
+> For those technically minded the vital statistics are:
+>
+> - **Length:** 60 feet
+> - **Beam:** 13 feet 2 inches
+> - **Depth:** 3 feet 8 inches
+> - **Weight:** 78 tonnes *(per our bathroom scales!)*
+> - **Engine:** 120hp 6 cylinder Ford D series
+> - **Steering:** Internal/hydraulic
+>
+> — **Lorna Baker, June 2001**
+
+### Summer 2003 Voyage Photo Albums (96 Photographs)
+
+Click any album below to expand its thumbnail grid, and click any photograph to view full-resolution in Lightbox2:
+""")
+
+    for idx, (folder_slug, album_title) in enumerate(albums):
+        a_dir = img_dir / folder_slug
+        if not a_dir.exists():
+            continue
+        imgs = sorted(a_dir.glob("*.jpg"), key=_num_sort)
+        if not imgs:
+            continue
+        photo_total += len(imgs)
+        figs = []
+        for i_num, imf in enumerate(imgs, 1):
+            rel = f"/images/vessels/barge76m/{folder_slug}/{imf.name}"
+            cap = f"{album_title} — Photo {i_num} of {len(imgs)} ({imf.stem.replace('-', ' ').title()})"
+            figs.append(build_lightbox_figure(rel, cap, f"vessel-76m-{folder_slug}", use_thumb=True))
+        open_attr = " open" if idx == 0 else ""
+        parts.append(
+            f'<details class="archival-drawer" style="margin-bottom: 14px;"{open_attr}>\n'
+            f'  <summary><strong>{html_lib.escape(album_title)}</strong> ({len(imgs)} photographs)</summary>\n'
+            f'  <div class="drawer-body">\n'
+            f'    <div class="photo-gallery-grid">\n'
+            + "\n".join(figs)
+            + '\n    </div>\n  </div>\n</details>'
+        )
+
+    return "\n\n".join(parts), photo_total
 
 
 def polish_narrative_text(md_text: str) -> str:
@@ -821,6 +912,25 @@ Summary: {plain_excerpt(w_md, 160)}
                             seen_alt_urls.add(wv["url"])
                             alt_editions.append(wv)
 
+            # Enrich 76M with recovered external website homepage.eircom.net/~barge76m/
+            extra_photos = 0
+            if reg_num == "76M" and cat_slug == "grand-canal-boats":
+                b76_md, extra_photos = build_barge76m_section()
+                if b76_md:
+                    md_body = md_body.replace(
+                        "76M has a website! - <http://homepage.eircom.net/~barge76m/>",
+                        "76M had a dedicated personal website (`homepage.eircom.net/~barge76m/`) — **[jump to the recovered 2001–2004 history & 97 voyage photographs below ↓](#preserved-barge76m-site)**.",
+                    )
+                    md_body = md_body.replace(
+                        "[for more up to date history visit the 76M Website!](http://homepage.eircom.net/~barge76m/)",
+                        "[read the recovered continuation & Summer 2003 photo albums below ↓](#preserved-barge76m-site)",
+                    )
+                    md_body = md_body + "\n\n" + b76_md
+                    alt_editions.append({
+                        "label": "2001–2004 ~barge76m Site (97 Photos)",
+                        "url": "/archive/vessels/grand-canal-boats/76m/index.html#preserved-barge76m-site",
+                    })
+
             final_hero = hero_img or "/images/vessels/b-barge-line-up-2003.jpg"
             hero_thumb = make_thumbnail(final_hero)
             summary = plain_excerpt(md_body, 165) or f"Historical record and specifications for {item['title']}."
@@ -854,7 +964,7 @@ Summary: {plain_excerpt(w_md, 160)}
                 "hero_thumb": hero_thumb,
                 "hero_caption": hero_caption or item["title"],
                 "has_real_hero": bool(hero_img),
-                "photo_count": len(gallery) + (1 if hero_img and not any(g["src"] == hero_img for g in gallery) else 0),
+                "photo_count": len(gallery) + extra_photos + (1 if hero_img and not any(g["src"] == hero_img for g in gallery) else 0),
                 "original_url": orig_u,
                 "wayback_url": wb_public,
                 "alternate_editions": alt_editions,

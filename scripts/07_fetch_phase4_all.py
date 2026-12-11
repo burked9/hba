@@ -29,11 +29,13 @@ DOCS_OUT_DIR = BASE_DIR / "content" / "documents"
 IMG_OUT_DIR = BASE_DIR / "content" / "images" / "archive"
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) HBA-Archival-Preservation/1.0"
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-IE,en;q=0.9",
 }
 
 
-def fetch_url(url: str, max_retries: int = 4, base_delay: float = 2.5) -> bytes:
+def fetch_url(url: str, max_retries: int = 5, base_delay: float = 5.0) -> bytes:
     for attempt in range(max_retries):
         try:
             req = urllib.request.Request(url, headers=HEADERS)
@@ -41,13 +43,17 @@ def fetch_url(url: str, max_retries: int = 4, base_delay: float = 2.5) -> bytes:
                 return resp.read()
         except urllib.error.HTTPError as e:
             if e.code in (429, 502, 503, 504):
-                wait = base_delay * (2 ** attempt) + 5.0
-                print(f"  [HTTP {e.code}] Rate limited/busy on {url}, waiting {wait:.1f}s...")
+                ra = e.headers.get("Retry-After") if e.headers else None
+                if ra and ra.isdigit():
+                    wait = min(int(ra) + 3, 180)
+                else:
+                    wait = min(base_delay * (2 ** attempt) + 10.0, 120.0)
+                print(f"  [HTTP {e.code}] Rate limited/busy (Retry-After={ra}) on {url}, waiting {wait:.1f}s...")
                 time.sleep(wait)
             else:
                 raise
         except Exception as e:
-            wait = base_delay * (2 ** attempt) + 2.0
+            wait = min(base_delay * (2 ** attempt) + 3.0, 90.0)
             print(f"  [Error: {e}] Retrying in {wait:.1f}s...")
             time.sleep(wait)
     raise RuntimeError(f"Failed to fetch {url} after {max_retries} attempts")
@@ -156,13 +162,19 @@ def main():
             raw = fetch_url(wb_u)
         except Exception as e:
             if aid in pop_articles:
-                _, pts, pu = pop_articles[aid]
-                raw = fetch_url(f"https://web.archive.org/web/{pts}id_/{pu}")
+                try:
+                    _, pts, pu = pop_articles[aid]
+                    raw = fetch_url(f"https://web.archive.org/web/{pts}id_/{pu}")
+                except Exception as e2:
+                    print(f"    Failed id={aid} (including pop fallback): {e2}")
+                    time.sleep(15.0)
+                    continue
             else:
                 print(f"    Failed id={aid}: {e}")
+                time.sleep(15.0)
                 continue
         out_f.write_text(raw.decode("iso-8859-1", errors="replace"), encoding="utf-8")
-        time.sleep(2.0)
+        time.sleep(4.2)
 
     for itemid, aid, lstart, ts, u in extra_pages:
         out_f = CMS_ART_DIR / f"item_{itemid}_id_{aid}_limitstart{lstart}.html"
@@ -174,7 +186,7 @@ def main():
             out_f.write_text(raw.decode("iso-8859-1", errors="replace"), encoding="utf-8")
         except Exception as e:
             print(f"    Failed continuation id={aid}: {e}")
-        time.sleep(2.0)
+        time.sleep(4.2)
 
     # 3. Download all 18 standalone PDF and Word documents
     print("\n=== Step 3: Downloading All 18 Standalone PDF & Word Documents ===")
@@ -201,7 +213,7 @@ def main():
             out_f.write_bytes(raw)
         except Exception as e:
             print(f"    Failed doc {clean_bname}: {e}")
-        time.sleep(2.5)
+        time.sleep(4.2)
 
     # 4. Download remaining WordPress 2020-2026 articles/pages (skipping medicenter theme dummy pages)
     print("\n=== Step 4: Downloading Remaining WordPress 2020-2026 Content Pages ===")
@@ -227,7 +239,7 @@ def main():
             out_f.write_text(raw.decode("utf-8", errors="replace"), encoding="utf-8")
         except Exception as e:
             print(f"    Failed WP {slug}: {e}")
-        time.sleep(2.0)
+        time.sleep(4.2)
 
     print("\nPhase 4 HTML & Document Download Complete!")
 

@@ -1,0 +1,1055 @@
+[
+  {
+    "kind": "html",
+    "timestamp": "20041206123014",
+    "original_url": "http://homepage.eircom.net:80/~barge76m/1%20Flour%20Delivery/caption.html",
+    "rel_path": "1 Flour Delivery/caption.html",
+    "local_path": "raw_archive/external_sites/barge76m/1-flour-delivery/caption.html",
+    "status": "downloaded",
+    "bytes": 453
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241114164122",
+    "original_url": "http://homepage.eircom.net/~barge76m/1%20Flour%20Delivery/images/flour_delivery_1.jpg",
+    "rel_path": "1 Flour Delivery/images/flour_delivery_1.jpg",
+    "local_path": "content/images/vessels/barge76m/1-flour-delivery/flour-delivery-1.jpg",
+    "status": "downloaded",
+    "bytes": 24208
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023529",
+    "original_url": "http://homepage.eircom.net/~barge76m/1%20Flour%20Delivery/images/flour_delivery_2.jpg",
+    "rel_path": "1 Flour Delivery/images/flour_delivery_2.jpg",
+    "local_path": "content/images/vessels/barge76m/1-flour-delivery/flour-delivery-2.jpg",
+    "status": "downloaded",
+    "bytes": 32731
+  },
+  {
+    "kind": "html",
+    "timestamp": "20241111225111",
+    "original_url": "http://homepage.eircom.net/~barge76m/1%20Flour%20Delivery/thumbnails.html",
+    "rel_path": "1 Flour Delivery/thumbnails.html",
+    "local_path": "raw_archive/external_sites/barge76m/1-flour-delivery/thumbnails.html",
+    "status": "downloaded",
+    "bytes": 690
+  },
+  {
+    "kind": "html",
+    "timestamp": "20041206125026",
+    "original_url": "http://homepage.eircom.net:80/~barge76m/2%20Battle%20Bridge/caption.html",
+    "rel_path": "2 Battle Bridge/caption.html",
+    "local_path": "raw_archive/external_sites/barge76m/2-battle-bridge/caption.html",
+    "status": "downloaded",
+    "bytes": 595
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241114164133",
+    "original_url": "http://homepage.eircom.net/~barge76m/2%20Battle%20Bridge/images/battle_bridge_1.jpg",
+    "rel_path": "2 Battle Bridge/images/battle_bridge_1.jpg",
+    "local_path": "content/images/vessels/barge76m/2-battle-bridge/battle-bridge-1.jpg",
+    "status": "downloaded",
+    "bytes": 32849
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023534",
+    "original_url": "http://homepage.eircom.net/~barge76m/2%20Battle%20Bridge/images/battle_bridge_2.jpg",
+    "rel_path": "2 Battle Bridge/images/battle_bridge_2.jpg",
+    "local_path": "content/images/vessels/barge76m/2-battle-bridge/battle-bridge-2.jpg",
+    "status": "downloaded",
+    "bytes": 50854
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023534",
+    "original_url": "http://homepage.eircom.net/~barge76m/2%20Battle%20Bridge/images/battle_bridge_3.jpg",
+    "rel_path": "2 Battle Bridge/images/battle_bridge_3.jpg",
+    "local_path": "content/images/vessels/barge76m/2-battle-bridge/battle-bridge-3.jpg",
+    "status": "downloaded",
+    "bytes": 27660
+  },
+  {
+    "kind": "html",
+    "timestamp": "20241111225113",
+    "original_url": "http://homepage.eircom.net/~barge76m/2%20Battle%20Bridge/thumbnails.html",
+    "rel_path": "2 Battle Bridge/thumbnails.html",
+    "local_path": "raw_archive/external_sites/barge76m/2-battle-bridge/thumbnails.html",
+    "status": "downloaded",
+    "bytes": 914
+  },
+  {
+    "kind": "html",
+    "timestamp": "20041211235759",
+    "original_url": "http://homepage.eircom.net:80/~barge76m/3%20Trial%20Bay/caption.html",
+    "rel_path": "3 Trial Bay/caption.html",
+    "local_path": "raw_archive/external_sites/barge76m/3-trial-bay/caption.html",
+    "status": "downloaded",
+    "bytes": 537
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241114164128",
+    "original_url": "http://homepage.eircom.net/~barge76m/3%20Trial%20Bay/images/trial_bay_1.jpg",
+    "rel_path": "3 Trial Bay/images/trial_bay_1.jpg",
+    "local_path": "content/images/vessels/barge76m/3-trial-bay/trial-bay-1.jpg",
+    "status": "downloaded",
+    "bytes": 41343
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023536",
+    "original_url": "http://homepage.eircom.net/~barge76m/3%20Trial%20Bay/images/trial_bay_10.jpg",
+    "rel_path": "3 Trial Bay/images/trial_bay_10.jpg",
+    "local_path": "content/images/vessels/barge76m/3-trial-bay/trial-bay-10.jpg",
+    "status": "downloaded",
+    "bytes": 38945
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023533",
+    "original_url": "http://homepage.eircom.net/~barge76m/3%20Trial%20Bay/images/trial_bay_11.jpg",
+    "rel_path": "3 Trial Bay/images/trial_bay_11.jpg",
+    "local_path": "content/images/vessels/barge76m/3-trial-bay/trial-bay-11.jpg",
+    "status": "downloaded",
+    "bytes": 25615
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023533",
+    "original_url": "http://homepage.eircom.net/~barge76m/3%20Trial%20Bay/images/trial_bay_2.jpg",
+    "rel_path": "3 Trial Bay/images/trial_bay_2.jpg",
+    "local_path": "content/images/vessels/barge76m/3-trial-bay/trial-bay-2.jpg",
+    "status": "downloaded",
+    "bytes": 38098
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023535",
+    "original_url": "http://homepage.eircom.net/~barge76m/3%20Trial%20Bay/images/trial_bay_3.jpg",
+    "rel_path": "3 Trial Bay/images/trial_bay_3.jpg",
+    "local_path": "content/images/vessels/barge76m/3-trial-bay/trial-bay-3.jpg",
+    "status": "downloaded",
+    "bytes": 38252
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023536",
+    "original_url": "http://homepage.eircom.net/~barge76m/3%20Trial%20Bay/images/trial_bay_4.jpg",
+    "rel_path": "3 Trial Bay/images/trial_bay_4.jpg",
+    "local_path": "content/images/vessels/barge76m/3-trial-bay/trial-bay-4.jpg",
+    "status": "downloaded",
+    "bytes": 39201
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023535",
+    "original_url": "http://homepage.eircom.net/~barge76m/3%20Trial%20Bay/images/trial_bay_5.jpg",
+    "rel_path": "3 Trial Bay/images/trial_bay_5.jpg",
+    "local_path": "content/images/vessels/barge76m/3-trial-bay/trial-bay-5.jpg",
+    "status": "downloaded",
+    "bytes": 29294
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023535",
+    "original_url": "http://homepage.eircom.net/~barge76m/3%20Trial%20Bay/images/trial_bay_6.jpg",
+    "rel_path": "3 Trial Bay/images/trial_bay_6.jpg",
+    "local_path": "content/images/vessels/barge76m/3-trial-bay/trial-bay-6.jpg",
+    "status": "downloaded",
+    "bytes": 55579
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023535",
+    "original_url": "http://homepage.eircom.net/~barge76m/3%20Trial%20Bay/images/trial_bay_7.jpg",
+    "rel_path": "3 Trial Bay/images/trial_bay_7.jpg",
+    "local_path": "content/images/vessels/barge76m/3-trial-bay/trial-bay-7.jpg",
+    "status": "downloaded",
+    "bytes": 26744
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023534",
+    "original_url": "http://homepage.eircom.net/~barge76m/3%20Trial%20Bay/images/trial_bay_8.jpg",
+    "rel_path": "3 Trial Bay/images/trial_bay_8.jpg",
+    "local_path": "content/images/vessels/barge76m/3-trial-bay/trial-bay-8.jpg",
+    "status": "downloaded",
+    "bytes": 52042
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023534",
+    "original_url": "http://homepage.eircom.net/~barge76m/3%20Trial%20Bay/images/trial_bay_9.jpg",
+    "rel_path": "3 Trial Bay/images/trial_bay_9.jpg",
+    "local_path": "content/images/vessels/barge76m/3-trial-bay/trial-bay-9.jpg",
+    "status": "downloaded",
+    "bytes": 19824
+  },
+  {
+    "kind": "html",
+    "timestamp": "20241111225113",
+    "original_url": "http://homepage.eircom.net/~barge76m/3%20Trial%20Bay/thumbnails.html",
+    "rel_path": "3 Trial Bay/thumbnails.html",
+    "local_path": "raw_archive/external_sites/barge76m/3-trial-bay/thumbnails.html",
+    "status": "downloaded",
+    "bytes": 2607
+  },
+  {
+    "kind": "html",
+    "timestamp": "20241110085829",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/caption.html",
+    "rel_path": "4 Ardoyne&Enniskillen/caption.html",
+    "local_path": "raw_archive/external_sites/barge76m/4-ardoyne-enniskillen/caption.html",
+    "status": "downloaded",
+    "bytes": 593
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241114164109",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_1.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_1.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-1.jpg",
+    "status": "downloaded",
+    "bytes": 21504
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023522",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_10.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_10.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-10.jpg",
+    "status": "downloaded",
+    "bytes": 56823
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023525",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_11.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_11.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-11.jpg",
+    "status": "downloaded",
+    "bytes": 29452
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023523",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_12.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_12.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-12.jpg",
+    "status": "downloaded",
+    "bytes": 17916
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023522",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_13.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_13.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-13.jpg",
+    "status": "downloaded",
+    "bytes": 45610
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023523",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_14.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_14.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-14.jpg",
+    "status": "downloaded",
+    "bytes": 26561
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023524",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_15.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_15.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-15.jpg",
+    "status": "downloaded",
+    "bytes": 60713
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023521",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_16.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_16.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-16.jpg",
+    "status": "downloaded",
+    "bytes": 40130
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023522",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_2.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_2.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-2.jpg",
+    "status": "downloaded",
+    "bytes": 67380
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023524",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_3.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_3.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-3.jpg",
+    "status": "downloaded",
+    "bytes": 23752
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023524",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_4.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_4.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-4.jpg",
+    "status": "downloaded",
+    "bytes": 34873
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023523",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_5.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_5.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-5.jpg",
+    "status": "downloaded",
+    "bytes": 52271
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023523",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_6.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_6.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-6.jpg",
+    "status": "downloaded",
+    "bytes": 44593
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023525",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_7.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_7.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-7.jpg",
+    "status": "downloaded",
+    "bytes": 25849
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023522",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_8.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_8.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-8.jpg",
+    "status": "downloaded",
+    "bytes": 45409
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023524",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/images/ardoyne&enniskillen_9.jpg",
+    "rel_path": "4 Ardoyne&Enniskillen/images/ardoyne&enniskillen_9.jpg",
+    "local_path": "content/images/vessels/barge76m/4-ardoyne-enniskillen/ardoyne-enniskillen-9.jpg",
+    "status": "downloaded",
+    "bytes": 35035
+  },
+  {
+    "kind": "html",
+    "timestamp": "20241111225111",
+    "original_url": "http://homepage.eircom.net/~barge76m/4%20Ardoyne&Enniskillen/thumbnails.html",
+    "rel_path": "4 Ardoyne&Enniskillen/thumbnails.html",
+    "local_path": "raw_archive/external_sites/barge76m/4-ardoyne-enniskillen/thumbnails.html",
+    "status": "downloaded",
+    "bytes": 4367
+  },
+  {
+    "kind": "html",
+    "timestamp": "20050126004546",
+    "original_url": "http://homepage.eircom.net:80/~barge76m/5%20General%27s%20Quay/caption.html",
+    "rel_path": "5 General's Quay/caption.html",
+    "local_path": "raw_archive/external_sites/barge76m/5-general-s-quay/caption.html",
+    "status": "downloaded",
+    "bytes": 544
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241114164056",
+    "original_url": "http://homepage.eircom.net/~barge76m/5%20General%27s%20Quay/images/general's_quay_1.jpg",
+    "rel_path": "5 General's Quay/images/general's_quay_1.jpg",
+    "local_path": "content/images/vessels/barge76m/5-general-s-quay/general-s-quay-1.jpg",
+    "status": "downloaded",
+    "bytes": 52301
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023515",
+    "original_url": "http://homepage.eircom.net/~barge76m/5%20General%27s%20Quay/images/general's_quay_10.jpg",
+    "rel_path": "5 General's Quay/images/general's_quay_10.jpg",
+    "local_path": "content/images/vessels/barge76m/5-general-s-quay/general-s-quay-10.jpg",
+    "status": "downloaded",
+    "bytes": 32899
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023513",
+    "original_url": "http://homepage.eircom.net/~barge76m/5%20General%27s%20Quay/images/general's_quay_11.jpg",
+    "rel_path": "5 General's Quay/images/general's_quay_11.jpg",
+    "local_path": "content/images/vessels/barge76m/5-general-s-quay/general-s-quay-11.jpg",
+    "status": "downloaded",
+    "bytes": 27105
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023513",
+    "original_url": "http://homepage.eircom.net/~barge76m/5%20General%27s%20Quay/images/general's_quay_2.jpg",
+    "rel_path": "5 General's Quay/images/general's_quay_2.jpg",
+    "local_path": "content/images/vessels/barge76m/5-general-s-quay/general-s-quay-2.jpg",
+    "status": "downloaded",
+    "bytes": 38485
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023516",
+    "original_url": "http://homepage.eircom.net/~barge76m/5%20General%27s%20Quay/images/general's_quay_3.jpg",
+    "rel_path": "5 General's Quay/images/general's_quay_3.jpg",
+    "local_path": "content/images/vessels/barge76m/5-general-s-quay/general-s-quay-3.jpg",
+    "status": "downloaded",
+    "bytes": 37833
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023513",
+    "original_url": "http://homepage.eircom.net/~barge76m/5%20General%27s%20Quay/images/general's_quay_4.jpg",
+    "rel_path": "5 General's Quay/images/general's_quay_4.jpg",
+    "local_path": "content/images/vessels/barge76m/5-general-s-quay/general-s-quay-4.jpg",
+    "status": "downloaded",
+    "bytes": 19673
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023514",
+    "original_url": "http://homepage.eircom.net/~barge76m/5%20General%27s%20Quay/images/general's_quay_5.jpg",
+    "rel_path": "5 General's Quay/images/general's_quay_5.jpg",
+    "local_path": "content/images/vessels/barge76m/5-general-s-quay/general-s-quay-5.jpg",
+    "status": "downloaded",
+    "bytes": 30606
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023514",
+    "original_url": "http://homepage.eircom.net/~barge76m/5%20General%27s%20Quay/images/general's_quay_6.jpg",
+    "rel_path": "5 General's Quay/images/general's_quay_6.jpg",
+    "local_path": "content/images/vessels/barge76m/5-general-s-quay/general-s-quay-6.jpg",
+    "status": "downloaded",
+    "bytes": 23733
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023514",
+    "original_url": "http://homepage.eircom.net/~barge76m/5%20General%27s%20Quay/images/general's_quay_7.jpg",
+    "rel_path": "5 General's Quay/images/general's_quay_7.jpg",
+    "local_path": "content/images/vessels/barge76m/5-general-s-quay/general-s-quay-7.jpg",
+    "status": "downloaded",
+    "bytes": 28523
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023514",
+    "original_url": "http://homepage.eircom.net/~barge76m/5%20General%27s%20Quay/images/general's_quay_8.jpg",
+    "rel_path": "5 General's Quay/images/general's_quay_8.jpg",
+    "local_path": "content/images/vessels/barge76m/5-general-s-quay/general-s-quay-8.jpg",
+    "status": "downloaded",
+    "bytes": 32621
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023515",
+    "original_url": "http://homepage.eircom.net/~barge76m/5%20General%27s%20Quay/images/general's_quay_9.jpg",
+    "rel_path": "5 General's Quay/images/general's_quay_9.jpg",
+    "local_path": "content/images/vessels/barge76m/5-general-s-quay/general-s-quay-9.jpg",
+    "status": "downloaded",
+    "bytes": 29286
+  },
+  {
+    "kind": "html",
+    "timestamp": "20241111225110",
+    "original_url": "http://homepage.eircom.net/~barge76m/5%20General%27s%20Quay/thumbnails.html",
+    "rel_path": "5 General's Quay/thumbnails.html",
+    "local_path": "raw_archive/external_sites/barge76m/5-general-s-quay/thumbnails.html",
+    "status": "downloaded",
+    "bytes": 2832
+  },
+  {
+    "kind": "html",
+    "timestamp": "20041116002440",
+    "original_url": "http://homepage.eircom.net:80/~barge76m/6%20Lustybeg/caption.html",
+    "rel_path": "6 Lustybeg/caption.html",
+    "local_path": "raw_archive/external_sites/barge76m/6-lustybeg/caption.html",
+    "status": "downloaded",
+    "bytes": 537
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241114164125",
+    "original_url": "http://homepage.eircom.net/~barge76m/6%20Lustybeg/images/lustybeg_1.jpg",
+    "rel_path": "6 Lustybeg/images/lustybeg_1.jpg",
+    "local_path": "content/images/vessels/barge76m/6-lustybeg/lustybeg-1.jpg",
+    "status": "downloaded",
+    "bytes": 19597
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023530",
+    "original_url": "http://homepage.eircom.net/~barge76m/6%20Lustybeg/images/lustybeg_2.jpg",
+    "rel_path": "6 Lustybeg/images/lustybeg_2.jpg",
+    "local_path": "content/images/vessels/barge76m/6-lustybeg/lustybeg-2.jpg",
+    "status": "downloaded",
+    "bytes": 42958
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023531",
+    "original_url": "http://homepage.eircom.net/~barge76m/6%20Lustybeg/images/lustybeg_3.jpg",
+    "rel_path": "6 Lustybeg/images/lustybeg_3.jpg",
+    "local_path": "content/images/vessels/barge76m/6-lustybeg/lustybeg-3.jpg",
+    "status": "downloaded",
+    "bytes": 50610
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023532",
+    "original_url": "http://homepage.eircom.net/~barge76m/6%20Lustybeg/images/lustybeg_4.jpg",
+    "rel_path": "6 Lustybeg/images/lustybeg_4.jpg",
+    "local_path": "content/images/vessels/barge76m/6-lustybeg/lustybeg-4.jpg",
+    "status": "downloaded",
+    "bytes": 39077
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023530",
+    "original_url": "http://homepage.eircom.net/~barge76m/6%20Lustybeg/images/lustybeg_5.jpg",
+    "rel_path": "6 Lustybeg/images/lustybeg_5.jpg",
+    "local_path": "content/images/vessels/barge76m/6-lustybeg/lustybeg-5.jpg",
+    "status": "downloaded",
+    "bytes": 31396
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023530",
+    "original_url": "http://homepage.eircom.net/~barge76m/6%20Lustybeg/images/lustybeg_6.jpg",
+    "rel_path": "6 Lustybeg/images/lustybeg_6.jpg",
+    "local_path": "content/images/vessels/barge76m/6-lustybeg/lustybeg-6.jpg",
+    "status": "downloaded",
+    "bytes": 36589
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023531",
+    "original_url": "http://homepage.eircom.net/~barge76m/6%20Lustybeg/images/lustybeg_7.jpg",
+    "rel_path": "6 Lustybeg/images/lustybeg_7.jpg",
+    "local_path": "content/images/vessels/barge76m/6-lustybeg/lustybeg-7.jpg",
+    "status": "downloaded",
+    "bytes": 38195
+  },
+  {
+    "kind": "html",
+    "timestamp": "20241111225112",
+    "original_url": "http://homepage.eircom.net/~barge76m/6%20Lustybeg/thumbnails.html",
+    "rel_path": "6 Lustybeg/thumbnails.html",
+    "local_path": "raw_archive/external_sites/barge76m/6-lustybeg/thumbnails.html",
+    "status": "downloaded",
+    "bytes": 1701
+  },
+  {
+    "kind": "html",
+    "timestamp": "20041115152639",
+    "original_url": "http://homepage.eircom.net:80/~barge76m/7%20Belleek/caption.html",
+    "rel_path": "7 Belleek/caption.html",
+    "local_path": "raw_archive/external_sites/barge76m/7-belleek/caption.html",
+    "status": "downloaded",
+    "bytes": 537
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241114164101",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_1.jpg",
+    "rel_path": "7 Belleek/images/belleek_1.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-1.jpg",
+    "status": "downloaded",
+    "bytes": 64864
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023517",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_10.jpg",
+    "rel_path": "7 Belleek/images/belleek_10.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-10.jpg",
+    "status": "downloaded",
+    "bytes": 65030
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023520",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_11.jpg",
+    "rel_path": "7 Belleek/images/belleek_11.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-11.jpg",
+    "status": "downloaded",
+    "bytes": 59349
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023518",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_12.jpg",
+    "rel_path": "7 Belleek/images/belleek_12.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-12.jpg",
+    "status": "downloaded",
+    "bytes": 58716
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023517",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_13.jpg",
+    "rel_path": "7 Belleek/images/belleek_13.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-13.jpg",
+    "status": "downloaded",
+    "bytes": 61025
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023516",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_14.jpg",
+    "rel_path": "7 Belleek/images/belleek_14.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-14.jpg",
+    "status": "downloaded",
+    "bytes": 50966
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023517",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_15.jpg",
+    "rel_path": "7 Belleek/images/belleek_15.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-15.jpg",
+    "status": "downloaded",
+    "bytes": 58188
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023519",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_16.jpg",
+    "rel_path": "7 Belleek/images/belleek_16.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-16.jpg",
+    "status": "downloaded",
+    "bytes": 53995
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023520",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_17.jpg",
+    "rel_path": "7 Belleek/images/belleek_17.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-17.jpg",
+    "status": "downloaded",
+    "bytes": 60060
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023519",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_18.jpg",
+    "rel_path": "7 Belleek/images/belleek_18.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-18.jpg",
+    "status": "downloaded",
+    "bytes": 43496
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023518",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_19.jpg",
+    "rel_path": "7 Belleek/images/belleek_19.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-19.jpg",
+    "status": "downloaded",
+    "bytes": 55267
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023516",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_2.jpg",
+    "rel_path": "7 Belleek/images/belleek_2.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-2.jpg",
+    "status": "downloaded",
+    "bytes": 59452
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023521",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_20.jpg",
+    "rel_path": "7 Belleek/images/belleek_20.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-20.jpg",
+    "status": "downloaded",
+    "bytes": 58376
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023516",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_21.jpg",
+    "rel_path": "7 Belleek/images/belleek_21.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-21.jpg",
+    "status": "downloaded",
+    "bytes": 64614
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023519",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_3.jpg",
+    "rel_path": "7 Belleek/images/belleek_3.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-3.jpg",
+    "status": "downloaded",
+    "bytes": 63076
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023520",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_4.jpg",
+    "rel_path": "7 Belleek/images/belleek_4.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-4.jpg",
+    "status": "downloaded",
+    "bytes": 57236
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023517",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_5.jpg",
+    "rel_path": "7 Belleek/images/belleek_5.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-5.jpg",
+    "status": "downloaded",
+    "bytes": 55319
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023518",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_6.jpg",
+    "rel_path": "7 Belleek/images/belleek_6.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-6.jpg",
+    "status": "downloaded",
+    "bytes": 51852
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023521",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_7.jpg",
+    "rel_path": "7 Belleek/images/belleek_7.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-7.jpg",
+    "status": "downloaded",
+    "bytes": 65387
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023518",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_8.jpg",
+    "rel_path": "7 Belleek/images/belleek_8.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-8.jpg",
+    "status": "downloaded",
+    "bytes": 61657
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023519",
+    "original_url": "http://homepage.eircom.net/~barge76m/7%20Belleek/images/belleek_9.jpg",
+    "rel_path": "7 Belleek/images/belleek_9.jpg",
+    "local_path": "content/images/vessels/barge76m/7-belleek/belleek-9.jpg",
+    "status": "downloaded",
+    "bytes": 63460
+  },
+  {
+    "kind": "html",
+    "timestamp": "20041116002449",
+    "original_url": "http://homepage.eircom.net:80/~barge76m/7%20Belleek/thumbnails.html",
+    "rel_path": "7 Belleek/thumbnails.html",
+    "local_path": "raw_archive/external_sites/barge76m/7-belleek/thumbnails.html",
+    "status": "downloaded",
+    "bytes": 4657
+  },
+  {
+    "kind": "html",
+    "timestamp": "20050322051019",
+    "original_url": "http://homepage.eircom.net:80/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/caption.html",
+    "rel_path": "8 Ditty Erne Yacht Club/caption.html",
+    "local_path": "raw_archive/external_sites/barge76m/8-ditty-erne-yacht-club/caption.html",
+    "status": "downloaded",
+    "bytes": 551
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241114164115",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_1.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_1.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-1.jpg",
+    "status": "downloaded",
+    "bytes": 44193
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023529",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_10.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_10.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-10.jpg",
+    "status": "downloaded",
+    "bytes": 43562
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023529",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_11.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_11.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-11.jpg",
+    "status": "downloaded",
+    "bytes": 34183
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023528",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_12.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_12.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-12.jpg",
+    "status": "downloaded",
+    "bytes": 39218
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023526",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_13.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_13.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-13.jpg",
+    "status": "downloaded",
+    "bytes": 42435
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023528",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_14.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_14.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-14.jpg",
+    "status": "downloaded",
+    "bytes": 43577
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023528",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_15.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_15.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-15.jpg",
+    "status": "downloaded",
+    "bytes": 32626
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023528",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_16.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_16.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-16.jpg",
+    "status": "downloaded",
+    "bytes": 42832
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023527",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_17.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_17.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-17.jpg",
+    "status": "downloaded",
+    "bytes": 46810
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023525",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_18.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_18.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-18.jpg",
+    "status": "downloaded",
+    "bytes": 42882
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023525",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_2.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_2.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-2.jpg",
+    "status": "downloaded",
+    "bytes": 45300
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023527",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_3.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_3.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-3.jpg",
+    "status": "downloaded",
+    "bytes": 41045
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023527",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_4.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_4.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-4.jpg",
+    "status": "downloaded",
+    "bytes": 47025
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023526",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_5.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_5.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-5.jpg",
+    "status": "downloaded",
+    "bytes": 42683
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023526",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_6.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_6.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-6.jpg",
+    "status": "downloaded",
+    "bytes": 42127
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023527",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_7.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_7.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-7.jpg",
+    "status": "downloaded",
+    "bytes": 42583
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023526",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_8.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_8.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-8.jpg",
+    "status": "downloaded",
+    "bytes": 42886
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023529",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/images/ditty_erne_9.jpg",
+    "rel_path": "8 Ditty Erne Yacht Club/images/ditty_erne_9.jpg",
+    "local_path": "content/images/vessels/barge76m/8-ditty-erne-yacht-club/ditty-erne-9.jpg",
+    "status": "downloaded",
+    "bytes": 43646
+  },
+  {
+    "kind": "html",
+    "timestamp": "20241111225111",
+    "original_url": "http://homepage.eircom.net/~barge76m/8%20Ditty%20Erne%20Yacht%20Club/thumbnails.html",
+    "rel_path": "8 Ditty Erne Yacht Club/thumbnails.html",
+    "local_path": "raw_archive/external_sites/barge76m/8-ditty-erne-yacht-club/thumbnails.html",
+    "status": "downloaded",
+    "bytes": 4245
+  },
+  {
+    "kind": "html",
+    "timestamp": "20241110085831",
+    "original_url": "http://homepage.eircom.net/~barge76m/9%20Kerry%20&%20Achill/caption.html",
+    "rel_path": "9 Kerry & Achill/caption.html",
+    "local_path": "raw_archive/external_sites/barge76m/9-kerry-achill/caption.html",
+    "status": "downloaded",
+    "bytes": 543
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023531",
+    "original_url": "http://homepage.eircom.net/~barge76m/9%20Kerry%20&%20Achill/images/achill_1.jpg",
+    "rel_path": "9 Kerry & Achill/images/achill_1.jpg",
+    "local_path": "content/images/vessels/barge76m/9-kerry-achill/achill-1.jpg",
+    "status": "downloaded",
+    "bytes": 49880
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241114164128",
+    "original_url": "http://homepage.eircom.net/~barge76m/9%20Kerry%20&%20Achill/images/kerry1.jpg",
+    "rel_path": "9 Kerry & Achill/images/kerry1.jpg",
+    "local_path": "content/images/vessels/barge76m/9-kerry-achill/kerry1.jpg",
+    "status": "downloaded",
+    "bytes": 32717
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023532",
+    "original_url": "http://homepage.eircom.net/~barge76m/9%20Kerry%20&%20Achill/images/kerry2.jpg",
+    "rel_path": "9 Kerry & Achill/images/kerry2.jpg",
+    "local_path": "content/images/vessels/barge76m/9-kerry-achill/kerry2.jpg",
+    "status": "downloaded",
+    "bytes": 59391
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023532",
+    "original_url": "http://homepage.eircom.net/~barge76m/9%20Kerry%20&%20Achill/images/kerry3.jpg",
+    "rel_path": "9 Kerry & Achill/images/kerry3.jpg",
+    "local_path": "content/images/vessels/barge76m/9-kerry-achill/kerry3.jpg",
+    "status": "downloaded",
+    "bytes": 47533
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023532",
+    "original_url": "http://homepage.eircom.net/~barge76m/9%20Kerry%20&%20Achill/images/kerry4.jpg",
+    "rel_path": "9 Kerry & Achill/images/kerry4.jpg",
+    "local_path": "content/images/vessels/barge76m/9-kerry-achill/kerry4.jpg",
+    "status": "downloaded",
+    "bytes": 50090
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023533",
+    "original_url": "http://homepage.eircom.net/~barge76m/9%20Kerry%20&%20Achill/images/kerry5.jpg",
+    "rel_path": "9 Kerry & Achill/images/kerry5.jpg",
+    "local_path": "content/images/vessels/barge76m/9-kerry-achill/kerry5.jpg",
+    "status": "downloaded",
+    "bytes": 47156
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241117023533",
+    "original_url": "http://homepage.eircom.net/~barge76m/9%20Kerry%20&%20Achill/images/kerry6.jpg",
+    "rel_path": "9 Kerry & Achill/images/kerry6.jpg",
+    "local_path": "content/images/vessels/barge76m/9-kerry-achill/kerry6.jpg",
+    "status": "downloaded",
+    "bytes": 35855
+  },
+  {
+    "kind": "html",
+    "timestamp": "20241111225112",
+    "original_url": "http://homepage.eircom.net/~barge76m/9%20Kerry%20&%20Achill/thumbnails.html",
+    "rel_path": "9 Kerry & Achill/thumbnails.html",
+    "local_path": "raw_archive/external_sites/barge76m/9-kerry-achill/thumbnails.html",
+    "status": "downloaded",
+    "bytes": 1603
+  },
+  {
+    "kind": "html",
+    "timestamp": "20041115071206",
+    "original_url": "http://homepage.eircom.net:80/~barge76m/history.html",
+    "rel_path": "history.html",
+    "local_path": "raw_archive/external_sites/barge76m/history.html",
+    "status": "downloaded",
+    "bytes": 4657
+  },
+  {
+    "kind": "html",
+    "timestamp": "20041115152612",
+    "original_url": "http://homepage.eircom.net:80/~barge76m/index.html",
+    "rel_path": "index.html",
+    "local_path": "raw_archive/external_sites/barge76m/index.html",
+    "status": "downloaded",
+    "bytes": 2484
+  },
+  {
+    "kind": "image",
+    "timestamp": "20241110000019",
+    "original_url": "http://homepage.eircom.net/~barge76m/Marina%20Limerick.jpg",
+    "rel_path": "Marina Limerick.jpg",
+    "local_path": "content/images/vessels/barge76m/marina-limerick.jpg",
+    "status": "downloaded",
+    "bytes": 110122
+  }
+]
