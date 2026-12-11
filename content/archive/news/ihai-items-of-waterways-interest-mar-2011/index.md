@@ -7,17 +7,13 @@ URL: archive/news/ihai-items-of-waterways-interest-mar-2011/index.html
 Template: page
 Summary: BJG writes "The March 2011 issue of the Industrial Heritage Association of Ireland www.ihai.ie newsletter has reached me. It has several items of waterways...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>IHAI - items of waterways interest - Mar 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>IHAI - items of waterways interest - Mar 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-03-12</span>
   
-  <a href="https://web.archive.org/web/20171030194052/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=400&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194052/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=400&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 BJG writes

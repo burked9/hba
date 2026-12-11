@@ -7,17 +7,13 @@ URL: archive/news/2015-hba-ballycommon-cruise-itinerary/index.html
 Template: page
 Summary: 2015 HBA Ballycommon Cruise The focus of this year’s canal cruise is three fold: 1) To highlight the natural beauty and amenities within easy reach of the canals...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>2015 HBA Ballycommon Cruise - Itinerary</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>2015 HBA Ballycommon Cruise - Itinerary</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2015-05-01</span>
   
-  <a href="https://web.archive.org/web/20150627021547/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=632&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20150627021547/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=632&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 # 2015 HBA Ballycommon Cruise
@@ -34,27 +30,7 @@ The focus of this year’s canal cruise is three fold:
 
 **Everyone’s Welcome! Would you like to join us?**
 
-For more details contact Gerard Bayly, [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy9762 = 'baylyg' + '@';
- addy9762 = addy9762 + 'gmail' + '.' + 'com';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy9762 + '\'>' );
- document.write( addy9762 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>) or 085 8688797
+For more details contact Gerard Bayly, or 085 8688797
 
 ---
 

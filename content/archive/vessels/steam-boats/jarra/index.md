@@ -57,8 +57,8 @@ John McNamara sold the boat to David Coyle in 1991 and for the following few yea
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (1)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Jarra</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Jarra</strong>:</p>
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-jarra-for-web-page.jpg" data-lightbox="crossref-jarra" data-title="Jarra on the Shannon — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-jarra-for-web-page.jpg" alt="Jarra on the Shannon" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-jarra-for-web-page.jpg" data-lightbox="crossref-jarra" data-title="Jarra on the Shannon — Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-jarra-for-web-page.jpg" alt="Jarra on the Shannon" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
 </div>
 <!-- CROSSREF_END -->

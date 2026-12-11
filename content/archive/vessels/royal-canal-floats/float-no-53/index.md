@@ -5,7 +5,7 @@ Slug: archive/vessels/royal-canal-floats/float-no-53
 Save_as: archive/vessels/royal-canal-floats/float-no-53/index.html
 URL: archive/vessels/royal-canal-floats/float-no-53/index.html
 Template: vessel_detail
-Summary: Longford 53 This barge, which can be seen on the left bank of the Royal Canal near Killeshin approaching Longford, has been reduced to a set of rusting ribs by the...
+Summary: How do you go about tracing the origins of an old canal boat? Let's see how we manage with this boat lying on the bank of the Royal Canal near Killeshin, Longford....
 Vessel_Category: Royal Canal Floats
 Vessel_Category_Slug: royal-canal-floats
 Reg_Number: Float No 53
@@ -34,6 +34,8 @@ Prev_URL: /archive/vessels/royal-canal-floats/float-no-15-and-16/index.html
 Next_Title: 
 Next_URL: 
 
+How do you go about tracing the origins of an old canal boat? Let's see how we manage with this boat lying on the bank of the Royal Canal near Killeshin, Longford. |
+
 <div class="single-photo-wrap">
 <figure class="archive-figure"><a href="{static}/images/vessels/longford53.jpg" data-lightbox="vessel-float-no-53" data-title="Longford 53"><img src="{static}/images/vessels/longford53.jpg" alt="Longford 53" loading="lazy" /></a><figcaption>Longford 53</figcaption></figure>
 </div>
@@ -51,6 +53,6 @@ Due to its original position in the Canal, it was in the way of Waterways Irelan
 Is she too far gone to bring back? That's a matter of opinion, especially when one considers some of the rebuilding jobs that's been done on other barges over the past 20 years. All that is needed is a person of vision with deep pockets and a determination to deliver her to her former glory.
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dcp-longford-53-aug-02-0015.jpg" data-lightbox="vessel-float-no-53" data-title="Longford 53"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dcp-longford-53-aug-02-0015.jpg" alt="Longford 53" loading="lazy" /></a><figcaption>Longford 53</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dcp-longford-53-aug-02-0017.jpg" data-lightbox="vessel-float-no-53" data-title="Longford 53"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dcp-longford-53-aug-02-0017.jpg" alt="Longford 53" loading="lazy" /></a><figcaption>Longford 53</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dcp-longford-53-aug-02-0015.jpg" data-lightbox="vessel-float-no-53" data-title="Longford 53"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-dcp-longford-53-aug-02-0015.jpg" alt="Longford 53" loading="lazy" /></a><figcaption>Longford 53</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dcp-longford-53-aug-02-0017.jpg" data-lightbox="vessel-float-no-53" data-title="Longford 53"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-dcp-longford-53-aug-02-0017.jpg" alt="Longford 53" loading="lazy" /></a><figcaption>Longford 53</figcaption></figure>
 </div>

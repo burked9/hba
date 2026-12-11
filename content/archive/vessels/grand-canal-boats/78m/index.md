@@ -56,16 +56,16 @@ Paddy brought 78M to Graiguenamanagh where he has kept the original Bolinder and
 1949 to 1954 - Tom Lawlor (Deckman), Jack Betson (Deckman), Paddy Cross (Deckman), "Ninety" Blythe (Deckman & Engineman Tpy), Christy Blythe (Deckman & Engineman)
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/clare-library-collection-w-tommy-lawlor-w-barge-1950s-khc-cl-00004593-1.jpg" data-lightbox="vessel-78m" data-title="Tommy Lawlor 1950s from Clare Library Collection"><img src="{static}/images/vessels/clare-library-collection-w-tommy-lawlor-w-barge-1950s-khc-cl-00004593-1.jpg" alt="Tommy Lawlor 1950s from Clare Library Collection" loading="lazy" /></a><figcaption>Tommy Lawlor 1950s from Clare Library Collection</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/clare-library-collection-w-tommy-lawlor-friend-w-barge-1950s-khc-cl-00004594.jpg" data-lightbox="vessel-78m" data-title="Tommy Lawlor &amp; Another 1950s from Clare Library Collection"><img src="{static}/images/vessels/clare-library-collection-w-tommy-lawlor-friend-w-barge-1950s-khc-cl-00004594.jpg" alt="Tommy Lawlor &amp; Another 1950s from Clare Library Collection" loading="lazy" /></a><figcaption>Tommy Lawlor &amp; Another 1950s from Clare Library Collection</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/clare-library-collection-w-tommy-lawlor-w-barge-1950s-khc-cl-00004593-1.jpg" data-lightbox="vessel-78m" data-title="Tommy Lawlor 1950s from Clare Library Collection"><img src="{static}/images/thumbs/clare-library-collection-w-tommy-lawlor-w-barge-1950s-khc-cl-00004593-1.jpg" alt="Tommy Lawlor 1950s from Clare Library Collection" loading="lazy" /></a><figcaption>Tommy Lawlor 1950s from Clare Library Collection</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/clare-library-collection-w-tommy-lawlor-friend-w-barge-1950s-khc-cl-00004594.jpg" data-lightbox="vessel-78m" data-title="Tommy Lawlor &amp; Another 1950s from Clare Library Collection"><img src="{static}/images/thumbs/clare-library-collection-w-tommy-lawlor-friend-w-barge-1950s-khc-cl-00004594.jpg" alt="Tommy Lawlor &amp; Another 1950s from Clare Library Collection" loading="lazy" /></a><figcaption>Tommy Lawlor &amp; Another 1950s from Clare Library Collection</figcaption></figure>
 </div>
 
 
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (1)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>78M</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>78M</strong>:</p>
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg" data-lightbox="crossref-78m" data-title="78M Graiguenamanagh 2006 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg" alt="78M Graiguenamanagh 2006" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg" data-lightbox="crossref-78m" data-title="78M Graiguenamanagh 2006 — Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-78m-graignamanagh-may-06.jpg" alt="78M Graiguenamanagh 2006" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
 </div>
 <!-- CROSSREF_END -->

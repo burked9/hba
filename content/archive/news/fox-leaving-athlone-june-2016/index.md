@@ -7,17 +7,13 @@ URL: archive/news/fox-leaving-athlone-june-2016/index.html
 Template: page
 Summary: The Fox belonged to the late Syd Shine, musician, band-leader, sailor, bargeman and IWAI founder. The story of how he came to buy the boat has been told and re-told...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Fox leaving Athlone - June 2016</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Fox leaving Athlone - June 2016</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2016-06-08</span>
   <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20160807072600/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=669&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20160807072600/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=669&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The Fox belonged to the late Syd Shine, musician, band-leader, sailor, bargeman and IWAI founder. The story of how he came to buy the boat has been told and re-told many times in Irish inland waterways circles.

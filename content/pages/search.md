@@ -2,13 +2,13 @@ Title: Full-Text &amp; Photograph Archive Search
 Date: 2026-12-11
 Slug: search
 Template: page
-Summary: Search instantaneously across 548 archived vessels, memories, news reports, publications, and PDFs — plus 1,896 captioned photographs from Irish inland waterways.
+Summary: Search instantaneously across 528 archived vessels, memories, news reports, publications, and PDFs — plus 1,849 captioned photographs from Irish inland waterways.
 
-<p class="lead-text">Search across the full historical text of <strong>548 vessels, memories, rally reports, publications, documents &amp; early editions</strong>, or switch to the <strong>Photographs</strong> tab to search <strong>1,896 captioned archival photographs</strong> by vessel, harbour, waterway, or year.</p>
+<p class="lead-text">Search across the full historical text of <strong>528 vessels, memories, rally reports, publications, documents &amp; early editions</strong>, or switch to the <strong>Photographs</strong> tab to search <strong>1,849 clean captioned photographs</strong> by vessel, harbour, waterway, photographer, or year.</p>
 
 <div class="search-tabs" role="tablist" aria-label="Search mode">
-  <button type="button" class="search-tab is-active" id="tabArticles" data-tab="articles" role="tab" aria-selected="true">Vessels &amp; Articles <span class="tab-count" id="tabArticlesCount">548</span></button>
-  <button type="button" class="search-tab" id="tabPhotos" data-tab="photos" role="tab" aria-selected="false">Photographs <span class="tab-count" id="tabPhotosCount">1,896</span></button>
+  <button type="button" class="search-tab is-active" id="tabArticles" data-tab="articles" role="tab" aria-selected="true">Vessels &amp; Articles <span class="tab-count" id="tabArticlesCount">528</span></button>
+  <button type="button" class="search-tab" id="tabPhotos" data-tab="photos" role="tab" aria-selected="false">Photographs <span class="tab-count" id="tabPhotosCount">1,849</span></button>
 </div>
 
 <div class="search-box-wrap">
@@ -27,11 +27,11 @@ Summary: Search instantaneously across 548 archived vessels, memories, news repo
       <option value="Other Vessels">Other Vessels (9)</option>
       <option value="Boatyards, Boatbuilders and Engines">Boatyards &amp; Engines (7)</option>
       <option value="Boat Photos">Boat Photos (5)</option>
-      <option value="Event Photo Galleries">Event Photo Galleries (72)</option>
+      <option value="Event Photo Galleries">Event Photo Galleries (80)</option>
       <option value="Crew Memories & Oral Histories">Crew Memories &amp; Oral Histories (29)</option>
       <option value="Publications & References">Publications &amp; References (25)</option>
-      <option value="Technical & Waterways Resources">Technical Resources (14)</option>
-      <option value="Historical News & Rally Reports (2001–2017)">Historical News (253)</option>
+      <option value="Technical & Waterways Resources">Technical Resources (6)</option>
+      <option value="Historical News & Rally Reports (2001–2017)">Historical News (233)</option>
       <option value="Archival Documents">Archival Documents &amp; PDFs (18)</option>
       <option value="2004–2007 Static Edition">2004–2007 Static Edition (32)</option>
     </select>
@@ -53,4 +53,4 @@ Summary: Search instantaneously across 548 archived vessels, memories, news repo
 
 <div id="searchResults" class="search-results-list" aria-live="polite"></div>
 
-<script src="{static}/js/archive-search.js?v=2" defer></script>
+<script src="{static}/js/archive-search.js" defer></script>

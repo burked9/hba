@@ -7,17 +7,13 @@ URL: archive/news/jamestown-show-and-heritage-festival-launch/index.html
 Template: page
 Summary: The invitations from the festival committee had been circulated in mid- June so the crowds were embarking at Jamestown quay for an exciting river cruise and the...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Jamestown show and Heritage Festival Launch.</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Jamestown show and Heritage Festival Launch.</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-07-05</span>
   <span class="pill-slate">6 Photographs</span>
-  <a href="https://web.archive.org/web/20171030192347/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=523&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192347/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=523&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The invitations from the festival committee had been circulated in mid- June so the crowds were embarking at Jamestown quay for an exciting river cruise and the pleasantries involved in what was an important occasion. Before we sailed "Moon River" was re- flagged to mark this auspicious date, the fourth of July.
@@ -28,14 +24,14 @@ Much was made of the anticipated return of the barges which everyone agreed were
 
 Some photos below of the memorable event :-
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-523" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-523" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-523" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-523" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-523" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-523" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-523" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-523" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-523" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-523" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-523" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-523" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>

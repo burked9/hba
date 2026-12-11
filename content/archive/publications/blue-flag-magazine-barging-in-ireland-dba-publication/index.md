@@ -7,17 +7,13 @@ URL: archive/publications/blue-flag-magazine-barging-in-ireland-dba-publication/
 Template: page
 Summary: Barging in Ireland: Falling in love with Ireland's rivers & loughs. This was published in the November 2009 edition of Blue Flag Magazine, the journal of the Barge...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>Blue Flag Magazine - Barging in Ireland - DBA Publication</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>Blue Flag Magazine - Barging in Ireland - DBA Publication</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2009-12-02</span>
   
-  <a href="https://web.archive.org/web/20171030145400/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=259&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030145400/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=259&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 *Barging in Ireland: Falling in love with Ireland's rivers & loughs.*

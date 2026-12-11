@@ -41,7 +41,6 @@ It was converted to a cruise vessel to accommodate 12 guests and crew, by creati
 The Shannon Princess I travelled to London in May 2005, under its own power, having waited several weeks for the right weather window. There it received another refurbishment and today with its new name of African Queen and minus its second wheelhouse, continues to function as a cruise boat on the Thames. See [www.African-Queen.co.uk](http://www.african-queen.co.uk/)
 
 If you have more information on this vessel, we would appreciate hearing from you at
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
 
 EOL 2009
 

@@ -7,17 +7,13 @@ URL: archive/photos/barrow-in-the-spring-i-ardreigh-carlow-milford-leighlinbridg
 Template: page
 Summary: Journey On Three Sisters Starting In Mar 2011 4w Maganey Bridge Apr 2011 8badc31e Photos by Charlie Mackey, Paul Martin, Aisling Moore, Conor Nolan, Irene O'Neill...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Barrow in the Spring I - Ardreigh Carlow Milford Leighlinbridge - Three Sisters - 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Barrow in the Spring I - Ardreigh Carlow Milford Leighlinbridge - Three Sisters - 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2011-04-11</span>
   <span class="pill-slate">39 Photographs</span>
-  <a href="https://web.archive.org/web/20171030053448/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=414&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030053448/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=414&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
@@ -26,7 +22,7 @@ Summary: Journey On Three Sisters Starting In Mar 2011 4w Maganey Bridge Apr 201
 
 Photos by Charlie Mackey, Paul Martin, Aisling Moore, Conor Nolan, Irene O'Neill and others
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2011-journey-on-three-sisters-starting-in-mar-2011-15w-leighlinbridge-apr-2011-cn-f02.jpg" data-lightbox="p4-photos-414" data-title="Leighlinbridge on the River Barrow by CN"><img src="{static}/images/thumbs/archive/photos/event-photos-2011-journey-on-three-sisters-starting-in-mar-2011-15w-leighlinbridge-apr-2011-cn-f02.jpg" alt="Leighlinbridge on the River Barrow by CN" loading="lazy" /></a><figcaption>Leighlinbridge on the River Barrow by CN</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/news/event-photos-2011-journey-on-three-sisters-starting-in-mar-2011-w-magnet-on-barrow-line-mar-2011-cn.jpg" data-lightbox="p4-photos-414" data-title="Magnet on Barrow Line"><img src="{static}/images/thumbs/archive/news/event-photos-2011-journey-on-three-sisters-starting-in-mar-2011-w-magnet-on-barrow-line-mar-2011-cn.jpg" alt="Magnet on Barrow Line" loading="lazy" /></a><figcaption>Magnet on Barrow Line</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2011-journey-on-three-sisters-starting-in-mar-2011-w-72m-monasterevin-bridge-mar-2011.jpg" data-lightbox="p4-photos-414" data-title="72M on Monasterevin Bridge"><img src="{static}/images/thumbs/archive/photos/event-photos-2011-journey-on-three-sisters-starting-in-mar-2011-w-72m-monasterevin-bridge-mar-2011.jpg" alt="72M on Monasterevin Bridge" loading="lazy" /></a><figcaption>72M on Monasterevin Bridge</figcaption></figure>

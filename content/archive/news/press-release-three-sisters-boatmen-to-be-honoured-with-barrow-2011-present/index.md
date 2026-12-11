@@ -7,17 +7,13 @@ URL: archive/news/press-release-three-sisters-boatmen-to-be-honoured-with-barrow
 Template: page
 Summary: HBA and Barrow 220th ©HBA 2011 HERITAGE BOAT ASSOCIATION (HBA) April 28th 2011 THE THREE SISTERS……CELEBRATING THE NAVIGATION BOATMEN HONOURED WITH BARROW 2011...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release - Three Sisters - Boatmen to be honoured with Barrow 2011 presentation</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release - Three Sisters - Boatmen to be honoured with Barrow 2011 presentation</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-04-28</span>
-  <span class="pill-slate">2 Photographs</span>
-  <a href="https://web.archive.org/web/20171030193949/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=419&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <span class="pill-slate">1 Photographs</span>
+  <a href="https://web.archive.org/web/20171030193949/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=419&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">
@@ -48,27 +44,7 @@ ENDS
 
 For more details of the Heritage Boat Association see [www.heritageboatassociation.ie](http://www.heritageboatasscoiation.ie/).
 
-Contact Paul Martin, Chair HBA on 087 2523908 or [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy33607 = 'pro' + '@';
- addy33607 = addy33607 + 'heritageboatassociation' + '.' + 'ie';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy33607 + '\'>' );
- document.write( addy33607 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
+Contact Paul Martin, Chair HBA on 087 2523908 or
 
 <div class="single-photo-wrap">
 <figure class="archive-figure"><a href="{static}/images/archive/news/then-b-w-photos-taken-in-the-1900s-cw-39m-and-3-other-barges-on-canal.jpg" data-lightbox="p4-news-419" data-title="Barges on the canal from the Shortall Collection courtesy of © Diageo"><img src="{static}/images/archive/news/then-b-w-photos-taken-in-the-1900s-cw-39m-and-3-other-barges-on-canal.jpg" alt="Barges on the canal from the Shortall Collection courtesy of © Diageo" loading="lazy" /></a><figcaption>Barges on the canal from the Shortall Collection courtesy of © Diageo</figcaption></figure>

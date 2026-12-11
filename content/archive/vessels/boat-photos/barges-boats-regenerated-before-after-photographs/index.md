@@ -5,7 +5,7 @@ Slug: archive/vessels/boat-photos/barges-boats-regenerated-before-after-photogra
 Save_as: archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.html
 URL: archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.html
 Template: vessel_detail
-Summary: Wroxham Belle near Surbiton on the Thames 1950s St Ciaran (Wroxham Belle) on the Barrow 2005 No 1 Misneach at Banagher 34B at Sallins 34B Dabu SnoCat 41M on the...
+Summary: Wroxham Belle near Surbiton on the Thames 1950s St Ciaran (Wroxham Belle) on the Barrow 2005 1 Horse Drawn Funeral Late 60 S No 1 Misneach at Banagher 34B at...
 Vessel_Category: Boat Photos
 Vessel_Category_Slug: boat-photos
 Reg_Number: Barges & Boats Regenerated
@@ -34,10 +34,10 @@ Prev_URL: /archive/vessels/boat-photos/barge-lines/index.html
 Next_Title: Barges, Boats & Bridges
 Next_URL: /archive/vessels/boat-photos/barges-boats-bridges/index.html
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-wroxhambelle-near-surbiton-on-thames-1946-1956-01-b.jpg" data-lightbox="vessel-barges-boats-regenerated-before-after-photographs" data-title="Wroxham Belle near Surbiton on the Thames 1950s"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-wroxhambelle-near-surbiton-on-thames-1946-1956-01-b.jpg" alt="Wroxham Belle near Surbiton on the Thames 1950s" loading="lazy" /></a><figcaption>Wroxham Belle near Surbiton on the Thames 1950s</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-st-ciaran-06-dscf0009.jpg" data-lightbox="vessel-barges-boats-regenerated-before-after-photographs" data-title="St Ciaran (Wroxham Belle) on the Barrow 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-st-ciaran-06-dscf0009.jpg" alt="St Ciaran (Wroxham Belle) on the Barrow 2005" loading="lazy" /></a><figcaption>St Ciaran (Wroxham Belle) on the Barrow 2005</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-1-horse-drawn-funeral-late-60-s.jpg" data-lightbox="vessel-barges-boats-regenerated-before-after-photographs" data-title=""><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-1-horse-drawn-funeral-late-60-s.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-1-horse-drawn-funeral-late-60-s.jpg" data-lightbox="vessel-barges-boats-regenerated-before-after-photographs" data-title="1 Horse Drawn Funeral Late 60 S"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-1-horse-drawn-funeral-late-60-s.jpg" alt="1 Horse Drawn Funeral Late 60 S" loading="lazy" /></a><figcaption>1 Horse Drawn Funeral Late 60 S</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-1-misneach-in-banagher.jpg" data-lightbox="vessel-barges-boats-regenerated-before-after-photographs" data-title="No 1 Misneach at Banagher"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-1-misneach-in-banagher.jpg" alt="No 1 Misneach at Banagher" loading="lazy" /></a><figcaption>No 1 Misneach at Banagher</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w34b-sallins.jpg" data-lightbox="vessel-barges-boats-regenerated-before-after-photographs" data-title="34B at Sallins"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w34b-sallins.jpg" alt="34B at Sallins" loading="lazy" /></a><figcaption>34B at Sallins</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-34b-dabu-snocat.jpg" data-lightbox="vessel-barges-boats-regenerated-before-after-photographs" data-title="34B Dabu SnoCat"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-34b-dabu-snocat.jpg" alt="34B Dabu SnoCat" loading="lazy" /></a><figcaption>34B Dabu SnoCat</figcaption></figure>

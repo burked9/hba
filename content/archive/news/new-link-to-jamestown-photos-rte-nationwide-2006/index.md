@@ -7,17 +7,13 @@ URL: archive/news/new-link-to-jamestown-photos-rte-nationwide-2006/index.html
 Template: page
 Summary: Lots of great photos from Lorna and Cormac of the Jamestown gathering now available on the following link: One look at these and you will certainly want to be at...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>New link to Jamestown Photos &amp; RTE Nationwide - 2006</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>New link to Jamestown Photos &amp; RTE Nationwide - 2006</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2008-09-19</span>
   
-  <a href="https://web.archive.org/web/20171101121520/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=77&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101121520/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=77&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Lots of great photos from Lorna and Cormac of the Jamestown gathering now available on the following link:

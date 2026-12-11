@@ -7,17 +7,13 @@ URL: archive/news/press-release-three-sisters-celebrating-the-navigation-english
 Template: page
 Summary: Press Release April 5th 2011 HERITAGE BOAT ASSOCIATION (HBA) THE THREE SISTERS …… CELEBRATING THE NAVIGATION This year the River Barrow and her sisters, the Nore...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release - Three Sisters - celebrating the navigation - English/Gaeilge - Apr 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release - Three Sisters - celebrating the navigation - English/Gaeilge - Apr 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-04-08</span>
   
-  <a href="https://web.archive.org/web/20171030194005/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=413&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194005/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=413&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Press Release April 5th 2011
@@ -46,27 +42,7 @@ ENDS
 
 For more details of the Heritage Boat Association see [www.heritageboatassociation.ie](http://www.heritageboatasscoiation.ie/).
 
-Contact Paul Martin, Chair HBA on 087 2523908 or [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy41886 = 'pro' + '@';
- addy41886 = addy41886 + 'heritageboatassociation' + '.' + 'ie';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy41886 + '\'>' );
- document.write( addy41886 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
+Contact Paul Martin, Chair HBA on 087 2523908 or
 
 Fógra Preasa Aibreán 5iú 2011
 
@@ -93,4 +69,3 @@ DEIREADH
 Tuilleadh eolas faoin Cumann Bád Oidhreachta ag www.heritageboatassociation.ie
 
 Teagmháil Paul Martin, Cathaoirleach CBO ag 087 2523908 nó
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it

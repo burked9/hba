@@ -7,17 +7,13 @@ URL: archive/news/slow-architecture-exhibition-sep-to-oct-2010-updated-oct-2010/
 Template: page
 Summary: The Slow Architecture, a travelling exhibition on board 107B starts today, Sep 9th, at Belmont on the Grand Canal and continues along the canal visiting various...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Slow Architecture Exhibition - Sep to Oct 2010 - updated Oct 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Slow Architecture Exhibition - Sep to Oct 2010 - updated Oct 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-09-09</span>
   <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20171030194758/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=334&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194758/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=334&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The Slow Architecture, a travelling exhibition on board 107B starts today, Sep 9th, at Belmont on the Grand Canal and continues along the canal visiting various towns along the way; it then transfers to the Waterways Ireland Visitor Centre in Dublin from Oct 21st.

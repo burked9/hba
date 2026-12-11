@@ -24,8 +24,8 @@ Hero_Image: /images/vessels/coolawn.jpg
 Hero_Thumb: /images/thumbs/coolawn.jpg
 Hero_Caption: Coolawn
 Article_ID: 145
-Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=145&Itemid=64
-Wayback_URL: https://web.archive.org/web/20171031002528/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=145&Itemid=64
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=145&Itemid=31
+Wayback_URL: https://web.archive.org/web/20220117222819/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=145&Itemid=31
 Alternate_Editions: 
 Companion_Site_Label: 
 Companion_Site_URL: 

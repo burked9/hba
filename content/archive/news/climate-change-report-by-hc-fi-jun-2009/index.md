@@ -7,17 +7,13 @@ URL: archive/news/climate-change-report-by-hc-fi-jun-2009/index.html
 Template: page
 Summary: Climate Change, Heritage & Tourism: Implications for Ireland’s Coast & Inland Waterways has just been published. The Heritage Council and Fáilte Ireland...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Climate Change Report by HC &amp; FI - Jun 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Climate Change Report by HC &amp; FI - Jun 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-06-23</span>
   
-  <a href="https://web.archive.org/web/20171101115957/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=216&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101115957/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=216&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Climate Change, Heritage & Tourism: Implications for Ireland’s Coast & Inland Waterways has just been published.

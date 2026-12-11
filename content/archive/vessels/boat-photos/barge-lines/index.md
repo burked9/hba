@@ -34,7 +34,7 @@ Prev_URL:
 Next_Title: Barges & Boats Regenerated - Before & After Photographs
 Next_URL: /archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.html
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-schollevaer-at-killinure.jpg" data-lightbox="vessel-barge-lines" data-title="Schollevaer at Killinure"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-schollevaer-at-killinure.jpg" alt="Schollevaer at Killinure" loading="lazy" /></a><figcaption>Schollevaer at Killinure</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-st-patrick-at-kilgarvan-2009.jpg" data-lightbox="vessel-barge-lines" data-title="St Patrick at Kilgarvan 2009"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-st-patrick-at-kilgarvan-2009.jpg" alt="St Patrick at Kilgarvan 2009" loading="lazy" /></a><figcaption>St Patrick at Kilgarvan 2009</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-new-forge-in-shannonbridge-2003.jpg" data-lightbox="vessel-barge-lines" data-title="New Forge at Shannonbridge 2003"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-new-forge-in-shannonbridge-2003.jpg" alt="New Forge at Shannonbridge 2003" loading="lazy" /></a><figcaption>New Forge at Shannonbridge 2003</figcaption></figure>
@@ -66,7 +66,7 @@ Next_URL: /archive/vessels/boat-photos/barges-boats-regenerated-before-after-pho
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-54m-aiseiri-may-03.jpg" data-lightbox="vessel-barge-lines" data-title="54M Aiseiri 2003"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-54m-aiseiri-may-03.jpg" alt="54M Aiseiri 2003" loading="lazy" /></a><figcaption>54M Aiseiri 2003</figcaption></figure>
 </div>
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-52m-eustace-at-robertstown-apr-02.jpg" data-lightbox="vessel-barge-lines" data-title="52M Eustace Robertstown 2002"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-52m-eustace-at-robertstown-apr-02.jpg" alt="52M Eustace Robertstown 2002" loading="lazy" /></a><figcaption>52M Eustace Robertstown 2002</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-112b-terrapin-at-bolands-lock-08-2.jpg" data-lightbox="vessel-barge-lines" data-title="112B Terrapin exhibited at Bolands Lock"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-112b-terrapin-at-bolands-lock-08-2.jpg" alt="112B Terrapin exhibited at Bolands Lock" loading="lazy" /></a><figcaption>112B Terrapin exhibited at Bolands Lock</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-68m-on-the-barrow-barrow-2-2005.jpg" data-lightbox="vessel-barge-lines" data-title="68M on the Barrow 205"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-68m-on-the-barrow-barrow-2-2005.jpg" alt="68M on the Barrow 205" loading="lazy" /></a><figcaption>68M on the Barrow 205</figcaption></figure>

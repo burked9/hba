@@ -7,17 +7,13 @@ URL: archive/publications/guidelines-images-of-young-people-arts-council-publica
 Template: page
 Summary: Nothing to do with Heritage Boats but of interest ..... If you like many of us have been trying to do the right thing where images of children and young people are...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>Guidelines - Images of Young People - Arts Council Publication 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>Guidelines - Images of Young People - Arts Council Publication 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2009-04-16</span>
   
-  <a href="https://web.archive.org/web/20171030145428/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=209&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030145428/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=209&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Nothing to do with Heritage Boats but of interest .....

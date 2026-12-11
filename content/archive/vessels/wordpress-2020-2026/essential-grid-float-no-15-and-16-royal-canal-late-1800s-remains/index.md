@@ -6,15 +6,9 @@ URL: archive/vessels/wordpress-2020-2026/essential-grid-float-no-15-and-16-royal
 Template: page
 Summary: Float No. 15 and 16 – Royal Canal – late 1800s (remains) Home Blog Float No. 15 and 16 – Royal Canal – late 1800s (remains) + SEPTEMBER 20, 2017 + 0 COMMENTS...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/float-no-15-and-16-royal-canal-late-1800s-remains/</code>.
-</div>
+<div class="archival-notice"><strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/float-no-15-and-16-royal-canal-late-1800s-remains/</code>.</div>
 
 # Float No. 15 and 16 – Royal Canal – late 1800s (remains)
 

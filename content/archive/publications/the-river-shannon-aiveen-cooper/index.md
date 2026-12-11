@@ -7,17 +7,13 @@ URL: archive/publications/the-river-shannon-aiveen-cooper/index.html
 Template: page
 Summary: The Shannon by Aiveen Cooper Aiveen Cooper tells us of her aim to pass onto us “what I found interesting myself, but I hope that it is of interest to you too. At...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>The River Shannon - Aiveen Cooper</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>The River Shannon - Aiveen Cooper</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2011-10-20</span>
-  <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030145119/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=474&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  
+  <a href="https://web.archive.org/web/20171030145119/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=474&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <figure class="archive-figure"><a href="{static}/images/archive/publications/buttons-b-the-shannon-by-aiveen-cooper.jpg" data-lightbox="p4-publications-474" data-title="The Shannon by Aiveen Cooper"><img src="{static}/images/archive/publications/buttons-b-the-shannon-by-aiveen-cooper.jpg" alt="The Shannon by Aiveen Cooper" loading="lazy" /></a><figcaption>The Shannon by Aiveen Cooper</figcaption></figure>

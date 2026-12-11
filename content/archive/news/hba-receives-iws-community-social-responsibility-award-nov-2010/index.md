@@ -7,17 +7,13 @@ URL: archive/news/hba-receives-iws-community-social-responsibility-award-nov-201
 Template: page
 Summary: HBA receives IWS Community and Social Responsibility Award Safety On The Water W Water Safety Presentation Today, November 23rd, Irene O’Neill, Child Welfare...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>HBA receives IWS Community &amp; Social Responsibility Award - Nov 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>HBA receives IWS Community &amp; Social Responsibility Award - Nov 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-11-23</span>
   <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20171030194533/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=363&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194533/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=363&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **HBA receives IWS Community and Social Responsibility Award**

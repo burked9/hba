@@ -7,17 +7,13 @@ URL: archive/memories/labour-history-on-irish-waterways-snippets-10/index.html
 Template: page
 Summary: October 1920 Correspondence. The Transport Union wrote to the Minister of Labour on 15th October ……. “A Chara, On the 27th April 1920, we served the following...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Labour History on Irish Waterways - Snippets 10</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Labour History on Irish Waterways - Snippets 10</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2013-08-20</span>
   
-  <a href="https://web.archive.org/web/20171101121312/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=575&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101121312/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=575&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 October 1920 Correspondence.

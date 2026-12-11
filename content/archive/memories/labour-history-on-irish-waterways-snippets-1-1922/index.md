@@ -7,17 +7,13 @@ URL: archive/memories/labour-history-on-irish-waterways-snippets-1-1922/index.ht
 Template: page
 Summary: The early 1920’s period in Ireland was one of not only political turmoil, but considerable labour unrest. Conditions for workers were severe and these two items...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Labour history on Irish waterways - snippets - 1 - 1922</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Labour history on Irish waterways - snippets - 1 - 1922</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2010-08-30</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171101043114/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=332&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101043114/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=332&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The early 1920’s period in Ireland was one of not only political turmoil, but considerable labour unrest. Conditions for workers were severe and these two items under discussion during that time, indicate some of the hardships.

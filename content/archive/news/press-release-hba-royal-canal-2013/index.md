@@ -7,17 +7,13 @@ URL: archive/news/press-release-hba-royal-canal-2013/index.html
 Template: page
 Summary: PRESS RELEASE … IMMEDIATE “THE BIG BOATS ARE COMING” Image Itinerary for HBA on the Royal Canal 2013 On St. Patrick’s weekend a fleet of twelve Heritage Canal Boats...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release - HBA Royal Canal 2013</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release - HBA Royal Canal 2013</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2013-03-13</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030191958/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=545&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030191958/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=545&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 PRESS RELEASE … IMMEDIATE
@@ -39,4 +35,3 @@ END………
 Further details from HBA PR Team.
 
 Contact: Paul Martin, Phone 087 2523908, Email
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it

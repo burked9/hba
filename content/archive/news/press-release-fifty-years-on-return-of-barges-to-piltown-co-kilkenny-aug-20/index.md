@@ -5,22 +5,18 @@ Slug: archive/news/press-release-fifty-years-on-return-of-barges-to-piltown-co-k
 Save_as: archive/news/press-release-fifty-years-on-return-of-barges-to-piltown-co-kilkenny-aug-20/index.html
 URL: archive/news/press-release-fifty-years-on-return-of-barges-to-piltown-co-kilkenny-aug-20/index.html
 Template: page
-Summary: Buttons B HBA Logo Round Blue Barrow 220 280411 PRESS RELEASE August 24th 2011 FIFTY YEARS ON - THE RETURN OF BARGES TO PILTOWN, COUNTY KILKENNY To celebrate...
+Summary: HBA Logo Round Blue Barrow 220 280411 PRESS RELEASE August 24th 2011 FIFTY YEARS ON - THE RETURN OF BARGES TO PILTOWN, COUNTY KILKENNY To celebrate Heritage Week,...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release - Fifty Years on return of barges to Piltown, Co Kilkenny - Aug 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release - Fifty Years on return of barges to Piltown, Co Kilkenny - Aug 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-08-24</span>
-  <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030193556/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=463&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  
+  <a href="https://web.archive.org/web/20171030193556/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=463&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-hba-logo-round-blue-barrow-220-280411.jpg" data-lightbox="p4-news-463" data-title="Buttons B HBA Logo Round Blue Barrow 220 280411"><img src="{static}/images/archive/news/buttons-b-hba-logo-round-blue-barrow-220-280411.jpg" alt="Buttons B HBA Logo Round Blue Barrow 220 280411" loading="lazy" /></a><figcaption>Buttons B HBA Logo Round Blue Barrow 220 280411</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-hba-logo-round-blue-barrow-220-280411.jpg" data-lightbox="p4-news-463" data-title="HBA Logo Round Blue Barrow 220 280411"><img src="{static}/images/archive/news/buttons-b-hba-logo-round-blue-barrow-220-280411.jpg" alt="HBA Logo Round Blue Barrow 220 280411" loading="lazy" /></a><figcaption>HBA Logo Round Blue Barrow 220 280411</figcaption></figure>
 
 PRESS RELEASE August 24th 2011
 
@@ -40,26 +36,6 @@ The Heritage Boat Association’s aspiration is to protect, promote and celebrat
 
 ENDS
 
-Contact Paul Martin, Chair HBA on 087 2523908 or [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy19939 = 'pro' + '@';
- addy19939 = addy19939 + 'heritageboatassociation' + '.' + 'ie';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy19939 + '\'>' );
- document.write( addy19939 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
+Contact Paul Martin, Chair HBA on 087 2523908 or
 
 For HBA details and histories of Barges 4B, 68M and 72M see [www.heritageboatassociation.ie](http://www.heritageboatassociation.ie/).

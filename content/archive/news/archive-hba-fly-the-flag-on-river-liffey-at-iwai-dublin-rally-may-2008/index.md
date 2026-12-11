@@ -7,17 +7,13 @@ URL: archive/news/archive-hba-fly-the-flag-on-river-liffey-at-iwai-dublin-rally-
 Template: page
 Summary: Aqualegia recently attended the IWAI Dublin Rally, and kindly sent us in some photos of some HBA vessels in attendance. Flying the Flag at Poolbeg - Dublin IWAI...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Archive - HBA fly the flag on River Liffey at IWAI Dublin Rally - May 2008</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Archive - HBA fly the flag on River Liffey at IWAI Dublin Rally - May 2008</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2008-06-13</span>
   <span class="pill-slate">2 Photographs</span>
-  <a href="https://web.archive.org/web/20171101122340/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=46&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101122340/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=46&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Aqualegia recently attended the IWAI Dublin Rally, and kindly sent us in some photos of some HBA vessels in attendance.

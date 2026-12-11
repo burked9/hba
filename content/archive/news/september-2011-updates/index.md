@@ -7,17 +7,13 @@ URL: archive/news/september-2011-updates/index.html
 Template: page
 Summary: River Suir from source to sea is a website created by the Workmmens’ Boatclub in Clonmel, for all things relating to the Suir and her offshoots. Joe Treacy has...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>September 2011 updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>September 2011 updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-09-04</span>
   
-  <a href="https://web.archive.org/web/20171030193434/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=466&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030193434/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=466&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 [River Suir from source to sea](http://www.cruiskeen.ie/the_Cruiskeen,_a_River_Suir_racing_boat/Homepage.html) is a website created by the Workmmens’ Boatclub in Clonmel, for all things relating to the Suir and her offshoots.

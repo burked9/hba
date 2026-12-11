@@ -7,17 +7,13 @@ URL: archive/news/november-2012-updates/index.html
 Template: page
 Summary: HBA Away 2013 - Liverpool - 23 to 26 November. All going are now aboard. Will be back in touch (hopefully...). Kilbeggan Community are organising a fundraising...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>November 2012 Updates.</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>November 2012 Updates.</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-11-03</span>
   
-  <a href="https://web.archive.org/web/20171030192040/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=534&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192040/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=534&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 HBA Away 2013 - Liverpool - 23 to 26 November. All going are now aboard. Will be back in touch (hopefully...).

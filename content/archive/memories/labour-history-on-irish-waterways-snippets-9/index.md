@@ -7,17 +7,13 @@ URL: archive/memories/labour-history-on-irish-waterways-snippets-9/index.html
 Template: page
 Summary: Ninteen twenty two was a year of change in Ireland both politically and in the area of industrial relations. A month long close down of the Grand Canal Companies’...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Labour History on Irish Waterways - Snippets 9</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Labour History on Irish Waterways - Snippets 9</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2013-04-11</span>
   
-  <a href="https://web.archive.org/web/20171101121230/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=555&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101121230/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=555&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Ninteen twenty two was a year of change in Ireland both politically and in the area of industrial relations. A month long close down of the Grand Canal Companies’ operation saw the strikers issue permits to bye traders and collect tolls from them to subsidise their strike pay. There was obviously considerable disruption to commerce and the following letter to the “Minister of Economics” , Provisional Government, City Hall, Dublin, is typical

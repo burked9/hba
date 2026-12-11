@@ -5,23 +5,18 @@ Slug: archive/news/midsummer-boat-rally-2012-royal-canal-updated
 Save_as: archive/news/midsummer-boat-rally-2012-royal-canal-updated/index.html
 URL: archive/news/midsummer-boat-rally-2012-royal-canal-updated/index.html
 Template: page
-Summary: THE MIDSUMMER BOAT RALLY 2012 Your hosts - The Abbeyshrule Canal Group - look forward to welcoming all boaters and canal lovers to the Midsummer Boat Rally that...
+Summary: The Midsummer Boat Rally 2012 Your hosts - The Abbeyshrule Canal Group - look forward to welcoming all boaters and canal lovers to the Midsummer Boat Rally that...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Midsummer Boat Rally 2012 - Royal Canal - updated</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Midsummer Boat Rally 2012 - Royal Canal - updated</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-04-24</span>
   
-  <a href="https://web.archive.org/web/20171030192547/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=511&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192547/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=511&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
-**THE MIDSUMMER BOAT RALLY 2012**
-
+#### The Midsummer Boat Rally 2012
 Your hosts - The Abbeyshrule Canal Group - look forward to welcoming all boaters and canal lovers to the Midsummer Boat Rally that runs at weekends, from June 23rd to July 14th 2012.   
 There is no entry fee.
 

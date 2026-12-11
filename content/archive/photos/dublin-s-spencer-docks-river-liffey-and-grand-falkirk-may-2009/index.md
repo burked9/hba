@@ -5,24 +5,22 @@ Slug: archive/photos/dublin-s-spencer-docks-river-liffey-and-grand-falkirk-may-2
 Save_as: archive/photos/dublin-s-spencer-docks-river-liffey-and-grand-falkirk-may-2009/index.html
 URL: archive/photos/dublin-s-spencer-docks-river-liffey-and-grand-falkirk-may-2009/index.html
 Template: page
-Summary: Bridge on Barge May 2009 - photo by Mick Kinahan Falkirk Wheel Apr 2009 - photo by Eunice Jeffers Liffey May 2009 Boat Jam on Mespil Road at Dublin IWAI Rally...
+Summary: At the official opening of the flood gates on the Liffey at Spencer Dock in May 2009, the HBA and IWAI were represented by Aqualegia, Aquarius & Nieuwe Zorgen. Here...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Dublin&#x27;s Spencer Docks, River Liffey and Grand &amp; Falkirk - May 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Dublin&#x27;s Spencer Docks, River Liffey and Grand &amp; Falkirk - May 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2009-05-13</span>
   <span class="pill-slate">17 Photographs</span>
-  <a href="https://web.archive.org/web/20171031170815/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=214&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171031170815/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=214&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
 
-<div class="photo-gallery-grid">
+At the official opening of the flood gates on the Liffey at Spencer Dock in May 2009, the HBA and IWAI were represented by Aqualegia, Aquarius & Nieuwe Zorgen.  Here are some photos taken by Michael Slevin. | |
+
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w2-bridge-with-flag.jpg" data-lightbox="p4-photos-214" data-title="Bridge on Barge May 2009 - photo by Mick Kinahan"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w2-bridge-with-flag.jpg" alt="Bridge on Barge May 2009 - photo by Mick Kinahan" loading="lazy" /></a><figcaption>Bridge on Barge May 2009 - photo by Mick Kinahan</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-flying-the-flag-falkirk-wheel-ej-2009-0414-016.jpg" data-lightbox="p4-photos-214" data-title="Falkirk Wheel Apr 2009 - photo by Eunice Jeffers"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-flying-the-flag-falkirk-wheel-ej-2009-0414-016.jpg" alt="Falkirk Wheel Apr 2009 - photo by Eunice Jeffers" loading="lazy" /></a><figcaption>Falkirk Wheel Apr 2009 - photo by Eunice Jeffers</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w2-convention-centre-dublin-dscf1002.jpg" data-lightbox="p4-photos-214" data-title="Liffey May 2009"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w2-convention-centre-dublin-dscf1002.jpg" alt="Liffey May 2009" loading="lazy" /></a><figcaption>Liffey May 2009</figcaption></figure>
@@ -32,7 +30,7 @@ Summary: Bridge on Barge May 2009 - photo by Mick Kinahan Falkirk Wheel Apr 2009
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w2-mespil-road-dscf1036.jpg" data-lightbox="p4-photos-214" data-title="Off to Portabello May 2009"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w2-mespil-road-dscf1036.jpg" alt="Off to Portabello May 2009" loading="lazy" /></a><figcaption>Off to Portabello May 2009</figcaption></figure>
 </div>
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-aqualegia-aquarius-on-liffey-may-2009-m-slevin-p1040912.jpg" data-lightbox="p4-photos-214" data-title="Aqualegia and Aquarius"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-aqualegia-aquarius-on-liffey-may-2009-m-slevin-p1040912.jpg" alt="Aqualegia and Aquarius" loading="lazy" /></a><figcaption>Aqualegia and Aquarius</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-aqualegia-with-jim-gorman-gerry-ohara-on-board-m-slevin-p1040907.jpg" data-lightbox="p4-photos-214" data-title="Gerry O&#x27;Hara on bow of Aqualegia"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-aqualegia-with-jim-gorman-gerry-ohara-on-board-m-slevin-p1040907.jpg" alt="Gerry O&#x27;Hara on bow of Aqualegia" loading="lazy" /></a><figcaption>Gerry O&#x27;Hara on bow of Aqualegia</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-cruising-down-the-liffey-may-2009-m-slevin-p1040908.jpg" data-lightbox="p4-photos-214" data-title="Cruising Down The Liffey May 2009 M Slevin P1040908"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-cruising-down-the-liffey-may-2009-m-slevin-p1040908.jpg" alt="Cruising Down The Liffey May 2009 M Slevin P1040908" loading="lazy" /></a><figcaption>Cruising Down The Liffey May 2009 M Slevin P1040908</figcaption></figure>

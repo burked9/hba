@@ -7,17 +7,13 @@ URL: archive/memories/labour-history-on-irish-waterways-snippets-2-1922/index.ht
 Template: page
 Summary: The Grand Canal Company during the 1920’s was made up of a mixture of staff types from grades of boatman to store men to bank-rangers and lock-keepers (59 from...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Labour history on Irish waterways - snippets - 2 - 1922</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Labour history on Irish waterways - snippets - 2 - 1922</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2010-10-29</span>
   
-  <a href="https://web.archive.org/web/20171101043111/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=354&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101043111/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=354&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The Grand Canal Company during the 1920’s was made up of a mixture of staff types from grades of boatman to store men to bank-rangers and lock-keepers (59 from records, for Main, Barrow and branch lines!!) Each of these groupings would at times campaign to improve their pay and conditions.

@@ -22,7 +22,7 @@ Former_Names:
 Home_Base: 
 Hero_Image: /images/vessels/event-photos-2011-summer-on-the-shannon-and-the-erne-8w-bona-spes-2011-ej-102.jpg
 Hero_Thumb: /images/thumbs/event-photos-2011-summer-on-the-shannon-and-the-erne-8w-bona-spes-2011-ej-102.jpg
-Hero_Caption: Bona Spes sailing tjalk 1908
+Hero_Caption: Summer On The Shannon And The Erne 8w Bona Spes 2011 Ej 102
 Article_ID: 499
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=499&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003229/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=499&Itemid=64

@@ -6,15 +6,9 @@ URL: archive/vessels/wordpress-2020-2026/essential-grid-41m-gcc-canal-boat-dubli
 Template: page
 Summary: 41M – GCC Canal Boat – Dublin 1927 Home Blog 41M – GCC Canal Boat – Dublin 1927 + SEPTEMBER 20, 2017 + 0 COMMENTS 41M – GCC Canal Boat – Dublin 1927 41M was...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/41m-gcc-canal-boat-dublin-1927/</code>.
-</div>
+<div class="archival-notice"><strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/41m-gcc-canal-boat-dublin-1927/</code>.</div>
 
 # 41M – GCC Canal Boat – Dublin 1927
 

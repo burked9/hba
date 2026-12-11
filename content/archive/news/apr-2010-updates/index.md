@@ -7,26 +7,22 @@ URL: archive/news/apr-2010-updates/index.html
 Template: page
 Summary: Three German officers didn't cross the Rine, which is a river in County Clare, flowing into the estuary of the River Fergus which, in turn, joins the estuary of the...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Apr 2010 Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Apr 2010 Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-04-04</span>
   
-  <a href="https://web.archive.org/web/20171030195011/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=292&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030195011/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=292&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Three German officers didn't cross the Rine, which is a river in County Clare, flowing into the estuary of the River Fergus which, in turn, joins the estuary of the River Shannon. The Rine is also known as the Quin and the Ardsollus and its downstream end is called Latoon Creek, no doubt because it flows by the townlands of Latoon North (which is to the east) and Latoon South (to the west). There is a quay there, hidden under one of the three road-bridges that cross the Latoon side by side. Sea-manure (seaweed used for fertiliser) was landed there and Samuel Lewis tells us that fifty-ton lighters were used, but more information is needed about their operations. See [IWH Quay of Latoon](http://irishwaterwayshistory.com/abandoned-or-little-used-irish-waterways/the-piers-quays-and-harbours-of-the-shannon-estuary/the-hidden-quay-of-latoon/)
 
-The Agenda and Booking form for the Heritage Council’s conference on Working Together Better for the Shannon is on the website here [HC Conference April 2010]({filename}/archive/news/hba-archive-article-293/index.md)
+The Agenda and Booking form for the Heritage Council’s conference on Working Together Better for the Shannon is on the website here [HC Conference April 2010](http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=293&Itemid=35)
 
 The travel writer and avid rambler John Mulligan, will be walking from Ringsend to Shannon Harbour, to raise money for the Dublin Simon Community. HBA boats and members will be on hand in Ringsend, Tullamore and Shannon Harbour for the event. See [Grand for the Grand](http://www.dubsimon.ie/index.html)
 
-The Central Fisheries Board has alerted us to some upcoming forums to take place on April 27th and 28th. See [Alert from Caisie]({filename}/archive/news/hba-archive-article-294/index.md)
+The Central Fisheries Board has alerted us to some upcoming forums to take place on April 27th and 28th. See [Alert from Caisie](http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=294&Itemid=35)
 
 It was a great [Easter in Eden]({filename}/archive/photos/easter-in-eden-edenderry-festival-apr-2010/index.md) Many thanks to all those involved in the organisation and the lock keepers who assisted us through the locks there and back.
 

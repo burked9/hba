@@ -7,17 +7,13 @@ URL: archive/news/athy-dublin-reported-news-on-waterways-sep-2009/index.html
 Template: page
 Summary: The Irish Times reports that 10 million ....”is being given to Dublin City Council to build cycle lanes which will run along the Grand and Royal canals and through...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Athy &amp; Dublin - reported news on waterways - Sep 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Athy &amp; Dublin - reported news on waterways - Sep 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-09-09</span>
   <span class="pill-slate">4 Photographs</span>
-  <a href="https://web.archive.org/web/20171101120541/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=240&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120541/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=240&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The Irish Times reports that 10 million ....”is being given to Dublin City Council to build cycle lanes which will run along the Grand and Royal canals and through the city’s docklands crossing the river Liffey at the new Samuel Beckett Bridge” See [Dublin's New Cycleway](http://www.irishtimes.com/newspaper/ireland/2009/0909/1224254134575.html)

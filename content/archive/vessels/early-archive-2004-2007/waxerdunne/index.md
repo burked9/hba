@@ -6,15 +6,9 @@ URL: archive/vessels/early-archive-2004-2007/waxerdunne/index.html
 Template: page
 Summary: Paddy ‘Waxer’ Dunne, Allenwood. It is with regret that we report the passing of Paddy ‘Waxer ‘ Dunne, from Allenwood, who was noted as one of the great...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>waxerdunne.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>waxerdunne.htm</code>).</div>
 
 **Paddy ‘Waxer’ Dunne, Allenwood.**
 

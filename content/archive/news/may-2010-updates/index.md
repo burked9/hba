@@ -7,17 +7,13 @@ URL: archive/news/may-2010-updates/index.html
 Template: page
 Summary: Many of us moored outside and enjoyed the shows at the Grand Canal Theatre during our stay in Dublin see Grand Canal Theatre Dublin. When going through the 12th...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>May 2010 Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>May 2010 Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-05-03</span>
   
-  <a href="https://web.archive.org/web/20171030194951/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=304&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194951/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=304&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Many of us moored outside and enjoyed the shows at the Grand Canal Theatre during our stay in Dublin see [Grand Canal Theatre Dublin](http://www.grandcanaltheatre.ie/template1.aspx?mid=1).

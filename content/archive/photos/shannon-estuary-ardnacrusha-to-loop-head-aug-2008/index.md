@@ -7,17 +7,13 @@ URL: archive/photos/shannon-estuary-ardnacrusha-to-loop-head-aug-2008/index.html
 Template: page
 Summary: The HBA Shannon Estuary Trip in the summer (!) of 2008 was most enjoyable. The weather was forecast and proved to be interesting. As usual on HBA trips we went with...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Shannon Estuary - Ardnacrusha to Loop Head - Aug 2008</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Shannon Estuary - Ardnacrusha to Loop Head - Aug 2008</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2008-11-06</span>
   <span class="pill-slate">48 Photographs</span>
-  <a href="https://web.archive.org/web/20171031204849/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=154&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171031204849/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=154&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
@@ -28,7 +24,7 @@ As usual on HBA trips we went with friends and made more friends along the way. 
 
 There were close to 1000 photographs taken by everyone on this trip, here are just a few.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/shannon-estuary-2008-picture-gallery-1w1-sine-parteen-2008-d-vh-p1010187.jpg" data-lightbox="p4-photos-154" data-title="SinE at Parteen"><img src="{static}/images/thumbs/archive/photos/shannon-estuary-2008-picture-gallery-1w1-sine-parteen-2008-d-vh-p1010187.jpg" alt="SinE at Parteen" loading="lazy" /></a><figcaption>SinE at Parteen</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-68m-waiting-for-the-lock-at-ardnacrusha-jul-08.jpg" data-lightbox="p4-photos-154" data-title="68M waiting for the lock to open at Arnacrusha"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-68m-waiting-for-the-lock-at-ardnacrusha-jul-08.jpg" alt="68M waiting for the lock to open at Arnacrusha" loading="lazy" /></a><figcaption>68M waiting for the lock to open at Arnacrusha</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/shannon-estuary-2008-picture-gallery-3w1-ardnacrusha-d-vh-p1010242.jpg" data-lightbox="p4-photos-154" data-title="Ardnacrusha Lock"><img src="{static}/images/thumbs/archive/photos/shannon-estuary-2008-picture-gallery-3w1-ardnacrusha-d-vh-p1010242.jpg" alt="Ardnacrusha Lock" loading="lazy" /></a><figcaption>Ardnacrusha Lock</figcaption></figure>

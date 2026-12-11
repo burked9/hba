@@ -5,23 +5,21 @@ Slug: archive/publications/cool-metal-clear-water-hba-publication
 Save_as: archive/publications/cool-metal-clear-water-hba-publication/index.html
 URL: archive/publications/cool-metal-clear-water-hba-publication/index.html
 Template: page
-Summary: Cool Metal Clear Water cover As well as many previously unpublished private photographs, Diageo gave the HBA access to the Guinness archives and thanks to Paddy...
+Summary: The book Cool Metal - Clear Water published by the Heritage Boat Association, with the support of Waterways Ireland, contains the individual histories of 72 of...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>Cool Metal - Clear Water - HBA Publication</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>Cool Metal - Clear Water - HBA Publication</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2008-04-27</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20090412132014/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=12&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20090412132014/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=12&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
+The book **Cool Metal - Clear Water** published by the Heritage Boat Association, with the support of Waterways Ireland, contains the individual histories of 72 of Irelands inland trading boats as well as general articles about Bolinder engines, G boats, the Guinness fleet and sand barges on Lough Neagh. |
+
 <div class="single-photo-wrap">
-<figure class="archive-figure"><a href="{static}/images/vessels/coolmetalclearwaterb.gif" data-lightbox="p4-publications-12" data-title="Cool Metal Clear Water cover"><img src="{static}/images/vessels/coolmetalclearwaterb.gif" alt="Cool Metal Clear Water cover" loading="lazy" /></a><figcaption>Cool Metal Clear Water cover</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/coolmetalclearwaterb.gif" data-lightbox="p4-publications-12" data-title="Cool Metal Clear Water cover — Cover of Cool Metal, Clear Water"><img src="{static}/images/vessels/coolmetalclearwaterb.gif" alt="Cool Metal Clear Water cover — Cover of Cool Metal, Clear Water" loading="lazy" /></a><figcaption>Cool Metal Clear Water cover — Cover of Cool Metal, Clear Water</figcaption></figure>
 </div>
 
 As well as many previously unpublished private photographs, Diageo gave the HBA access to the Guinness archives and thanks to Paddy Shortall it has an amazing collection of photographs from the Robert Shortall collection. The information in the book was gathered from innumerable sources, the men that worked the boats, former and current owners of these boats and from people’s personal archives and logs.

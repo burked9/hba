@@ -7,17 +7,13 @@ URL: archive/news/feb-2011-updates/index.html
 Template: page
 Summary: Organising HBA events for 2011 is well under way see HBA Events Schedule 2011 and an interesting week long programme planned for the HBA 10 @ Banagher event see...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Feb 2011 - Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Feb 2011 - Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-02-01</span>
   
-  <a href="https://web.archive.org/web/20171030194428/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=386&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194428/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=386&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Organising HBA events for 2011 is well under way see [HBA Events Schedule 2011]({filename}/archive/news/events-hba-s-schedule-for-2011-updated-jun-9th/index.md) and an interesting week long programme planned for the HBA 10 @ Banagher event see [Banagher Anniversary Programme]({filename}/archive/news/hba-10-banagher-programme-for-the-week-may-jun-2011-updated-apr-2011/index.md).

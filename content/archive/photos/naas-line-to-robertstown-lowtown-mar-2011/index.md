@@ -7,24 +7,20 @@ URL: archive/photos/naas-line-to-robertstown-lowtown-mar-2011/index.html
 Template: page
 Summary: Naas Line to Robertstown and Lowtown Setting out from Leinster Mills Mar 2011 by Conor Nolan Lowtown And Robertstown Patricks Weekend W Arrivals Robertstown Mar 17...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Naas Line to Robertstown &amp; Lowtown - Mar 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Naas Line to Robertstown &amp; Lowtown - Mar 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2011-03-18</span>
   <span class="pill-slate">12 Photographs</span>
-  <a href="https://web.archive.org/web/20171030053759/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=405&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030053759/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=405&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
 
 Naas Line to Robertstown and Lowtown
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2011-lowtown-and-robertstown-patricks-weekend-w-leinster-mills-mar-2011-cn.jpg" data-lightbox="p4-photos-405" data-title="Setting out from Leinster Mills Mar 2011 by Conor Nolan"><img src="{static}/images/thumbs/archive/photos/event-photos-2011-lowtown-and-robertstown-patricks-weekend-w-leinster-mills-mar-2011-cn.jpg" alt="Setting out from Leinster Mills Mar 2011 by Conor Nolan" loading="lazy" /></a><figcaption>Setting out from Leinster Mills Mar 2011 by Conor Nolan</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2011-lowtown-and-robertstown-patricks-weekend-w-arrivals-robertstown-mar-17-2011.jpg" data-lightbox="p4-photos-405" data-title="Lowtown And Robertstown Patricks Weekend W Arrivals Robertstown Mar 17 2011"><img src="{static}/images/thumbs/archive/photos/event-photos-2011-lowtown-and-robertstown-patricks-weekend-w-arrivals-robertstown-mar-17-2011.jpg" alt="Lowtown And Robertstown Patricks Weekend W Arrivals Robertstown Mar 17 2011" loading="lazy" /></a><figcaption>Lowtown And Robertstown Patricks Weekend W Arrivals Robertstown Mar 17 2011</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2011-lowtown-and-robertstown-patricks-weekend-w-rigmarole-72m-aqualegia-snobi-1511764a.jpg" data-lightbox="p4-photos-405" data-title="Lowtown And Robertstown Patricks Weekend W Rigmarole 72M Aqualegia Snobi 1511764a"><img src="{static}/images/thumbs/archive/photos/event-photos-2011-lowtown-and-robertstown-patricks-weekend-w-rigmarole-72m-aqualegia-snobi-1511764a.jpg" alt="Lowtown And Robertstown Patricks Weekend W Rigmarole 72M Aqualegia Snobi 1511764a" loading="lazy" /></a><figcaption>Lowtown And Robertstown Patricks Weekend W Rigmarole 72M Aqualegia Snobi 1511764a</figcaption></figure>

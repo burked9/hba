@@ -7,17 +7,13 @@ URL: archive/news/hba-on-the-royal-2013/index.html
 Template: page
 Summary: The long awaited Royal trip by our association has commenced. The schedule had the fleet gather in Richmond Harbour on St. Patrick's weekend, get to Mullingar over...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>HBA on the Royal 2013</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>HBA on the Royal 2013</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-10-30</span>
   
-  <a href="https://web.archive.org/web/20171101005259/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=532&Itemid=35heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=532&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101005259/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=532&Itemid=35heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=532&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The long awaited Royal trip by our association has commenced. The schedule had the fleet gather in Richmond Harbour on St. Patrick's weekend, get to Mullingar over Easter and reach the outskirts of Dublin in mid April. This is allowing six weekends to cross the system which is ample, and Spring is the best time to travel.
@@ -67,5 +63,5 @@ Our next date is Daingean Heritage day on Sunday 9thJune, an event we supported 
 As further arrangements are made, this page will be updated.
 
 Could skippers intending on doing this trip please confirm with Joe at
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- or 087- 050 7881.
+
+or 087- 050 7881.

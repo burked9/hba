@@ -1,52 +1,75 @@
 {% extends "base.html" %}
 
 {% block content %}
-<section class="hero-section">
+<!-- Dynamic Atmospheric Full-Bleed Hero Section -->
+<section class="hero-section hero-dynamic" style="--hero-bg-image: url('{{ SITEURL }}/images/vessels/b-barge-line-up-2003.jpg');">
+    <div class="hero-overlay"></div>
     <div class="l-container hero-content">
-        <div class="hero-crest-wrap">
-            <img src="{{ SITEURL }}/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="hero-crest">
+        <div class="hero-badge-row">
+            <img src="{{ SITEURL }}/theme/images/ffhsig-logo.png" alt="Friends of Floating Heritage (FFHSIG)" class="hero-emblem">
         </div>
-        <h1 class="hero-title">The Heritage Boat Association Archive</h1>
+        <span class="hero-eyebrow">Special Interest Group &middot; FFHSIG Digital Preservation Project</span>
+        <h1 class="hero-title">Ireland&rsquo;s Inland Waterways Floating Heritage Archive</h1>
         <p class="hero-subtitle">
-            Preserving the histories, technical records, crew recollections, documents, and 1,896 captioned photographs of Ireland's historic inland waterways craft — from Grand Canal M-Boats and Bye-Traders to Royal Canal Floats, Steamers, and Horse Boats.
+            An independent preservation archive safeguarding the histories, technical specifications, oral recollections, documents, and photographs of Ireland&rsquo;s historic canal, river, and lake craft &mdash; from Grand Canal M-Boats and Bye-Traders to Royal Canal Floats, Steamers, and Horse Boats.
         </p>
 
-        <div class="hero-actions">
-            <a href="{{ SITEURL }}/archive/vessels/index.html" class="btn-primary">Browse All 105 Vessels</a>
-            <a href="{{ SITEURL }}/archive/explore/index.html" class="btn-secondary">Explore by Waterway &amp; Builder</a>
-            <a href="{{ SITEURL }}/pages/search.html" class="btn-secondary">Search Archive &amp; Photos</a>
+        <div class="hero-stats-strip">
+            <div class="hero-stat-pill"><strong>105</strong> Vessels &amp; Boatyards</div>
+            <div class="hero-stat-pill"><strong>1,849</strong> Captioned Photos</div>
+            <div class="hero-stat-pill"><strong>373</strong> Stories &amp; Galleries</div>
+            <div class="hero-stat-pill"><strong>18</strong> Archival PDFs</div>
         </div>
 
+        <div class="hero-actions">
+            <a href="{{ SITEURL }}/archive/vessels/index.html" class="btn-hero-primary">Browse All 105 Vessels</a>
+            <a href="{{ SITEURL }}/archive/explore/index.html" class="btn-hero-glass">Explore by Waterway &amp; Builder</a>
+            <a href="{{ SITEURL }}/pages/search.html" class="btn-hero-glass">Search Archive &amp; Photos</a>
+        </div>
+    </div>
+</section>
+
+<!-- Dynamic Featured Collections Band -->
+<section class="featured-collections-band">
+    <div class="l-container">
         <div class="archive-widget-row">
             <a href="{{ SITEURL }}/archive/vessels/grand-canal-boats/index.html" class="widget-card">
-                <img src="{{ SITEURL }}/images/thumbs/b-72m.jpg" alt="Grand Canal Boats" loading="lazy">
+                <div class="widget-img-wrap">
+                    <img src="{{ SITEURL }}/images/thumbs/b-72m.jpg" alt="Grand Canal Boats" loading="lazy">
+                </div>
                 <div class="widget-content">
                     <h3>Grand Canal Boats</h3>
-                    <p>41 Historic M-Boats (31M–79M)</p>
+                    <p>41 Historic M-Boats (31M&ndash;79M)</p>
                 </div>
             </a>
 
             <a href="{{ SITEURL }}/archive/photos/index.html" class="widget-card">
-                <img src="{{ SITEURL }}/images/thumbs/34b.jpg" alt="Event Photo Galleries" loading="lazy">
+                <div class="widget-img-wrap">
+                    <img src="{{ SITEURL }}/images/thumbs/34b.jpg" alt="Event Photo Galleries" loading="lazy">
+                </div>
                 <div class="widget-content">
                     <h3>Event Photo Galleries</h3>
-                    <p>72 Galleries &middot; 1,896 Photos</p>
+                    <p>80 Galleries &middot; Royal Canal &amp; Rallies</p>
                 </div>
             </a>
 
             <a href="{{ SITEURL }}/archive/memories/index.html" class="widget-card">
-                <img src="{{ SITEURL }}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-enterprize-mc-cutcheon.jpg" alt="Crew Memories & Oral Histories" loading="lazy">
+                <div class="widget-img-wrap">
+                    <img src="{{ SITEURL }}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-enterprize-mc-cutcheon.jpg" alt="Crew Memories & Oral Histories" loading="lazy">
+                </div>
                 <div class="widget-content">
                     <h3>Crew Memories</h3>
-                    <p>29 Oral Histories &amp; Stories</p>
+                    <p>29 Oral Histories &amp; Recollections</p>
                 </div>
             </a>
 
             <a href="{{ SITEURL }}/archive/documents/index.html" class="widget-card">
-                <img src="{{ SITEURL }}/images/thumbs/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg" alt="Archival Documents & PDFs" loading="lazy">
+                <div class="widget-img-wrap">
+                    <img src="{{ SITEURL }}/images/thumbs/old-barges-regenerated-recent-photos-6-w-knocknagow-in-dromineer.jpg" alt="Archival Documents & News" loading="lazy">
+                </div>
                 <div class="widget-content">
                     <h3>Documents &amp; News</h3>
-                    <p>18 PDFs &middot; 253 Rally Reports</p>
+                    <p>18 PDFs &middot; 233 Historical Reports</p>
                 </div>
             </a>
         </div>
@@ -61,12 +84,12 @@
                 <h2 class="section-heading">Master Roll Call of Heritage Vessels</h2>
                 <p class="section-sub">Filter all 105 archived vessels, boatyards, and photo collections instantaneously by hull number, name, builder, year, or engine.</p>
             </div>
-            <span id="rollCallCount" class="filter-count">Showing 105 of 105</span>
+            <span data-filter-count="rollCallBody" class="filter-count">Showing 105 of 105</span>
         </div>
 
         <div class="filter-bar">
-            <input type="search" id="rollCallSearch" class="search-input" placeholder="Search hull number (e.g. 61M), boat name (e.g. Murrough), builder, year, or engine (e.g. Bolinder)..." oninput="filterRollCall()" />
-            <select id="rollCallCategory" class="category-select" onchange="filterRollCall()" aria-label="Filter by vessel category">
+            <input type="search" data-filter-input="rollCallBody" class="search-input" placeholder="Search hull number (e.g. 61M), boat name (e.g. Murrough), builder, year, or engine (e.g. Bolinder)..." />
+            <select data-filter-select="rollCallBody" data-filter-attr="category" class="category-select" aria-label="Filter by vessel category">
                 <option value="">All 11 Categories</option>
                 <option value="Grand Canal Boats">Grand Canal Boats (41)</option>
                 <option value="Bye-Trader Boats">Bye-Trader Boats (9)</option>
@@ -87,21 +110,4 @@
         </div>
     </div>
 </section>
-
-<script>
-function filterRollCall() {
-    var q = document.getElementById('rollCallSearch').value.toLowerCase().trim();
-    var cat = document.getElementById('rollCallCategory').value;
-    var rows = document.querySelectorAll('#vesselsRegisterTable tbody tr');
-    var shown = 0;
-    rows.forEach(function (row) {
-        var matchText = !q || row.dataset.search.indexOf(q) > -1;
-        var matchCat = !cat || row.dataset.category === cat;
-        var ok = matchText && matchCat;
-        row.style.display = ok ? '' : 'none';
-        if (ok) shown++;
-    });
-    document.getElementById('rollCallCount').textContent = 'Showing ' + shown + ' of ' + rows.length;
-}
-</script>
 {% endblock %}

@@ -5,24 +5,20 @@ Slug: archive/news/press-release-vintage-cars-heritage-boats-on-barrow-banks-jun
 Save_as: archive/news/press-release-vintage-cars-heritage-boats-on-barrow-banks-jun-2011/index.html
 URL: archive/news/press-release-vintage-cars-heritage-boats-on-barrow-banks-jun-2011/index.html
 Template: page
-Summary: Buttons B Ivvcc Logo Buttons B HBA Logo Round Blue Barrow 220 280411 PRESS RELEASE June 2nd 2011 ..... immediate Vintage Cars and Heritage Boats on Barrow banks On...
+Summary: Ivvcc Logo HBA Logo Round Blue Barrow 220 280411 PRESS RELEASE June 2nd 2011 ..... immediate Vintage Cars and Heritage Boats on Barrow banks On a summer Saturday...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release - Vintage Cars &amp; Heritage Boats on Barrow banks - Jun 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release - Vintage Cars &amp; Heritage Boats on Barrow banks - Jun 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-06-02</span>
-  <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20171030193711/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=436&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <span class="pill-slate">1 Photographs</span>
+  <a href="https://web.archive.org/web/20171030193711/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=436&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-ivvcc-logo.jpg" data-lightbox="p4-news-436" data-title="Buttons B Ivvcc Logo"><img src="{static}/images/thumbs/archive/news/buttons-b-ivvcc-logo.jpg" alt="Buttons B Ivvcc Logo" loading="lazy" /></a><figcaption>Buttons B Ivvcc Logo</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-hba-logo-round-blue-barrow-220-280411.jpg" data-lightbox="p4-news-436" data-title="Buttons B HBA Logo Round Blue Barrow 220 280411"><img src="{static}/images/thumbs/archive/news/buttons-b-hba-logo-round-blue-barrow-220-280411.jpg" alt="Buttons B HBA Logo Round Blue Barrow 220 280411" loading="lazy" /></a><figcaption>Buttons B HBA Logo Round Blue Barrow 220 280411</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-ivvcc-logo.jpg" data-lightbox="p4-news-436" data-title="Ivvcc Logo"><img src="{static}/images/thumbs/archive/news/buttons-b-ivvcc-logo.jpg" alt="Ivvcc Logo" loading="lazy" /></a><figcaption>Ivvcc Logo</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-hba-logo-round-blue-barrow-220-280411.jpg" data-lightbox="p4-news-436" data-title="HBA Logo Round Blue Barrow 220 280411"><img src="{static}/images/thumbs/archive/news/buttons-b-hba-logo-round-blue-barrow-220-280411.jpg" alt="HBA Logo Round Blue Barrow 220 280411" loading="lazy" /></a><figcaption>HBA Logo Round Blue Barrow 220 280411</figcaption></figure>
 </div>
 
 PRESS RELEASE
@@ -47,49 +43,9 @@ ENDS…..
 
 Contacts:
 
-Paul Martin, Chair HBA 087 2523908 or [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy46661 = 'pro' + '@';
- addy46661 = addy46661 + 'heritageboatassociation' + '.' + 'ie';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy46661 + '\'>' );
- document.write( addy46661 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
+Paul Martin, Chair HBA 087 2523908 or
 
-John Wilkinson, IVVCC, 086 7333486or [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy3110 = 'secretary' + '@';
- addy3110 = addy3110 + 'gordonbennett' + '.' + 'ie';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy3110 + '\'>' );
- document.write( addy3110 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
+John Wilkinson, IVVCC, 086 7333486or
 
 Websites: [www.heritageboatassociation.ie](http://www.heritageboatassociation.ie/) and [www.gordonbennett.ie](http://www.gordonbennett.ie/)
 

@@ -7,17 +7,13 @@ URL: archive/publications/the-shannon-navigation-by-ruth-delany/index.html
 Template: page
 Summary: Buttons W Shannon Navigation "... a magnificent book, whose quality is a fitting tribute to the research Ruth Delany has put in to her subject over the years — and...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>The Shannon Navigation by Ruth Delany</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>The Shannon Navigation by Ruth Delany</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2008-10-17</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20190821012439/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=128&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20190821012439/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=128&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">

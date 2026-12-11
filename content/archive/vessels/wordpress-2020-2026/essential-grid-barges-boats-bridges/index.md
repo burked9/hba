@@ -6,15 +6,9 @@ URL: archive/vessels/wordpress-2020-2026/essential-grid-barges-boats-bridges/ind
 Template: page
 Summary: Barges, Boats & Bridges Home Blog Barges, Boats & Bridges + SEPTEMBER 20, 2017 + 0 COMMENTS Barges, Boats & Bridges + + + + + + + + + + + + + + + + + + + + + +...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/barges-boats-bridges/</code>.
-</div>
+<div class="archival-notice"><strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/barges-boats-bridges/</code>.</div>
 
 # Barges, Boats & Bridges
 

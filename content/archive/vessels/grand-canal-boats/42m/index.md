@@ -53,9 +53,9 @@ During a long and produtive life as a commerial boat she was crewed by some very
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (3)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>42M</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>42M</strong>:</p>
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-42m-oct-05.jpg" data-lightbox="crossref-42m" data-title="42M 2005 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-42m-oct-05.jpg" alt="42M 2005" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-42m-oct-05.jpg" data-lightbox="crossref-42m" data-title="42M 2005 — Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-42m-oct-05.jpg" alt="42M 2005" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
 </div>
 <ul class="crossref-list">
 <li><span class="cat-tag">Crew Memories &amp; Oral Histories</span> <a href="{filename}/archive/memories/raising-the-45m-updated/index.md"><strong>Raising the 45M (updated)</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2015-01-06)</span></li>

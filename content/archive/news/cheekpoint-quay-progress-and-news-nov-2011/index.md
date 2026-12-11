@@ -7,17 +7,13 @@ URL: archive/news/cheekpoint-quay-progress-and-news-nov-2011/index.html
 Template: page
 Summary: We are delighted to hear of the recent work at Cheekpoint. The HBA's Three Sister Fleet enjoyed a week long sojourn here as guests of the Friends of Cheekpoint Quay...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Cheekpoint Quay  progress and news  Nov 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Cheekpoint Quay  progress and news  Nov 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-11-16</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030193320/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=487&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030193320/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=487&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 We are delighted to hear of the recent work at Cheekpoint. The HBA's Three Sister Fleet enjoyed a week long sojourn here as guests of the Friends of Cheekpoint Quay and the local community, during the Tall Ships Fringe Event. Here is their report on progress.
@@ -48,4 +44,4 @@ The launch of the 2012 Calendar takes place this Saturday November 19th in Faith
 
 S Jacob – spokesperson for Friends of Cheekpoint Quay
 
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-cheekpoint.jpg" data-lightbox="p4-news-487" data-title="Buttons B Cheekpoint"><img src="{static}/images/archive/news/buttons-b-cheekpoint.jpg" alt="Buttons B Cheekpoint" loading="lazy" /></a><figcaption>Buttons B Cheekpoint</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-cheekpoint.jpg" data-lightbox="p4-news-487" data-title="Cheekpoint"><img src="{static}/images/archive/news/buttons-b-cheekpoint.jpg" alt="Cheekpoint" loading="lazy" /></a><figcaption>Cheekpoint</figcaption></figure>

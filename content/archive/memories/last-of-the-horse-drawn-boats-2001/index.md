@@ -7,17 +7,13 @@ URL: archive/memories/last-of-the-horse-drawn-boats-2001/index.html
 Template: page
 Summary: In 1946 the English canal and railway enthusiast L T C Rolt, in his travels on the Royal, met James Leech near Moyvalley, as he was bringing a cargo of bog ore to...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Last of the Horse Drawn Boats - 2001</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Last of the Horse Drawn Boats - 2001</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2009-01-11</span>
   <span class="pill-slate">4 Photographs</span>
-  <a href="https://web.archive.org/web/20171101120701/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=173&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120701/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=173&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 In 1946 the English canal and railway enthusiast L T C Rolt, in his travels on the Royal, met James Leech near Moyvalley, as he was bringing a cargo of bog ore to the Gas Works in the Grand Canal Docks, Dublin. The boat was drawn by two horses, which were so surprised at seeing a boat - and one with an engine at that - that they almost bolted.

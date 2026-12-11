@@ -42,7 +42,7 @@
 
         {% if page.alternate_editions %}
         <div class="edition-switcher" role="navigation" aria-label="Archived editions">
-            <span class="edition-label">Archived Editions:</span>
+            <span class="edition-label">Recovered Editions:</span>
             <span class="edition-pill is-active">Canonical (2008–2017)</span>
             {% for pair in page.alternate_editions.split(';;') %}
                 {% if '|' in pair %}
@@ -93,7 +93,7 @@
                 <h3>Archival Provenance</h3>
                 <p>Recorded: <strong>{{ page.date | strftime('%d %b %Y') }}</strong>{% if page.modified %}<br>Last Updated: <strong>{{ page.modified | strftime('%d %b %Y') }}</strong>{% endif %}</p>
                 {% if page.wayback_url %}
-                <p><a href="{{ page.wayback_url }}" target="_blank" rel="noopener">View Wayback Snapshot &nearr;</a></p>
+                <p><a href="{{ page.wayback_url }}" target="_blank" rel="noopener">Source Wayback Snapshot &nearr;</a></p>
                 {% endif %}
             </div>
         </aside>
@@ -105,12 +105,26 @@
             {% endif %}
             {{ page.content }}
 
+            <!-- Universal Per-Vessel Search & Photo Discovery Bar -->
+            {% if page.reg_number %}
+            <div class="vessel-search-cta">
+                <div class="vessel-search-cta-label">
+                    <strong>Explore More for {{ page.reg_number }}</strong>
+                    <span>Search every rally report, memory, and captioned photo across the entire archive.</span>
+                </div>
+                <div class="vessel-search-cta-actions">
+                    <a href="{{ SITEURL }}/pages/search.html?q={{ page.reg_number | urlencode }}&amp;tab=photos" class="btn-primary">Search Photos of {{ page.reg_number }} &rarr;</a>
+                    <a href="{{ SITEURL }}/pages/search.html?q={{ page.reg_number | urlencode }}" class="btn-secondary">All Archive Mentions &rarr;</a>
+                </div>
+            </div>
+            {% endif %}
+
             <div class="citation-box">
                 <div class="citation-header">
                     <strong>Cite This Archival Record</strong>
                     <button type="button" class="btn-copy" onclick="copyCitation()">Copy Citation</button>
                 </div>
-                <p id="citationText">Friends of Floating Heritage / HBA Digital Archive, "{{ page.title }}" (CMS Record #{{ page.article_id }}, last updated {{ page.modified | strftime('%d %B %Y') if page.modified else page.date | strftime('%d %B %Y') }}), preserved from heritageboatassociation.ie via the Internet Archive.</p>
+                <p id="citationText">Friends of Floating Heritage (FFHSIG) Archive, "{{ page.title }}" (recovered from heritageboatassociation.ie CMS Record #{{ page.article_id }}, last updated {{ page.modified | strftime('%d %B %Y') if page.modified else page.date | strftime('%d %B %Y') }}, via the Internet Archive).</p>
             </div>
         </div>
     </div>

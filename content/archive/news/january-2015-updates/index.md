@@ -7,17 +7,13 @@ URL: archive/news/january-2015-updates/index.html
 Template: page
 Summary: Happy New Year to all our members and visitors. It may be the quiet time of the year for boating but already the sound of angle-grinders can be heard. The end of...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>January 2015 - Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>January 2015 - Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2015-01-06</span>
   
-  <a href="https://web.archive.org/web/20171029085016/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=621&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029085016/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=621&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Happy New Year to all our members and visitors. It may be the quiet time of the year for boating but already the sound of angle-grinders can be heard. The end of last year was a very busy time for our association. As soon as the last boats settled into their Winter berths we held our AGM in November. At the end of November some HBA members flew the flag in Prague. December saw a very successful End-of-Season dinner held in Athlone. This was followed, the next day, by the traditional Start-of-Season brunch hosted by Jill and Giles on board Hawthorn. Many thanks for their hospitality.

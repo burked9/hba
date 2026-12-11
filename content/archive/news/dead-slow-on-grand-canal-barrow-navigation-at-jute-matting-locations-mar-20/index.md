@@ -7,17 +7,13 @@ URL: archive/news/dead-slow-on-grand-canal-barrow-navigation-at-jute-matting-loc
 Template: page
 Summary: Greetings, The attached message just in from WI. Subscribers to the "IWAI-News" list (or indeed the e-mail subscribners to the "Waterways" list) can get a bit more...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>DEAD SLOW on Grand Canal &amp; Barrow Navigation at Jute Matting Locations - Mar 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>DEAD SLOW on Grand Canal &amp; Barrow Navigation at Jute Matting Locations - Mar 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-03-04</span>
   
-  <a href="https://web.archive.org/web/20171030194059/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=398&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194059/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=398&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Greetings,  

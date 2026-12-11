@@ -7,17 +7,13 @@ URL: archive/publications/liffey-ships-shipbuilding-by-pat-sweeney-2010/index.ht
 Template: page
 Summary: Buttons W Liffey Ships Book 143 years of building and repairing Barges, Dredgers, Ships, Tenders and Tugs in Dublin Pat Sweeney took ten years to write this book...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>Liffey Ships &amp; Shipbuilding by Pat Sweeney - 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>Liffey Ships &amp; Shipbuilding by Pat Sweeney - 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2011-08-17</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030145124/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=456&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030145124/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=456&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <figure class="archive-figure"><a href="{static}/images/archive/publications/buttons-w-liffey-ships-book.jpg" data-lightbox="p4-publications-456" data-title="Buttons W Liffey Ships Book"><img src="{static}/images/archive/publications/buttons-w-liffey-ships-book.jpg" alt="Buttons W Liffey Ships Book" loading="lazy" /></a><figcaption>Buttons W Liffey Ships Book</figcaption></figure>

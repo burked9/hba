@@ -7,17 +7,13 @@ URL: archive/resources/l-erne-visit-2014-week-3/index.html
 Template: page
 Summary: Leaving Belturbet the fleet moved out in fits and starts, some going at lunchtime on Sunday heading for Lough Erne Yacht Club (LEYC) having to work on the Monday,...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/resources/index.md">Technical &amp; Waterways Resources</a> &rsaquo;
-  <span>L. Erne Visit 2014 - Week 3.</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/resources/index.md">Technical &amp; Waterways Resources</a> &rsaquo; <span>L. Erne Visit 2014 - Week 3.</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Technical &amp; Waterways Resources</span>
   <span class="pill-slate">Published 2014-08-18</span>
   
-  <a href="https://web.archive.org/web/20171030152418/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=601&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030152418/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=601&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Leaving Belturbet the fleet moved out in fits and starts, some going at lunchtime on Sunday heading for Lough Erne Yacht Club (LEYC) having to work on the Monday, others who live aboard or are on holidays or just have nothing better to do, took the journey easier and spent some time getting there. Rumour has it that some of the heritage boats, particularly those who are not native to these shores ....(better known as the CLOG class!!) got lost. Now dare I be one to spread rumours but I do believe there were a few stressed skippers on the journey , the markers are quite hard to read particularly in heavy rain - so I am told. A small group of boats who were travelling together in the early part of the week met up in a number of locations - Crom Castle, Naan Island, Nott Ninny (Eemms)!! Knockninny and a few more not disclosed when going to press. 68M brought a few of the barges and boats "off piste" to a jetty marked on the navigation as "shallow -no access to jetty" without any grounding incidents and had a great meal in the Watermill Restaurant.

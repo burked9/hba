@@ -7,17 +7,13 @@ URL: archive/news/jan-2010-updates/index.html
 Template: page
 Summary: For Members Only - Proposed events for 2010 has been published under Latest News for comment on the Forum. Photos from Barcelona in sunshine are in Photo Galleries...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Jan 2010 Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Jan 2010 Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-01-05</span>
   
-  <a href="https://web.archive.org/web/20100301143851/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=276&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20100301143851/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=276&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 For Members Only -

@@ -7,17 +7,13 @@ URL: archive/news/heritage-week-2015-hba-in-portumna/index.html
 Template: page
 Summary: To mark the commencement of Heritage Week the HBA celebrated Portumna Bridge, and Munster and Connacht Harbours, over the weekend 21 to 23 August 2015. Boats...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Heritage Week 2015 - HBA in Portumna</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Heritage Week 2015 - HBA in Portumna</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2015-09-04</span>
   <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20170527103457/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=649&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20170527103457/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=649&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 To mark the commencement of Heritage Week the HBA celebrated Portumna Bridge, and Munster and Connacht Harbours, over the weekend 21 to 23 August 2015. Boats gathered at Connacht Harbour with story boards on view. A series of talks were held at the Portumna Workhouse on Saturday afternoon. Speakers were John Joe Conwell, well known historian and author - in addition to our own, also well known historians and authors, Brian J Goggin and Donal Boland. A trip to Munster Harbour followed on Sunday.

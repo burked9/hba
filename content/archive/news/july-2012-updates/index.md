@@ -7,17 +7,13 @@ URL: archive/news/july-2012-updates/index.html
 Template: page
 Summary: Daingean Co. Offaly hosted an excellant heritage day on June 20th and a report and some pictures can be seen here. The ever popular Shannon Harbour Canal Boat Rally...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>July 2012 Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>July 2012 Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-07-02</span>
   
-  <a href="https://web.archive.org/web/20171030192412/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=522&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192412/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=522&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Daingean Co. Offaly hosted an excellant heritage day on June 20th and a report and some pictures can be seen [here.]({filename}/archive/news/daingean-heritage-day/index.md)

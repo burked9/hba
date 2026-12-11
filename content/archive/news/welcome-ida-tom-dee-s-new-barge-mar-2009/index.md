@@ -7,17 +7,13 @@ URL: archive/news/welcome-ida-tom-dee-s-new-barge-mar-2009/index.html
 Template: page
 Summary: This beautiful barge was built last year and was launched on Lough Derg recently. Ida's Web The HBA look forward to welcoming Ida, in our inimitable style, in the...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Welcome Ida - Tom &amp; Dee&#x27;s new barge - Mar 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Welcome Ida - Tom &amp; Dee&#x27;s new barge - Mar 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-03-22</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171101120647/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=206&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120647/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=206&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 This beautiful barge was built last year and was launched on Lough Derg recently. [Ida's Web](http://web.me.com/ida57/Ida_/Welcome.html) The HBA look forward to welcoming Ida, in our inimitable style, in the not too distant future.

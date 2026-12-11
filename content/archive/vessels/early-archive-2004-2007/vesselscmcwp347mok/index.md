@@ -6,15 +6,9 @@ URL: archive/vessels/early-archive-2004-2007/vesselscmcwp347mok/index.html
 Template: page
 Summary: The HBA membership includes a range of heritage boats of Irish and other nationalities. The craft age spans includes vessels over 100 years old to more recent...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp347MOk.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp347MOk.htm</code>).</div>
 
 The HBA
 membership includes a range of heritage boats of Irish and other
@@ -30,7 +24,7 @@ Member Services
 
 >>Links
 
-**Heritage Boat**
+**Heritage Boat** 
 **47M**
 
 47M was built for the Grand Canal Company
@@ -55,8 +49,7 @@ parts of the Shannon.
 The
 following description is an extract from the travel supplement to an
 American newspaper called "The Record" and dated 8th March
-1987
-"Barges are funny looking boats—low, stubby and utilitarian. The
+1987…"Barges are funny looking boats—low, stubby and utilitarian. The
 Palo Alto is no exception. Passengers are accommodated in four cabins,
 a bow cabin with two lower bunks, a large cabin with three quarter bed
 and two cabins rather like train compartments with upper and lower
@@ -97,33 +90,35 @@ Paddy.
 Technical
 Details
 
-Reg.No.
-Built By
-Year
-Construction
-Length
-Beam
-Payload
-Draft
-Weighed
-Engine
-
-Steering
-
+Reg.No.  
+Built By  
+Year   
+Construction   
+Length   
+Beam   
+Payload  
+Draft   
+Weighed  
+Engine   
+  
+  
+Steering  
+  
+  
 Home Base
 
-47M
-Vickers (Ireland)Ltd
-1928
-Riveted Steel
-61 ’ 6 "
-13 ’ 2"
-62Tons
-4 ’ 6"
-Killaloe 1928
+47M  
+Vickers (Ireland)Ltd  
+1928  
+Riveted Steel  
+61 ’ 6 "  
+13 ’ 2"  
+62Tons  
+4 ’ 6"  
+Killaloe 1928  
 Bolinder EType 15Hp  Ford 80Hp 6 Cyl Water
-Cooled
-Chain Driven/Universal Jointed
+Cooled  
+Chain Driven/Universal Jointed  
 Gortmore Boat Club, Lough Derg
 
 **©2007

@@ -7,17 +7,13 @@ URL: archive/news/boatmens-reunion-2008-a-great-success/index.html
 Template: page
 Summary: Garrykennedy on Lough Derg was the focus of the Boatmens's Reunion 2008. A broad range of members of the HBA and various Heritage Boats were in attendance at the...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Boatmens Reunion 2008 a Great Success</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Boatmens Reunion 2008 a Great Success</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2008-05-29</span>
   
-  <a href="https://web.archive.org/web/20171101122543/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=39&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101122543/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=39&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Garrykennedy on Lough Derg was the focus of the Boatmens's Reunion 2008.

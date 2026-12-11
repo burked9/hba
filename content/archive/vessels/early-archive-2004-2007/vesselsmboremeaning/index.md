@@ -6,15 +6,9 @@ URL: archive/vessels/early-archive-2004-2007/vesselsmboremeaning/index.html
 Template: page
 Summary: M, B, or E = M otor, B ye Trader or E ngineering Boat Canal Barges were an integral part of the Irish transportation system from the late 1800's to the 1960's....
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsMBorEmeaning.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsMBorEmeaning.htm</code>).</div>
 
 **M, B, or E = M**otor,
 **B**ye Trader
@@ -39,10 +33,10 @@ The private men were called hackers
 or private companies operating a canal cargo trade service were
 called bye-traders, there were about forty of these
 boats; their numbers ended with
-a **"****B"**.
+a **"****B"**. 
 Canal navigation required constant
 management by the canal companies and boats charged with or used for
-engineering were given the suffix **"E"**.
+engineering were given the suffix **"E"**. 
 Some of those boats were custom built for maintenance works
 but more often than not were older "M" or "B" boats that had come to
 end or their cargo carrying life. If still in good enough order

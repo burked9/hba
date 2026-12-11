@@ -1,5 +1,5 @@
-AUTHOR = 'Friends of Floating Heritage'
-SITENAME = 'Heritage Boat Association Archive'
+AUTHOR = 'Friends of Floating Heritage (FFHSIG)'
+SITENAME = 'Friends of Floating Heritage'
 SITEURL = ''
 
 PATH = 'content'

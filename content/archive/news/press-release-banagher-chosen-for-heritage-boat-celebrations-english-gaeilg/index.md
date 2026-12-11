@@ -5,23 +5,19 @@ Slug: archive/news/press-release-banagher-chosen-for-heritage-boat-celebrations-
 Save_as: archive/news/press-release-banagher-chosen-for-heritage-boat-celebrations-english-gaeilg/index.html
 URL: archive/news/press-release-banagher-chosen-for-heritage-boat-celebrations-english-gaeilg/index.html
 Template: page
-Summary: Buttons B HBA 10 Light Press Release May 16th 2011 HERITAGE BOAT ASSOCIATION (HBA) START…. BANAGHER CHOSEN FOR HERITAGE BOAT CELEBRATIONS Banagher Harbour is the...
+Summary: HBA 10 Light Press Release May 16th 2011 HERITAGE BOAT ASSOCIATION (HBA) START…. BANAGHER CHOSEN FOR HERITAGE BOAT CELEBRATIONS Banagher Harbour is the venue chosen...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release - Banagher chosen for heritage boat celebrations - English/Gaeilge - May 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release - Banagher chosen for heritage boat celebrations - English/Gaeilge - May 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-05-16</span>
-  <span class="pill-slate">2 Photographs</span>
-  <a href="https://web.archive.org/web/20171030193819/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=425&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <span class="pill-slate">1 Photographs</span>
+  <a href="https://web.archive.org/web/20171030193819/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=425&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-hba-10-light.jpg" data-lightbox="p4-news-425" data-title="Buttons B HBA 10 Light"><img src="{static}/images/archive/news/buttons-b-hba-10-light.jpg" alt="Buttons B HBA 10 Light" loading="lazy" /></a><figcaption>Buttons B HBA 10 Light</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-hba-10-light.jpg" data-lightbox="p4-news-425" data-title="HBA 10 Light"><img src="{static}/images/archive/news/buttons-b-hba-10-light.jpg" alt="HBA 10 Light" loading="lazy" /></a><figcaption>HBA 10 Light</figcaption></figure>
 </div>
 
 Press Release May 16th 2011
@@ -49,7 +45,6 @@ Full details are available from the HBA Website [www.heritageboatassociation.ie]
 END….
 
 Contact: Paul Martin, Chair HBA on 087 2523908 or
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
 
 Fógra Preasa                                                                      Bealtaine 16iú 2011
 

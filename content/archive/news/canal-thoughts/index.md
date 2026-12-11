@@ -7,17 +7,13 @@ URL: archive/news/canal-thoughts/index.html
 Template: page
 Summary: Elephants and why they would be perfect for the canals: By Katie Farrell aged 17&3/4 The initial idea came up some time in 2010 when my boat was sinking – as usual...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Canal Thoughts</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Canal Thoughts</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-09-09</span>
   
-  <a href="https://web.archive.org/web/20171030192227/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=526&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192227/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=526&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **Elephants and why they would be perfect for the canals:**

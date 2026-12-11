@@ -5,7 +5,7 @@ Slug: archive/vessels/grand-canal-boats/40m-sequoia
 Save_as: archive/vessels/grand-canal-boats/40m-sequoia/index.html
 URL: archive/vessels/grand-canal-boats/40m-sequoia/index.html
 Template: vessel_detail
-Crossref_Count: 5
+Crossref_Count: 6
 Summary: 40M arriving with new owners in LeCarrow in 2009 Built in 1927, in the Liffey Dockyard, by Vickers and weighed on 24th February 1928 in Killaloe. She traded along...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -54,14 +54,15 @@ Bill Melia was her first skipper in 1928. Sam and Jim Cox from Banagher along wi
 
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
-### Also Appears Elsewhere in the Archive (5)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>40M</strong>:</p>
+### Also Appears Elsewhere in the Archive (6)
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>40M</strong>:</p>
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-40m-41m-aug-2009-cn.jpg" data-lightbox="crossref-40m-sequoia" data-title="40M and 41M on Lough Ree Aug 2009 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w9-40m-41m-aug-2009-cn.jpg" alt="40M and 41M on Lough Ree Aug 2009" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w4-meelick-lock-72m-40m-4e-wp8d892bde-0f.jpg" data-lightbox="crossref-40m-sequoia" data-title="W4 Meelick Lock 72M 40M 4E Wp8d892bde 0f — from Shannon - Six GCC Boats in Meelick Lock - Jul 2009"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w4-meelick-lock-72m-40m-4e-wp8d892bde-0f.jpg" alt="W4 Meelick Lock 72M 40M 4E Wp8d892bde 0f" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/shannon-six-gcc-boats-in-meelick-lock-jul-2009/index.md">Shannon - Six GCC Boats in Meelick Lock - Jul 2009</a></figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-40m-arriving-lec-jul-22-2009.jpg" data-lightbox="crossref-40m-sequoia" data-title="40M Arriving Lec Jul 22 2009 — from Stop Press - 40M with the HBA Fleet - Jul 2009"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-40m-arriving-lec-jul-22-2009.jpg" alt="40M Arriving Lec Jul 22 2009" loading="lazy" /></a><figcaption><a href="{filename}/archive/news/stop-press-40m-with-the-hba-fleet-jul-2009/index.md">Stop Press - 40M with the HBA Fleet - Jul 2009</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w9-40m-41m-aug-2009-cn.jpg" data-lightbox="crossref-40m-sequoia" data-title="40M and 41M on Lough Ree Aug 2009 — Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w9-40m-41m-aug-2009-cn.jpg" alt="40M and 41M on Lough Ree Aug 2009" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w4-meelick-lock-72m-40m-4e-wp8d892bde-0f.jpg" data-lightbox="crossref-40m-sequoia" data-title="W4 Meelick Lock 72M 40M 4E Wp8d892bde 0f — Shannon - Six GCC Boats in Meelick Lock - Jul 2009"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w4-meelick-lock-72m-40m-4e-wp8d892bde-0f.jpg" alt="W4 Meelick Lock 72M 40M 4E Wp8d892bde 0f" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/shannon-six-gcc-boats-in-meelick-lock-jul-2009/index.md">Shannon - Six GCC Boats in Meelick Lock - Jul 2009</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-40m-arriving-lec-jul-22-2009.jpg" data-lightbox="crossref-40m-sequoia" data-title="40M Arriving Lec Jul 22 2009 — Stop Press - 40M with the HBA Fleet - Jul 2009"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-40m-arriving-lec-jul-22-2009.jpg" alt="40M Arriving Lec Jul 22 2009" loading="lazy" /></a><figcaption><a href="{filename}/archive/news/stop-press-40m-with-the-hba-fleet-jul-2009/index.md">Stop Press - 40M with the HBA Fleet - Jul 2009</a></figcaption></figure>
 </div>
 <ul class="crossref-list">
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/hba-athlone-updated/index.md"><strong>HBA@Athlone (updated)</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-07-24)</span></li>
 <li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/shannon-six-gcc-boats-in-meelick-lock-jul-2009/index.md"><strong>Shannon - Six GCC Boats in Meelick Lock - Jul 2009</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-08-07)</span></li>
 <li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/stop-press-40m-with-the-hba-fleet-jul-2009/index.md"><strong>Stop Press - 40M with the HBA Fleet - Jul 2009</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-07-22)</span></li>
 </ul>

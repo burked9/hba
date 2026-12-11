@@ -4,17 +4,17 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{% block title %}{{ SITENAME }}{% endblock %}</title>
-    <meta name="description" content="{% block meta_description %}Digital preservation archive initiated by Friends of Floating Heritage: historic Irish inland waterways vessels, Grand Canal M-Boats, Bye-Traders, Royal Canal Floats, Steamers, Horse Boats, memories, and photo galleries.{% endblock %}" />
-    <meta property="og:site_name" content="{{ SITENAME }}" />
+    <title>{% block title %}{{ SITENAME }} — Irish Inland Waterways Archive{% endblock %}</title>
+    <meta name="description" content="{% block meta_description %}Independent digital preservation archive initiated by Friends of Floating Heritage (FFHSIG): historic Irish inland waterways vessels, Grand Canal M-Boats, Bye-Traders, Royal Canal Floats, Steamers, Horse Boats, memories, and photo galleries.{% endblock %}" />
+    <meta property="og:site_name" content="{{ SITENAME }} (FFHSIG)" />
     <meta property="og:type" content="{% block og_type %}website{% endblock %}" />
-    <meta property="og:title" content="{% block og_title %}{{ SITENAME }}{% endblock %}" />
-    <meta property="og:description" content="{% block og_description %}Digital preservation archive of Ireland's historic inland waterways vessels, oral histories, and photo collections.{% endblock %}" />
+    <meta property="og:title" content="{% block og_title %}{{ SITENAME }} — Irish Inland Waterways Archive{% endblock %}" />
+    <meta property="og:description" content="{% block og_description %}Independent digital preservation archive of Ireland's historic inland waterways vessels, oral histories, and photo collections, curated by Friends of Floating Heritage (FFHSIG).{% endblock %}" />
     <meta property="og:image" content="{% block og_image %}{{ SITEURL }}/images/vessels/b-barge-line-up-2003.jpg{% endblock %}" />
 
-    <link rel="icon" type="image/jpeg" href="{{ SITEURL }}/theme/images/hba-crest-small.jpg">
-    <link rel="apple-touch-icon" href="{{ SITEURL }}/theme/images/hba-crest-small.jpg">
-    <link rel="stylesheet" href="{{ SITEURL }}/theme/css/style.css?v=4" />
+    <link rel="icon" type="image/png" href="{{ SITEURL }}/theme/images/ffhsig-favicon.png">
+    <link rel="apple-touch-icon" href="{{ SITEURL }}/theme/images/ffhsig-logo.png">
+    <link rel="stylesheet" href="{{ SITEURL }}/theme/css/style.css?v=5" />
 
     <!-- Geist font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,21 +30,21 @@
     <nav id="quick-nav" aria-label="Quick sections">
         <a href="{{ SITEURL }}/" title="Home">Ho</a>
         <a href="{{ SITEURL }}/archive/vessels/index.html" title="Vessels Register">Ve</a>
-        <a href="{{ SITEURL }}/archive/explore/index.html" title="Explore by Place & Builder">Ex</a>
+        <a href="{{ SITEURL }}/archive/explore/index.html" title="Explore by Waterway & Builder">Ex</a>
         <a href="{{ SITEURL }}/archive/photos/index.html" title="Event Photo Galleries">Ph</a>
         <a href="{{ SITEURL }}/archive/memories/index.html" title="Crew Memories">Me</a>
         <a href="{{ SITEURL }}/archive/documents/index.html" title="PDF Documents Library">Do</a>
         <a href="{{ SITEURL }}/pages/search.html" title="Search Archive & Photos">Sr</a>
     </nav>
 
-    <!-- Full-Width Canal Navy Header Bar -->
+    <!-- Dynamic Glassmorphic Midnight-Navy Header Bar -->
     <header class="site-header-bar">
         <div class="l-container l-site-head">
             <a href="{{ SITEURL }}/" class="site-brand">
-                <img src="{{ SITEURL }}/theme/images/hba-crest-small.jpg" alt="Heritage Boat Association Crest" class="brand-crest">
+                <img src="{{ SITEURL }}/theme/images/ffhsig-logo.png" alt="Friends of Floating Heritage (FFHSIG) Emblem" class="brand-crest">
                 <span class="brand-text">
                     <span class="brand-title">{{ SITENAME }}</span>
-                    <span class="brand-tagline">Ireland's Inland Waterways Floating Heritage</span>
+                    <span class="brand-tagline">FFHSIG &middot; Irish Inland Waterways Archive</span>
                 </span>
             </a>
 
@@ -82,15 +82,16 @@
                         <div class="dropdown-content">
                             <a href="{{ SITEURL }}/pages/archive.html"><strong>Archive Hub</strong></a>
                             <div class="dropdown-divider"></div>
-                            <a href="{{ SITEURL }}/archive/photos/index.html">Event Photo Galleries (72)</a>
+                            <a href="{{ SITEURL }}/archive/photos/index.html">Event Photo Galleries (80)</a>
                             <a href="{{ SITEURL }}/archive/memories/index.html">Crew Memories &amp; Oral Histories (29)</a>
                             <a href="{{ SITEURL }}/archive/publications/index.html">Publications &amp; References (25)</a>
-                            <a href="{{ SITEURL }}/archive/resources/index.html">Technical Resources (14)</a>
-                            <a href="{{ SITEURL }}/archive/news/index.html">Historical News &amp; Rallies (254)</a>
+                            <a href="{{ SITEURL }}/archive/resources/index.html">Technical Resources (6)</a>
+                            <a href="{{ SITEURL }}/archive/news/index.html">Historical News &amp; Rallies (233)</a>
                             <a href="{{ SITEURL }}/archive/documents/index.html">Archival Documents Library (18 PDFs)</a>
                             <div class="dropdown-divider"></div>
                             <a href="{{ SITEURL }}/archive/explore/index.html">Explore by Waterway, Builder &amp; Era</a>
                             <a href="{{ SITEURL }}/archive/snapshots/index.html">Earlier Website Snapshots (2004–2026)</a>
+                            <a href="{{ SITEURL }}/pages/audit.html">Live Quality Audit Dashboard</a>
                         </div>
                     </li>
                     {% else %}
@@ -109,19 +110,23 @@
 
     <footer class="site-footer">
         <div class="l-container footer-inner">
-            <div>
-                <p class="footer-copy">Initiated by <strong>Friends of Floating Heritage</strong> &middot; Digital preservation archive (2001–2026). Contact <a href="mailto:barge77m@gmail.com">barge77m@gmail.com</a> for removals or submissions.</p>
-                <p class="footer-links">
-                    <a href="{{ SITEURL }}/archive/vessels/index.html">Vessels</a> &middot;
-                    <a href="{{ SITEURL }}/archive/explore/index.html">Explore</a> &middot;
-                    <a href="{{ SITEURL }}/archive/photos/index.html">Photo Galleries</a> &middot;
-                    <a href="{{ SITEURL }}/archive/memories/index.html">Memories</a> &middot;
-                    <a href="{{ SITEURL }}/archive/documents/index.html">Documents</a> &middot;
-                    <a href="{{ SITEURL }}/pages/search.html">Search</a> &middot;
-                    <a href="{{ SITEURL }}/pages/about.html">About</a>
-                </p>
+            <div class="footer-brand-col">
+                <img src="{{ SITEURL }}/theme/images/ffhsig-logo.png" alt="FFHSIG" class="footer-logo">
+                <div>
+                    <p class="footer-copy"><strong>Friends of Floating Heritage (FFHSIG)</strong> &mdash; Independent digital preservation archive. Public-domain &amp; recovered historical sources cited individually. Contact <a href="mailto:barge77m@gmail.com">barge77m@gmail.com</a> for removals or submissions.</p>
+                    <p class="footer-links">
+                        <a href="{{ SITEURL }}/archive/vessels/index.html">Vessels</a> &middot;
+                        <a href="{{ SITEURL }}/archive/explore/index.html">Explore</a> &middot;
+                        <a href="{{ SITEURL }}/archive/photos/index.html">Photo Galleries</a> &middot;
+                        <a href="{{ SITEURL }}/archive/memories/index.html">Memories</a> &middot;
+                        <a href="{{ SITEURL }}/archive/documents/index.html">Documents</a> &middot;
+                        <a href="{{ SITEURL }}/pages/search.html">Search</a> &middot;
+                        <a href="{{ SITEURL }}/pages/audit.html">Quality Audit</a> &middot;
+                        <a href="{{ SITEURL }}/pages/about.html">About</a>
+                    </p>
+                </div>
             </div>
-            <a href="{{ SITEURL }}/pages/admin.html" class="admin-gear" title="Admin Roadmap">⚙️</a>
+            <a href="{{ SITEURL }}/pages/admin.html" class="admin-gear" title="Admin & Archival Roadmap">⚙️</a>
         </div>
     </footer>
 
@@ -133,6 +138,7 @@
             btn.setAttribute('aria-expanded', open ? 'true' : 'false');
         }
     </script>
+    <script src="{{ SITEURL }}/js/list-filter.js" defer></script>
 
     <!-- Lightbox2 JS -->
     <script>

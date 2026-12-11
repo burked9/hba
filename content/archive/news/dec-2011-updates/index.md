@@ -7,20 +7,16 @@ URL: archive/news/dec-2011-updates/index.html
 Template: page
 Summary: End of Season / Start of Season - this time around we are having a day on the water with an ‘Effin Bridge’ theme, followed by our annual get together over a meal in...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Dec 2011 - updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Dec 2011 - updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-12-18</span>
   
-  <a href="https://web.archive.org/web/20171030193302/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=489&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030193302/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=489&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
-*End of Season / Start of Season* - this time around we are having a day on the water with an ‘Effin Bridge’ theme, followed by our annual get together over a meal in Leixlip, details are *[here]({filename}/archive/news/hba-archive-article-488/index.md)* (note, member only link).
+*End of Season / Start of Season* - this time around we are having a day on the water with an ‘Effin Bridge’ theme, followed by our annual get together over a meal in Leixlip, details are *[here](http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=488&Itemid=35)* (note, member only link).
 
 Offally County Council are sponsoring a Public Arts Project along the Grand Canal Corridor. An appeal for personal input has been launched. [*See this poster for details*]({static}/documents/Offaly_CoCo_Waterways_Art.pdf) (pdf).
 

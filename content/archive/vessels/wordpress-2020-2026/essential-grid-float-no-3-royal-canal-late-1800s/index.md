@@ -6,15 +6,9 @@ URL: archive/vessels/wordpress-2020-2026/essential-grid-float-no-3-royal-canal-l
 Template: page
 Summary: Float No. 3 – Royal Canal – late 1800’s Home Blog Float No. 3 – Royal Canal – late 1800’s + SEPTEMBER 20, 2017 + 0 COMMENTS Float No. 3 – Royal Canal – late...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/float-no-3-royal-canal-late-1800s/</code>.
-</div>
+<div class="archival-notice"><strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/float-no-3-royal-canal-late-1800s/</code>.</div>
 
 # Float No. 3 – Royal Canal – late 1800’s
 

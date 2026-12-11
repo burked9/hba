@@ -7,17 +7,13 @@ URL: archive/news/wi-disposal-of-surplus-workboats/index.html
 Template: page
 Summary: Waterways Ireland have invited tenders for the purchase of surplus barges. The boats are in various locations - 95E Tullamore Harbour, Sunken Barge 92E Tullamore...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>WI - Disposal of surplus workboats</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>WI - Disposal of surplus workboats</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2013-12-12</span>
   <span class="pill-slate">24 Photographs</span>
-  <a href="https://web.archive.org/web/20171029085310/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=583&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029085310/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=583&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 ### 
@@ -60,37 +56,37 @@ Click on images to view (slightly) larger size.
 
 **31M (1925) - Lowtown**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
 ---
 
 **32E (32M) (1926) - Tullamore**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
 ---
 
 **33M (1927) - Thomastown**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
 ---
 
 **90E (69M) (1936) - Tullamore**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
 ---
 
@@ -98,46 +94,46 @@ Click on images to view (slightly) larger size.
 
 Photo © J. Burke, via IWAI
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
 ---
 
 **79M (1939) - Tullamore**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
 ---
 
 **92E (1905) - Tullamore**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
 ---
 
 **95E (1895) - Tullamore**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
 ---
 
 **Fox (113B) (1937) - Rooskey**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-583" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-583" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>

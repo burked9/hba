@@ -34,7 +34,7 @@ Prev_URL: /archive/vessels/boat-photos/barges-boats-regenerated-before-after-pho
 Next_Title: Boat Lines
 Next_URL: /archive/vessels/boat-photos/boat-lines/index.html
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-bernadette-co-dining-underneath-the-arches-barrow-2005-gg-55.jpg" data-lightbox="vessel-barges-boats-bridges" data-title="Preparing to Dine - Underneath the Arches 2005"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-bernadette-co-dining-underneath-the-arches-barrow-2005-gg-55.jpg" alt="Preparing to Dine - Underneath the Arches 2005" loading="lazy" /></a><figcaption>Preparing to Dine - Underneath the Arches 2005</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-2-w-68m-carlow-bridge-may-05-2.jpg" data-lightbox="vessel-barges-boats-bridges" data-title="68M at Carlow Bridge"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-2-w-68m-carlow-bridge-may-05-2.jpg" alt="68M at Carlow Bridge" loading="lazy" /></a><figcaption>68M at Carlow Bridge</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/goggin-collection-knocknagow-other-photos-w-knocknagow-on-grand-canal-tullamore-jun-2004-86191456-y2rqmv0u.jpg" data-lightbox="vessel-barges-boats-bridges" data-title="Knocknagow at Tullamore 2004"><img src="{static}/images/thumbs/goggin-collection-knocknagow-other-photos-w-knocknagow-on-grand-canal-tullamore-jun-2004-86191456-y2rqmv0u.jpg" alt="Knocknagow at Tullamore 2004" loading="lazy" /></a><figcaption>Knocknagow at Tullamore 2004</figcaption></figure>

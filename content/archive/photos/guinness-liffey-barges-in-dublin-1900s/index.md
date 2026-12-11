@@ -7,24 +7,20 @@ URL: archive/photos/guinness-liffey-barges-in-dublin-1900s/index.html
 Template: page
 Summary: For a detailed description of these boats, see Guinness Liffey Barges in the Vessels section under Steam Boats. Then Guinness Barges On The Liffey W Guiness Barge...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Guinness Liffey Barges in Dublin - 1900s</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Guinness Liffey Barges in Dublin - 1900s</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2008-11-13</span>
   <span class="pill-slate">14 Photographs</span>
-  <a href="https://web.archive.org/web/20171031204748/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=158&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171031204748/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=158&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
 
 For a detailed description of these boats, see Guinness Liffey Barges in the Vessels section under Steam Boats.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/then-guinness-barges-on-the-liffey-w-guiness-barge-55.jpg" data-lightbox="p4-photos-158" data-title="Then Guinness Barges On The Liffey W Guiness Barge 55"><img src="{static}/images/thumbs/archive/photos/then-guinness-barges-on-the-liffey-w-guiness-barge-55.jpg" alt="Then Guinness Barges On The Liffey W Guiness Barge 55" loading="lazy" /></a><figcaption>Then Guinness Barges On The Liffey W Guiness Barge 55</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-barge-5.jpg" data-lightbox="p4-photos-158" data-title="Then Guinness Barges On The Liffey W Guinness Barge 5"><img src="{static}/images/thumbs/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-barge-5.jpg" alt="Then Guinness Barges On The Liffey W Guinness Barge 5" loading="lazy" /></a><figcaption>Then Guinness Barges On The Liffey W Guinness Barge 5</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-barge-7.jpg" data-lightbox="p4-photos-158" data-title="Then Guinness Barges On The Liffey W Guinness Barge 7"><img src="{static}/images/thumbs/archive/photos/then-guinness-barges-on-the-liffey-w-guinness-barge-7.jpg" alt="Then Guinness Barges On The Liffey W Guinness Barge 7" loading="lazy" /></a><figcaption>Then Guinness Barges On The Liffey W Guinness Barge 7</figcaption></figure>

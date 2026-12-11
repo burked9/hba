@@ -7,17 +7,13 @@ URL: archive/news/passing-of-mick-farrell/index.html
 Template: page
 Summary: Members will be saddened to learn that, following a short illness, Mick Farrell passed away over the weekend. Mick will be remembered by all as a passionate...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Passing of Mick Farrell</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Passing of Mick Farrell</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2014-11-03</span>
   
-  <a href="https://web.archive.org/web/20171029085021/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=615&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029085021/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=615&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Members will be saddened to learn that, following a short illness, Mick Farrell passed away over the weekend. Mick will be remembered by all as a passionate enthusiast of all things inland waterways.

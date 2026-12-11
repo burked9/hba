@@ -7,17 +7,13 @@ URL: archive/publications/court-of-inquiry-working-conditions-on-the-canals-lake
 Template: page
 Summary: Barges on the Grand Canal near Lowtown - from the Shortall Collection In 1935 there was a court of inquiry set up by the Minister for Industry and Commerce to look...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2011-02-22</span>
-  <span class="pill-slate">16 Photographs</span>
-  <a href="https://web.archive.org/web/20171030145132/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=394&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <span class="pill-slate">15 Photographs</span>
+  <a href="https://web.archive.org/web/20171030145132/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=394&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">

@@ -7,17 +7,13 @@ URL: archive/news/dec-2010-updates/index.html
 Template: page
 Summary: WI Hours for Lock Keepers and Water Patrollers 2010 contains contact details, working hours for each season and days off for all Lock Keepers and Water Patrollers...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Dec 2010 Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Dec 2010 Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-12-03</span>
   
-  <a href="https://web.archive.org/web/20171030194527/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=364&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194527/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=364&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 [WI Hours for Lock Keepers and Water Patrollers 2010]({filename}/archive/publications/lock-keeper-patroller-attendance-hours-nov-2010/index.md) contains contact details, working hours for each season and days off for all Lock Keepers and Water Patrollers on the Grand Canal, Barrow Navigation and the Royal Canal.
@@ -34,7 +30,7 @@ Reminder from your friends at Bird Watch - please feed our wild birds during the
 
 The wide ranging aspects of the Heritage Council can be seen in their latest magazine available on-line here [HC Heritage Outlook Winter 2010](http://www.heritagecouncil.ie/fileadmin/user_upload/heritageoutlook/Heritage_Outlook_Winter10_Spring11.pdf)
 
-Members - read [EOS SOS]({filename}/archive/news/hba-archive-article-369/index.md)
+Members - read [EOS SOS](http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=369&Itemid=35)
 
 Some Budapest photographs are in Member Photos on page 2 of Photo Galleries.
 

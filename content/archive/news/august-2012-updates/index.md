@@ -7,17 +7,13 @@ URL: archive/news/august-2012-updates/index.html
 Template: page
 Summary: The Heritage Boat Association in collaboration with the Irish Working Horse Association (I.W.H.A.) will re-enact the towing by horse of a canal boat. The date is...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>August 2012 - Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>August 2012 - Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-08-14</span>
   
-  <a href="https://web.archive.org/web/20171030192344/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=524&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192344/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=524&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The Heritage Boat Association in collaboration with the Irish Working Horse Association (I.W.H.A.) will re-enact the towing by horse of a canal boat. The date is Saturday Sept.1st and the site is the flight along Whitworth Road, Drumcondra on the Royal Canal in conjunction with the Phizzfest event. More detail as the plan is formalised and all are welcome on the afternoon.

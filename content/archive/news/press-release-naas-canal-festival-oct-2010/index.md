@@ -5,30 +5,25 @@ Slug: archive/news/press-release-naas-canal-festival-oct-2010
 Save_as: archive/news/press-release-naas-canal-festival-oct-2010/index.html
 URL: archive/news/press-release-naas-canal-festival-oct-2010/index.html
 Template: page
-Summary: Buttons B Kildare Burgee Buttons HBA Logo PRESS RELEASE….IMMEDIATE…. HERITAGE BOATS TO VISIT NAAS Over the October Bank Holiday weekend, October 23th to 25th, boats...
+Summary: Kildare Burgee Buttons HBA Logo PRESS RELEASE….IMMEDIATE…. Heritage Boats To Visit Naas Over the October Bank Holiday weekend, October 23th to 25th, boats of the...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release - Naas Canal Festival - Oct 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release - Naas Canal Festival - Oct 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-10-20</span>
-  <span class="pill-slate">2 Photographs</span>
-  <a href="https://web.archive.org/web/20171030194639/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=350&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  
+  <a href="https://web.archive.org/web/20171030194639/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=350&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-kildare-burgee.jpg" data-lightbox="p4-news-350" data-title="Buttons B Kildare Burgee"><img src="{static}/images/thumbs/archive/news/buttons-b-kildare-burgee.jpg" alt="Buttons B Kildare Burgee" loading="lazy" /></a><figcaption>Buttons B Kildare Burgee</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-kildare-burgee.jpg" data-lightbox="p4-news-350" data-title="Kildare Burgee"><img src="{static}/images/thumbs/archive/news/buttons-b-kildare-burgee.jpg" alt="Kildare Burgee" loading="lazy" /></a><figcaption>Kildare Burgee</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/news/buttons-hba-logo.jpg" data-lightbox="p4-news-350" data-title="Buttons HBA Logo"><img src="{static}/images/thumbs/archive/news/buttons-hba-logo.jpg" alt="Buttons HBA Logo" loading="lazy" /></a><figcaption>Buttons HBA Logo</figcaption></figure>
 </div>
 
 PRESS RELEASE….IMMEDIATE….
 
-**HERITAGE BOATS TO VISIT NAAS**
-
+#### Heritage Boats To Visit Naas
 Over the October Bank Holiday weekend, October 23th to 25th, boats of the Heritage Boat Association together with boats of the Kildare Branch of the IWAI will visit Naas.
 
 Amongst the fleet will be two of the Grand Canal Company boats (barges) which would have worked on the navigation 50 to 100 years ago carrying cargo to and from the Naas terminus to Dublin, Limerick, Waterford and many other towns along the route.
@@ -49,53 +44,9 @@ Paul Martin, PRO, HBA.
 
 087 252 3908
 
-[This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy48107 = 'paul' + '@';
- addy48107 = addy48107 + 'comma' + '.' + 'ie';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy48107 + '\'>' );
- document.write( addy48107 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
-
 Pa Keogh Kildare IWAI
 
 085 769 5437
-
-[This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy85262 = 'pakeogh08' + '@';
- addy85262 = addy85262 + 'gmail' + '.' + 'com';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy85262 + '\'>' );
- document.write( addy85262 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
 
 Websites:
 

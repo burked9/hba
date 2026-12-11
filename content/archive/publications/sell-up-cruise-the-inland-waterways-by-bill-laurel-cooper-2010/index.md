@@ -7,17 +7,13 @@ URL: archive/publications/sell-up-cruise-the-inland-waterways-by-bill-laurel-coo
 Template: page
 Summary: Sell Up and Cruise the Inland Waterways Thirty four years ago or thereabouts, Bill and Laurel Cooper, then in their forties opted to ‘Sell Up and Sail’. The book...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>Sell Up &amp; Cruise the Inland Waterways by Bill &amp; Laurel Cooper - 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>Sell Up &amp; Cruise the Inland Waterways by Bill &amp; Laurel Cooper - 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2010-03-28</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030145320/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=288&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030145320/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=288&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">

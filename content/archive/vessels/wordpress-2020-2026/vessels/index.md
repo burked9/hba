@@ -6,15 +6,9 @@ URL: archive/vessels/wordpress-2020-2026/vessels/index.html
 Template: page
 Summary: Vessels Home Vessels The information on vessels was first gathered in 2006 for the book Cool Metal ‑ Clear Water. Vessels continue to be added and HBA Members...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/vessels/</code>.
-</div>
+<div class="archival-notice"><strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/vessels/</code>.</div>
 
 # Vessels
 

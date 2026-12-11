@@ -7,17 +7,13 @@ URL: archive/news/september-2013-updates/index.html
 Template: page
 Summary: A very successful week at athlone was enjoyed by those members who participated. The evening lectures in the Luan Gallery were well attended and between Jonathan...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>September 2013 - Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>September 2013 - Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2013-08-20</span>
   
-  <a href="https://web.archive.org/web/20171029085505/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=573&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029085505/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=573&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 A very successful week at athlone was enjoyed by those members who participated. The evening lectures in the Luan Gallery were well attended and between Jonathan Shackelton's opener to the Leech family's final night event, there was something to interest all. The art on show at the quayside gallery was well attended and thanks are due to Jill and her team. The Luan festival events kept everyone busy and a big thank you to Athlone Town Council for all their support. Some snaps from the week are [here.]({filename}/archive/photos/hba-athlone-2013/index.md)

@@ -7,17 +7,13 @@ URL: archive/news/shannon-harbour-rally-41/index.html
 Template: page
 Summary: Theme - European Champions Provisional Programme of Events Friday 15th June 2012 19.00 Commodore’s reception / Sing song – new meeting room Sponsored by Supervalu...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Shannon Harbour Rally 41</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Shannon Harbour Rally 41</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-06-06</span>
   
-  <a href="https://web.archive.org/web/20171030192441/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=517&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192441/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=517&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Theme - European Champions

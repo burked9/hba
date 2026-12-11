@@ -23,7 +23,7 @@ Former_Names:
 Home_Base: 
 Hero_Image: /images/vessels/ga982n.jpg
 Hero_Thumb: /images/thumbs/ga982n.jpg
-Hero_Caption: Paradijs Vogel - Dutch Hevelaak - Netherlands 1911
+Hero_Caption: Ga982n
 Article_ID: 287
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=287&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031003256/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=287&Itemid=64
@@ -61,7 +61,7 @@ The Maritiem Museum used GA982N to identify the boat's first owner as Johannes M
 
 From that basic information the Kadaster (Dutch Land Registry) records identified a barge of that name and owner registered in Leiden on the 8th of July 1911 as “749 Leiden 1911”. It was built by De Bock en Meijer in Leimuiden, a small village 30km from Gouda: they are still in business today building boats. GA982N is described as the "tonnage certificate number".
 
-<figure class="archive-figure"><a href="{static}/images/vessels/800px-stevenaak.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="{static}/images/vessels/800px-stevenaak.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/800px-stevenaak.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title="800px Stevenaak"><img src="{static}/images/vessels/800px-stevenaak.jpg" alt="800px Stevenaak" loading="lazy" /></a><figcaption>800px Stevenaak</figcaption></figure>
 
 Drawing of how the steel plates curve at the stern and bow on a typical hevelaak, courtesy of the Maritiem Museum, Rotterdam
 
@@ -81,27 +81,27 @@ However, there are clues to its life. The rolled corners of the steel superstruc
 
 In 1998 it passed to Mr & Mrs Kaminga who re-named it “Paradijs Vogel” and lived on it until it left the Netherlands and was de-registered in 2004.
 
-<figure class="archive-figure"><a href="{static}/images/vessels/paradisevogel-003.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="{static}/images/vessels/paradisevogel-003.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/paradisevogel-003.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title="Paradisevogel 003"><img src="{static}/images/vessels/paradisevogel-003.jpg" alt="Paradisevogel 003" loading="lazy" /></a><figcaption>Paradisevogel 003</figcaption></figure>
 
 Paradijs Vogel in dry dock at Rooskey awaiting survey in 2004
 
 Since arriving in Ireland the superstructure has been extended to provide a new master cabin in the bow and the interior has been completely refurbished by Irish craftsmen for the Macfarlane family. A penknife with "Kaminga" carved on it was found in the bilge under the engine when it was removed for complete overhaul in 2008.
 
-<figure class="archive-figure"><a href="{static}/images/vessels/dscn0951.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="{static}/images/vessels/dscn0951.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/dscn0951.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title="Dscn0951"><img src="{static}/images/vessels/dscn0951.jpg" alt="Dscn0951" loading="lazy" /></a><figcaption>Dscn0951</figcaption></figure>
 
 The extension to the superstructure
 
-<figure class="archive-figure"><a href="{static}/images/vessels/dscn0976.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="{static}/images/vessels/dscn0976.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/dscn0976.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title="Dscn0976"><img src="{static}/images/vessels/dscn0976.jpg" alt="Dscn0976" loading="lazy" /></a><figcaption>Dscn0976</figcaption></figure>
 
 New portholes and roof hatch
 
-<figure class="archive-figure"><a href="{static}/images/vessels/dscn1356.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="{static}/images/vessels/dscn1356.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/dscn1356.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title="Dscn1356"><img src="{static}/images/vessels/dscn1356.jpg" alt="Dscn1356" loading="lazy" /></a><figcaption>Dscn1356</figcaption></figure>
 
 The gutted interior for a major refit in 2007
 
 "Paradijs" is powered by a 1970s-vintage 6 cylinder 5.8ltr Mercedes OM352 diesel providing approx 120HP. Fuel capacity is 400ltrs of diesel for the engine, 80ltrs of kerosene for the central heating stove and drinking water capacity is 400ltrs. The hull has been over-plated wherever a century of wear required it.
 
-<figure class="archive-figure"><a href="{static}/images/vessels/dscf0625-1.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title=""><img src="{static}/images/vessels/dscf0625-1.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/dscf0625-1.jpg" data-lightbox="vessel-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title="Dscf0625 1"><img src="{static}/images/vessels/dscf0625-1.jpg" alt="Dscf0625 1" loading="lazy" /></a><figcaption>Dscf0625 1</figcaption></figure>
 
 Paradijs is 16m long by 3.5m wide by 0.8m, approx 29 tons with a max speed of 18kph.
 
@@ -111,12 +111,12 @@ Today “Paradijs Vogel” (Bird of Paradise) is a leisure boat cruising the inl
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (3)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Paradijs Vogel</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Paradijs Vogel</strong>:</p>
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/archive/photos/winter-2009-2010-w-winter-jan-2010-r-ellis-17.jpg" data-lightbox="crossref-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title="Paradijs Vogel on Naas Line of Grand Canal — from Winter 2009 - 2010"><img src="{static}/images/thumbs/archive/photos/winter-2009-2010-w-winter-jan-2010-r-ellis-17.jpg" alt="Paradijs Vogel on Naas Line of Grand Canal" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/winter-2009-2010/index.md">Winter 2009 - 2010</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/winter-2009-2010-w-winter-jan-2010-r-ellis-17.jpg" data-lightbox="crossref-paradijs-vogel-dutch-hevelaak-netherlands-1911" data-title="Paradijs Vogel on Naas Line of Grand Canal — Winter 2009 - 2010"><img src="{static}/images/thumbs/archive/photos/winter-2009-2010-w-winter-jan-2010-r-ellis-17.jpg" alt="Paradijs Vogel on Naas Line of Grand Canal" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/winter-2009-2010/index.md">Winter 2009 - 2010</a></figcaption></figure>
 </div>
 <ul class="crossref-list">
-<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-week-5/index.md"><strong>HBA Royal Canal - Week 5</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-04-15)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/hba-royal-canal-week-5/index.md"><strong>HBA Royal Canal - Week 5</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-04-15)</span></li>
 <li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/winter-2009-2010/index.md"><strong>Winter 2009 - 2010</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-01-06)</span></li>
 </ul>
 <!-- CROSSREF_END -->

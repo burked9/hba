@@ -5,22 +5,18 @@ Slug: archive/memories/bring-us-back-a-parrot-barrow-to-bagenalstown-2005
 Save_as: archive/memories/bring-us-back-a-parrot-barrow-to-bagenalstown-2005/index.html
 URL: archive/memories/bring-us-back-a-parrot-barrow-to-bagenalstown-2005/index.html
 Template: page
-Summary: Buttons B Parrot “Bring us back a parrot” the Dublin kids used to shout over the bridges at the barges as they headed west out of the city, or so the story goes....
+Summary: Parrot “Bring us back a parrot” the Dublin kids used to shout over the bridges at the barges as they headed west out of the city, or so the story goes. Well, we...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Bring us back a Parrot - Barrow to Bagenalstown - 2005</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Bring us back a Parrot - Barrow to Bagenalstown - 2005</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2009-01-21</span>
-  <span class="pill-slate">7 Photographs</span>
-  <a href="https://web.archive.org/web/20171101120845/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=174&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <span class="pill-slate">6 Photographs</span>
+  <a href="https://web.archive.org/web/20171101120845/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=174&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-parrot.jpg" data-lightbox="p4-memories-174" data-title="Buttons B Parrot"><img src="{static}/images/archive/news/buttons-b-parrot.jpg" alt="Buttons B Parrot" loading="lazy" /></a><figcaption>Buttons B Parrot</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-parrot.jpg" data-lightbox="p4-memories-174" data-title="Parrot"><img src="{static}/images/archive/news/buttons-b-parrot.jpg" alt="Parrot" loading="lazy" /></a><figcaption>Parrot</figcaption></figure>
 
 “Bring us back a parrot” the Dublin kids used to shout over the bridges at the barges as they headed west out of the city, or so the story goes.
 

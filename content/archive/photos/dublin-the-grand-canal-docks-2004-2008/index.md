@@ -7,17 +7,13 @@ URL: archive/photos/dublin-the-grand-canal-docks-2004-2008/index.html
 Template: page
 Summary: In 2004 members of the HBA were in Dublin to celebrate fifty years of the Inland Waterways Association of Ireland (IWAI) and the opening of the Grand Canal from...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Dublin - the Grand Canal Docks - 2004 &amp; 2008</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Dublin - the Grand Canal Docks - 2004 &amp; 2008</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2008-11-23</span>
   <span class="pill-slate">37 Photographs</span>
-  <a href="https://web.archive.org/web/20171031204447/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=164&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171031204447/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=164&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
@@ -50,7 +46,7 @@ Work has started on the Montevetro building, located in the corner beside the Da
 
 Photographs by Gerry Burke, Brian Goggin and others
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/grand-canal-photos-2001-2008-w-ddda-plans-for-gcd-2000.jpg" data-lightbox="p4-photos-164" data-title="DDDA Plans for GCD Basins showing secure and houseboat moorings (from Planning Scheme 2000)"><img src="{static}/images/thumbs/archive/photos/grand-canal-photos-2001-2008-w-ddda-plans-for-gcd-2000.jpg" alt="DDDA Plans for GCD Basins showing secure and houseboat moorings (from Planning Scheme 2000)" loading="lazy" /></a><figcaption>DDDA Plans for GCD Basins showing secure and houseboat moorings (from Planning Scheme 2000)</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/grand-canal-photos-2001-2008-w2-gcd-proposed-montevetro-building-beside-dart.jpg" data-lightbox="p4-photos-164" data-title="Proposed Montevetro building - in progress Mar 2009"><img src="{static}/images/thumbs/archive/photos/grand-canal-photos-2001-2008-w2-gcd-proposed-montevetro-building-beside-dart.jpg" alt="Proposed Montevetro building - in progress Mar 2009" loading="lazy" /></a><figcaption>Proposed Montevetro building - in progress Mar 2009</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/grand-canal-photos-2001-2008-w-theatre-impression-000014.jpg" data-lightbox="p4-photos-164" data-title="Proposed Theatre"><img src="{static}/images/thumbs/archive/photos/grand-canal-photos-2001-2008-w-theatre-impression-000014.jpg" alt="Proposed Theatre" loading="lazy" /></a><figcaption>Proposed Theatre</figcaption></figure>
@@ -61,7 +57,7 @@ Photographs by Gerry Burke, Brian Goggin and others
 
 Below are a selection of images from 2004 and 2008.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/grand-canal-docks-in-dublin-w-72m-may-2004-in-grand-canal-docks-inner-basin-mayday10.jpg" data-lightbox="p4-photos-164" data-title="72M awaiting arrival of fleet May Day 2004"><img src="{static}/images/thumbs/archive/photos/grand-canal-docks-in-dublin-w-72m-may-2004-in-grand-canal-docks-inner-basin-mayday10.jpg" alt="72M awaiting arrival of fleet May Day 2004" loading="lazy" /></a><figcaption>72M awaiting arrival of fleet May Day 2004</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/grand-canal-docks-in-dublin-w-gcd-inner-basin-may-04-bg-07.jpg" data-lightbox="p4-photos-164" data-title="Grand Canal Docks Inner Basin May 2004"><img src="{static}/images/thumbs/archive/photos/grand-canal-docks-in-dublin-w-gcd-inner-basin-may-04-bg-07.jpg" alt="Grand Canal Docks Inner Basin May 2004" loading="lazy" /></a><figcaption>Grand Canal Docks Inner Basin May 2004</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/grand-canal-docks-in-dublin-3w-grand-canal-basin-nov-2008-rigmarole-three-angles-aqualegia-dscf0776.jpg" data-lightbox="p4-photos-164" data-title="Grand Canal Docks Inner Basin Nov 2008"><img src="{static}/images/thumbs/archive/photos/grand-canal-docks-in-dublin-3w-grand-canal-basin-nov-2008-rigmarole-three-angles-aqualegia-dscf0776.jpg" alt="Grand Canal Docks Inner Basin Nov 2008" loading="lazy" /></a><figcaption>Grand Canal Docks Inner Basin Nov 2008</figcaption></figure>

@@ -7,17 +7,13 @@ URL: archive/photos/easter-in-eden-edenderry-festival-apr-2010/index.html
 Template: page
 Summary: There was a great turn out for the HBA & Kildare IWAI Rally, part of the Edenderry Festival These photos were taken by Pa Keogh, Conor Nolan and others Ticknevin...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Easter in Eden - Edenderry Festival - Apr 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Easter in Eden - Edenderry Festival - Apr 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2010-04-04</span>
   <span class="pill-slate">28 Photographs</span>
-  <a href="https://web.archive.org/web/20171030102447/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=291&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030102447/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=291&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
@@ -26,7 +22,7 @@ There was a great turn out for the HBA & Kildare IWAI Rally, part of the Edender
 
 These photos were taken by Pa Keogh, Conor Nolan and others
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2010-w-1-vice-chair-through-the-lock-apr-2010-pk.jpg" data-lightbox="p4-photos-291" data-title="Ticknevin"><img src="{static}/images/thumbs/archive/photos/event-photos-2010-w-1-vice-chair-through-the-lock-apr-2010-pk.jpg" alt="Ticknevin" loading="lazy" /></a><figcaption>Ticknevin</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2010-w1-vicki-may-at-ticknevin-apr-2010-pk.jpg" data-lightbox="p4-photos-291" data-title="Ticknevin"><img src="{static}/images/thumbs/archive/photos/event-photos-2010-w1-vicki-may-at-ticknevin-apr-2010-pk.jpg" alt="Ticknevin" loading="lazy" /></a><figcaption>Ticknevin</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2010-w-rigmarole-at-ticknevin-pk.jpg" data-lightbox="p4-photos-291" data-title="Ticknevin"><img src="{static}/images/thumbs/archive/photos/event-photos-2010-w-rigmarole-at-ticknevin-pk.jpg" alt="Ticknevin" loading="lazy" /></a><figcaption>Ticknevin</figcaption></figure>

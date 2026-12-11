@@ -6,15 +6,9 @@ URL: archive/vessels/early-archive-2004-2007/vessels72m/index.html
 Template: page
 Summary: History Of Canal Boat 72M Vesselsimages 72M James S St Harbour 72M in working days in James St Harbour, Grand Canal Dublin Present owners Ronnie and Mary...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels72M.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels72M.htm</code>).</div>
 
 **History Of Canal Boat 72M**
 
@@ -23,17 +17,17 @@ Summary: History Of Canal Boat 72M Vesselsimages 72M James S St Harbour 72M in w
 72M in working days in James St Harbour,
 Grand Canal Dublin
 
-Present owners Ronnie and Mary Byrne.
-
-Bought from Site Investigation in July 1998 in a very derelict state.
-
-Had been unused for 9 years.
-
-Restoration work started immediately.
-
-Super Structure designed and built by Richard and Mary Swayen.
-
-First movement under power for 15 years was to join the
+Present owners Ronnie and Mary Byrne.  
+  
+Bought from Site Investigation in July 1998 in a very derelict state.  
+  
+Had been unused for 9 years.  
+  
+Restoration work started immediately.  
+  
+Super Structure designed and built by Richard and Mary Swayen.  
+  
+First movement under power for 15 years was to join the  
 Dublin Rally, May 2004.
 
 <figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-72m-72m-hull.gif" data-lightbox="early-vessels72m" data-title="Vesselsimages 72M 72M Hull"><img src="{static}/images/vessels/vesselsimages-72m-72m-hull.gif" alt="Vesselsimages 72M 72M Hull" loading="lazy" /></a><figcaption>Vesselsimages 72M 72M Hull</figcaption></figure>

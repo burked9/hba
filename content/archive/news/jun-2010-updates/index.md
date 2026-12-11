@@ -7,17 +7,13 @@ URL: archive/news/jun-2010-updates/index.html
 Template: page
 Summary: Raising 41M from the Deep is a description and a set of photographs of this event in 1945. Guinness by barge on Liffey, Grand and Shannon is remembered in the Clare...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Jun 2010 - Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Jun 2010 - Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-06-03</span>
   
-  <a href="https://web.archive.org/web/20171030194920/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=313&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194920/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=313&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 [Raising 41M from the Deep]({filename}/archive/photos/the-raising-of-gcc-boat-41m-jul-1945/index.md) is a description and a set of photographs of this event in 1945.

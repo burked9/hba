@@ -49,7 +49,7 @@ Joe told a story in "through the Locks" that they were loading for Waterford one
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (2)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>69M</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>69M</strong>:</p>
 <ul class="crossref-list">
 <li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/surplus-boats-re-floated-update-3/index.md"><strong>Surplus Boats Re-floated (update 3)</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2014-05-21)</span></li>
 <li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/wi-disposal-of-surplus-workboats/index.md"><strong>WI - Disposal of surplus workboats</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-12-12)</span></li>

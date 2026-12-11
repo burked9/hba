@@ -7,17 +7,13 @@ URL: archive/news/april-2013-updates/index.html
 Template: page
 Summary: River Rats Calendar has completely sold out and the income figure has gone over the ten thousand euro mark. This has been an outstanding project and the result is...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>April 2013 - Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>April 2013 - Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2013-04-12</span>
   
-  <a href="https://web.archive.org/web/20171030191927/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=556&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030191927/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=556&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 River Rats Calendar has completely sold out and the income figure has gone over the ten thousand euro mark. This has been an outstanding project and the result is way above expectations. The handover of funds to the Irish Cancer society will occur on May 18th at 5pm in the Waterways Ireland Visitor Centre, Grand Canal Docks. This will be a memorable occasion so don't miss it.

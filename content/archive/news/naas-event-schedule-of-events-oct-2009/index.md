@@ -7,17 +7,13 @@ URL: archive/news/naas-event-schedule-of-events-oct-2009/index.html
 Template: page
 Summary: The Heritage Boat Association and the Kildare Branch of the IWAI in conjunction with local societies, are hosting a Naas Festival on October 24th 25th and 26th to...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Naas Event - Schedule of Events - Oct 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Naas Event - Schedule of Events - Oct 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-09-19</span>
   
-  <a href="https://web.archive.org/web/20160322014345/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=243&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20160322014345/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=243&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The Heritage Boat Association and the Kildare Branch of the IWAI in conjunction with local societies, are hosting a Naas Festival on October 24th 25th and 26th to commemorate the building of the Naas Line of the Grand Canal 220 years ago.

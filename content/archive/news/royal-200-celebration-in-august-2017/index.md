@@ -7,17 +7,13 @@ URL: archive/news/royal-200-celebration-in-august-2017/index.html
 Template: page
 Summary: The Heritage Boat Association will celebrate 200 years of the Royal Canal during Heritage Week this August. During Heritage Week, 19th to 27th August 2017, a fleet...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Royal 200 Celebration in August 2017</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Royal 200 Celebration in August 2017</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2017-06-20</span>
   
-  <a href="https://web.archive.org/web/20190717143443/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=689&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20190717143443/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=689&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The Heritage Boat Association will celebrate 200 years of the Royal Canal during Heritage Week this August.

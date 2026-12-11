@@ -7,17 +7,13 @@ URL: archive/publications/in-the-wake-of-giants-by-gerald-potterton/index.html
 Template: page
 Summary: Buttons W In The Wake Of Giants Book Journeys on the Barrow and the Grand Canal Gerald Potterton’s book is an unusual blend of humour and history. He writes in a...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>In the Wake of Giants by Gerald Potterton</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>In the Wake of Giants by Gerald Potterton</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2008-10-16</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030145530/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=127&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030145530/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=127&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">

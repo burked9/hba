@@ -7,17 +7,13 @@ URL: archive/news/apr-2011-updates/index.html
 Template: page
 Summary: © HBA Boats are on the move all over the inland waterways system. Many are enjoying the results of WI's winter improvement and maintenance programme. Photos please!...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Apr 2011 - updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Apr 2011 - updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-04-03</span>
-  <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20171030194017/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=407&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <span class="pill-slate">2 Photographs</span>
+  <a href="https://web.archive.org/web/20171030194017/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=407&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-hba-10-light.jpg" data-lightbox="p4-news-407" data-title="© HBA"><img src="{static}/images/archive/news/buttons-b-hba-10-light.jpg" alt="© HBA" loading="lazy" /></a><figcaption>© HBA</figcaption></figure>
@@ -28,7 +24,7 @@ In recent months some HBA members got together to create the [Bolinder Engine di
 
 There have been many changes to the HBA website recently; the latest is the addition of the [Memories](http://heritageboatassociation.ie/cms/index.php?option=com_content&task=category&sectionid=15&id=44&Itemid=74) section. Here you will find recollections from HBA members and from others further back in time.
 
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-stalwart-four-2001.jpg" data-lightbox="p4-news-407" data-title="Buttons B Stalwart Four 2001"><img src="{static}/images/archive/news/buttons-b-stalwart-four-2001.jpg" alt="Buttons B Stalwart Four 2001" loading="lazy" /></a><figcaption>Buttons B Stalwart Four 2001</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-stalwart-four-2001.jpg" data-lightbox="p4-news-407" data-title="Stalwart Four 2001"><img src="{static}/images/archive/news/buttons-b-stalwart-four-2001.jpg" alt="Stalwart Four 2001" loading="lazy" /></a><figcaption>Stalwart Four 2001</figcaption></figure>
 
 In this our tenth anniversary year, the most topical piece in the Memories section has to be Joe Treacy’s account of the launch of the HBA and the Stalwart Four’s trip in 2001 from Clare, Galway and Longford to Dublin for the official [Launch of the HBA 2001]({filename}/archive/memories/launch-of-the-hba-dublin-2001/index.md).
 

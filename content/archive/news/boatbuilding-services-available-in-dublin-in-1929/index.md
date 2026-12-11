@@ -7,17 +7,13 @@ URL: archive/news/boatbuilding-services-available-in-dublin-in-1929/index.html
 Template: page
 Summary: In 1929 the Corporation of Dublin published ‘A Book of Dublin’ A Book of Dublin 1929 courtesy Michael Slevin Among these pages are two advertisements of interest to...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Boatbuilding services available in Dublin in 1929</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Boatbuilding services available in Dublin in 1929</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-02-09</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030194419/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=388&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194419/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=388&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 In 1929 the Corporation of Dublin published ‘A Book of Dublin’

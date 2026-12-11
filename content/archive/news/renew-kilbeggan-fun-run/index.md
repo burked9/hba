@@ -7,17 +7,13 @@ URL: archive/news/renew-kilbeggan-fun-run/index.html
 Template: page
 Summary: Renew Kilbeggan 4 Mile Fun Run and Walk Image Saturday, November 24th @ 2pm Registration at the Harbour Buildings from 1pm Entry Fee: Children 5 Euro, Adults 10...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Renew Kilbeggan Fun Run</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Renew Kilbeggan Fun Run</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-11-19</span>
   <span class="pill-slate">2 Photographs</span>
-  <a href="https://web.archive.org/web/20171030192030/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=535&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192030/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=535&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 # *Renew Kilbeggan*

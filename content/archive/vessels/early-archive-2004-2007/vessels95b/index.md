@@ -4,26 +4,20 @@ Slug: archive/vessels/early-archive-2004-2007/vessels95b
 Save_as: archive/vessels/early-archive-2004-2007/vessels95b/index.html
 URL: archive/vessels/early-archive-2004-2007/vessels95b/index.html
 Template: page
-Summary: History Of Canal Boat 95B 95Btullamoreautumn2004Gif Name of Boat: 95B Type/Style of Boat: Barge Year of Build: 1919 Length/Beam/Draft: 60’ x 13’ x 3’ Weight:-...
+Summary: History Of Canal Boat 95B 95btullamoreautumn2004gif Name of Boat: 95B Type/Style of Boat: Barge Year of Build: 1919 Length/Beam/Draft: 60’ x 13’ x 3’ Weight:-...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels95B.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels95B.htm</code>).</div>
 
 **History Of Canal Boat 95B**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/95btullamoreautumn2004gif.gif" data-lightbox="early-vessels95b" data-title="95Btullamoreautumn2004Gif"><img src="{static}/images/vessels/95btullamoreautumn2004gif.gif" alt="95Btullamoreautumn2004Gif" loading="lazy" /></a><figcaption>95Btullamoreautumn2004Gif</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/95btullamoreautumn2004gif.gif" data-lightbox="early-vessels95b" data-title="95btullamoreautumn2004gif"><img src="{static}/images/vessels/95btullamoreautumn2004gif.gif" alt="95btullamoreautumn2004gif" loading="lazy" /></a><figcaption>95btullamoreautumn2004gif</figcaption></figure>
 
-Name of Boat: 95B
-Type/Style of Boat: Barge
-Year of Build: 1919
-Length/Beam/Draft: 60’ x 13’ x 3’
+Name of Boat: 95B  
+Type/Style of Boat: Barge  
+Year of Build: 1919  
+Length/Beam/Draft: 60’ x 13’ x 3’   
 Weight:- 45 Tons
 
 Noteable features: Canal Boat 95B commenced its life transporting Malt barley

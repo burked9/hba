@@ -7,17 +7,13 @@ URL: archive/news/banagher-st-patricks-day-parade/index.html
 Template: page
 Summary: Banagher Boating Club holds its 4th annual St. Patrick's Festival cruise on Sunday March18th. Boats will gather in the public harbour on Sat 17 of March. Boat...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Banagher, St. Patricks Day Parade.</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Banagher, St. Patricks Day Parade.</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-02-27</span>
   
-  <a href="https://web.archive.org/web/20171030192630/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=502&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192630/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=502&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Banagher Boating Club holds its 4th annual St. Patrick's Festival cruise on Sunday March18th. Boats will gather in the public harbour on Sat 17 of March. Boat skippers should call to barge 34M to register and collect schedule of events. We intend to start our cruise at 12:30pm on Sunday 18th and be back in Banagher public harbour at 1:30 for the blessing of the boats. Following the blessing of the boats we have music and Middle Eastern Dancing display with our usual fancy dress competition for adults/children and a prize for the best festooned boat. There will also be stalls with arts and crafts, brick a brac and refreshments.  

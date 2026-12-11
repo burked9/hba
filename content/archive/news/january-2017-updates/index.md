@@ -7,17 +7,13 @@ URL: archive/news/january-2017-updates/index.html
 Template: page
 Summary: Coming Events Happy New Year to all our members. Whilst it is still too early to get the bitumen applied it is never too soon to look forward to the coming season....
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>January 2017 - Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>January 2017 - Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2017-01-19</span>
   
-  <a href="https://web.archive.org/web/20190717142748/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=685&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20190717142748/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=685&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Coming Events

@@ -7,20 +7,16 @@ URL: archive/news/december-2012-updates/index.html
 Template: page
 Summary: For members our traditional "end of Season/start of Season" event is in Tullamore this year on Friday December 28th, details (members only) at. A dvd has been...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>December 2012 Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>December 2012 Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-12-05</span>
   
-  <a href="https://web.archive.org/web/20171030192012/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=538&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192012/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=538&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
-For members our traditional "end of Season/start of Season" event is in Tullamore this year on Friday December 28th, details (members only) [at.]({filename}/archive/news/hba-archive-article-536/index.md)
+For members our traditional "end of Season/start of Season" event is in Tullamore this year on Friday December 28th, details (members only) [at.](http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=536&Itemid=35)
 
 A dvd has been produced of the recent "A Very Grand Canal" film, details of availability are at [[www.mixedbagmedia.com](http://www.mixedbagmedia.com/Mixed_Bag_Media/Home.html)].
 
@@ -38,4 +34,4 @@ The latest in the series of Labour History on Irish waterways can be found under
 
 Just recently WI launched their "Primary School Teachers Resource Pack" at a function in the Visitors Centre, Grand Canal Dock in the presence of no less than two government ministers. WI should be congratulated for this fine publication and their entry into the education sector is very constructive.
 
-This is normally a quiet time of year with members recovering from the AGM and the annual away trip ( to Liverpool this year - [some photos here]({filename}/archive/news/hba-archive-article-539/index.md) (members only)), so as the festive season comes upon us may we wish all, a happy Christmas and a prosperous, safe and healthy New Year.
+This is normally a quiet time of year with members recovering from the AGM and the annual away trip ( to Liverpool this year - [some photos here](http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=539&Itemid=35) (members only)), so as the festive season comes upon us may we wish all, a happy Christmas and a prosperous, safe and healthy New Year.

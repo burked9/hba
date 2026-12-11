@@ -7,17 +7,13 @@ URL: archive/news/nov-2011-updates/index.html
 Template: page
 Summary: RTE Waterways is a site created by RTE for the new Waterways Royal Canal series. It features the people involved in the production, a trailer for each episode, the...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Nov 2011 - updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Nov 2011 - updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-11-04</span>
   
-  <a href="https://web.archive.org/web/20171030193325/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=485&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030193325/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=485&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 [RTE Waterways](http://www.rte.ie/tv/waterways/index.html) is a site created by RTE for the new Waterways Royal Canal series. It features the people involved in the production, a trailer for each episode, the history of the Royal, map of the journey, wildlife, places, promotional clips from each episode and of course, the Rambler. Well worth perusing.

@@ -7,17 +7,13 @@ URL: archive/news/aug-2010-updates/index.html
 Template: page
 Summary: Some Irish barges are featured on The Barge Association’s site here DBA Barge Assoc July Photos. The Goggin family took a trip in a small boat to Rockville near...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Aug 2010 Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Aug 2010 Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-08-06</span>
   
-  <a href="https://web.archive.org/web/20171030194900/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=324&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194900/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=324&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Some Irish barges are featured on The Barge Association’s site here [DBA Barge Assoc July Photos](http://www.barges.org/main.php?section=1974).

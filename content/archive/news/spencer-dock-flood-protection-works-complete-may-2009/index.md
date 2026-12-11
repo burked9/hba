@@ -7,17 +7,13 @@ URL: archive/news/spencer-dock-flood-protection-works-complete-may-2009/index.ht
 Template: page
 Summary: Spencer Dock - plaque unveiled by Lord Mayor On Tuesday 12th May 2009 the Lord Mayor, Eibhlin Byrne, unveiled a plaque outside the Convention Centre to mark the...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Spencer Dock - Flood Protection Works complete - May 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Spencer Dock - Flood Protection Works complete - May 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-05-13</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171101120018/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=213&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120018/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=213&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **Spencer Dock - plaque unveiled by Lord Mayor**

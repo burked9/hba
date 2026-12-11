@@ -5,24 +5,22 @@ Slug: archive/photos/shannon-athlone-derg-shannon-hbr-ldr-jun-jul-2009
 Save_as: archive/photos/shannon-athlone-derg-shannon-hbr-ldr-jun-jul-2009/index.html
 URL: archive/photos/shannon-athlone-derg-shannon-hbr-ldr-jun-jul-2009/index.html
 Template: page
-Summary: Ld6 Ballinasloe Jul 2009 Cn 36275bacdae74f88a2a48dce7f141114 500 Parade Of Light Ballinasloe Jul 2009 Dscf1112 Paradijs Parade Of Light Ballinasloe Jul 2009...
+Summary: Magic Night on the Lough Derg Rally - Parade of Light to Ballinasloe led by the Commodore on Desperado - Photos Conor Nolan & Others Ld6 Ballinasloe Jul 2009 Cn...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Shannon - Athlone, Derg, Shannon Hbr &amp; LDR - Jun/Jul 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Shannon - Athlone, Derg, Shannon Hbr &amp; LDR - Jun/Jul 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2009-06-30</span>
   <span class="pill-slate">41 Photographs</span>
-  <a href="https://web.archive.org/web/20171031170516/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=219&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171031170516/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=219&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
 
-<div class="photo-gallery-grid">
+Magic Night on the Lough Derg Rally - Parade of Light to Ballinasloe led by the Commodore on Desperado - Photos Conor Nolan & Others | |
+
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-ld6-ballinasloe-jul-2009-cn-36275bacdae74f88a2a48dce7f141114-500.jpg" data-lightbox="p4-photos-219" data-title="Ld6 Ballinasloe Jul 2009 Cn 36275bacdae74f88a2a48dce7f141114 500"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-ld6-ballinasloe-jul-2009-cn-36275bacdae74f88a2a48dce7f141114-500.jpg" alt="Ld6 Ballinasloe Jul 2009 Cn 36275bacdae74f88a2a48dce7f141114 500" loading="lazy" /></a><figcaption>Ld6 Ballinasloe Jul 2009 Cn 36275bacdae74f88a2a48dce7f141114 500</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-parade-of-light-ballinasloe-jul-2009-dscf1112.jpg" data-lightbox="p4-photos-219" data-title="Parade Of Light Ballinasloe Jul 2009 Dscf1112"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-parade-of-light-ballinasloe-jul-2009-dscf1112.jpg" alt="Parade Of Light Ballinasloe Jul 2009 Dscf1112" loading="lazy" /></a><figcaption>Parade Of Light Ballinasloe Jul 2009 Dscf1112</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-paradijs-parade-of-light-ballinasloe-jul-2009-dscf1113.jpg" data-lightbox="p4-photos-219" data-title="Paradijs Parade Of Light Ballinasloe Jul 2009 Dscf1113"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-paradijs-parade-of-light-ballinasloe-jul-2009-dscf1113.jpg" alt="Paradijs Parade Of Light Ballinasloe Jul 2009 Dscf1113" loading="lazy" /></a><figcaption>Paradijs Parade Of Light Ballinasloe Jul 2009 Dscf1113</figcaption></figure>
@@ -34,7 +32,9 @@ Summary: Ld6 Ballinasloe Jul 2009 Cn 36275bacdae74f88a2a48dce7f141114 500 Parade
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-ld12-ballinasloe-jul-2009-cn-592a50709f3846bfa0b406e1624f7067-500.jpg" data-lightbox="p4-photos-219" data-title="Ld12 Ballinasloe Jul 2009 Cn 592a50709f3846bfa0b406e1624f7067 500"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-ld12-ballinasloe-jul-2009-cn-592a50709f3846bfa0b406e1624f7067-500.jpg" alt="Ld12 Ballinasloe Jul 2009 Cn 592a50709f3846bfa0b406e1624f7067 500" loading="lazy" /></a><figcaption>Ld12 Ballinasloe Jul 2009 Cn 592a50709f3846bfa0b406e1624f7067 500</figcaption></figure>
 </div>
 
-<div class="photo-gallery-grid">
+Some of the HBA members who attended the IWAI Lough Derg Rally in July | |
+
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-ballinasloe-july-2009-dscf1117.jpg" data-lightbox="p4-photos-219" data-title="Ballinasloe July 2009 Dscf1117"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-ballinasloe-july-2009-dscf1117.jpg" alt="Ballinasloe July 2009 Dscf1117" loading="lazy" /></a><figcaption>Ballinasloe July 2009 Dscf1117</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-chang-sha-jul-2009-dscf1090.jpg" data-lightbox="p4-photos-219" data-title="Chang Sha Jul 2009 Dscf1090"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-chang-sha-jul-2009-dscf1090.jpg" alt="Chang Sha Jul 2009 Dscf1090" loading="lazy" /></a><figcaption>Chang Sha Jul 2009 Dscf1090</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-shanice-portumna-jul-2009-dscf1085.jpg" data-lightbox="p4-photos-219" data-title="Shanice Portumna Jul 2009 Dscf1085"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-shanice-portumna-jul-2009-dscf1085.jpg" alt="Shanice Portumna Jul 2009 Dscf1085" loading="lazy" /></a><figcaption>Shanice Portumna Jul 2009 Dscf1085</figcaption></figure>
@@ -54,7 +54,9 @@ Summary: Ld6 Ballinasloe Jul 2009 Cn 36275bacdae74f88a2a48dce7f141114 500 Parade
 
 June weekend on Lough Derg - Photos Paul Martin
 
-<div class="photo-gallery-grid">
+At the Discover Athlone Event the HBA was represented by 68M & Vicki May - Photos Paul Martin | |
+
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-2-dabu-may-2009-dscf2632.jpg" data-lightbox="p4-photos-219" data-title="Dabu Horse Boat 2 May 2009"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-2-dabu-may-2009-dscf2632.jpg" alt="Dabu Horse Boat 2 May 2009" loading="lazy" /></a><figcaption>Dabu Horse Boat 2 May 2009</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-72m-followed-by-knocknagow-may-2009-dscf2615.jpg" data-lightbox="p4-photos-219" data-title="72M Followed By Knocknagow May 2009 Dscf2615"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-72m-followed-by-knocknagow-may-2009-dscf2615.jpg" alt="72M Followed By Knocknagow May 2009 Dscf2615" loading="lazy" /></a><figcaption>72M Followed By Knocknagow May 2009 Dscf2615</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-72m-35m-dabu-knocknagow-may-2009-dscf2677.jpg" data-lightbox="p4-photos-219" data-title="72M 35M Dabu Knocknagow May 2009 Dscf2677"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-72m-35m-dabu-knocknagow-may-2009-dscf2677.jpg" alt="72M 35M Dabu Knocknagow May 2009 Dscf2677" loading="lazy" /></a><figcaption>72M 35M Dabu Knocknagow May 2009 Dscf2677</figcaption></figure>
@@ -71,10 +73,10 @@ June weekend on Lough Derg - Photos Paul Martin
 
 Shannon Harbour Weekend - Photos Brian Goggin
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-shannon-harbour-rally-2009-bjg.jpg" data-lightbox="p4-photos-219" data-title="Shannon Harbour Rally 2009"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-shannon-harbour-rally-2009-bjg.jpg" alt="Shannon Harbour Rally 2009" loading="lazy" /></a><figcaption>Shannon Harbour Rally 2009</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-sid-shine-and-teddy-knight-at-sh-hbr-rally-2009-bjg.jpg" data-lightbox="p4-photos-219" data-title="Guest of Honour Syd Shine of the Fox with Commodore Teddy Knight of 36B Miranda"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-sid-shine-and-teddy-knight-at-sh-hbr-rally-2009-bjg.jpg" alt="Guest of Honour Syd Shine of the Fox with Commodore Teddy Knight of 36B Miranda" loading="lazy" /></a><figcaption>Guest of Honour Syd Shine of the Fox with Commodore Teddy Knight of 36B Miranda</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-phoebe-on-miranda-3-shn-hbr-rally-2009-bjg.jpg" data-lightbox="p4-photos-219" data-title="Phoebe keeping watch on 36B Miranda"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-phoebe-on-miranda-3-shn-hbr-rally-2009-bjg.jpg" alt="Phoebe keeping watch on 36B Miranda" loading="lazy" /></a><figcaption>Phoebe keeping watch on 36B Miranda</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-phoebe-on-miranda-3-shn-hbr-rally-2009-bjg.jpg" data-lightbox="p4-photos-219" data-title="Phoebe keeping watch on 36B Miranda — Some of the Eastern Division arriving on Derg in June - Photos Conor Nolan"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-phoebe-on-miranda-3-shn-hbr-rally-2009-bjg.jpg" alt="Phoebe keeping watch on 36B Miranda — Some of the Eastern Division arriving on Derg in June - Photos Conor Nolan" loading="lazy" /></a><figcaption>Phoebe keeping watch on 36B Miranda — Some of the Eastern Division arriving on Derg in June - Photos Conor Nolan</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-barge-raft-june-09-a-4b-m-2.jpg" data-lightbox="p4-photos-219" data-title="Medium, Heavy &amp; Light Metal"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-barge-raft-june-09-a-4b-m-2.jpg" alt="Medium, Heavy &amp; Light Metal" loading="lazy" /></a><figcaption>Medium, Heavy &amp; Light Metal</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-2009-w-barge-raft-june-09-a-4b-m-7.jpg" data-lightbox="p4-photos-219" data-title="A Monday ! in June on Lough Derg"><img src="{static}/images/thumbs/archive/photos/event-photos-2009-w-barge-raft-june-09-a-4b-m-7.jpg" alt="A Monday ! in June on Lough Derg" loading="lazy" /></a><figcaption>A Monday ! in June on Lough Derg</figcaption></figure>
 </div>

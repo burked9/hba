@@ -7,17 +7,13 @@ URL: archive/news/river-rats-calendar/index.html
 Template: page
 Summary: River Rats Calendar The River Rats 2013 Charity Calendar is now available. It can be purchased online via the IWAI shop at shop.iwai.ie and will be available at HBA...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>River Rats Calendar</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>River Rats Calendar</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-05-11</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030192531/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=514&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192531/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=514&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **River Rats Calendar**

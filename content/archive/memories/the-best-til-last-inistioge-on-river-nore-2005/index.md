@@ -7,17 +7,13 @@ URL: archive/memories/the-best-til-last-inistioge-on-river-nore-2005/index.html
 Template: page
 Summary: Heading south from St. Mullins in June, en route to New Ross and on to Waterford, and our planned meeting with the Tall Ships, we paused at the mouth of the Nore....
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>The Best &#x27;Til Last - Inistioge on River Nore - 2005</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>The Best &#x27;Til Last - Inistioge on River Nore - 2005</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2009-01-25</span>
   <span class="pill-slate">7 Photographs</span>
-  <a href="https://web.archive.org/web/20171101120924/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=177&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120924/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=177&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Heading south from St. Mullins in June, en route to New Ross and on to Waterford, and our planned meeting with the Tall Ships, we paused at the mouth of the Nore. Here the slow moving river enters the Barrow and is no more. This union of water takes place in a flat landscape with high reedbeds on all banks. There is no mark of man to be seen, and nature has understated the event. We circle the boats once, promise ourselves we will be back on our way north in the autumn, and quickly pass on, the tide waits for no man!

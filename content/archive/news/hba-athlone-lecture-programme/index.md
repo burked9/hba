@@ -7,17 +7,13 @@ URL: archive/news/hba-athlone-lecture-programme/index.html
 Template: page
 Summary: LUAN FEST EVENING LECTURE PROGRAMME Monday 12th Aug Exploring the Shannon in the late 19th century with Jane W. Shackleton An illustrated talk by her great grandson...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>HBA@Athlone Lecture Programme</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>HBA@Athlone Lecture Programme</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2013-07-18</span>
   
-  <a href="https://web.archive.org/web/20171029085541/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=570&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029085541/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=570&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 # LUAN FEST EVENING LECTURE PROGRAMME

@@ -6,7 +6,7 @@ Save_as: archive/vessels/grand-canal-boats/56m/index.html
 URL: archive/vessels/grand-canal-boats/56m/index.html
 Template: vessel_detail
 Crossref_Count: 1
-Summary: In Shannon Harbour with Charlie Bishop In the late 1960's Ronnie Gallagher was offered the barge for £100 but he had to salvage her himself. She was laden with sand...
+Summary: When the commercial traffic closed on the canal in 1960, 56M was sold off by CIE at auction. Limerick Harbour Commissioners (LHC) were her next owners and used her...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 56M
@@ -35,6 +35,8 @@ Prev_URL: /archive/vessels/grand-canal-boats/54m-aiseiri/index.html
 Next_Title: 57M - Maid of Allen - GCC Canal Boat - Dublin 1928
 Next_URL: /archive/vessels/grand-canal-boats/57m-maid-of-allen/index.html
 
+When the commercial traffic closed on the canal in 1960, 56M was sold off by CIE at auction. Limerick Harbour Commissioners (LHC) were her next owners and used her for dredging work. We are lucky to have 56M with us today as when owned by LHC she was lost at sea, and remained so until the tides offered her up several years later. She broke free from her moorings in the waters around the Tarbert area during a strong storm and was swept out to sea. Over the next seven years the tides in the area swept her closer to shore until she eventually became salvageable in the late 1960's. |
+
 <div class="single-photo-wrap">
 <figure class="archive-figure"><a href="{static}/images/vessels/56mb.jpg" data-lightbox="vessel-56m" data-title="In Shannon Harbour with Charlie Bishop"><img src="{static}/images/vessels/56mb.jpg" alt="In Shannon Harbour with Charlie Bishop" loading="lazy" /></a><figcaption>In Shannon Harbour with Charlie Bishop</figcaption></figure>
 </div>
@@ -53,7 +55,7 @@ The "Bishop" (Tom) Whelan was in charge of 56M around 1947-48 before he took out
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (1)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>56M</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>56M</strong>:</p>
 <ul class="crossref-list">
 <li><span class="cat-tag">Publications &amp; References</span> <a href="{filename}/archive/publications/court-of-inquiry-working-conditions-on-the-canals-lakes-and-rivers-of-irela/index.md"><strong>Court of Inquiry - working conditions on the canals, lakes and rivers of Ireland - 1935</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-02-22)</span></li>
 </ul>

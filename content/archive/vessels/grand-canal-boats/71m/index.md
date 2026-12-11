@@ -55,21 +55,21 @@ After that were Pat Doyle (Skipper). Mick Tierney (Engineman) and John Doyle (De
 Other crew members that were supposed to have worked on her were Mick Conroy, Billy Clinton and Joe Connolly. Christy "Gent" McDermott was supposed to have been skipper on her for a while and Paddy McDermott was a greaser at one stage.
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg" data-lightbox="vessel-71m" data-title="70M &amp; 71M at Lowtown"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg" alt="70M &amp; 71M at Lowtown" loading="lazy" /></a><figcaption>70M &amp; 71M at Lowtown</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-71m-guinness9-1.jpg" data-lightbox="vessel-71m" data-title="71M in James Street Harbour"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-71m-guinness9-1.jpg" alt="71M in James Street Harbour" loading="lazy" /></a><figcaption>71M in James Street Harbour</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg" data-lightbox="vessel-71m" data-title="70M &amp; 71M at Lowtown"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg" alt="70M &amp; 71M at Lowtown" loading="lazy" /></a><figcaption>70M &amp; 71M at Lowtown</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-71m-guinness9-1.jpg" data-lightbox="vessel-71m" data-title="71M in James Street Harbour"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-71m-guinness9-1.jpg" alt="71M in James Street Harbour" loading="lazy" /></a><figcaption>71M in James Street Harbour</figcaption></figure>
 </div>
 
 
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (4)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>71M</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>71M</strong>:</p>
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg" data-lightbox="crossref-71m" data-title="70M &amp; 71M in Lowtown — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg" alt="70M &amp; 71M in Lowtown" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg" data-lightbox="crossref-71m" data-title="70M &amp; 71M in Lowtown — Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-70m-71m-in-lowtown-5.jpg" alt="70M &amp; 71M in Lowtown" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
 </div>
 <ul class="crossref-list">
-<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-grand-finale/index.md"><strong>HBA Royal Canal - Grand Finale</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-04-30)</span></li>
-<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-week-1/index.md"><strong>HBA Royal Canal - Week 1</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-03-13)</span></li>
-<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-week-3/index.md"><strong>HBA Royal Canal - Week 3</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-03-13)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/hba-royal-canal-grand-finale/index.md"><strong>HBA Royal Canal - Grand Finale</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-04-30)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/hba-royal-canal-week-1/index.md"><strong>HBA Royal Canal - Week 1</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-03-13)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/hba-royal-canal-week-3/index.md"><strong>HBA Royal Canal - Week 3</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-03-13)</span></li>
 </ul>
 <!-- CROSSREF_END -->

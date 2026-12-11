@@ -7,17 +7,13 @@ URL: archive/publications/traditional-boats-of-ireland-history-folklore-and-cons
 Template: page
 Summary: Buttons W Traditional Boats Of Ireland The Traditional Boats website introduces this book published in 2008: “For many of us, the sea, or indeed any expanse of...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>Traditional Boats of Ireland - History, Folklore and Construction</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>Traditional Boats of Ireland - History, Folklore and Construction</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2009-12-17</span>
-  <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20120326122217/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=270&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  
+  <a href="https://web.archive.org/web/20120326122217/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=270&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">

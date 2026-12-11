@@ -7,17 +7,13 @@ URL: archive/news/river-rats-calendar-launch/index.html
 Template: page
 Summary: River Rats Calendar Launch The concept of this calendar is to celebrate the men, their boats and the Waterways of Ireland. The models are members of the HBA and...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>River Rats Calendar Launch</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>River Rats Calendar Launch</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-05-03</span>
   
-  <a href="https://web.archive.org/web/20120510122450/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=512&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20120510122450/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=512&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **River Rats Calendar Launch**

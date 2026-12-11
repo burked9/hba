@@ -25,8 +25,8 @@ Hero_Image: /images/vessels/misneach.gif
 Hero_Thumb: /images/thumbs/misneach.jpg
 Hero_Caption: No. 1 Misneach at Banagher
 Article_ID: 111
-Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=111&Itemid=64&limit=1&limitstart=0
-Wayback_URL: https://web.archive.org/web/20171101115224/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=111&Itemid=64&limit=1&limitstart=0
+Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=111&Itemid=64
+Wayback_URL: https://web.archive.org/web/20171031003152/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=111&Itemid=64
 Alternate_Editions: Spring 2007 Draft|/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw1misneach/index.html
 Companion_Site_Label: 
 Companion_Site_URL: 
@@ -66,12 +66,14 @@ The antique Oak and Scots Pine used for the interior of the boat saw previous in
 
 The following taken from the Freemans Journal in August 1877, mentions an order for two new boats for the Grand Canal Company.
 
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-1-misneach-gcc-report-of-two-new-boats-freemans-journal-1877.jpg" data-lightbox="vessel-misneach" data-title="1 Misneach GCC Report Of Two New Boats Freemans Journal 1877"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-1-misneach-gcc-report-of-two-new-boats-freemans-journal-1877.jpg" alt="1 Misneach GCC Report Of Two New Boats Freemans Journal 1877" loading="lazy" /></a><figcaption>1 Misneach GCC Report Of Two New Boats Freemans Journal 1877</figcaption></figure>
+
 
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (1)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>No. 1</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>No. 1</strong>:</p>
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-1-misneach-in-banagher.jpg" data-lightbox="crossref-misneach" data-title="No 1 Misneach at Banagher — from Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-1-misneach-in-banagher.jpg" alt="No 1 Misneach at Banagher" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-w-1-misneach-in-banagher.jpg" data-lightbox="crossref-misneach" data-title="No 1 Misneach at Banagher — Barges &amp; Boats Regenerated - Before &amp; After Photographs"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-w-1-misneach-in-banagher.jpg" alt="No 1 Misneach at Banagher" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barges-boats-regenerated-before-after-photographs/index.md">Barges &amp; Boats Regenerated - Before &amp; After Photographs</a></figcaption></figure>
 </div>
 <!-- CROSSREF_END -->

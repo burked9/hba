@@ -7,17 +7,13 @@ URL: archive/news/asgard-ii-sinks-a-huge-loss-for-irish-boating-heritage-sep-200
 Template: page
 Summary: Ireland's most famous sail training vessel, the Asgard II, has sunk off the coast of France late last week. The five crew and 20 trainees on board abandoned ship...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Asgard II Sinks - A huge loss for Irish boating heritage - Sep 2008</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Asgard II Sinks - A huge loss for Irish boating heritage - Sep 2008</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2008-09-15</span>
   
-  <a href="https://web.archive.org/web/20171101122419/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=65&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101122419/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=65&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Ireland's most famous sail training vessel, the Asgard II, has sunk off the coast of France late last week. The five crew and 20 trainees on board abandoned ship after issuing distress calls. It is not yet known if the boat will be recoverable.

@@ -7,17 +7,13 @@ URL: archive/news/the-rambler-recreating-her-travels-on-royal-canal-june-2011/in
 Template: page
 Summary: Today, Thursday June 9th 2011 at noon, The Rambler finally eased her way under the Irish Rail - Ianrod Eireann - lifting Bridge in Dublin, probably heaved a huge...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>The Rambler recreating her travels on Royal Canal - June 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>The Rambler recreating her travels on Royal Canal - June 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-05-30</span>
   
-  <a href="https://web.archive.org/web/20171030193812/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=431&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030193812/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=431&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Today, Thursday June 9th 2011 at noon, The Rambler finally eased her way under the Irish Rail - Ianrod Eireann - lifting Bridge in Dublin, probably heaved a huge sigh of relief, and set out on her journey along the Royal Canal.

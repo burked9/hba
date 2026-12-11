@@ -7,17 +7,13 @@ URL: archive/news/scarriff-harbour-festival/index.html
 Template: page
 Summary: The Heritage Boat Association celebrates 175 years of the Scariff Navigation This July and August the fleet of The Heritage Boat Association will visit the town of...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Scarriff Harbour Festival</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Scarriff Harbour Festival</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2015-07-14</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171029084928/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=644&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029084928/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=644&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 # The Heritage Boat Association celebrates 175 years of the Scariff Navigation

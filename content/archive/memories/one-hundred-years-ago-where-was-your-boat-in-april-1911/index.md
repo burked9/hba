@@ -7,17 +7,13 @@ URL: archive/memories/one-hundred-years-ago-where-was-your-boat-in-april-1911/in
 Template: page
 Summary: The National Archives of Ireland have extended their database since we last looked at it, with what appears to be records from all the counties. We have perused...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>One hundred years ago - where was your boat in April 1911</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>One hundred years ago - where was your boat in April 1911</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2010-12-14</span>
   
-  <a href="https://web.archive.org/web/20171101114934/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=370&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101114934/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=370&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The National Archives of Ireland have extended their database since we last looked at it, with what appears to be records from all the counties. We have perused information from Limerick, Portadown, Coalisland, Dublin, Kings County, Kildare et al.

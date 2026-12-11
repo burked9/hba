@@ -100,6 +100,14 @@ article_id,section,title,url,expected_html_imgs,embedded_figures,missing_from_wa
 45,photos,Float to the Fleadh and Ballycommon and Kilbeggan Line - Aug 2007,/archive/photos/float-to-the-fleadh-and-ballycommon-and-kilbeggan-line-aug-2007/index.html,51,51,0,OK
 44,photos,Carrick-on-Suir & Inistioge - Aug 2005,/archive/photos/carrick-on-suir-inistioge-aug-2005/index.html,26,26,0,OK
 43,photos,Journey along the Grand Canal - Winter/Spring 2004,/archive/photos/journey-along-the-grand-canal-winter-spring-2004/index.html,78,78,0,OK
+563,photos,HBA Royal Canal - Grand Finale,/archive/photos/hba-royal-canal-grand-finale/index.html,30,30,0,OK
+562,photos,HBA Royal Canal - Week 7,/archive/photos/hba-royal-canal-week-7/index.html,6,6,0,OK
+558,photos,HBA Royal Canal - Week 6,/archive/photos/hba-royal-canal-week-6/index.html,21,21,0,OK
+557,photos,HBA Royal Canal - Week 5,/archive/photos/hba-royal-canal-week-5/index.html,14,14,0,OK
+553,photos,HBA Royal Canal - Week 4,/archive/photos/hba-royal-canal-week-4/index.html,14,14,0,OK
+548,photos,HBA Royal Canal - Week 2,/archive/photos/hba-royal-canal-week-2/index.html,10,10,0,OK
+547,photos,HBA Royal Canal - Week 1,/archive/photos/hba-royal-canal-week-1/index.html,11,11,0,OK
+549,photos,HBA Royal Canal - Week 3,/archive/photos/hba-royal-canal-week-3/index.html,12,12,0,OK
 658,publications,HBA Publications,/archive/publications/hba-publications/index.html,2,2,0,OK
 544,publications,Constitution and Rules,/archive/publications/constitution-and-rules/index.html,0,0,0,OK
 507,publications,Norman Teeling Paints the Irish Landscape in Oils,/archive/publications/norman-teeling-paints-the-irish-landscape-in-oils/index.html,0,0,0,OK
@@ -131,14 +139,6 @@ article_id,section,title,url,expected_html_imgs,embedded_figures,missing_from_wa
 599,resources,L. Erne Visit 2014 - Week 2.,/archive/resources/l-erne-visit-2014-week-2/index.html,0,0,0,OK
 597,resources,L. Erne Visit 2014 - Week 1,/archive/resources/l-erne-visit-2014-week-1/index.html,0,0,0,OK
 564,resources,HBA Royal Canal - Fat Ladies Singing,/archive/resources/hba-royal-canal-fat-ladies-singing/index.html,17,17,0,OK
-563,resources,HBA Royal Canal - Grand Finale,/archive/resources/hba-royal-canal-grand-finale/index.html,30,30,0,OK
-562,resources,HBA Royal Canal - Week 7,/archive/resources/hba-royal-canal-week-7/index.html,6,6,0,OK
-558,resources,HBA Royal Canal - Week 6,/archive/resources/hba-royal-canal-week-6/index.html,21,21,0,OK
-557,resources,HBA Royal Canal - Week 5,/archive/resources/hba-royal-canal-week-5/index.html,14,14,0,OK
-553,resources,HBA Royal Canal - Week 4,/archive/resources/hba-royal-canal-week-4/index.html,14,14,0,OK
-548,resources,HBA Royal Canal - Week 2,/archive/resources/hba-royal-canal-week-2/index.html,10,10,0,OK
-547,resources,HBA Royal Canal - Week 1,/archive/resources/hba-royal-canal-week-1/index.html,11,11,0,OK
-549,resources,HBA Royal Canal - Week 3,/archive/resources/hba-royal-canal-week-3/index.html,12,12,0,OK
 689,news,Royal 200 Celebration in August 2017,/archive/news/royal-200-celebration-in-august-2017/index.html,0,0,0,OK
 687,news,Rescue 116 tragedy,/archive/news/rescue-116-tragedy/index.html,0,0,0,OK
 685,news,January 2017 - Updates,/archive/news/january-2017-updates/index.html,0,0,0,OK
@@ -366,26 +366,6 @@ article_id,section,title,url,expected_html_imgs,embedded_figures,missing_from_wa
 245,news,Hawthorn & the Misfit Mariners - Dublin to the Erne - 2009,/archive/news/hawthorn-the-misfit-mariners-dublin-to-the-erne-2009/index.html,0,0,0,OK
 248,news,Naas Canal Festival - Oct 24th to 26th 2009 - Press Releases,/archive/news/naas-canal-festival-oct-24th-to-26th-2009-press-releases/index.html,3,3,0,OK
 249,news,Press Release - Grand Crew arrives in Dublin - Oct 2009,/archive/news/press-release-grand-crew-arrives-in-dublin-oct-2009/index.html,2,2,0,OK
-264,news,HBA Archive Article #264,/archive/news/hba-archive-article-264/index.html,0,0,0,OK
-293,news,HBA Archive Article #293,/archive/news/hba-archive-article-293/index.html,0,0,0,OK
-294,news,HBA Archive Article #294,/archive/news/hba-archive-article-294/index.html,0,0,0,OK
-339,news,HBA Archive Article #339,/archive/news/hba-archive-article-339/index.html,0,0,0,OK
-351,news,HBA Archive Article #351,/archive/news/hba-archive-article-351/index.html,0,0,0,OK
-355,news,HBA Archive Article #355,/archive/news/hba-archive-article-355/index.html,0,0,0,OK
-369,news,HBA Archive Article #369,/archive/news/hba-archive-article-369/index.html,0,0,0,OK
-371,news,HBA Archive Article #371,/archive/news/hba-archive-article-371/index.html,0,0,0,OK
-373,news,HBA Archive Article #373,/archive/news/hba-archive-article-373/index.html,0,0,0,OK
-450,news,HBA Archive Article #450,/archive/news/hba-archive-article-450/index.html,0,0,0,OK
-476,news,HBA Archive Article #476,/archive/news/hba-archive-article-476/index.html,0,0,0,OK
-488,news,HBA Archive Article #488,/archive/news/hba-archive-article-488/index.html,0,0,0,OK
-536,news,HBA Archive Article #536,/archive/news/hba-archive-article-536/index.html,0,0,0,OK
-539,news,HBA Archive Article #539,/archive/news/hba-archive-article-539/index.html,0,0,0,OK
-580,news,HBA Archive Article #580,/archive/news/hba-archive-article-580/index.html,0,0,0,OK
-581,news,HBA Archive Article #581,/archive/news/hba-archive-article-581/index.html,0,0,0,OK
-582,news,HBA Archive Article #582,/archive/news/hba-archive-article-582/index.html,0,0,0,OK
-589,news,HBA Archive Article #589,/archive/news/hba-archive-article-589/index.html,0,0,0,OK
-611,news,HBA Archive Article #611,/archive/news/hba-archive-article-611/index.html,0,0,0,OK
-654,news,HBA Archive Article #654,/archive/news/hba-archive-article-654/index.html,0,0,0,OK
 690,news,Heritage Day in GCD,/archive/news/heritage-day-in-gcd/index.html,1,0,1,OK
 691,news,Donnaca Kennedy R.I.P.,/archive/news/donnaca-kennedy-r-i-p/index.html,1,1,0,OK
 694,news,Andy Maloney R.I.P.,/archive/news/andy-maloney-r-i-p/index.html,1,0,1,OK

@@ -7,17 +7,13 @@ URL: archive/memories/labour-history-on-irish-waterways-snippets-7/index.html
 Template: page
 Summary: Police and Strikers, February 1922. A letter dated 16th February 1922 from Police Headquarters, Dail Eireann, signed by the chief of police, to T.Foran esq....
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Labour History on Irish Waterways - snippets 7.</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Labour History on Irish Waterways - snippets 7.</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2012-06-27</span>
   
-  <a href="https://web.archive.org/web/20171101121002/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=519&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101121002/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=519&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **Police and Strikers, February 1922.**

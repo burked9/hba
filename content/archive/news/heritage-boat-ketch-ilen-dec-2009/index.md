@@ -7,17 +7,13 @@ URL: archive/news/heritage-boat-ketch-ilen-dec-2009/index.html
 Template: page
 Summary: The Sailing Ketch Ilen (eye-len), 56 by 14 feet built of oak and commissioned by the architect Conor O’Brien in the 1920’s is featured in the winter edition of...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Heritage Boat - Ketch Ilen - Dec 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Heritage Boat - Ketch Ilen - Dec 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-12-13</span>
   
-  <a href="https://web.archive.org/web/20171030195217/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=267&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030195217/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=267&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The Sailing Ketch Ilen (eye-len), 56 by 14 feet built of oak and commissioned by the architect Conor O’Brien in the 1920’s is featured in the winter edition of Heritage Outlook.

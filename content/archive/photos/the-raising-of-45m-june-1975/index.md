@@ -7,22 +7,18 @@ URL: archive/photos/the-raising-of-45m-june-1975/index.html
 Template: page
 Summary: Raising of 45M by Sean Curtin GCC Barge 45M The Irish barge 45M, was built in Dublin in 1928 by Vickers Ireland Limited, for the Grand Canal Company. She was...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>The raising of 45M - June 1975</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>The raising of 45M - June 1975</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2010-11-15</span>
   <span class="pill-slate">7 Photographs</span>
-  <a href="https://web.archive.org/web/20171030054333/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=359&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030054333/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=359&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/boats-regenerated-old-photos-w-45m-01-raising-from-sean-curtin.jpg" data-lightbox="p4-photos-359" data-title="Raising of 45M by Sean Curtin"><img src="{static}/images/thumbs/archive/photos/boats-regenerated-old-photos-w-45m-01-raising-from-sean-curtin.jpg" alt="Raising of 45M by Sean Curtin" loading="lazy" /></a><figcaption>Raising of 45M by Sean Curtin</figcaption></figure>
 </div>
 
@@ -96,7 +92,7 @@ Since then 45M has recrossed Ireland along the Grand Canal and is now fully rest
 
 © Donnacha Kennedy
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/news/boats-regenerated-old-photos-w-45m-03-raising-from-sean-curtin.jpg" data-lightbox="p4-photos-359" data-title="Raising of 45M by Sean Curtin"><img src="{static}/images/thumbs/archive/news/boats-regenerated-old-photos-w-45m-03-raising-from-sean-curtin.jpg" alt="Raising of 45M by Sean Curtin" loading="lazy" /></a><figcaption>Raising of 45M by Sean Curtin</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/news/boats-regenerated-old-photos-w-45m-04-raising-from-sean-curtin.jpg" data-lightbox="p4-photos-359" data-title="Raising of 45M by Sean Curtin"><img src="{static}/images/thumbs/archive/news/boats-regenerated-old-photos-w-45m-04-raising-from-sean-curtin.jpg" alt="Raising of 45M by Sean Curtin" loading="lazy" /></a><figcaption>Raising of 45M by Sean Curtin</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/news/boats-regenerated-old-photos-w-45m-06-raising-from-sean-curtin.jpg" data-lightbox="p4-photos-359" data-title="Raising of 45M by Sean Curtin"><img src="{static}/images/thumbs/archive/news/boats-regenerated-old-photos-w-45m-06-raising-from-sean-curtin.jpg" alt="Raising of 45M by Sean Curtin" loading="lazy" /></a><figcaption>Raising of 45M by Sean Curtin</figcaption></figure>

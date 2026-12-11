@@ -7,17 +7,13 @@ URL: archive/news/events-hba-s-schedule-for-2011-updated-jun-9th/index.html
 Template: page
 Summary: Grand Canal Company Barge 35M heading for Carlow 2005 The Red House on the River Nore 2005 It promises to be a great year for the HBA with a huge range of events in...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Events - HBA&#x27;s Schedule for 2011 (updated Jun 9th)</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Events - HBA&#x27;s Schedule for 2011 (updated Jun 9th)</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-01-19</span>
-  <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20171030194443/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=384&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  
+  <a href="https://web.archive.org/web/20171030194443/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=384&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="photo-gallery-grid">

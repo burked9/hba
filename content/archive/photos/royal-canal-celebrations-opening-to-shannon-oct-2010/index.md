@@ -7,17 +7,13 @@ URL: archive/photos/royal-canal-celebrations-opening-to-shannon-oct-2010/index.h
 Template: page
 Summary: Clondra, October 2010 There were great celebrations in Richmond Harbour on Fri Oct 4th, when the Main Line of the Royal Canal was officially opened by Waterways...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Royal Canal celebrations - opening to Shannon - Oct 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Royal Canal celebrations - opening to Shannon - Oct 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2010-10-06</span>
   <span class="pill-slate">7 Photographs</span>
-  <a href="https://web.archive.org/web/20171030054700/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=348&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030054700/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=348&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
@@ -37,11 +33,11 @@ Dr Ian Bath, President of the RCAG, paid tribute to John McKeown, the engineer w
 Photos by Paul Martin
 
 <div class="photo-gallery-grid is-wide-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-348" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-348" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-348" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-348" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-348" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-348" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-photos-348" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-photos-348" data-title="Barge Line Up 2003"><img src="{static}/images/thumbs/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-photos-348" data-title="Barge Line Up 2003"><img src="{static}/images/thumbs/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-photos-348" data-title="Barge Line Up 2003"><img src="{static}/images/thumbs/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-photos-348" data-title="Barge Line Up 2003"><img src="{static}/images/thumbs/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-photos-348" data-title="Barge Line Up 2003"><img src="{static}/images/thumbs/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-photos-348" data-title="Barge Line Up 2003"><img src="{static}/images/thumbs/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-photos-348" data-title="Barge Line Up 2003"><img src="{static}/images/thumbs/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 </div>

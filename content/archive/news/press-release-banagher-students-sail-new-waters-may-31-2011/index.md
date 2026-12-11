@@ -7,17 +7,13 @@ URL: archive/news/press-release-banagher-students-sail-new-waters-may-31-2011/in
 Template: page
 Summary: Buttons HBA Logo Rounded Banagher 10 Years Blue 280411 Jpg PRESS RELEASE Date May 31st 2011……….IMMEDIATE START BANAGHER STUDENTS SAIL NEW WATERS As the first vessel...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release - Banagher students sail new waters - May 31 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release - Banagher students sail new waters - May 31 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-05-30</span>
-  <span class="pill-slate">2 Photographs</span>
-  <a href="https://web.archive.org/web/20171030193803/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=432&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <span class="pill-slate">1 Photographs</span>
+  <a href="https://web.archive.org/web/20171030193803/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=432&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <figure class="archive-figure"><a href="{static}/images/archive/news/buttons-hba-logo-rounded-banagher-10-years-blue-280411-jpg.jpg" data-lightbox="p4-news-432" data-title="Buttons HBA Logo Rounded Banagher 10 Years Blue 280411 Jpg"><img src="{static}/images/archive/news/buttons-hba-logo-rounded-banagher-10-years-blue-280411-jpg.jpg" alt="Buttons HBA Logo Rounded Banagher 10 Years Blue 280411 Jpg" loading="lazy" /></a><figcaption>Buttons HBA Logo Rounded Banagher 10 Years Blue 280411 Jpg</figcaption></figure>
@@ -47,9 +43,8 @@ The students’ publication “HBA 10 @ Banagher” will be launched at Banagher
 Contact:
 
 Paul Martin, Chair HBA on 087 2523908
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- or
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
+
+or
 
 <figure class="archive-figure"><a href="{static}/images/archive/news/buttons-bb-hba-vanguard-in-banagher-harbour.jpg" data-lightbox="p4-news-432" data-title="Buttons Bb HBA Vanguard In Banagher Harbour"><img src="{static}/images/archive/news/buttons-bb-hba-vanguard-in-banagher-harbour.jpg" alt="Buttons Bb HBA Vanguard In Banagher Harbour" loading="lazy" /></a><figcaption>Buttons Bb HBA Vanguard In Banagher Harbour</figcaption></figure>
 

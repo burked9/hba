@@ -7,17 +7,13 @@ URL: archive/news/lough-erne-visit-2014/index.html
 Template: page
 Summary: Event Erne 2014 HBA Circle Erne 2014 Thick 300px One of this year's premier HBA events will be a visit to Lough Erne commencing the first weekend of August. In each...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Lough Erne Visit - 2014</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Lough Erne Visit - 2014</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2014-06-30</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171029085127/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=593&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029085127/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=593&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 # 
@@ -39,8 +35,8 @@ It is strongly recommended to all skippers to obtain an up to date chart of the 
 All participants will receive a complimentary information pack on arrival at Lock 4 SEW with details of all venues being visited. Other activities at each venue may well take place subject to ongoing negotiation.
 
 *Contact Tom Bailey on +44 2866385958 or
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- to book your space and experience the beauty and solitude of the Erne in 2014.*
+
+to book your space and experience the beauty and solitude of the Erne in 2014.*
 
 ## Itinerary:
 

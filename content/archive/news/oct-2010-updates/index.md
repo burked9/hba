@@ -7,17 +7,13 @@ URL: archive/news/oct-2010-updates/index.html
 Template: page
 Summary: The Slow Architecture Exhibition on 107B continues its journey east, will be in Roberstown on Oct 7th and Naas on Oct 14th. See Irish Times Slow Boat from Offaly,...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Oct 2010 Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Oct 2010 Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-10-06</span>
   
-  <a href="https://web.archive.org/web/20171030194654/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=346&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194654/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=346&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The Slow Architecture Exhibition on 107B continues its journey east, will be in Roberstown on Oct 7th and Naas on Oct 14th. See Irish Times [Slow Boat from Offaly](http://www.irishtimes.com/newspaper/property/2010/0909/1224278507521.html), [HBA Slow Architecture](http://heritageboatassociation.ie/cms/index.php?option=com_content&task=category&sectionid=1&id=19&Itemid=35%20%20) and [SlowArchitecture](http://www.slowarchitecture.ie/).
@@ -33,7 +29,7 @@ In 1832 the engineer Thomas Rhodes drew a sketch of the bridge with 14 arches, w
 
 Heritage boats are on their way to [Naas Canal Festival Oct 2010]({filename}/archive/news/press-release-naas-canal-festival-oct-2010/index.md) to take place over the holiday weekend from 23rd to 25th.
 
-For Members Only – see your invitation for the [Small boat rally to Corbally]({filename}/archive/news/hba-archive-article-351/index.md) here.
+For Members Only – see your invitation for the [Small boat rally to Corbally](http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=351&Itemid=35) here.
 
 Photos are continuing to arrive of the [IWAI HBA Naas Canal Festival 2010]({filename}/archive/photos/naas-canal-festival-and-trip-to-corbally-oct-2010/index.md)
 

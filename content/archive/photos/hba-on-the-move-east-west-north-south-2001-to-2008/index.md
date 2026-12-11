@@ -7,22 +7,18 @@ URL: archive/photos/hba-on-the-move-east-west-north-south-2001-to-2008/index.htm
 Template: page
 Summary: River Barrow 2005 Grand Canal Docks 2004 Carrick-on-Shannon 2002 Carrick-on-Shannon 2006 Ardreigh 2005 New Ross 2005 Derg 2007 Carlow 2005 Limerick 2008 Tullamore...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>HBA On the Move - East &amp; West, North &amp; South - 2001 to 2008</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>HBA On the Move - East &amp; West, North &amp; South - 2001 to 2008</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2008-11-05</span>
   <span class="pill-slate">43 Photographs</span>
-  <a href="https://web.archive.org/web/20171031205207/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=149&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171031205207/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=149&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/old-barges-regenerated-recent-photos-4-w-paradijsvogel-bg.jpg" data-lightbox="p4-photos-149" data-title="River Barrow 2005"><img src="{static}/images/thumbs/archive/photos/old-barges-regenerated-recent-photos-4-w-paradijsvogel-bg.jpg" alt="River Barrow 2005" loading="lazy" /></a><figcaption>River Barrow 2005</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/old-barges-regenerated-recent-photos-4-w-72m-gcd-2004-bg.jpg" data-lightbox="p4-photos-149" data-title="Grand Canal Docks 2004"><img src="{static}/images/thumbs/archive/photos/old-barges-regenerated-recent-photos-4-w-72m-gcd-2004-bg.jpg" alt="Grand Canal Docks 2004" loading="lazy" /></a><figcaption>Grand Canal Docks 2004</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/old-barges-regenerated-recent-photos-w-hba-carrick-02-ls.jpg" data-lightbox="p4-photos-149" data-title="Carrick-on-Shannon 2002"><img src="{static}/images/thumbs/archive/photos/old-barges-regenerated-recent-photos-w-hba-carrick-02-ls.jpg" alt="Carrick-on-Shannon 2002" loading="lazy" /></a><figcaption>Carrick-on-Shannon 2002</figcaption></figure>

@@ -7,21 +7,16 @@ URL: archive/news/april-2014-updates/index.html
 Template: page
 Summary: Our planned trip to the Erne system in August is building up a lot of interest and events for the participants are being organised. The start will be at the...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>April 2014 updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>April 2014 updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2014-04-05</span>
   
-  <a href="https://web.archive.org/web/20171029085255/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=590&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029085255/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=590&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Our planned trip to the Erne system in August is building up a lot of interest and events for the participants are being organised. The start will be at the "Riversdale" premises in Ballinamore on the August Bank Holiday weekend, and concludes in Enniskillen on the last weekend of August. It would be appreciated if intending participants would make their intentions known as it will help in planning if they do so. Co-ordinator is Tom Bailey
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
 
 Our sincere gratitude to Brian Crawford for taking on the task of producing a newsletter which had been dropped by the association a couple of years ago. The next issue is in production so please get your articles to Brian ASAP.
 

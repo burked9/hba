@@ -7,17 +7,13 @@ URL: archive/memories/labour-history-on-irish-waterways-snippets-4-1922-commissi
 Template: page
 Summary: In the 1920’s boatmen and canal workers were the lifeline of Ireland’s supply chain, moving all kinds of goods from our ports and cities along the canals, rivers...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Labour history on Irish waterways - snippets 4 - 1922 Commission</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Labour history on Irish waterways - snippets 4 - 1922 Commission</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2011-09-08</span>
   
-  <a href="https://web.archive.org/web/20171101120321/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=468&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120321/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=468&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 In the 1920’s boatmen and canal workers were the lifeline of Ireland’s supply chain, moving all kinds of goods from our ports and cities along the canals, rivers and lakes to inland communities, and in turn taking raw materials to our cities and ports.

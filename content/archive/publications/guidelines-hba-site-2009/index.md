@@ -7,17 +7,13 @@ URL: archive/publications/guidelines-hba-site-2009/index.html
 Template: page
 Summary: Site Guidelines Part of the HBA’s public relations’ strategy is to promote the association’s aims by: Creating articles about vessels, people and events Accepting...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>Guidelines - HBA Site - 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>Guidelines - HBA Site - 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2009-03-12</span>
   
-  <a href="https://web.archive.org/web/20171030145433/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=204&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030145433/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=204&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Site Guidelines

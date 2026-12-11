@@ -7,17 +7,13 @@ URL: archive/news/visit-to-limerick-navigation-oct-1st-to-4th-2010/index.html
 Template: page
 Summary: English waterways enthusiasts to visit Limerick Navigation On the first weekend of October, a group of waterways enthusiasts will be visiting Limerick and Clare to...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Visit to Limerick Navigation - Oct 1st to 4th 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Visit to Limerick Navigation - Oct 1st to 4th 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-09-28</span>
   
-  <a href="https://web.archive.org/web/20171030194659/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=345&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194659/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=345&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **English waterways enthusiasts to visit Limerick Navigation**
@@ -48,6 +44,6 @@ Brian J Goggin
 Stradbally North, Castleconnell, Co Limerick  
 Tel 061 377 406  
 Email
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
+
   
 Web http://irishwaterwayshistory.com

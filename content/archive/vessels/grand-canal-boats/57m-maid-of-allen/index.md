@@ -5,7 +5,7 @@ Slug: archive/vessels/grand-canal-boats/57m-maid-of-allen
 Save_as: archive/vessels/grand-canal-boats/57m-maid-of-allen/index.html
 URL: archive/vessels/grand-canal-boats/57m-maid-of-allen/index.html
 Template: vessel_detail
-Crossref_Count: 1
+Crossref_Count: 2
 Summary: 57M was built for the Grand Canal Company in 1928 and was worked moving general cargo between Dublin, the Shannon and the Barrow for over 32 years. When the...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
@@ -47,16 +47,17 @@ She then moved into Dublin and operated as a trip boat on the Circular Line befo
 While crews continuously swapped between boats, we do know that in 1937 Paddy Connolly Shannon Harbour was greaser on 57M. Also there at that time were Willie and Harry Pender and Pat "Baker" Sheridan. Joe Connolly worked on 57M as deckhand when "Lady" Jack Dunican was Skipper, Willie "Sledger" Dunne was Engineman and John Donoghue, Greaser. In 1951 Tom Manning left 54M and joined 57M as engine¬man, with Mick Donnelon "in charge" (Skipper) at that time.
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-w-57m-in-2011-1.jpg" data-lightbox="vessel-57m-maid-of-allen" data-title="57M in 2011"><img src="{static}/images/vessels/vessels-w-57m-in-2011-1.jpg" alt="57M in 2011" loading="lazy" /></a><figcaption>57M in 2011</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-w-57m-in-2011-2.jpg" data-lightbox="vessel-57m-maid-of-allen" data-title=""><img src="{static}/images/vessels/vessels-w-57m-in-2011-2.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-w-57m-in-2011-1.jpg" data-lightbox="vessel-57m-maid-of-allen" data-title="57M in 2011"><img src="{static}/images/thumbs/vessels-w-57m-in-2011-1.jpg" alt="57M in 2011" loading="lazy" /></a><figcaption>57M in 2011</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-w-57m-in-2011-2.jpg" data-lightbox="vessel-57m-maid-of-allen" data-title="Vessels W 57M In 2011 2"><img src="{static}/images/thumbs/vessels-w-57m-in-2011-2.jpg" alt="Vessels W 57M In 2011 2" loading="lazy" /></a><figcaption>Vessels W 57M In 2011 2</figcaption></figure>
 </div>
 
 
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
-### Also Appears Elsewhere in the Archive (1)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>57M</strong>:</p>
+### Also Appears Elsewhere in the Archive (2)
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>57M</strong>:</p>
 <ul class="crossref-list">
 <li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/l-erne-visit-2014-week-4/index.md"><strong>L. Erne Visit 2014 - Week 4</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2014-09-01)</span></li>
+<li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/hba-athlone-updated/index.md"><strong>HBA@Athlone (updated)</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-07-24)</span></li>
 </ul>
 <!-- CROSSREF_END -->

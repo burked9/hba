@@ -51,7 +51,7 @@ As an aside, Jim is a well known pallette knife painter, and teaches regularly i
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (1)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>103B</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>103B</strong>:</p>
 <ul class="crossref-list">
 <li><span class="cat-tag">Crew Memories &amp; Oral Histories</span> <a href="{filename}/archive/memories/labour-history-on-irish-waterways-snippets-5-nationalisation-of-gcc-1950/index.md"><strong>Labour history on Irish waterways - snippets 5 - nationalisation of GCC - 1950</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-12-25)</span></li>
 </ul>

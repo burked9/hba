@@ -7,24 +7,20 @@ URL: archive/photos/lough-ree-jul-aug-2009/index.html
 Template: page
 Summary: Photos by Richard Ellis, Conor Nolan and others 41M Shannon Jul 2009 Eol1134 Events Photos Cic Jul Aug 2009 W Hawthorn On Shannon Jul 2009 Dscf1130 Events Photos...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Lough Ree - Jul - Aug 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Lough Ree - Jul - Aug 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2009-08-04</span>
   <span class="pill-slate">36 Photographs</span>
-  <a href="https://web.archive.org/web/20171031170255/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=224&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171031170255/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=224&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
 
 Photos by Richard Ellis, Conor Nolan and others
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-41m-shannon-jul-2009-eol1134.jpg" data-lightbox="p4-photos-224" data-title="41M Shannon Jul 2009 Eol1134"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-41m-shannon-jul-2009-eol1134.jpg" alt="41M Shannon Jul 2009 Eol1134" loading="lazy" /></a><figcaption>41M Shannon Jul 2009 Eol1134</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-photos-cic-jul-aug-2009-w-hawthorn-on-shannon-jul-2009-dscf1130.jpg" data-lightbox="p4-photos-224" data-title="Events Photos Cic Jul Aug 2009 W Hawthorn On Shannon Jul 2009 Dscf1130"><img src="{static}/images/thumbs/archive/photos/events-photos-cic-jul-aug-2009-w-hawthorn-on-shannon-jul-2009-dscf1130.jpg" alt="Events Photos Cic Jul Aug 2009 W Hawthorn On Shannon Jul 2009 Dscf1130" loading="lazy" /></a><figcaption>Events Photos Cic Jul Aug 2009 W Hawthorn On Shannon Jul 2009 Dscf1130</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-photos-cic-jul-aug-2009-w-hba-somewhere-under-rainbow-jul-2009-dscf1145.jpg" data-lightbox="p4-photos-224" data-title="Events Photos Cic Jul Aug 2009 W HBA Somewhere Under Rainbow Jul 2009 Dscf1145"><img src="{static}/images/thumbs/archive/photos/events-photos-cic-jul-aug-2009-w-hba-somewhere-under-rainbow-jul-2009-dscf1145.jpg" alt="Events Photos Cic Jul Aug 2009 W HBA Somewhere Under Rainbow Jul 2009 Dscf1145" loading="lazy" /></a><figcaption>Events Photos Cic Jul Aug 2009 W HBA Somewhere Under Rainbow Jul 2009 Dscf1145</figcaption></figure>
@@ -57,7 +53,7 @@ Photos by Richard Ellis, Conor Nolan and others
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-photos-cic-jul-aug-2009-w-manfreds-aug-2009-cn-d7-500.jpg" data-lightbox="p4-photos-224" data-title="Events Photos Cic Jul Aug 2009 W Manfreds Aug 2009 Cn D7 500"><img src="{static}/images/thumbs/archive/photos/events-photos-cic-jul-aug-2009-w-manfreds-aug-2009-cn-d7-500.jpg" alt="Events Photos Cic Jul Aug 2009 W Manfreds Aug 2009 Cn D7 500" loading="lazy" /></a><figcaption>Events Photos Cic Jul Aug 2009 W Manfreds Aug 2009 Cn D7 500</figcaption></figure>
 </div>
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-photos-cic-jul-aug-2009-w58-adults-at-play-dscf1158.jpg" data-lightbox="p4-photos-224" data-title="Events Photos Cic Jul Aug 2009 W58 Adults At Play Dscf1158"><img src="{static}/images/thumbs/archive/photos/events-photos-cic-jul-aug-2009-w58-adults-at-play-dscf1158.jpg" alt="Events Photos Cic Jul Aug 2009 W58 Adults At Play Dscf1158" loading="lazy" /></a><figcaption>Events Photos Cic Jul Aug 2009 W58 Adults At Play Dscf1158</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-photos-cic-jul-aug-2009-w59-adults-at-play-dscf1159.jpg" data-lightbox="p4-photos-224" data-title="Events Photos Cic Jul Aug 2009 W59 Adults At Play Dscf1159"><img src="{static}/images/thumbs/archive/photos/events-photos-cic-jul-aug-2009-w59-adults-at-play-dscf1159.jpg" alt="Events Photos Cic Jul Aug 2009 W59 Adults At Play Dscf1159" loading="lazy" /></a><figcaption>Events Photos Cic Jul Aug 2009 W59 Adults At Play Dscf1159</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-photos-cic-jul-aug-2009-w61-adults-at-play-dscf1161.jpg" data-lightbox="p4-photos-224" data-title="Events Photos Cic Jul Aug 2009 W61 Adults At Play Dscf1161"><img src="{static}/images/thumbs/archive/photos/events-photos-cic-jul-aug-2009-w61-adults-at-play-dscf1161.jpg" alt="Events Photos Cic Jul Aug 2009 W61 Adults At Play Dscf1161" loading="lazy" /></a><figcaption>Events Photos Cic Jul Aug 2009 W61 Adults At Play Dscf1161</figcaption></figure>

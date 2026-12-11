@@ -7,17 +7,13 @@ URL: archive/news/iwai-shannon-harbour-canal-boat-rally-2015/index.html
 Template: page
 Summary: This year's IWAI Shannon Harbour Canal Boat Rally will be held on 19, 20 and 21 June with the JD McFaul as Commodore's Boat. Friday evening sees the annual...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>IWAI Shannon Harbour Canal Boat Rally - 2015</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>IWAI Shannon Harbour Canal Boat Rally - 2015</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2015-06-09</span>
   
-  <a href="https://web.archive.org/web/20150627021824/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=642&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20150627021824/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=642&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 This year's IWAI Shannon Harbour Canal Boat Rally will be held on 19, 20 and 21 June with the JD McFaul as Commodore's Boat.

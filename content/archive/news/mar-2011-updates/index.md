@@ -7,17 +7,13 @@ URL: archive/news/mar-2011-updates/index.html
 Template: page
 Summary: Many thanks to Mike Clarke for the information included in this write-up on the Liverpool Barge, HBA Burscough II. The Irish Residential Boat Owners Association,...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Mar 2011 - updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Mar 2011 - updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-03-02</span>
   
-  <a href="https://web.archive.org/web/20171030194126/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=396&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194126/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=396&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Many thanks to Mike Clarke for the information included in this write-up on the Liverpool Barge, [HBA Burscough II.]({filename}/archive/vessels/other-vessels/burscough-ii-black-prince-leeds-liverpool-barge-northwich-1933/index.md)

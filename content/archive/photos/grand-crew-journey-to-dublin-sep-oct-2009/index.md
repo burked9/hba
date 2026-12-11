@@ -7,24 +7,20 @@ URL: archive/photos/grand-crew-journey-to-dublin-sep-oct-2009/index.html
 Template: page
 Summary: Photos by Paul Martin of 107B and Escort on their way to Dublin with the Grand Crew whiskey casks on board. Looking west on the Grand Canal at sunset Events...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Grand Crew - Journey to Dublin - Sep/Oct 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Grand Crew - Journey to Dublin - Sep/Oct 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2009-09-13</span>
   <span class="pill-slate">12 Photographs</span>
-  <a href="https://web.archive.org/web/20171030104834/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=241&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030104834/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=241&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
 
 Photos by Paul Martin of 107B and Escort on their way to Dublin with the Grand Crew whiskey casks on board.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w3-evening-on-grand-canal-pm-000003.jpg" data-lightbox="p4-photos-241" data-title="Looking west on the Grand Canal at sunset"><img src="{static}/images/thumbs/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w3-evening-on-grand-canal-pm-000003.jpg" alt="Looking west on the Grand Canal at sunset" loading="lazy" /></a><figcaption>Looking west on the Grand Canal at sunset</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w15-107b-ned-grand-crew-leaving-ballycommon-pm-000015.jpg" data-lightbox="p4-photos-241" data-title="Events Tullamore Ballycommon Kilbeggan 2009 W15 107B Ned Grand Crew Leaving Ballycommon Pm 000015"><img src="{static}/images/thumbs/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w15-107b-ned-grand-crew-leaving-ballycommon-pm-000015.jpg" alt="Events Tullamore Ballycommon Kilbeggan 2009 W15 107B Ned Grand Crew Leaving Ballycommon Pm 000015" loading="lazy" /></a><figcaption>Events Tullamore Ballycommon Kilbeggan 2009 W15 107B Ned Grand Crew Leaving Ballycommon Pm 000015</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w21-107b-ned-thru-ballycommon-bridge-pm-000021.jpg" data-lightbox="p4-photos-241" data-title="Events Tullamore Ballycommon Kilbeggan 2009 W21 107B Ned Thru Ballycommon Bridge Pm 000021"><img src="{static}/images/thumbs/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w21-107b-ned-thru-ballycommon-bridge-pm-000021.jpg" alt="Events Tullamore Ballycommon Kilbeggan 2009 W21 107B Ned Thru Ballycommon Bridge Pm 000021" loading="lazy" /></a><figcaption>Events Tullamore Ballycommon Kilbeggan 2009 W21 107B Ned Thru Ballycommon Bridge Pm 000021</figcaption></figure>

@@ -4,21 +4,15 @@ Slug: archive/vessels/early-archive-2004-2007/vesselsanchor
 Save_as: archive/vessels/early-archive-2004-2007/vesselsanchor/index.html
 URL: archive/vessels/early-archive-2004-2007/vesselsanchor/index.html
 Template: page
-Summary: History Of 'Motorwestlander 41’ - "Anchor" Vesselsimages Anchorsummer2005Tallships Length: 12.6m (41’) Beam: 2.85m (8’ 6") Draft: 66cm (2’ 3") Year Built: Pre...
+Summary: History Of 'Motorwestlander 41’ - "Anchor" Vesselsimages Anchorsummer2005tallships Length: 12.6m (41’) Beam: 2.85m (8’ 6") Draft: 66cm (2’ 3") Year Built: Pre...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsAnchor.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsAnchor.htm</code>).</div>
 
 **History Of 'Motorwestlander 41’** - **"Anchor"**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-anchorsummer2005tallships.gif" data-lightbox="early-vesselsanchor" data-title="Vesselsimages Anchorsummer2005Tallships"><img src="{static}/images/vessels/vesselsimages-anchorsummer2005tallships.gif" alt="Vesselsimages Anchorsummer2005Tallships" loading="lazy" /></a><figcaption>Vesselsimages Anchorsummer2005Tallships</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-anchorsummer2005tallships.gif" data-lightbox="early-vesselsanchor" data-title="Vesselsimages Anchorsummer2005tallships"><img src="{static}/images/vessels/vesselsimages-anchorsummer2005tallships.gif" alt="Vesselsimages Anchorsummer2005tallships" loading="lazy" /></a><figcaption>Vesselsimages Anchorsummer2005tallships</figcaption></figure>
 
 **Length: 12.6m (41’)**
 

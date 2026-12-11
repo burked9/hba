@@ -7,17 +7,13 @@ URL: archive/news/press-release-from-wi-royal-canal-celebrations-sep-2010/index.
 Template: page
 Summary: Royal Canal Celebrations Waterways Ireland in conjunction with a working committee will mark the completion of the main line of the Royal Canal with an event that...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release from WI - Royal Canal celebrations - Sep 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release from WI - Royal Canal celebrations - Sep 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-09-17</span>
   
-  <a href="https://web.archive.org/web/20171030194749/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=340&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194749/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=340&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Royal Canal Celebrations  

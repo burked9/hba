@@ -6,15 +6,9 @@ URL: archive/vessels/early-archive-2004-2007/vesselscmcwp3245mok/index.html
 Template: page
 Summary: The HBA membership includes a range of heritage boats of Irish and other nationalities. The craft age spans includes vessels over 100 years old to more recent...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp3245MOk.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp3245MOk.htm</code>).</div>
 
 The HBA
 membership includes a range of heritage boats of Irish and other
@@ -30,7 +24,7 @@ Member Services
 
 >>Links
 
-**Heritage Boat**
+**Heritage Boat** 
 **45M**
 
 45M
@@ -96,26 +90,26 @@ with his two brothers Eddie and Jack, operated 45M as a Hack Boat.
 Technical
 Details
 
-Reg.No.
-Built By
-Year
-Construction
-Length
-Beam
-Payload
-Draft
-Weighed
+Reg.No.  
+Built By  
+Year   
+Construction   
+Length   
+Beam   
+Payload  
+Draft   
+Weighed  
 Engine
 
-45M
-Vickers (Ireland)Ltd
-1928
-Riveted Steel
-61 ’ 6 "
-13 ’ 2"
-62Tons
-4 ’ 6"
-Killaloe 1928
+45M  
+Vickers (Ireland)Ltd  
+1928  
+Riveted Steel  
+61 ’ 6 "  
+13 ’ 2"  
+62Tons  
+4 ’ 6"  
+Killaloe 1928  
 Bolinder EType 15Hp
 
 **©2007

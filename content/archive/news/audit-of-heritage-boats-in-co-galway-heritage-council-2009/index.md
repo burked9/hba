@@ -7,17 +7,13 @@ URL: archive/news/audit-of-heritage-boats-in-co-galway-heritage-council-2009/ind
 Template: page
 Summary: The Heritage Council's September 2009 Newsletter reports the following – Audit and Inventory Of Heritage Boats In County Galway / Liosta Na Mbád Traidisiunta I...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Audit of Heritage Boats in Co.Galway - Heritage Council - 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Audit of Heritage Boats in Co.Galway - Heritage Council - 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-09-17</span>
   
-  <a href="https://web.archive.org/web/20160602182216/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=242&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20160602182216/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=242&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The Heritage Council's September 2009 Newsletter reports the following –

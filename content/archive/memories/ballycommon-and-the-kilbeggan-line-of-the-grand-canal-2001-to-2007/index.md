@@ -7,17 +7,13 @@ URL: archive/memories/ballycommon-and-the-kilbeggan-line-of-the-grand-canal-2001
 Template: page
 Summary: The Heritage Boat Association's involvement with Ballycommon and the campaign to restore the Kilbeggan Line started on Saturday, June 9th 2001, when The Fleet was...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Ballycommon and the Kilbeggan Line of the Grand Canal - 2001 to 2007</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Ballycommon and the Kilbeggan Line of the Grand Canal - 2001 to 2007</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2008-10-21</span>
   <span class="pill-slate">12 Photographs</span>
-  <a href="https://web.archive.org/web/20171101120037/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=131&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120037/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=131&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The Heritage Boat Association's involvement with Ballycommon and the campaign to restore the Kilbeggan Line started on Saturday, June 9th 2001, when The Fleet was returning from the launch of the HBA in Dublin. Four boats, 4E, 35M, 68M and Dabu attended the inaugural event.

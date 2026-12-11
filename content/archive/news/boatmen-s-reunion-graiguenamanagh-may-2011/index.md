@@ -7,17 +7,13 @@ URL: archive/news/boatmen-s-reunion-graiguenamanagh-may-2011/index.html
 Template: page
 Summary: Annual Boatmen’s Reunion on Saturday May 21st 2011 Graiguenamanagh Programme of Events 14:00 Service in Duiske Abbey 15:00 until late: Meal at Duiske Inn followed...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Boatmen&#x27;s Reunion - Graiguenamanagh - May 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Boatmen&#x27;s Reunion - Graiguenamanagh - May 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-05-13</span>
-  <span class="pill-slate">10 Photographs</span>
-  <a href="https://web.archive.org/web/20171030193846/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=423&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <span class="pill-slate">9 Photographs</span>
+  <a href="https://web.archive.org/web/20171030193846/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=423&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Annual Boatmen’s Reunion

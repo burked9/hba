@@ -7,17 +7,13 @@ URL: archive/news/carrickfergus-steam-yacht-hull-for-sale-mar-2009/index.html
 Template: page
 Summary: Hull Carrickfergus Steam Yacht Romance Flipped Old Steam Yacht, Romance Built by Hilditch of Carrickfergus in 1897, originally 60 ft x 9ft 4 ins x 5 ft 6 ins....
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Carrickfergus Steam Yacht - Hull for Sale - Mar 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Carrickfergus Steam Yacht - Hull for Sale - Mar 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-03-27</span>
   <span class="pill-slate">10 Photographs</span>
-  <a href="https://web.archive.org/web/20171101120341/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=207&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120341/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=207&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="photo-gallery-grid">

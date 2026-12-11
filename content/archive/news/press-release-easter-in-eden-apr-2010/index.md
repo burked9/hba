@@ -5,23 +5,19 @@ Slug: archive/news/press-release-easter-in-eden-apr-2010
 Save_as: archive/news/press-release-easter-in-eden-apr-2010/index.html
 URL: archive/news/press-release-easter-in-eden-apr-2010/index.html
 Template: page
-Summary: Buttons B Kildare Burgee Buttons HBA Logo PRESS RELEASE….IMMEDIATE…. BOAT FLEETS TO VISIT EDENDERRY FOR ‘EASTER IN EDEN!’ Over the Easter Bank Holiday weekend, 3rd...
+Summary: Kildare Burgee Buttons HBA Logo PRESS RELEASE….IMMEDIATE…. BOAT FLEETS TO VISIT EDENDERRY FOR ‘EASTER IN EDEN!’ Over the Easter Bank Holiday weekend, 3rd to 5th...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release - Easter in Eden - Apr 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release - Easter in Eden - Apr 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-03-11</span>
-  <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20171030195123/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=285&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <span class="pill-slate">1 Photographs</span>
+  <a href="https://web.archive.org/web/20171030195123/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=285&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-kildare-burgee.jpg" data-lightbox="p4-news-285" data-title="Buttons B Kildare Burgee"><img src="{static}/images/thumbs/archive/news/buttons-b-kildare-burgee.jpg" alt="Buttons B Kildare Burgee" loading="lazy" /></a><figcaption>Buttons B Kildare Burgee</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-kildare-burgee.jpg" data-lightbox="p4-news-285" data-title="Kildare Burgee"><img src="{static}/images/thumbs/archive/news/buttons-b-kildare-burgee.jpg" alt="Kildare Burgee" loading="lazy" /></a><figcaption>Kildare Burgee</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/news/buttons-hba-logo.jpg" data-lightbox="p4-news-285" data-title="Buttons HBA Logo"><img src="{static}/images/thumbs/archive/news/buttons-hba-logo.jpg" alt="Buttons HBA Logo" loading="lazy" /></a><figcaption>Buttons HBA Logo</figcaption></figure>
 </div>
 
@@ -45,47 +41,7 @@ Local schools and Community groups will be participating in a variety of associa
 
 Further details from: Paul Martin, PRO, HBA or Pa Keogh Kildare IWAI
 
-Email: [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy14459 = 'paul' + '@';
- addy14459 = addy14459 + 'comma' + '.' + 'ie';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy14459 + '\'>' );
- document.write( addy14459 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>) or [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy27050 = 'pakeogh08' + '@';
- addy27050 = addy27050 + 'gmail' + '.' + 'com';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy27050 + '\'>' );
- document.write( addy27050 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
+Email: or
 
 Websites: [www.heritageboatassociation.ie](http://www.heritageboatassociation.ie/) and [kildare.iwai.ie](http://kildare.iwai.ie/)
 

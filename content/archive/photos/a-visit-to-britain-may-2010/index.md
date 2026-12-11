@@ -7,17 +7,13 @@ URL: archive/photos/a-visit-to-britain-may-2010/index.html
 Template: page
 Summary: Some British waterways On a recent visit to our son in Bristol and our daughter in London, we managed to visit several British waterways and look at some...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>A visit to Britain - May 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>A visit to Britain - May 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2010-06-15</span>
   <span class="pill-slate">64 Photographs</span>
-  <a href="https://web.archive.org/web/20171030055435/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=317&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030055435/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=317&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
@@ -26,7 +22,7 @@ Summary: Some British waterways On a recent visit to our son in Bristol and our 
 
 On a recent visit to our son in Bristol and our daughter in London, we managed to visit several British waterways and look at some interesting vessels. However, the first vessel we saw on the trip was an Irish one, on its way to Wales. While queueing for the ferry at Rosslare Harbour, we spotted a wooden boat on a trailer; we were told it was a newly built Wexford or Slaney cot, destined for the Mon & Brec (Monmouthshire and Brecon Canal) and the rivers Usk and Wye in Wales. Its 82-year-old builder had worked by eye and this would probably be his last boat.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-1-slaney-cot-enroute-to-fishguard-bjg-may-2010-1.jpg" data-lightbox="p4-photos-317" data-title="Slaney Cot"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-1-slaney-cot-enroute-to-fishguard-bjg-may-2010-1.jpg" alt="Slaney Cot" loading="lazy" /></a><figcaption>Slaney Cot</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-1-slaney-cot-enroute-to-fishguard-bjg-may-2010-2.jpg" data-lightbox="p4-photos-317" data-title="Slaney Cot"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-1-slaney-cot-enroute-to-fishguard-bjg-may-2010-2.jpg" alt="Slaney Cot" loading="lazy" /></a><figcaption>Slaney Cot</figcaption></figure>
 </div>
@@ -39,7 +35,7 @@ The Mon & Brec was originally thought of as two canals, the 33-mile Brecon & Abe
 
 Ardnacrusha drops boats about 100 feet in two locks; it was built with twentieth-century technology, lots of concrete and German engineering. The Fourteen Locks drop boats 155 feet over half a mile, using eighteenth-century technology, stone and Anglo-Welsh ingenuity. The fourteen locks include five pairs, one group of three locks and one single, and there was a very elaborate system of side ponds to make best use of the water supply.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-2-fourteen-locks-bjg-may-2010-1.jpg" data-lightbox="p4-photos-317" data-title="Fourteen Locks"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-2-fourteen-locks-bjg-may-2010-1.jpg" alt="Fourteen Locks" loading="lazy" /></a><figcaption>Fourteen Locks</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-2-fourteen-locks-bjg-may-2010-2.jpg" data-lightbox="p4-photos-317" data-title="Fourteen Locks"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-2-fourteen-locks-bjg-may-2010-2.jpg" alt="Fourteen Locks" loading="lazy" /></a><figcaption>Fourteen Locks</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-2-fourteen-locks-bjg-may-2010-3.jpg" data-lightbox="p4-photos-317" data-title="Fourteen Locks"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-2-fourteen-locks-bjg-may-2010-3.jpg" alt="Fourteen Locks" loading="lazy" /></a><figcaption>Fourteen Locks</figcaption></figure>
@@ -56,7 +52,7 @@ Some small boats are kept in a marina on the summit level in Chelmsford, but the
 
 There is a basin at Heybridge, with a sea lock giving access to tidal waters. Outside the basin, two sailing barges had taken the ground; boats on a small pontoon had their own holes in the mud and, on the other side of the lock, a former fast attack vessel, now called Defender, was undergoing renovation. Inside the basin, there was a mix of seagoing and inland craft, with a trip-boat and rowing-boats for hire; a small area was blocked off as a boatyard.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-3-candb-1-beeleigh-mill-on-dean-lock-bjg-may-2010.jpg" data-lightbox="p4-photos-317" data-title="Dean Lock"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-3-candb-1-beeleigh-mill-on-dean-lock-bjg-may-2010.jpg" alt="Dean Lock" loading="lazy" /></a><figcaption>Dean Lock</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-3-candb-2-paper-mill-lock-5-bjg-may-2010.jpg" data-lightbox="p4-photos-317" data-title="Paper Mill Lock"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-3-candb-2-paper-mill-lock-5-bjg-may-2010.jpg" alt="Paper Mill Lock" loading="lazy" /></a><figcaption>Paper Mill Lock</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-3-candb-3-paper-mill-lock-14-bjg-may-2010.jpg" data-lightbox="p4-photos-317" data-title="Paper Mill Lock"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-3-candb-3-paper-mill-lock-14-bjg-may-2010.jpg" alt="Paper Mill Lock" loading="lazy" /></a><figcaption>Paper Mill Lock</figcaption></figure>
@@ -82,7 +78,7 @@ Hythe Quay at Maldon is home to many of the surviving Thames sailing-barges [www
 
 There were no trips on offer when we were there, and no barges moving under sail, but one did cast off under power, move down the estuary to turn and come back to a different quay. There were many other vessels of interest, as well as a boatyard with wooden boats being repaired.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-4-malden-01-anchorage-bjg-may-2010.jpg" data-lightbox="p4-photos-317" data-title="Anchorage"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-4-malden-01-anchorage-bjg-may-2010.jpg" alt="Anchorage" loading="lazy" /></a><figcaption>Anchorage</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-4-malden-04-hythe-quay-bjg-may-2010.jpg" data-lightbox="p4-photos-317" data-title="Hythe Quay"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-4-malden-04-hythe-quay-bjg-may-2010.jpg" alt="Hythe Quay" loading="lazy" /></a><figcaption>Hythe Quay</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-4-malden-06-hythe-quay-bjg-may-2010.jpg" data-lightbox="p4-photos-317" data-title="Hythe Quay"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-4-malden-06-hythe-quay-bjg-may-2010.jpg" alt="Hythe Quay" loading="lazy" /></a><figcaption>Hythe Quay</figcaption></figure>
@@ -108,7 +104,7 @@ On some stretches of the river, we might have been in the middle of the countrys
 
 The following day, we saw various workboats on the Thames in central London and leisure craft at Richmond.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-5-thames-38-windsor-bjg-may-2010.jpg" data-lightbox="p4-photos-317" data-title="Windsor"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-5-thames-38-windsor-bjg-may-2010.jpg" alt="Windsor" loading="lazy" /></a><figcaption>Windsor</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-5-thames-40-upstream-bjg-may-2010.jpg" data-lightbox="p4-photos-317" data-title="Upstream"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-5-thames-40-upstream-bjg-may-2010.jpg" alt="Upstream" loading="lazy" /></a><figcaption>Upstream</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-5-thames-44-boveney-to-bray-bjg-may-2010.jpg" data-lightbox="p4-photos-317" data-title="Boveney to Bray"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-5-thames-44-boveney-to-bray-bjg-may-2010.jpg" alt="Boveney to Bray" loading="lazy" /></a><figcaption>Boveney to Bray</figcaption></figure>
@@ -136,7 +132,7 @@ Further west, we visited the Caen Hill flight of locks near Devizes. The main pa
 
 On the following day, we visited the elegant Dundas Aqueduct on the K&A. The narrow Somersetshire Coal Canal [www.coalcanal.org] joined the K&A here; a short section has been restored, with a visitor centre, trip-boats and hire-boats, moorings and a café.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-6-kanda-54-aldermaston-bjg-may-2010.jpg" data-lightbox="p4-photos-317" data-title="Aldermaston"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-6-kanda-54-aldermaston-bjg-may-2010.jpg" alt="Aldermaston" loading="lazy" /></a><figcaption>Aldermaston</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-6-kanda-56-aldermaston-bjg-may-2010.jpg" data-lightbox="p4-photos-317" data-title="Aldermaston"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-6-kanda-56-aldermaston-bjg-may-2010.jpg" alt="Aldermaston" loading="lazy" /></a><figcaption>Aldermaston</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/a-trip-to-britain-may-2010-bjg-w-6-kanda-57-aldermaston-bjg-may-2010.jpg" data-lightbox="p4-photos-317" data-title="Aldermaston"><img src="{static}/images/thumbs/archive/photos/a-trip-to-britain-may-2010-bjg-w-6-kanda-57-aldermaston-bjg-may-2010.jpg" alt="Aldermaston" loading="lazy" /></a><figcaption>Aldermaston</figcaption></figure>

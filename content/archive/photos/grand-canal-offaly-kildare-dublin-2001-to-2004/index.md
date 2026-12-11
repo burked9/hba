@@ -7,24 +7,20 @@ URL: archive/photos/grand-canal-offaly-kildare-dublin-2001-to-2004/index.html
 Template: page
 Summary: These photographs were taken by Brian & Anne Goggin at various events along the Grand Canal, from 2001 to 2004. 34B approaching a lock on the way into Dublin May...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Grand Canal - Offaly, Kildare &amp; Dublin - 2001 to 2004</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Grand Canal - Offaly, Kildare &amp; Dublin - 2001 to 2004</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2008-12-19</span>
   <span class="pill-slate">39 Photographs</span>
-  <a href="https://web.archive.org/web/20171031171159/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=169&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171031171159/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=169&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
 
 These photographs were taken by Brian & Anne Goggin at various events along the Grand Canal, from 2001 to 2004.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/grand-canal-offaly-kildare-dublin-4w1-34b-gc-nears-ninth-may-04-bg-01.jpg" data-lightbox="p4-photos-169" data-title="34B approaching a lock on the way into Dublin May 2004"><img src="{static}/images/thumbs/archive/photos/grand-canal-offaly-kildare-dublin-4w1-34b-gc-nears-ninth-may-04-bg-01.jpg" alt="34B approaching a lock on the way into Dublin May 2004" loading="lazy" /></a><figcaption>34B approaching a lock on the way into Dublin May 2004</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/grand-canal-offaly-kildare-dublin-8w-68m-gc-9th-lock-may-04-bg-04.jpg" data-lightbox="p4-photos-169" data-title="68M near the 9th Lock on the way into Dublin May 2004"><img src="{static}/images/thumbs/archive/photos/grand-canal-offaly-kildare-dublin-8w-68m-gc-9th-lock-may-04-bg-04.jpg" alt="68M near the 9th Lock on the way into Dublin May 2004" loading="lazy" /></a><figcaption>68M near the 9th Lock on the way into Dublin May 2004</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/grand-canal-offaly-kildare-dublin-6w9-34b-gc-enters-lower-chamber-may-04-bg-03.jpg" data-lightbox="p4-photos-169" data-title="34B in Lock on way into Dublin May 2004"><img src="{static}/images/thumbs/archive/photos/grand-canal-offaly-kildare-dublin-6w9-34b-gc-enters-lower-chamber-may-04-bg-03.jpg" alt="34B in Lock on way into Dublin May 2004" loading="lazy" /></a><figcaption>34B in Lock on way into Dublin May 2004</figcaption></figure>
@@ -55,7 +51,7 @@ These photographs were taken by Brian & Anne Goggin at various events along the 
 
 More photographs taken along the Grand Canal
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/old-barges-regenerated-recent-photos-4-w-70m-tullamore-2002.jpg" data-lightbox="p4-photos-169" data-title="70M in Tullamore 2002"><img src="{static}/images/thumbs/archive/photos/old-barges-regenerated-recent-photos-4-w-70m-tullamore-2002.jpg" alt="70M in Tullamore 2002" loading="lazy" /></a><figcaption>70M in Tullamore 2002</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/old-barges-regenerated-recent-photos-4-w-68m-dabu-tullamore-2002.jpg" data-lightbox="p4-photos-169" data-title="68M &amp; Dabu Tullamore 2002"><img src="{static}/images/thumbs/archive/photos/old-barges-regenerated-recent-photos-4-w-68m-dabu-tullamore-2002.jpg" alt="68M &amp; Dabu Tullamore 2002" loading="lazy" /></a><figcaption>68M &amp; Dabu Tullamore 2002</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/old-barges-regenerated-recent-photos-4-w-68m-above-tullamore-2002.jpg" data-lightbox="p4-photos-169" data-title="68M with Grainne in background above Tullamore 2002"><img src="{static}/images/thumbs/archive/photos/old-barges-regenerated-recent-photos-4-w-68m-above-tullamore-2002.jpg" alt="68M with Grainne in background above Tullamore 2002" loading="lazy" /></a><figcaption>68M with Grainne in background above Tullamore 2002</figcaption></figure>

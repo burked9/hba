@@ -7,17 +7,13 @@ URL: archive/news/sailing-to-a-different-drum/index.html
 Template: page
 Summary: Following our very successful visit to the Erne in August 2014, the Heritage Boat Association were delighted to organise a music workshop involving thirty students...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Sailing to a Different Drum</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Sailing to a Different Drum</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2014-11-10</span>
   <span class="pill-slate">2 Photographs</span>
-  <a href="https://web.archive.org/web/20171029085019/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=613&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029085019/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=613&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Following our very successful visit to the Erne in August 2014, the Heritage Boat Association were delighted to organise a music workshop involving thirty students drawn from both Portora Royal School and from St. Michael's College in Enniskillen.

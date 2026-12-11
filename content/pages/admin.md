@@ -1,49 +1,31 @@
-Title: Admin Portal &amp; Archival Status
+Title: Admin Portal &amp; FFHSIG Archival Roadmap
 Date: 2026-12-11
 Slug: admin
 Template: page
-Summary: Archival ingestion status, QA parity verification, completed Phase 1–4 milestones, and upcoming Master To-Do list for the Friends of Floating Heritage Archive.
+Summary: Archival ingestion status, live Quality Audit dashboard, completed Phase 1–4 milestones, and active Master To-Do list for the Friends of Floating Heritage (FFHSIG) Archive.
 
-## Completed Phases &amp; Milestones
+<div class="snapshots-callout" style="margin-top:0;margin-bottom:28px;">
+  <div>
+    <h3>Live Quality &amp; Health Audit Dashboard</h3>
+    <p>Inspect every verified strength, rescued table caption, vessels still needing photos or specs, and Phase 4 image parity in one traffic-light HTML report.</p>
+  </div>
+  <a href="{filename}/pages/audit.md" class="btn-primary">Open Quality Audit Dashboard &rarr;</a>
+</div>
 
-### [x] Phase 1: Complete 41 Grand Canal Boats
-- Downloaded all 41 Grand Canal M-Boat articles + Page 2 of `68M` + 143 photographs.
+## Completed Milestones
 
-### [x] Phase 2: All Other Vessels (52 Vessels across 8 Categories)
-- Downloaded Bye-Trader Boats (9), Royal Canal Floats (4), Steam Boats (10), Wooden Barges &amp; Boats (6), Horse Boats (10), Dutch Barges (3), Other Vessels (9), and Modern Barges (1) + 536 photographs (**679 vessel photos total**).
-
-### [x] Phase 3: Boatyards, Photos &amp; Alternate Era Editions
-- Archived Boatyards, Boatbuilders &amp; Engines (7), Boat Photos (5), 32 early 2004–2007 static HTML pages, and 42 WordPress 2020–2026 vessel/grid captures (with 26 raw stubs tucked in the Archival Snapshots sub-drawer).
-
-### [x] 20-Point UX, Design &amp; Data Overhaul
-- Canal Navy (`#13294b`) header bar &amp; authentic HBA crest logo/favicon; dedicated two-column `vessel_detail.html` with sticky Technical Specifications infobox, Edition Switcher, Prev/Next links, Lightbox2 zoom, 480px Pillow thumbnails, and SHA-256 HDD-dump ingest pipeline (`scripts/ingest_dump.py`).
-
-### [x] Recovered External Website #1: `homepage.eircom.net/~barge76m/`
-- Downloaded all **117 files** (0 failures): Lorna Baker&rsquo;s complete June 2001 history + **97 full-size photos** across 9 Summer 2003 voyage albums.
-- Promoted to our reusable **Rank #1 Full-Width Preserved Skipper Site** template (`/archive/vessels/grand-canal-boats/76m/barge76m-site/`) linked from `76M`&rsquo;s top Vessel Tab Bar with interactive album filter pills.
-
-### [x] To-Do #1 — Full Phase 4 Integration, 1,031 Embedded Photos &amp; Unified Entity Graph
-- Downloaded all **1,031 / 1,031** Wayback-available Phase 4 photographs (`0` failures; `1,006` unique new files organized under `content/images/archive/{photos,news,publications,memories,about}/`, `24` SHA-256 deduplicated against existing vessel photos).
-- Integrated **393 Phase 4 Joomla articles** + **18 standalone PDF/Word documents**:
-  - **Event Photo Galleries:** `72` full-width Lightbox2 galleries
-  - **Crew Memories &amp; Oral Histories:** `29` articles
-  - **Publications &amp; References:** `25` articles (multi-page continuations stitched)
-  - **Technical &amp; Waterways Resources:** `14` articles
-  - **Historical News &amp; Rally Reports (2001–2017):** `253` articles (searchable/year-filterable)
-  - **Archival Documents Library:** `18` PDFs &amp; Word docs (`1935 GCC Court of Inquiry`, `Floating Heritage on the Barrow`, etc.)
-- **QA Parity Audit:** All `393 / 393` articles passed `100%` image-count parity (`rendered_figures + missing_from_wayback == original_html_images`) — downloadable QA checklist at [`phase4_qa_audit.csv`]({static}/data/phase4_qa_audit.csv).
-- **Rank #1 + Rank #2 Unified Cross-Archive Graph:** Indexed **1,896 captioned photographs** (`photos_index.json`) and **548 full-text records** (`search_index.json`); added live **Photographs Tab** in Search; auto-injected **"Also Appears Elsewhere"** cross-references onto **66 / 105** vessels; launched **Explore by Waterway, Builder &amp; Era** discovery hub (`/archive/explore/`).
+### [x] Phases 1–4 Complete Recovery &amp; Integration
+- **Phases 1–3 (Vessels &amp; Earlier Editions):** 105 canonical vessels/boatyards/photo collections + 679 vessel photographs + 32 early 2004–2007 static HTML pages + 42 WordPress vessel captures (26 raw stubs tucked in Archival Snapshots).
+- **Phase 4 (Broader Archive &amp; 1,031 Photos):** All 393 articles (**80** Event Photo Galleries incl. reclassified Royal Canal 2013, **29** Crew Memories, **25** Publications, **6** Technical Resources, **253** Historical News) + **18** standalone PDF/Word documents + **1,031 / 1,031** Wayback photographs (`393/393` QA parity `OK`).
+- **Recovered External Site #1 (`~barge76m`):** 117 files (97 photos + Lorna Baker&rsquo;s full June 2001 history) running on our declarative **76M Companion Site Blueprint** (`content/companion_sites/76m/companion.json`).
+- **Codebase Refactor, 53 Rescued Table Captions &amp; FFHSIG Modern Theme:** Unified build into `scripts/archive_lib.py` + `scripts/build_all.py` (~62% less build code), shared `list-filter.js` (eliminating 11 inline scripts), stripped 47 decorative `buttons/` UI icons, shrank Search JSON payload, added universal per-vessel `Search Photos` &amp; `All Mentions` pills, and rebranded cleanly to **Friends of Floating Heritage (FFHSIG)** with custom emblem and dynamic hero/UI.
 
 ---
 
-## Upcoming Master To-Do List
+## Active Master To-Do List
 
-- [ ] **To-Do #2 — Third-Party Photo Dump Ingestion &amp; Holding Vessel Pages:**
-  - Ingest user-supplied photo dump where filenames contain boat names.
-  - Run automatic **fuzzy vessel-name matching** against `vessels_registry.json`, SHA-256 deduplicating against existing images.
-  - Generate a list of newly discovered vessels that now have photographs but no vessel page yet, and **auto-populate Holding Vessel Pages** (`Status: Holding Record — Photo Preserved, History Needed`).
-- [ ] **To-Do #2b — Mine Published Books, Handbooks &amp; Index Pages:**
-  - Extract vessel references, histories, and indexes from user-supplied physical/PDF handbooks and waterways books to flesh out holding vessel pages and enrich existing profiles.
-- [ ] **To-Do #3 — External Bonus Websites Audit (`bargehibernia.net` + Site-Wide Link Scan):**
-  - Re-query Wayback Machine CDX for **`bargehibernia.net`** (*Hibernia* floatel) once Internet Archive exits brief maintenance.
-  - Scan all archived HTML/Markdown across the entire repository for other extinct external boat websites (e.g., `murrough.org`, other `homepage.eircom.net/~...` pages) and check Wayback Machine for each one.
+- [ ] **TODO — External Websites Discovery Scan:** Search the entire archived codebase &amp; HTML for all external heritage boat websites mentioned (e.g. `murrough.org` for **61M**, `www.bargehibernia.com`, other `homepage.eircom.net/~...` pages, club/IWAI archives) and check Wayback Machine availability for each one.
+- [ ] **TODO — Materials &amp; Books Reference Scan (*Cool Metal – Clear Water* &amp; *Fine Lines – Clear Water*):** Search the entire codebase for every mention of reference books, handbooks, and archival materials — specifically *Cool Metal – Clear Water* and *Fine Lines – Clear Water* — to map where book indexes &amp; articles can enrich thin/sparse vessel profiles.
+- [ ] **TODO — Full Integration of *Hibernia* (Floatel):** Create the new custom vessel page for ***Hibernia*** using the declarative 76M Blueprint (`content/custom_vessels/` + `companion.json`), combining the user&rsquo;s storyboard, magazine article, provided code, and recovered `www.bargehibernia.com` Wayback archive.
+- [ ] **TODO — Third-Party Photo Dump Ingestion &amp; Holding Vessel Pages:** Ingest user-supplied photo dump with boat names in filenames, run automatic fuzzy matching against `vessels_registry.json`, SHA-256 deduplicate, and auto-populate Holding Vessel Pages for boats that have photos but no vessel page yet.
+- [ ] **TODO — Human &amp; AI-Agent Continuity Documentation:** Author comprehensive, self-contained continuity documentation (`README.md`, `AGENT_GUIDE.md`, and an accessible HTML `/pages/continuity.html` guide) explaining architecture, rebuild steps, data schemas, and OneDrive/Git workflows so any future maintainer or AI agent can scan and operate the repository effortlessly.

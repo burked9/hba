@@ -4,26 +4,22 @@ Slug: archive/vessels/early-archive-2004-2007/vessels49m
 Save_as: archive/vessels/early-archive-2004-2007/vessels49m/index.html
 URL: archive/vessels/early-archive-2004-2007/vessels49m/index.html
 Template: page
-Summary: History Of Canal Boat 49M 49M2Small 49M in a Canal Lock 49M1Small 49M navigating a canal bridge 49M Ye Iron Lung 49M WAS BUILT AS A GRAND CANAL CO. BARGE BY...
+Summary: History Of Canal Boat 49M 49m2small 49M in a Canal Lock 49m1small 49M navigating a canal bridge 49M Ye Iron Lung 49M WAS BUILT AS A GRAND CANAL CO. BARGE BY...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels49M.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels49M.htm</code>).</div>
 
 **History Of Canal Boat 49M**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/49m2small.jpg" data-lightbox="early-vessels49m" data-title="49M2Small"><img src="{static}/images/vessels/49m2small.jpg" alt="49M2Small" loading="lazy" /></a><figcaption>49M2Small</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/49m2small.jpg" data-lightbox="early-vessels49m" data-title="49m2small"><img src="{static}/images/vessels/49m2small.jpg" alt="49m2small" loading="lazy" /></a><figcaption>49m2small</figcaption></figure>
 
+  
 **49M in a Canal Lock**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/49m1small.jpg" data-lightbox="early-vessels49m" data-title="49M1Small"><img src="{static}/images/vessels/49m1small.jpg" alt="49M1Small" loading="lazy" /></a><figcaption>49M1Small</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/49m1small.jpg" data-lightbox="early-vessels49m" data-title="49m1small"><img src="{static}/images/vessels/49m1small.jpg" alt="49m1small" loading="lazy" /></a><figcaption>49m1small</figcaption></figure>
 
+  
 **49M navigating a canal bridge**
 
 #### 49M Ye Iron Lung

@@ -7,17 +7,13 @@ URL: archive/news/boating-in-london-during-the-olympic-games-2012/index.html
 Template: page
 Summary: Boaters interested in visiting London during the 2012 Olympic Games will be able to pre-book British Waterways’ visitor moorings more than a year in advance when a...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Boating in London during the Olympic Games - 2012</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Boating in London during the Olympic Games - 2012</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-03-10</span>
   
-  <a href="https://web.archive.org/web/20171030194056/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=399&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194056/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=399&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Boaters interested in visiting London during the 2012 Olympic Games will be able to pre-book British Waterways’ visitor moorings more than a year in advance when a when a web-based booking system for visitor moorings goes live in April 2011 to coincide with ticket applications for the Games themselves.

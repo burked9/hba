@@ -7,17 +7,13 @@ URL: archive/news/one-day-conference-the-limerick-navigation/index.html
 Template: page
 Summary: Inland Navigations of Ireland Historical Society One Day Conference Saturday 11th March 2017 Hugh Lynch's Function Room Tullamore The Limerick Navigation In...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>One Day Conference - The Limerick Navigation</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>One Day Conference - The Limerick Navigation</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2017-01-19</span>
   
-  <a href="https://web.archive.org/web/20190717142737/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=681&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20190717142737/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=681&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **Inland Navigations of Ireland Historical Society**

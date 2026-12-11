@@ -7,17 +7,13 @@ URL: archive/news/51m-in-offaly-on-grand-canal-over-holiday-weekend/index.html
 Template: page
 Summary: Daingean: Lunchtime, 14:00 on Sunday June 6 Ballycommon: Evening, 21:00 on Sunday June 6 Tullamore: Harbour Area, 16:00 Monday June 7 W03 51M Reenactment Pm May 19...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>51M in Offaly on Grand Canal over holiday weekend</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>51M in Offaly on Grand Canal over holiday weekend</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-06-04</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030194912/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=314&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194912/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=314&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Daingean: Lunchtime, 14:00 on Sunday June 6

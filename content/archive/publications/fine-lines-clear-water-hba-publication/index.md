@@ -7,17 +7,13 @@ URL: archive/publications/fine-lines-clear-water-hba-publication/index.html
 Template: page
 Summary: Fine Lines Clear Water W Flcw Book Cover Foreword One of the main aims of the Heritage Boat Association (HBA) is to highlight the unique and colourful histories of...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>Fine Lines - Clear Water - HBA Publication</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>Fine Lines - Clear Water - HBA Publication</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2009-12-02</span>
   <span class="pill-slate">2 Photographs</span>
-  <a href="https://web.archive.org/web/20171030145404/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=258&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030145404/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=258&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">

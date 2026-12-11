@@ -22,7 +22,7 @@ Former_Names:
 Home_Base: 
 Hero_Image: /images/vessels/bollinderengine.jpg
 Hero_Thumb: /images/thumbs/bollinderengine.jpg
-Hero_Caption: Bolinder engine
+Hero_Caption: Bolinder engine — Bolinder engine on 45M - Photo thanks to Brendan Davis
 Article_ID: 113
 Original_URL: http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=113&Itemid=64
 Wayback_URL: https://web.archive.org/web/20120207000847/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=113&Itemid=64
@@ -36,8 +36,10 @@ Next_URL: /archive/vessels/boatyards-boatbuilders-and-engines/report-to-gcc-dire
 
 The Grand Canal Company had long been aware of the problems of transportation on a mixed navigation of canal, river and lake. The existing fleet was mainly horse-drawn boats with a number of steam tugs which towed them across lakes and along the Shannon, with some attempts to tow trains of barges over long sections of canal. When internal combustion oil engines became available, the GCC bought a 4 cylinder Scott Sterling engine in 1910 which they installed in a barge in May, but it was not a success. The following year they purchased and installed four Bolinder engines. A trial trip was carried out in July 1911 and was reported to be "very satisfactory". More engines were ordered and by 1914 twentyeight former horse barges had been converted.
 
+Prior to 1870 all boats, when registered, were given consecutive numbers. As the numbers had exceeded 1000 the company decided to start a new series, with the company's new boats being numbered, commencing with No. 1. Bye-traders (indepenent operators also known as hack boats) were started with 1B. The new series had not reached 100 when the suffix M (for motorised) was introduced to denote a company barge in which an engine had been installed. Company maintenance boats, usually older trade boats were given the suffix E to denote engineering. The government subsidised the building of twenty-nine horse-drawn barges during the second world war to cope with the transportations of turf to Dublin and these were denoted with the letter G.  *"The starting ritual involves pre-heating the hot bulb with a blow-lamp and hand pumping oil to the main bearings, big end, small end and piston and greasing several exposed lesser bearings"*    **Click the play button to hear  the sound of a bolinder engine** | |
+
 <div class="single-photo-wrap">
-<figure class="archive-figure"><a href="{static}/images/vessels/bollinderengine.jpg" data-lightbox="vessel-bolinder-engine-and-the-grand-canal-company" data-title="Bolinder engine"><img src="{static}/images/vessels/bollinderengine.jpg" alt="Bolinder engine" loading="lazy" /></a><figcaption>Bolinder engine</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/bollinderengine.jpg" data-lightbox="vessel-bolinder-engine-and-the-grand-canal-company" data-title="Bolinder engine — Bolinder engine on 45M - Photo thanks to Brendan Davis"><img src="{static}/images/vessels/bollinderengine.jpg" alt="Bolinder engine — Bolinder engine on 45M - Photo thanks to Brendan Davis" loading="lazy" /></a><figcaption>Bolinder engine — Bolinder engine on 45M - Photo thanks to Brendan Davis</figcaption></figure>
 </div>
 
 The Bolinder Company

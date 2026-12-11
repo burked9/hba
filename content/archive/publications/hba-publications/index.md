@@ -7,17 +7,13 @@ URL: archive/publications/hba-publications/index.html
 Template: page
 Summary: One of the main aims of the Heritage Boat Association (HBA) is to highlight the unique and colourful histories of heritage boats on Ireland’s inland waterways. By...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>HBA Publications</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>HBA Publications</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2016-01-22</span>
   <span class="pill-slate">2 Photographs</span>
-  <a href="https://web.archive.org/web/20170527094745/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=658&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20170527094745/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=658&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 # 

@@ -7,17 +7,13 @@ URL: archive/memories/launch-of-the-hba-dublin-2001/index.html
 Template: page
 Summary: It was agreed that old Canal Boats (Irish Barges) attending the World Canal Conference in force would be stunning, so the 'HBA Launch' sub-committee was established...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Launch of the HBA, Dublin - 2001</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Launch of the HBA, Dublin - 2001</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2009-01-11</span>
   <span class="pill-slate">9 Photographs</span>
-  <a href="https://web.archive.org/web/20171101120505/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=172&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120505/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=172&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **It was agreed that old Canal Boats (Irish Barges) attending the World Canal Conference in force would be stunning, so the 'HBA Launch' sub-committee was established ...................**

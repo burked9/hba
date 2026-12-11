@@ -7,17 +7,13 @@ URL: archive/news/hba-on-the-barrow-2025/index.html
 Template: page
 Summary: The HBA is in the process of bringing 16 boats through the Grand Canal to the River Barrow for the 2025 Summer season Most of these boats are River Shannon based so...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>HBA on The Barrow 2025</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>HBA on The Barrow 2025</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2025-04-14</span>
   
-  <a href="https://web.archive.org/web/20250521164000/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=699&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20250521164000/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=699&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 ### The HBA is in the process of bringing 16 boats through the Grand Canal to the River Barrow for the 2025 Summer season

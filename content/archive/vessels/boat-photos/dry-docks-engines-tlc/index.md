@@ -34,7 +34,7 @@ Prev_URL: /archive/vessels/boat-photos/boat-lines/index.html
 Next_Title: 
 Next_URL: 
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/vessels/engines-dry-docks-tlc-w-entrance-to-athy-dry-dock-jan-2010-cj.jpg" data-lightbox="vessel-dry-docks-engines-tlc" data-title="Entrance to Athy Dry Dock Jan 2010"><img src="{static}/images/thumbs/engines-dry-docks-tlc-w-entrance-to-athy-dry-dock-jan-2010-cj.jpg" alt="Entrance to Athy Dry Dock Jan 2010" loading="lazy" /></a><figcaption>Entrance to Athy Dry Dock Jan 2010</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/w-photo-uploads-eol-w-4b-green-out-blue-in-mar-08.jpg" data-lightbox="vessel-dry-docks-engines-tlc" data-title="4B Green Out Blue In Mar 2008"><img src="{static}/images/thumbs/w-photo-uploads-eol-w-4b-green-out-blue-in-mar-08.jpg" alt="4B Green Out Blue In Mar 2008" loading="lazy" /></a><figcaption>4B Green Out Blue In Mar 2008</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-35m-in-transit-oct-92-ar.jpg" data-lightbox="vessel-dry-docks-engines-tlc" data-title="35M on its way to the Dry Dock 1992"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-35m-in-transit-oct-92-ar.jpg" alt="35M on its way to the Dry Dock 1992" loading="lazy" /></a><figcaption>35M on its way to the Dry Dock 1992</figcaption></figure>

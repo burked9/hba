@@ -4,25 +4,19 @@ Slug: archive/vessels/early-archive-2004-2007/vessels35m
 Save_as: archive/vessels/early-archive-2004-2007/vessels35m/index.html
 URL: archive/vessels/early-archive-2004-2007/vessels35m/index.html
 Template: page
-Summary: History Of Canal Boat 35M 34Bsallins1939Small 35M on Grand Canal c.1950 (Photo © Offaly Historical Society kindly provided to Andy Roche for use) In common...
+Summary: History Of Canal Boat 35M 34bsallins1939small 35M on Grand Canal c.1950 (Photo © Offaly Historical Society kindly provided to Andy Roche for use) In common...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels35M.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels35M.htm</code>).</div>
 
 **History Of Canal Boat**
 **35M**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/34bsallins1939small.jpg" data-lightbox="early-vessels35m" data-title="34Bsallins1939Small"><img src="{static}/images/vessels/34bsallins1939small.jpg" alt="34Bsallins1939Small" loading="lazy" /></a><figcaption>34Bsallins1939Small</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/34bsallins1939small.jpg" data-lightbox="early-vessels35m" data-title="34bsallins1939small"><img src="{static}/images/vessels/34bsallins1939small.jpg" alt="34bsallins1939small" loading="lazy" /></a><figcaption>34bsallins1939small</figcaption></figure>
 
-**35M on Grand Canal c.1950
-
+**35M on Grand Canal c.1950  
+  
 (Photo ©
 [Offaly Historical Society](http://www.offalyhistory.com/)
 kindly provided to Andy Roche for use)**
@@ -69,16 +63,16 @@ to the Shannon Erne waterway and on to the end of navigation in Beleek in summer
 
 ## Technical Details
 
-**Built by:** McMillans for Grand Canal Company
-**Year:** 1926
-**Length:** 61ft 6ins
-**Beam:** 13ft 3ins
-**Draft:** 1ft 6ins unladen, 4ft 6ins with full load, 3ft 3ins currently
-**Payload:** 61 tons fully laden, 50tons currently **Weighed:** Killaloe, Co. Clare 15 March 1927
-**Engine:** Originally fitted with a Bolinder
-Current engine purchased from a fisheries boat in Killybegs
-and rebuilt in 1993 – Ford 120hp K Series 6 cylinder diesel
-**Steering:** Originally tiller replaced by Hydraulic Pump and Ram system
+**Built by:** McMillans for Grand Canal Company  
+**Year:** 1926  
+**Length:** 61ft 6ins  
+**Beam:** 13ft 3ins  
+**Draft:** 1ft 6ins unladen, 4ft 6ins with full load, 3ft 3ins currently  
+**Payload:** 61 tons fully laden, 50tons currently **Weighed:** Killaloe, Co. Clare 15 March 1927  
+**Engine:** Originally fitted with a Bolinder  
+Current engine purchased from a fisheries boat in Killybegs   
+and rebuilt in 1993 – Ford 120hp K Series 6 cylinder diesel  
+**Steering:** Originally tiller replaced by Hydraulic Pump and Ram system  
 **Home base:** Cloondavaun Bay, Lough Derg
 
 © Andy & Cathy Roche Contact Details:  E-Mail:

@@ -7,24 +7,20 @@ URL: archive/photos/float-to-the-fleadh-in-tullamore-aug-2008/index.html
 Template: page
 Summary: Photos by Brenda Ainsworth, Greg Whelan and others. Waterways Ireland welcomes all to The Grand Canal The Pollagh Thirteen Magnet 4B Aqualegia 72M moored to the...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Float to the Fleadh in Tullamore - Aug 2008</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Float to the Fleadh in Tullamore - Aug 2008</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2008-09-04</span>
   <span class="pill-slate">28 Photographs</span>
-  <a href="https://web.archive.org/web/20171031205436/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=64&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171031205436/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=64&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
 
 Photos by Brenda Ainsworth, Greg Whelan and others.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/float-to-the-fleadh-2008-w1-grand-canal-welcome-tullamore-2008-bagw-54-1.jpg" data-lightbox="p4-photos-64" data-title="Waterways Ireland welcomes all to The Grand Canal"><img src="{static}/images/thumbs/archive/photos/float-to-the-fleadh-2008-w1-grand-canal-welcome-tullamore-2008-bagw-54-1.jpg" alt="Waterways Ireland welcomes all to The Grand Canal" loading="lazy" /></a><figcaption>Waterways Ireland welcomes all to The Grand Canal</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/float-to-the-fleadh-2008-w2-pollagh-thirteen-tullamore-aug-08.jpg" data-lightbox="p4-photos-64" data-title="The Pollagh Thirteen"><img src="{static}/images/thumbs/archive/photos/float-to-the-fleadh-2008-w2-pollagh-thirteen-tullamore-aug-08.jpg" alt="The Pollagh Thirteen" loading="lazy" /></a><figcaption>The Pollagh Thirteen</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/vessels/hba-events-w-hba-tullamore-aug-2008.jpg" data-lightbox="p4-photos-64" data-title="Magnet 4B Aqualegia 72M moored to the east of the Harbour"><img src="{static}/images/thumbs/hba-events-w-hba-tullamore-aug-2008.jpg" alt="Magnet 4B Aqualegia 72M moored to the east of the Harbour" loading="lazy" /></a><figcaption>Magnet 4B Aqualegia 72M moored to the east of the Harbour</figcaption></figure>

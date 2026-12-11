@@ -7,17 +7,13 @@ URL: archive/news/mid-shannon-conference/index.html
 Template: page
 Summary: Inland Navigations of Ireland Historical Society One Day Conference Saturday 12th March 2016 Hugh Lynch's Function Room, Tullamore The Mid-Shannon In partnership...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Mid-Shannon Conference</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Mid-Shannon Conference</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2016-01-27</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20160807074712/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=660&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20160807074712/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=660&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **Inland Navigations of Ireland Historical Society**

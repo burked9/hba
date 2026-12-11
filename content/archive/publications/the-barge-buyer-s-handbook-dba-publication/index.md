@@ -7,17 +7,13 @@ URL: archive/publications/the-barge-buyer-s-handbook-dba-publication/index.html
 Template: page
 Summary: Barge Buyers Handbook Bbh 202 The latest version of this handbook, now in its 5th edition, is 118 pages long and is aimed at those wishing to cruise or reside on...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>The Barge Buyer&#x27;s Handbook - DBA Publication</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>The Barge Buyer&#x27;s Handbook - DBA Publication</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2009-04-20</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030145412/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=210&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030145412/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=210&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">

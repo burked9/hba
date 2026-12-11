@@ -7,17 +7,13 @@ URL: archive/news/january-2013-updates/index.html
 Template: page
 Summary: A Happy New Year to all our friends and supporters. A long awaited trip by association members is fast approaching and preparations on the ground are building up....
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>January 2013 Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>January 2013 Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2013-01-13</span>
   
-  <a href="https://web.archive.org/web/20171030192007/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=541&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192007/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=541&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 A Happy New Year to all our friends and supporters.

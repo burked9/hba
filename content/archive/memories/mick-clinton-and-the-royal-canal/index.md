@@ -7,17 +7,13 @@ URL: archive/memories/mick-clinton-and-the-royal-canal/index.html
 Template: page
 Summary: One Sunday before Christmas 2009, Michael Redmond walked along parts of the Royal Canal, remembering his friend Michael Clinton. Our Walk We started our Royal Canal...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Mick Clinton and the Royal Canal</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Mick Clinton and the Royal Canal</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2010-02-03</span>
   <span class="pill-slate">4 Photographs</span>
-  <a href="https://web.archive.org/web/20171101043256/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=283&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101043256/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=283&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 One Sunday before Christmas 2009, Michael Redmond walked along parts of the Royal Canal, remembering his friend Michael Clinton.

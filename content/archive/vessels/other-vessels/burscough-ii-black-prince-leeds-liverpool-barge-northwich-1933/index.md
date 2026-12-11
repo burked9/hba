@@ -87,7 +87,7 @@ Claymore - Yarwoods 1949, 72ft dumb boat
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (2)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Burscough II (Black Prince)</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Burscough II (Black Prince)</strong>:</p>
 <ul class="crossref-list">
 <li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/mar-2011-updates/index.md"><strong>Mar 2011 - updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-03-02)</span></li>
 <li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/feb-2011-updates/index.md"><strong>Feb 2011 - Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-02-01)</span></li>

@@ -7,17 +7,13 @@ URL: archive/news/naas-canal-festival-oct-2011-updated/index.html
 Template: page
 Summary: This year's event will take place in Naas Canal Harbour from Friday October 28th to Monday October 31st, Hallowe'en. Along the Naas Line 2009 All are welcome with...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Naas Canal Festival - Oct 2011 [updated]</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Naas Canal Festival - Oct 2011 [updated]</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-10-12</span>
-  <span class="pill-slate">2 Photographs</span>
-  <a href="https://web.archive.org/web/20171030193355/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=473&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <span class="pill-slate">1 Photographs</span>
+  <a href="https://web.archive.org/web/20171030193355/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=473&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 This year's event will take place in Naas Canal Harbour from Friday October 28th to Monday October 31st, Hallowe'en.

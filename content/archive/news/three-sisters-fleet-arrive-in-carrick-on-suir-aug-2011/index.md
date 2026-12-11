@@ -7,17 +7,13 @@ URL: archive/news/three-sisters-fleet-arrive-in-carrick-on-suir-aug-2011/index.h
 Template: page
 Summary: From North Tipp to South Tipp - the long way around Today, Sunday August 7th, the HBA's Three Sisters' Fleet arrived in Carrick-on-Suir, on a journey for some that...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Three Sisters Fleet arrive in Carrick-on-Suir - Aug 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Three Sisters Fleet arrive in Carrick-on-Suir - Aug 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-08-07</span>
   
-  <a href="https://web.archive.org/web/20171030193629/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=452&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030193629/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=452&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **From North Tipp to South Tipp - the long way around**

@@ -7,17 +7,13 @@ URL: archive/news/grand-crew-kilbeggan-challenge-timetable-aug-2009/index.html
 Template: page
 Summary: Grand Crew Event 2009 Grand Crew Whisky Label Clip Image0021 --- [ [Historical image not captured in Internet Archive: IWAI-circle-logo-150h.jpg]...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Grand Crew &amp; Kilbeggan Challenge - Timetable - Aug 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Grand Crew &amp; Kilbeggan Challenge - Timetable - Aug 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-08-05</span>
   <span class="pill-slate">4 Photographs</span>
-  <a href="https://web.archive.org/web/20171101115042/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=225&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101115042/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=225&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">

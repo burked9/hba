@@ -7,17 +7,13 @@ URL: archive/memories/labour-history-on-irish-waterways-snippets-5-nationalisati
 Template: page
 Summary: The change from being a private company with share-holders to a state owned operation with a board of directors, had repercussions right through the Grand Canal...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Labour history on Irish waterways - snippets 5 - nationalisation of GCC - 1950</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Labour history on Irish waterways - snippets 5 - nationalisation of GCC - 1950</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2011-12-25</span>
   
-  <a href="https://web.archive.org/web/20171101120634/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=490&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120634/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=490&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The change from being a private company with share-holders to a state owned operation with a board of directors, had repercussions right through the Grand Canal Company. The last pay deal agreed with the staff took some time to be implemented and there was the problem of being part of a large and diverse public transport company. Differences in pay rates for workers doing the same job in different sections took quite some time to level out.

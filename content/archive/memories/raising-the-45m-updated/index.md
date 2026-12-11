@@ -7,17 +7,13 @@ URL: archive/memories/raising-the-45m-updated/index.html
 Template: page
 Summary: --- GCC Barge 45M The Irish barge 45M, was built in Dublin in 1928 by Vickers Ireland Limited, for the Grand Canal Company. She was constructed of riveted steel and...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Raising the 45M (updated)</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Raising the 45M (updated)</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2015-01-06</span>
   <span class="pill-slate">6 Photographs</span>
-  <a href="https://web.archive.org/web/20171101121459/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=619&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101121459/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=619&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 |  |

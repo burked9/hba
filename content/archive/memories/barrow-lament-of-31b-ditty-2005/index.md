@@ -7,17 +7,13 @@ URL: archive/memories/barrow-lament-of-31b-ditty-2005/index.html
 Template: page
 Summary: The Barrow Lament of 31B (sung with great gusto to the air of Bangor Town!) From Athy town we sailed down, the Barrow for Carlow bound, Now between them locks there...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Barrow Lament of 31B - ditty - 2005</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Barrow Lament of 31B - ditty - 2005</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2009-02-16</span>
   <span class="pill-slate">2 Photographs</span>
-  <a href="https://web.archive.org/web/20171101120615/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=195&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120615/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=195&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The Barrow Lament of 31B (sung with great gusto to the air of Bangor Town!)

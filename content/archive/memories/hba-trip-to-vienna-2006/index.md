@@ -7,17 +7,13 @@ URL: archive/memories/hba-trip-to-vienna-2006/index.html
 Template: page
 Summary: The 17th November was the date that nineteen members of the HBA took the an Aer Lingus flight to Vienna. It was during a cold snap here, reading 2 degrees at Dublin...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>HBA Trip to Vienna - 2006</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>HBA Trip to Vienna - 2006</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2008-11-08</span>
   
-  <a href="https://web.archive.org/web/20171101120215/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=155&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120215/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=155&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The 17th November was the date that nineteen members of the HBA took the an Aer Lingus flight to Vienna. It was during a cold snap here, reading 2 degrees at Dublin airport, so in our wisdom we took extra clothing for the expected Austrian weather. When we arrived we found to our surprise it was 10 degrees! Our stay at the Hotel Kummer on Mariahilfer Strasse, for the weekend was very pleasant indeed and quite reasonably priced.

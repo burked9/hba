@@ -47,9 +47,9 @@ She was purchased back in the 1960's from CIE by Mick Tully a farmer of Portrunn
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (2)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>75M</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>75M</strong>:</p>
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/archive/news/then-b-w-photos-taken-in-the-1900s-w-loading-75m-at-lowtown-from-shortall-collection-to-hba-025-1.jpg" data-lightbox="crossref-75m" data-title="Lowtown 1950s - loading barrels onto 75M - from the Shortall Collection to HBA courtesy of Diageo — from Lowtown - Mar 2011"><img src="{static}/images/thumbs/archive/news/then-b-w-photos-taken-in-the-1900s-w-loading-75m-at-lowtown-from-shortall-collection-to-hba-025-1.jpg" alt="Lowtown 1950s - loading barrels onto 75M - from the Shortall Collection to HBA courtesy of Diageo" loading="lazy" /></a><figcaption><a href="{filename}/archive/news/lowtown-mar-2011/index.md">Lowtown - Mar 2011</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/then-b-w-photos-taken-in-the-1900s-w-loading-75m-at-lowtown-from-shortall-collection-to-hba-025-1.jpg" data-lightbox="crossref-75m" data-title="Lowtown 1950s - loading barrels onto 75M - from the Shortall Collection to HBA courtesy of Diageo — Lowtown - Mar 2011"><img src="{static}/images/thumbs/archive/news/then-b-w-photos-taken-in-the-1900s-w-loading-75m-at-lowtown-from-shortall-collection-to-hba-025-1.jpg" alt="Lowtown 1950s - loading barrels onto 75M - from the Shortall Collection to HBA courtesy of Diageo" loading="lazy" /></a><figcaption><a href="{filename}/archive/news/lowtown-mar-2011/index.md">Lowtown - Mar 2011</a></figcaption></figure>
 </div>
 <ul class="crossref-list">
 <li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/lowtown-mar-2011/index.md"><strong>Lowtown - Mar 2011</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2011-03-13)</span></li>

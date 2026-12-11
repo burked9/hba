@@ -7,17 +7,13 @@ URL: archive/news/sep-2010-updates/index.html
 Template: page
 Summary: Photographs from the BCRG Launch are here and a write-up on the event in the Tullamore Tribune. Some interesting correspondence from 1922, between GCC’s Head Office...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Sep 2010 Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Sep 2010 Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-09-02</span>
   
-  <a href="https://web.archive.org/web/20171030194818/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=333&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194818/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=333&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Photographs from the [BCRG Launch]({filename}/archive/photos/ballycommon-canal-renewal-group-launch-aug-2010/index.md) are here and a write-up on the event in the Tullamore Tribune.
@@ -38,7 +34,7 @@ All around the world, on Sep 23rd 2010 people commemorated the remarkable life a
 
 For those of you who have fond memories of the 'Crystal Rose' on the Rivers Barrow, Nore and Suir in the mid eighties, read about her history and regeneration here [Ferry King]({filename}/archive/vessels/other-vessels/ferry-king-passenger-steam-boat-gosport-1918/index.md)
 
-For Members Only: Further news on the e-mail sent to you on August 25th is available here [Bye-Laws Consultation Process]({filename}/archive/news/hba-archive-article-339/index.md)
+For Members Only: Further news on the e-mail sent to you on August 25th is available here [Bye-Laws Consultation Process](http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=339&Itemid=35)
 
 The plans Waterways Ireland has for Dublin are reviewed by Dublin IWAI here [Dublin City Canals Review Aug 2010]({filename}/archive/news/dublin-city-canals-study-review-aug-2010/index.md)
 

@@ -7,17 +7,13 @@ URL: archive/memories/labour-history-on-irish-waterways-snippets-6/index.html
 Template: page
 Summary: Labour History on Irish Waterways-Snippets 6 -1952. Protective clothing for canal workers was always a contentious issue and discussions which took place in late...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Labour History on Irish Waterways - Snippets 6.</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Labour History on Irish Waterways - Snippets 6.</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2011-10-28</span>
   
-  <a href="https://web.archive.org/web/20171101120802/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=479&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120802/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=479&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Labour History on Irish Waterways-Snippets 6 -1952.

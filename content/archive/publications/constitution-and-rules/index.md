@@ -7,17 +7,13 @@ URL: archive/publications/constitution-and-rules/index.html
 Template: page
 Summary: HBA Constitution and Rules HBA Rules and Constitution, voted-on and accepted at an EGM in Jamestown, Co. Leitrim, August 2012. --- A. CONSTITUTION 1. Name The name...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>Constitution and Rules</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>Constitution and Rules</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2013-02-22</span>
   
-  <a href="https://web.archive.org/web/20171030145106/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=544&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030145106/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=544&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 # HBA Constitution and Rules

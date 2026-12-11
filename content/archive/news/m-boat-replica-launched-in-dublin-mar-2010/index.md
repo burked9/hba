@@ -7,17 +7,13 @@ URL: archive/news/m-boat-replica-launched-in-dublin-mar-2010/index.html
 Template: page
 Summary: The Tour Barge Cadhla, electrically powered, was launched in Dublin recently, see Independent Cadhla Launch and photos on ISBFs Cadhla on Youtube and ISBFs Cadhla...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>M Boat Replica launched in Dublin - Mar 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>M Boat Replica launched in Dublin - Mar 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-03-30</span>
   <span class="pill-slate">7 Photographs</span>
-  <a href="https://web.archive.org/web/20171030195039/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=289&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030195039/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=289&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The Tour Barge Cadhla, electrically powered, was launched in Dublin recently, see [Independent Cadhla Launch](http://www.independent.ie/national-news/electric-canal-barge-sets-sail-with-a-grand-plan-2110813.html) and photos on [ISBFs Cadhla on Youtube](http://www.youtube.com/watch?v=oESdpvwAJ98) and [ISBFs Cadhla on Youtube ii](http://www.youtube.com/watch?v=LPoLE-jonPQ)

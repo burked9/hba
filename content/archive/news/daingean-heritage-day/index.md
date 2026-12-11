@@ -7,17 +7,13 @@ URL: archive/news/daingean-heritage-day/index.html
 Template: page
 Summary: 20th June 2012, Daingean Heritage Day. The day finally arrived with dry bright weather and crowds arriving from all quarters. Stalls with a variety of handcrafts...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Daingean Heritage Day</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Daingean Heritage Day</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-07-02</span>
   
-  <a href="https://web.archive.org/web/20171030192415/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=520&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192415/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=520&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 20th June 2012, Daingean Heritage Day.

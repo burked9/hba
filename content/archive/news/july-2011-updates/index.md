@@ -7,17 +7,13 @@ URL: archive/news/july-2011-updates/index.html
 Template: page
 Summary: On the IWAI Forum recently are descriptions of some great journeys along the Royal Canal, including Ciaran Clinton's journey on Blackthorn with family and friends...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>July 2011 Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>July 2011 Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-07-06</span>
   
-  <a href="https://web.archive.org/web/20171030193652/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=443&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030193652/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=443&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 On the IWAI Forum recently are descriptions of some great journeys along the Royal Canal, including Ciaran Clinton's journey on Blackthorn with family and friends [IWAI Forum Blackthorn comes home on the Royal Canal](http://www.iwai.ie/forum/read.php?1,32251,32377%23msg-32377)

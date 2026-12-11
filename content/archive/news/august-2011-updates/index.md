@@ -7,17 +7,13 @@ URL: archive/news/august-2011-updates/index.html
 Template: page
 Summary: Over the next week or so we will be adding images to the Photos section showing the various events that have taken place over the past couple of months. Here are...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>August 2011 Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>August 2011 Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-08-08</span>
   
-  <a href="https://web.archive.org/web/20171030193621/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=453&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030193621/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=453&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Over the next week or so we will be adding images to the Photos section showing the various events that have taken place over the past couple of months. Here are the winning entries in the [Cheekpoint Art Competition](index.php?option=com_content&task=view&id=451&Itemid=43)

@@ -7,17 +7,13 @@ URL: archive/news/the-saffer-i-met/index.html
 Template: page
 Summary: The first encounters were short affairs beginning with a shout from the canal bank – how far are you going today? The morning after, he appeared on the bank near...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>The Saffer I met</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>The Saffer I met</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-01-30</span>
   <span class="pill-slate">12 Photographs</span>
-  <a href="https://web.archive.org/web/20171030192723/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=496&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192723/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=496&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The first encounters were short affairs beginning with a shout from the canal bank – *how far are you going today?* The morning after, he appeared on the bank near Fureys as we struggled to haul the beast backwards for a film re-take. This South African living in Enfield was serious about what had me here, which was Rambler and the Royal Canal.
@@ -46,28 +42,28 @@ Go to Vossie's site and look around. His photographs of our natural, built and i
 
 Joe Treacy 2012
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-496" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-496" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-496" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-496" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-496" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-496" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-496" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-496" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-496" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-496" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-496" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-496" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-496" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-496" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-496" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-496" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-496" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-496" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-496" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-496" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-496" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-496" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" data-lightbox="p4-news-496" data-title="Cms Mambots Content Plugin Jw Sig Showthumb"><img src="{static}/images/vessels/cms-mambots-content-plugin-jw-sig-showthumb.php" alt="Cms Mambots Content Plugin Jw Sig Showthumb" loading="lazy" /></a><figcaption>Cms Mambots Content Plugin Jw Sig Showthumb</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/b-barge-line-up-2003.jpg" data-lightbox="p4-news-496" data-title="Barge Line Up 2003"><img src="{static}/images/vessels/b-barge-line-up-2003.jpg" alt="Barge Line Up 2003" loading="lazy" /></a><figcaption>Barge Line Up 2003</figcaption></figure>
 
 .

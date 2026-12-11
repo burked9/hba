@@ -7,17 +7,13 @@ URL: archive/news/dublin-city-canals-study-opportunities-proposals-jul-2010/inde
 Template: page
 Summary: Dublin City Canals [Recreational Tourism and Commercial Product Identification Study and Development of an Investment and Maintenance Framework] The following are...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Dublin City Canals Study - Opportunities &amp; Proposals - Jul 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Dublin City Canals Study - Opportunities &amp; Proposals - Jul 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-08-06</span>
   <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20171030194839/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=325&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194839/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=325&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **Dublin City Canals**

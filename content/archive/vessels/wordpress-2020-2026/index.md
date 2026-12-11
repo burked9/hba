@@ -6,15 +6,9 @@ URL: archive/vessels/wordpress-2020-2026/index.html
 Template: page
 Summary: Substantive vessel pages and raw archival snapshots captured from the post-2020 WordPress edition of heritageboatassociation.ie.
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <span>2020–2026 WordPress Edition</span>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <span>2020–2026 WordPress Edition</span></nav>
 
-### Substantive Vessel & Grid Articles (16)
-
-These pages from the post-2020 WordPress edition contain full vessel narratives, Bolinder engine notes, or photo galleries:
+### Substantive Vessel &amp; Grid Articles (16)
 
 - **[Bolinder Engine and the Grand Canal Company]({filename}/archive/vessels/wordpress-2020-2026/bolinder-engine-and-the-grand-canal-company/index.md)** (`/bolinder-engine-and-the-grand-canal-company/`)
 - **[Little Knocknagow – Steam Tug – Lanarkshire c1890]({filename}/archive/vessels/wordpress-2020-2026/essential-grid-3977/index.md)** (`/essential_grid/3977/`)
@@ -36,7 +30,7 @@ These pages from the post-2020 WordPress edition contain full vessel narratives,
 <details class="archival-drawer" style="margin-top: 2rem;">
   <summary><strong>Raw WordPress Regional Stubs &amp; Category Index Captures (26 preserved snapshots)</strong> — click to expand</summary>
   <div class="drawer-body">
-    <p><em>These pages on the post-2020 WordPress site contained only brief 1-sentence headers or duplicated blog index listings. They are preserved here for complete archival provenance without cluttering the main vessel register.</em></p>
+    <p><em>Preserved for complete provenance without cluttering the main vessel register.</em></p>
     <ul>
       <li><a href="{filename}/archive/vessels/wordpress-2020-2026/essential-grid-category-all/index.md">All</a> <code>/essential_grid_category/all/</code></li>
       <li><a href="{filename}/archive/vessels/wordpress-2020-2026/essential-grid-category-barges-boats-bridges/index.md">Barges, Boats &amp; Bridges</a> <code>/essential_grid_category/barges-boats-bridges/</code></li>

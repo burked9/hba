@@ -5,24 +5,20 @@ Slug: archive/news/hba-10-banagher-programme-for-the-week-may-jun-2011-updated-a
 Save_as: archive/news/hba-10-banagher-programme-for-the-week-may-jun-2011-updated-apr-2011/index.html
 URL: archive/news/hba-10-banagher-programme-for-the-week-may-jun-2011-updated-apr-2011/index.html
 Template: page
-Summary: HBA 10 @ Banagher Buttons B HBA 10 Light Heritage Boat Association, a week to celebrate our tenth anniversary May 28th to June 6th 2011 In May 2001 the HBA was...
+Summary: HBA 10 @ Banagher HBA 10 Light Heritage Boat Association, a week to celebrate our tenth anniversary May 28th to June 6th 2011 In May 2001 the HBA was launched at...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>HBA 10 @ Banagher - programme for the week - May/Jun 2011 [updated Apr 2011]</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>HBA 10 @ Banagher - programme for the week - May/Jun 2011 [updated Apr 2011]</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-02-01</span>
-  <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20171030194432/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=385&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <span class="pill-slate">2 Photographs</span>
+  <a href="https://web.archive.org/web/20171030194432/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=385&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 HBA 10 @ Banagher
 
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-hba-10-light.jpg" data-lightbox="p4-news-385" data-title="Buttons B HBA 10 Light"><img src="{static}/images/archive/news/buttons-b-hba-10-light.jpg" alt="Buttons B HBA 10 Light" loading="lazy" /></a><figcaption>Buttons B HBA 10 Light</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-hba-10-light.jpg" data-lightbox="p4-news-385" data-title="HBA 10 Light"><img src="{static}/images/archive/news/buttons-b-hba-10-light.jpg" alt="HBA 10 Light" loading="lazy" /></a><figcaption>HBA 10 Light</figcaption></figure>
 
 Heritage Boat Association, a week to celebrate our tenth anniversary
 

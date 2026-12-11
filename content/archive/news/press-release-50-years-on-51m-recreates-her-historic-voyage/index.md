@@ -7,17 +7,13 @@ URL: archive/news/press-release-50-years-on-51m-recreates-her-historic-voyage/in
 Template: page
 Summary: Buttons HBA Logo Heritage Boat Association 'Celebrating Ireland's Floating Heritage' Fifty years after Canal Boat 51M carried the last commercial cargo from Dublin...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release - 50 Years On - 51M recreates her historic voyage</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release - 50 Years On - 51M recreates her historic voyage</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-05-17</span>
-  <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030194939/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=310&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  
+  <a href="https://web.archive.org/web/20171030194939/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=310&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">
@@ -48,24 +44,4 @@ Chairman
 
 Heritage Boat Association [www.heritageboatassociation.ie](http://www.heritageboatassociation.ie/)
 
-Contact details: [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy43300 = 'paul' + '@';
- addy43300 = addy43300 + 'comma' + '.' + 'ie';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy43300 + '\'>' );
- document.write( addy43300 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>) Tel. 087 2523908
+Contact details: Tel. 087 2523908

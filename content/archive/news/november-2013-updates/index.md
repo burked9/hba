@@ -7,17 +7,13 @@ URL: archive/news/november-2013-updates/index.html
 Template: page
 Summary: As November is the month for our AGM could we thank anyone who has contributed to the website in the last twelve months, entered into discussion on the members...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>November 2013 Updates.</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>November 2013 Updates.</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2013-10-30</span>
   
-  <a href="https://web.archive.org/web/20171029085458/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=578&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029085458/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=578&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 As November is the month for our AGM could we thank anyone who has contributed to the website in the last twelve months, entered into discussion on the members forum or helped in any way in keeping us in the public eye.

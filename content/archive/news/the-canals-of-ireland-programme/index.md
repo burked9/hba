@@ -7,17 +7,13 @@ URL: archive/news/the-canals-of-ireland-programme/index.html
 Template: page
 Summary: Inland Navigations of Ireland Historical Society in partnership with The Heritage Boat Association The Canals of Ireland Saturday 7th March 2015 Hugh Lynch's...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>The Canals of Ireland - programme</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>The Canals of Ireland - programme</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2015-02-06</span>
   
-  <a href="https://web.archive.org/web/20171029085008/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=627&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029085008/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=627&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **Inland Navigations of Ireland Historical Society**

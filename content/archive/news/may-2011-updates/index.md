@@ -7,17 +7,13 @@ URL: archive/news/may-2011-updates/index.html
 Template: page
 Summary: Boatmen are to be honoured with Barrow 2011 presentation HBA Press Release Three Sisters II The Barrow River Brochure was launched at Bagenalstown on Easter...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>May 2011 Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>May 2011 Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-05-02</span>
   
-  <a href="https://web.archive.org/web/20171030193942/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=420&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030193942/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=420&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Boatmen are to be honoured with Barrow 2011 presentation [HBA Press Release Three Sisters II]({filename}/archive/news/press-release-three-sisters-boatmen-to-be-honoured-with-barrow-2011-present/index.md)

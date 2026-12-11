@@ -6,7 +6,7 @@ URL: archive/vessels/index.html
 Template: page
 Summary: Browse all 105 historic vessels, boatyards, and photo collections of Ireland's inland waterways across 11 categories.
 
-<p class="lead-text">Originally compiled in 2006 for <em>Cool Metal – Clear Water</em> and expanded by Heritage Boat Association members through 2017. Browse all <strong>105 canonical entries</strong> across 11 categories, or <a href="{filename}/pages/search.md">search across every vessel history &rarr;</a></p>
+<p class="lead-text">Recovered from historical editions of <code>heritageboatassociation.ie</code> (2004–2017) and curated by <strong>Friends of Floating Heritage</strong>. Browse all <strong>105 canonical entries</strong> across 11 categories, or <a href="{filename}/pages/search.md">search across every vessel &amp; photograph &rarr;</a></p>
 
 <div class="archive-grid">
   <a href="{filename}/archive/vessels/grand-canal-boats/index.md" class="archive-widget">
@@ -62,7 +62,7 @@ Summary: Browse all 105 historic vessels, boatyards, and photo collections of Ir
     <img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-burscough-ii-on-bridgewater-canal-at-astley-green-colliery-1972-by-mike-clarke-1.jpg" alt="Other Vessels" loading="lazy">
     <div class="archive-widget-content">
       <h3>Other Vessels <span class="count-pill">9</span></h3>
-      <p>Passenger Boats, Sand Barges, and other historic craft</p>
+      <p>Passenger Boats, Floatels, Sand Barges, and other historic craft</p>
     </div>
   </a>
   <a href="{filename}/archive/vessels/modern-barges-and-boats/index.md" class="archive-widget">
@@ -85,12 +85,13 @@ Summary: Browse all 105 historic vessels, boatyards, and photo collections of Ir
       <h3>Boat Photos <span class="count-pill">5</span></h3>
       <p>Historical Photo Collections of Boats and Barges</p>
     </div>
-  </a></div>
+  </a>
+</div>
 
 <div class="snapshots-callout">
   <div>
     <h3>Looking for earlier website editions?</h3>
-    <p>Inspect preserved 2004–2007 static HTML profiles, <em>Cool Metal – Clear Water</em> book drafts, and 2020–2026 WordPress captures inside the Archival Snapshots drawer.</p>
+    <p>Inspect preserved 2004–2007 static HTML profiles, <em>Cool Metal – Clear Water</em> drafts, and 2020–2026 WordPress captures inside the Archival Snapshots sub-drawer.</p>
   </div>
   <a href="{filename}/archive/snapshots/index.md" class="btn-secondary">Open Archival Snapshots (74) &rarr;</a>
 </div>

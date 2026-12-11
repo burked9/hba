@@ -7,17 +7,13 @@ URL: archive/news/october-2014-updates/index.html
 Template: page
 Summary: Our major event for 2014 was the trip to the Erne system in August which went very well. The total fleet ended up in the mid thirties of which nearly twenty were of...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>October 2014 - Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>October 2014 - Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2014-09-29</span>
   
-  <a href="https://web.archive.org/web/20171029085025/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=609&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029085025/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=609&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Our major event for 2014 was the trip to the Erne system in August which went very well. The total fleet ended up in the mid thirties of which nearly twenty were of the older and larger lady category. Apart from those who put months into planning the event, our gratitude is extended to all in the region who made the event a memorable one

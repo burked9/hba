@@ -7,17 +7,13 @@ URL: archive/memories/70m-adventure-on-the-irish-sea-1998/index.html
 Template: page
 Summary: I suppose that at sometime in his life everyone says to himself “What in God’s name am I doing here?” And it was these words, which were going through my mind at...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>70M - Adventure on the Irish Sea - 1998</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>70M - Adventure on the Irish Sea - 1998</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2009-09-30</span>
   
-  <a href="https://web.archive.org/web/20171030144649/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=247&Itemid=74" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030144649/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=247&Itemid=74" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 I suppose that at sometime in his life everyone says to himself “What in God’s name am I doing here?” And it was these words, which were going through my mind at about 0430 hours on Saturday the 29th of August 1998, as in pitch darkness, I conned the canal boat 70M out of Dun Laoghaire Harbour and headed South, bound for Waterford Harbour and the estuary of the River Barrow. I can only assume that Peter Gray and Aongus O’Brolcháin who were standing beside me in the wheelhouse were muttering something similar.

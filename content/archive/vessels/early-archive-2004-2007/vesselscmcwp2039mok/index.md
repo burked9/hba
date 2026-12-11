@@ -6,15 +6,9 @@ URL: archive/vessels/early-archive-2004-2007/vesselscmcwp2039mok/index.html
 Template: page
 Summary: The HBA membership includes a range of heritage boats of Irish and other nationalities. The craft age spans includes vessels over 100 years old to more recent...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp2039Mok.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp2039Mok.htm</code>).</div>
 
 The HBA
 membership includes a range of heritage boats of Irish and other
@@ -32,10 +26,10 @@ Member Services
 
 ***Caoife***
 
-**Heritage Horse Boat**
+**Heritage Horse Boat** 
 **39M**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-cmcw1misneachpic2.gif" data-lightbox="early-vesselscmcwp2039mok" data-title="Vessels Cmcw1Misneachpic2"><img src="{static}/images/vessels/vessels-cmcw1misneachpic2.gif" alt="Vessels Cmcw1Misneachpic2" loading="lazy" /></a><figcaption>Vessels Cmcw1Misneachpic2</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-cmcw1misneachpic2.gif" data-lightbox="early-vesselscmcwp2039mok" data-title="Vessels Cmcw1misneachpic2"><img src="{static}/images/vessels/vessels-cmcw1misneachpic2.gif" alt="Vessels Cmcw1misneachpic2" loading="lazy" /></a><figcaption>Vessels Cmcw1misneachpic2</figcaption></figure>
 
 *A*fter
 the closure of the Grand Canal, in 1960, 39M was sold by auction to
@@ -85,32 +79,32 @@ son Sean.
 Technical
 Details
 
-Reg.No.
-Name
-Built By
-
-Year
-Construction
-Length
-Beam
-Payload
-Max Draft -
-Weighed
-Engine Propeller
-
+Reg.No.  
+Name  
+Built By  
+  
+Year   
+Construction   
+Length   
+Beam   
+Payload  
+Max Draft -  
+Weighed  
+Engine Propeller  
+  
 Home Base
 
-39M
-
-Ringsend Dockyard Company
-1927
-Riveted Steel
-61 ’ 6 "
-13 ’3"
-60 Tons
-4'.5.75"
-Killaloe 1928
-Bolinder E Type 15 Hp
+39M  
+  
+Ringsend Dockyard Company  
+1927  
+Riveted Steel  
+61 ’ 6 "  
+13 ’3"  
+60 Tons  
+4'.5.75"  
+Killaloe 1928  
+Bolinder E Type 15 Hp  
 Coole Harbour, Garrykennedy
 
 **©2007

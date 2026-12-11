@@ -6,7 +6,7 @@ Save_as: archive/vessels/royal-canal-floats/float-no-1/index.html
 URL: archive/vessels/royal-canal-floats/float-no-1/index.html
 Template: vessel_detail
 Crossref_Count: 1
-Summary: Prior to our custodianship of the beauty - early 2004 - before: .. 31/12/13: Update ---- Hi again anyone looking here. Am conscious have not done any round up for...
+Summary: Prior to our custodianship of the beauty - early 2004 - before: Celbridge Yard - external view 05 March 2004 - date on camera off! Celbridge Yard - internal view 05...
 Vessel_Category: Royal Canal Floats
 Vessel_Category_Slug: royal-canal-floats
 Reg_Number: Float No. 1
@@ -38,8 +38,8 @@ Next_URL: /archive/vessels/royal-canal-floats/float-no-3/index.html
 Prior to our custodianship of the beauty - early 2004 - before:
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-spring-2004-float-number-1-in-celbridge-yard-external-view.jpg" data-lightbox="vessel-float-no-1" data-title=""><img src="{static}/images/vessels/vessels-float-number-1-royal-canal-spring-2004-float-number-1-in-celbridge-yard-external-view.jpg" alt="" loading="lazy" /></a></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-spring-2004-float-number-1-in-celbridge-yard-internal-view.jpg" data-lightbox="vessel-float-no-1" data-title=""><img src="{static}/images/vessels/vessels-float-number-1-royal-canal-spring-2004-float-number-1-in-celbridge-yard-internal-view.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-spring-2004-float-number-1-in-celbridge-yard-external-view.jpg" data-lightbox="vessel-float-no-1" data-title="Celbridge Yard - external view 05 March 2004 - date on camera off!"><img src="{static}/images/thumbs/vessels-float-number-1-royal-canal-spring-2004-float-number-1-in-celbridge-yard-external-view.jpg" alt="Celbridge Yard - external view 05 March 2004 - date on camera off!" loading="lazy" /></a><figcaption>Celbridge Yard - external view 05 March 2004 - date on camera off!</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-spring-2004-float-number-1-in-celbridge-yard-internal-view.jpg" data-lightbox="vessel-float-no-1" data-title="Celbridge Yard - internal view 05 March 2004 - date on camera corrected!"><img src="{static}/images/thumbs/vessels-float-number-1-royal-canal-spring-2004-float-number-1-in-celbridge-yard-internal-view.jpg" alt="Celbridge Yard - internal view 05 March 2004 - date on camera corrected!" loading="lazy" /></a><figcaption>Celbridge Yard - internal view 05 March 2004 - date on camera corrected!</figcaption></figure>
 </div>
 
 ..
@@ -91,8 +91,8 @@ Float No. 1 was purchased in 2004 by John Dolan and Catriona Hilliard, who are b
 Dec 2011 Update - still 'nearly there' tho people are getting used to us saying that now! Seriously, there have been great improvements. Engine in and working (phut, phut, phut type of sound we like to think like a baby Bolinder) since a few weeks ago - many thanks to various people. Steering to be sorted soon. Floors swept out again for the zillionth time but all moving ahead, hey we have floors! Nearly this time last year (late Dec 2010 and early Jan 2011) we were deep in the cold dry dock, deep inside a very cold metal boat, in deep freezing winter you all recall, (-14C is our record there brr brr brr) prepping for insulation (s)pray on. Miles ahead since. Further updates in due course.
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-24092010042.jpg" data-lightbox="vessel-float-no-1" data-title="In the dry dock in Tullamore Sept 2010, geting all the bits done..."><img src="{static}/images/vessels/vessels-float-number-1-royal-canal-24092010042.jpg" alt="In the dry dock in Tullamore Sept 2010, geting all the bits done..." loading="lazy" /></a><figcaption>In the dry dock in Tullamore Sept 2010, geting all the bits done...</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-02042011052.jpg" data-lightbox="vessel-float-no-1" data-title="Our pal Fred Dolan (no relation he says thankfully, assisting with concrete ballast insertion April 2011)"><img src="{static}/images/vessels/vessels-float-number-1-royal-canal-02042011052.jpg" alt="Our pal Fred Dolan (no relation he says thankfully, assisting with concrete ballast insertion April 2011)" loading="lazy" /></a><figcaption>Our pal Fred Dolan (no relation he says thankfully, assisting with concrete ballast insertion April 2011)</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-24092010042.jpg" data-lightbox="vessel-float-no-1" data-title="In the dry dock in Tullamore Sept 2010, geting all the bits done... — Sept 2010 - In the Dry Dock, Tullamore, getting the bits done..."><img src="{static}/images/thumbs/vessels-float-number-1-royal-canal-24092010042.jpg" alt="In the dry dock in Tullamore Sept 2010, geting all the bits done... — Sept 2010 - In the Dry Dock, Tullamore, getting the bits done..." loading="lazy" /></a><figcaption>In the dry dock in Tullamore Sept 2010, geting all the bits done... — Sept 2010 - In the Dry Dock, Tullamore, getting the bits done...</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-02042011052.jpg" data-lightbox="vessel-float-no-1" data-title="Our pal Fred Dolan (no relation he says thankfully, assisting with concrete ballast insertion April 2011) — April 2011 - our pal Fred Dolan (no relation he says thankfully), helping out with concrete ballast insertion..."><img src="{static}/images/thumbs/vessels-float-number-1-royal-canal-02042011052.jpg" alt="Our pal Fred Dolan (no relation he says thankfully, assisting with concrete ballast insertion April 2011) — April 2011 - our pal Fred Dolan (no relation he says thankfully), helping out with concrete ballast insertion..." loading="lazy" /></a><figcaption>Our pal Fred Dolan (no relation he says thankfully, assisting with concrete ballast insertion April 2011) — April 2011 - our pal Fred Dolan (no relation he says thankfully), helping out with concrete ballast insertion...</figcaption></figure>
 </div>
 
 ..
@@ -156,8 +156,8 @@ C, J, A, M1 and M2.
 Float Number 1.  
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-26042012194.jpg" data-lightbox="vessel-float-no-1" data-title=""><img src="{static}/images/vessels/vessels-float-number-1-royal-canal-26042012194.jpg" alt="" loading="lazy" /></a></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-26042012196.jpg" data-lightbox="vessel-float-no-1" data-title=""><img src="{static}/images/vessels/vessels-float-number-1-royal-canal-26042012196.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-26042012194.jpg" data-lightbox="vessel-float-no-1" data-title="26 April 2012 - Cappincur, Grand Canal. Hedge School."><img src="{static}/images/thumbs/vessels-float-number-1-royal-canal-26042012194.jpg" alt="26 April 2012 - Cappincur, Grand Canal. Hedge School." loading="lazy" /></a><figcaption>26 April 2012 - Cappincur, Grand Canal. Hedge School.</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-26042012196.jpg" data-lightbox="vessel-float-no-1" data-title="26April 2012- well a bit close but not as close as the last lock! Good tyres..."><img src="{static}/images/thumbs/vessels-float-number-1-royal-canal-26042012196.jpg" alt="26April 2012- well a bit close but not as close as the last lock! Good tyres..." loading="lazy" /></a><figcaption>26April 2012- well a bit close but not as close as the last lock! Good tyres...</figcaption></figure>
 </div>
 
 ..
@@ -204,13 +204,13 @@ Update of 20/05/2012
 Well, she is there, for sure, in the GC Basin. Was up there this weekend, lots to do and see re Dublin IWAI Rally. Busy busy not that much time to have experts over, asap tho! Time to update a few photees of the F#1 few years gone by....
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-01042012085.jpg" data-lightbox="vessel-float-no-1" data-title=""><img src="{static}/images/vessels/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-01042012085.jpg" alt="" loading="lazy" /></a></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-photo0003.jpg" data-lightbox="vessel-float-no-1" data-title=""><img src="{static}/images/vessels/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-photo0003.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-01042012085.jpg" data-lightbox="vessel-float-no-1" data-title="Lately - a galley in place forward just below the wheelhouse"><img src="{static}/images/thumbs/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-01042012085.jpg" alt="Lately - a galley in place forward just below the wheelhouse" loading="lazy" /></a><figcaption>Lately - a galley in place forward just below the wheelhouse</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-photo0003.jpg" data-lightbox="vessel-float-no-1" data-title="Until 2011 - a lovely frame in place for wheel n steering, forward."><img src="{static}/images/thumbs/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-photo0003.jpg" alt="Until 2011 - a lovely frame in place for wheel n steering, forward." loading="lazy" /></a><figcaption>Until 2011 - a lovely frame in place for wheel n steering, forward.</figcaption></figure>
 </div>
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-377.jpg" data-lightbox="vessel-float-no-1" data-title=""><img src="{static}/images/vessels/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-377.jpg" alt="" loading="lazy" /></a></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-02042011051-1.jpg" data-lightbox="vessel-float-no-1" data-title=""><img src="{static}/images/vessels/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-02042011051-1.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-377.jpg" data-lightbox="vessel-float-no-1" data-title="Late 2010 - getting the levels sorted for the ballast and the insulation."><img src="{static}/images/thumbs/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-377.jpg" alt="Late 2010 - getting the levels sorted for the ballast and the insulation." loading="lazy" /></a><figcaption>Late 2010 - getting the levels sorted for the ballast and the insulation.</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-02042011051-1.jpg" data-lightbox="vessel-float-no-1" data-title="Autumn 2011 - astern more ballast, the shaft and flooring (on the side)"><img src="{static}/images/thumbs/vessels-float-number-1-royal-canal-pre-april-2012-interior-and-over-the-years-02042011051-1.jpg" alt="Autumn 2011 - astern more ballast, the shaft and flooring (on the side)" loading="lazy" /></a><figcaption>Autumn 2011 - astern more ballast, the shaft and flooring (on the side)</figcaption></figure>
 </div>
 
 And - update on Green and Silver - got two stamps - Lowtown and Grand Canal Harbour - will we manage the rest of the stops to make it?
@@ -273,8 +273,8 @@ Will be in touch.....
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (1)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Float No. 1</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Float No. 1</strong>:</p>
 <ul class="crossref-list">
-<li><span class="cat-tag">Technical &amp; Waterways Resources</span> <a href="{filename}/archive/resources/hba-royal-canal-week-2/index.md"><strong>HBA Royal Canal - Week 2</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-03-13)</span></li>
+<li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/hba-royal-canal-week-2/index.md"><strong>HBA Royal Canal - Week 2</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2013-03-13)</span></li>
 </ul>
 <!-- CROSSREF_END -->

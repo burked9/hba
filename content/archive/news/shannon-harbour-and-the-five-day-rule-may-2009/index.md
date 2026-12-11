@@ -7,17 +7,13 @@ URL: archive/news/shannon-harbour-and-the-five-day-rule-may-2009/index.html
 Template: page
 Summary: From Brian J Goggin I wrote in a recent issue of Afloat magazine about changes in the management of berths at Shannon Harbour. It seems that the article excited...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Shannon Harbour and the five-day rule - May 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Shannon Harbour and the five-day rule - May 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-05-26</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171101115016/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=215&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101115016/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=215&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 *From Brian J Goggin*

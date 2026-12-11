@@ -7,17 +7,13 @@ URL: archive/publications/the-magic-of-an-irish-canal-by-anita-hendy/index.html
 Template: page
 Summary: Buttons W Magic Of An Irish Canal The Magic of an Irish Canal The latest book in the Children's Series, it is about the Festa in Robertstown between 1965-78 and how...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>The Magic of an Irish Canal by Anita Hendy</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>The Magic of an Irish Canal by Anita Hendy</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2008-07-16</span>
-  <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20190821011323/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=56&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  
+  <a href="https://web.archive.org/web/20190821011323/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=56&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">

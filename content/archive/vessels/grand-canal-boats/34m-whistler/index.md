@@ -49,7 +49,7 @@ It is believed that she was used for a short while as a hire boat before being s
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (1)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>34M</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>34M</strong>:</p>
 <ul class="crossref-list">
 <li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/banagher-st-patricks-day-parade/index.md"><strong>Banagher, St. Patricks Day Parade.</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2012-02-27)</span></li>
 </ul>

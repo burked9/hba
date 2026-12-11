@@ -7,17 +7,13 @@ URL: archive/news/paloma-falmouth-quay-punt-1895-abandoned-wi-notice-38-2011-apr
 Template: page
 Summary: Waterways Ireland today issued Notice No 38/2011 stating they will be removing nine boats abandoned in Shannon Harbour. Among them is the classic Falmouth Quay...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Paloma - Falmouth Quay Punt 1895 - abandoned - WI Notice 38/2011 - Apr 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Paloma - Falmouth Quay Punt 1895 - abandoned - WI Notice 38/2011 - Apr 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-04-19</span>
   
-  <a href="https://web.archive.org/web/20171030194001/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=415&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194001/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=415&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Waterways Ireland today issued Notice No 38/2011 stating they will be removing nine boats abandoned in Shannon Harbour. Among them is the classic Falmouth Quay punt, Paloma, built c1895.

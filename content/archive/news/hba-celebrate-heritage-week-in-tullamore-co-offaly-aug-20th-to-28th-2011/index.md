@@ -7,17 +7,13 @@ URL: archive/news/hba-celebrate-heritage-week-in-tullamore-co-offaly-aug-20th-to
 Template: page
 Summary: CELEBRATING THE FLOATING HERITAGE ON IRISH INLAND WATERWAYS Venue: Tullamore Dew Heritage Centre, Bury Quay, Tullamore All-Week (11.00–17.00) A display featuring...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>HBA celebrate Heritage Week in Tullamore, Co Offaly - Aug 20th to 28th 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>HBA celebrate Heritage Week in Tullamore, Co Offaly - Aug 20th to 28th 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-08-24</span>
   <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20171030193601/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=462&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030193601/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=462&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 CELEBRATING THE FLOATING HERITAGE ON IRISH INLAND WATERWAYS
@@ -29,8 +25,8 @@ All-Week (11.00–17.00)
 A display featuring heritage boats to be found on Irish Inland Waters
 
 Contact: Paul Martin
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- or phone 087 2523908
+
+or phone 087 2523908
 
 <figure class="archive-figure"><a href="{static}/images/archive/news/event-photos-2011-heritage-week-display-tullamore-w-tullamore-jt-022.jpg" data-lightbox="p4-news-462" data-title="Heritage Week Display Tullamore W Tullamore Jt 022"><img src="{static}/images/archive/news/event-photos-2011-heritage-week-display-tullamore-w-tullamore-jt-022.jpg" alt="Heritage Week Display Tullamore W Tullamore Jt 022" loading="lazy" /></a><figcaption>Heritage Week Display Tullamore W Tullamore Jt 022</figcaption></figure>
 

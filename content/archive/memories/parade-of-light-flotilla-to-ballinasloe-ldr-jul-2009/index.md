@@ -7,17 +7,13 @@ URL: archive/memories/parade-of-light-flotilla-to-ballinasloe-ldr-jul-2009/index
 Template: page
 Summary: Well, it was Friday the 10th July…… All of the sixty plus Cruisers and Barges that decided to make the trip up the Suck River to Ballinasloe, which was the final...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Parade of Light Flotilla to Ballinasloe LDR - Jul 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Parade of Light Flotilla to Ballinasloe LDR - Jul 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2009-08-19</span>
   <span class="pill-slate">5 Photographs</span>
-  <a href="https://web.archive.org/web/20171030144719/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=229&Itemid=74" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030144719/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=229&Itemid=74" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Well, it was Friday the 10th July……
@@ -35,8 +31,8 @@ Yep, that is pretty much what we got up to as a finale to this year’s Lough De
 Earlier that evening Mags and I were just about to make our way back to the Moycarn Marina from the Civic reception welcoming the Rally to Ballinasloe, when Gerry Burke asked if we would like to join him on 68M in the Parade of Light flotilla later that evening. We were delighted to be invited along.
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/archive/memories/event-photos-2009-wb1-settling-in-for-the-journey-dscf1227.jpg" data-lightbox="p4-memories-229" data-title="Settling in for the Journey"><img src="{static}/images/thumbs/archive/memories/event-photos-2009-wb1-settling-in-for-the-journey-dscf1227.jpg" alt="Settling in for the Journey" loading="lazy" /></a><figcaption>Settling in for the Journey</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/archive/memories/event-photos-2009-wb2-volunteer-crew-on-68m-dscf1107.jpg" data-lightbox="p4-memories-229" data-title="Volunteer Crew"><img src="{static}/images/thumbs/archive/memories/event-photos-2009-wb2-volunteer-crew-on-68m-dscf1107.jpg" alt="Volunteer Crew" loading="lazy" /></a><figcaption>Volunteer Crew</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/memories/event-photos-2009-wb1-settling-in-for-the-journey-dscf1227.jpg" data-lightbox="p4-memories-229" data-title="Settling in for the Journey — &quot;Settling in&quot; for the journey ahead"><img src="{static}/images/thumbs/archive/memories/event-photos-2009-wb1-settling-in-for-the-journey-dscf1227.jpg" alt="Settling in for the Journey — &quot;Settling in&quot; for the journey ahead" loading="lazy" /></a><figcaption>Settling in for the Journey — &quot;Settling in&quot; for the journey ahead</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/memories/event-photos-2009-wb2-volunteer-crew-on-68m-dscf1107.jpg" data-lightbox="p4-memories-229" data-title="Volunteer Crew — Volunteer Crew on 68M"><img src="{static}/images/thumbs/archive/memories/event-photos-2009-wb2-volunteer-crew-on-68m-dscf1107.jpg" alt="Volunteer Crew — Volunteer Crew on 68M" loading="lazy" /></a><figcaption>Volunteer Crew — Volunteer Crew on 68M</figcaption></figure>
 </div>
 
 Someone had told me that the Branch safety officer, accompanied by other senior officials and aided by our resident Coast Guard member, would later be doing a RIB recee up the river to ensure that all was in order and that a safe passage for all vessels could be assured. Sure with such an elite group looking after our safety, what could possibly go wrong? We were surely in safe hands!
@@ -50,8 +46,8 @@ I myself felt that the decibel level in the wheelhouse was already high enough a
 I was quite happy talking with my young co-crew until one very observant young person pointed to a certain inflatable “figurehead” on the front of Les’ 41M and asked me “why is that there…?”. The internal panic which ensued in my brain, as I tried to find an answer, was further heightened when I realised that the “figurehead” had recently undergone a gender transformation…….
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/archive/memories/event-photos-2009-wb3-shore-crew-les-pj-dscf1239.jpg" data-lightbox="p4-memories-229" data-title="Shore Crew Les &amp; PJ, in charge of spikes and lump hammers"><img src="{static}/images/thumbs/archive/memories/event-photos-2009-wb3-shore-crew-les-pj-dscf1239.jpg" alt="Shore Crew Les &amp; PJ, in charge of spikes and lump hammers" loading="lazy" /></a><figcaption>Shore Crew Les &amp; PJ, in charge of spikes and lump hammers</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/archive/memories/event-photos-2009-wb4-74m-72m-4b-dscf1237.jpg" data-lightbox="p4-memories-229" data-title="74M, 72M &amp; 4B"><img src="{static}/images/thumbs/archive/memories/event-photos-2009-wb4-74m-72m-4b-dscf1237.jpg" alt="74M, 72M &amp; 4B" loading="lazy" /></a><figcaption>74M, 72M &amp; 4B</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/memories/event-photos-2009-wb3-shore-crew-les-pj-dscf1239.jpg" data-lightbox="p4-memories-229" data-title="Shore Crew Les &amp; PJ, in charge of spikes and lump hammers — “Shore Crew” Les &amp; PJ, in charge of spikes and lump hammers…."><img src="{static}/images/thumbs/archive/memories/event-photos-2009-wb3-shore-crew-les-pj-dscf1239.jpg" alt="Shore Crew Les &amp; PJ, in charge of spikes and lump hammers — “Shore Crew” Les &amp; PJ, in charge of spikes and lump hammers…." loading="lazy" /></a><figcaption>Shore Crew Les &amp; PJ, in charge of spikes and lump hammers — “Shore Crew” Les &amp; PJ, in charge of spikes and lump hammers….</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/memories/event-photos-2009-wb4-74m-72m-4b-dscf1237.jpg" data-lightbox="p4-memories-229" data-title="74M, 72M &amp; 4B — 74M, 72M &amp; 4B at temporary moorings, awaiting darkness ....."><img src="{static}/images/thumbs/archive/memories/event-photos-2009-wb4-74m-72m-4b-dscf1237.jpg" alt="74M, 72M &amp; 4B — 74M, 72M &amp; 4B at temporary moorings, awaiting darkness ....." loading="lazy" /></a><figcaption>74M, 72M &amp; 4B — 74M, 72M &amp; 4B at temporary moorings, awaiting darkness .....</figcaption></figure>
 </div>
 
 Thankfully, at that point someone said we were stopping for a few minutes to allow it to get a little darker for our entry into Ballinasloe. “Great” said I, as I now could start waving ropes around again and ignore any more of those awkward questions……
@@ -67,7 +63,7 @@ Suddenly the air erupted to the sound of fireworks and as 68M was one of the fir
 However, all too soon the display was over and although a number of boats decided to stay in Ballinasloe for the night, others opted to make the trip back down the Suck to the Moycarn. You probably don’t need to ask, which group we were in. Yep that’s correct, we were heading back down river….!
 
 <div class="single-photo-wrap">
-<figure class="archive-figure"><a href="{static}/images/archive/memories/event-photos-2009-wb5-fireworks-display-dscf1247.jpg" data-lightbox="p4-memories-229" data-title="Firework display"><img src="{static}/images/archive/memories/event-photos-2009-wb5-fireworks-display-dscf1247.jpg" alt="Firework display" loading="lazy" /></a><figcaption>Firework display</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/memories/event-photos-2009-wb5-fireworks-display-dscf1247.jpg" data-lightbox="p4-memories-229" data-title="Firework display — Fireworks display against foreground of illuminated boats in harbour"><img src="{static}/images/archive/memories/event-photos-2009-wb5-fireworks-display-dscf1247.jpg" alt="Firework display — Fireworks display against foreground of illuminated boats in harbour" loading="lazy" /></a><figcaption>Firework display — Fireworks display against foreground of illuminated boats in harbour</figcaption></figure>
 </div>
 
 Suffice it to say the journey back down was an interesting event with Mick Moore and myself at the bow of 68M with torches spotting navigation markers and relaying their position back to Gerry, who by now had (thankfully) taken control of the helm again. It was somewhere around the second set of marks that I realised how fortunate I was to be spotting on the Stb side and had the much easier job of locating the “red” markers compared to poor Mick who had the almost impossible task of finding the “black” markers. However , notwithstanding the difficulties of finding black markers in the dark, Gerry got us all safely back to the Moycarn without any problems and after 68M was securely tied up, even treated us to a little beverage, to settle the nerves of course……

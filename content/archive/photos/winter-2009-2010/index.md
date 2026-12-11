@@ -7,17 +7,13 @@ URL: archive/photos/winter-2009-2010/index.html
 Template: page
 Summary: Photographs by Giles Byford, Richard Ellis, Cliff Jeffers, Paul Martin, Les Saunders and others Some of our favourite boating locations during the Floods and...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Winter 2009 - 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Winter 2009 - 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2010-01-06</span>
   <span class="pill-slate">34 Photographs</span>
-  <a href="https://web.archive.org/web/20171030102738/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=277&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030102738/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=277&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
@@ -26,7 +22,7 @@ Photographs by Giles Byford, Richard Ellis, Cliff Jeffers, Paul Martin, Les Saun
 
 Some of our favourite boating locations during the Floods and Freezes of Winter 2009 - 2010.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/winter-2009-2010-w-floods-nov-2009-ls-img-0730.jpg" data-lightbox="p4-photos-277" data-title="Flooding on Derg Nov 2009"><img src="{static}/images/thumbs/archive/photos/winter-2009-2010-w-floods-nov-2009-ls-img-0730.jpg" alt="Flooding on Derg Nov 2009" loading="lazy" /></a><figcaption>Flooding on Derg Nov 2009</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/winter-2009-2010-w-naas-line-nov-2009-b-dscf1530.jpg" data-lightbox="p4-photos-277" data-title="Naas Line Nov 2009"><img src="{static}/images/thumbs/archive/photos/winter-2009-2010-w-naas-line-nov-2009-b-dscf1530.jpg" alt="Naas Line Nov 2009" loading="lazy" /></a><figcaption>Naas Line Nov 2009</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/winter-2009-2010-w-72m-on-way-to-naas-dec-2009-pm-dscf3900.jpg" data-lightbox="p4-photos-277" data-title="72M heading to Naas Dec 2009"><img src="{static}/images/thumbs/archive/photos/winter-2009-2010-w-72m-on-way-to-naas-dec-2009-pm-dscf3900.jpg" alt="72M heading to Naas Dec 2009" loading="lazy" /></a><figcaption>72M heading to Naas Dec 2009</figcaption></figure>
@@ -47,7 +43,7 @@ Some of our favourite boating locations during the Floods and Freezes of Winter 
 
 These photos were taken by Richard Ellis in January 2010
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/winter-2009-2010-w-winter-jan-2010-r-ellis.jpg" data-lightbox="p4-photos-277" data-title="Lock 2 on Naas Line of Grand Canal"><img src="{static}/images/thumbs/archive/photos/winter-2009-2010-w-winter-jan-2010-r-ellis.jpg" alt="Lock 2 on Naas Line of Grand Canal" loading="lazy" /></a><figcaption>Lock 2 on Naas Line of Grand Canal</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/winter-2009-2010-w-winter-jan-2010-r-ellis-2.jpg" data-lightbox="p4-photos-277" data-title="68M and 31B with Leinster Mills in background"><img src="{static}/images/thumbs/archive/photos/winter-2009-2010-w-winter-jan-2010-r-ellis-2.jpg" alt="68M and 31B with Leinster Mills in background" loading="lazy" /></a><figcaption>68M and 31B with Leinster Mills in background</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/winter-2009-2010-w-winter-jan-2010-r-ellis-3.jpg" data-lightbox="p4-photos-277" data-title="Snocat at Leinster Mills"><img src="{static}/images/thumbs/archive/photos/winter-2009-2010-w-winter-jan-2010-r-ellis-3.jpg" alt="Snocat at Leinster Mills" loading="lazy" /></a><figcaption>Snocat at Leinster Mills</figcaption></figure>

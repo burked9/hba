@@ -7,17 +7,13 @@ URL: archive/news/hawthorn-the-misfit-mariners-dublin-to-the-erne-2009/index.htm
 Template: page
 Summary: Many of us have had the pleasure of meeting Giles and Jill during this summer on their custom built barge, Hawthorn. You can follow their travels from Dublin to the...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Hawthorn &amp; the Misfit Mariners - Dublin to the Erne - 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Hawthorn &amp; the Misfit Mariners - Dublin to the Erne - 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-09-28</span>
   
-  <a href="https://web.archive.org/web/20171101121212/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=245&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101121212/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=245&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Many of us have had the pleasure of meeting Giles and Jill during this summer on their custom built barge, Hawthorn. You can follow their travels from Dublin to the Erne at [Hawthorn's Adventures](http://www.camberwellcovers.com/content/view/33/29/).

@@ -7,17 +7,13 @@ URL: archive/news/rnli-announce-12-month-lifeboat-trial-on-ree-nov-2011/index.ht
 Template: page
 Summary: Lifeboats News Release RNLI gives go-ahead for lifeboat trial on Lough Ree Date: 04/11/2011 The RNLI is to trial an inshore lifeboat on one of the biggest loughs on...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>RNLI announce 12 month lifeboat trial on Ree - Nov 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>RNLI announce 12 month lifeboat trial on Ree - Nov 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-11-04</span>
-  <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030193333/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=484&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  
+  <a href="https://web.archive.org/web/20171030193333/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=484&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **Lifeboats News Release**
@@ -43,7 +39,6 @@ Initial meetings have already been held by the RNLI locally to gauge interest an
 Ends
 
 Contact: Niamh Stephenson Tel: 087 1254124 E-m:
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
 
 **IWAI News Release**
 
@@ -56,9 +51,7 @@ The decision by the RNLI provides for the first time a dedicated and resourced p
 Ends
 
 Contacts: Gregory Whelan Tel: 087 6982386 E-m:
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
 
 Dave McCabe Tel: 087-2545650 E-m:
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
 
 <figure class="archive-figure"><a href="{static}/images/archive/news/2011-events-1-pr-buttons-and-pics-rnli-atlantic-75.jpg" data-lightbox="p4-news-484" data-title="Atlantic 75 which will be deployed on Lough Ree"><img src="{static}/images/archive/news/2011-events-1-pr-buttons-and-pics-rnli-atlantic-75.jpg" alt="Atlantic 75 which will be deployed on Lough Ree" loading="lazy" /></a><figcaption>Atlantic 75 which will be deployed on Lough Ree</figcaption></figure>

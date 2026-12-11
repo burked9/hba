@@ -1,4 +1,4 @@
-/* HBA Archive Full-Text & 1,896+ Photograph Client-Side Search */
+/* FFHSIG Archive Full-Text & 1,849+ Photograph Client-Side Search */
 (function () {
   var ARTICLES = [];
   var PHOTOS = null;
@@ -16,25 +16,14 @@
   if (!inputEl || !catEl || !countEl || !resultsEl) return;
 
   var VESSEL_CATS = {
-    'Grand Canal Boats': 1,
-    'Bye-Trader Boats': 1,
-    'Royal Canal Floats': 1,
-    'Steam Boats': 1,
-    'Horse Boats': 1,
-    'Wooden Barges and Boats': 1,
-    'Dutch Motor and Sailing Barges': 1,
-    'Other Vessels': 1,
-    'Modern Barges and Boats': 1,
-    'Boatyards, Boatbuilders and Engines': 1,
-    'Boat Photos': 1
+    'Grand Canal Boats': 1, 'Bye-Trader Boats': 1, 'Royal Canal Floats': 1,
+    'Steam Boats': 1, 'Horse Boats': 1, 'Wooden Barges and Boats': 1,
+    'Dutch Motor and Sailing Barges': 1, 'Other Vessels': 1,
+    'Modern Barges and Boats': 1, 'Boatyards, Boatbuilders and Engines': 1, 'Boat Photos': 1
   };
 
   function escapeHtml(s) {
-    return (s || '')
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
+    return (s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
 
   function highlight(text, terms) {
@@ -54,10 +43,7 @@
     var idx = -1;
     for (var i = 0; i < terms.length; i++) {
       var pos = hay.indexOf(terms[i]);
-      if (pos !== -1) {
-        idx = pos;
-        break;
-      }
+      if (pos !== -1) { idx = pos; break; }
     }
     var excerpt = base;
     if (idx !== -1) {
@@ -89,10 +75,7 @@
       var regL = (item.reg || '').toLowerCase();
       for (var j = 0; j < terms.length; j++) {
         var t = terms[j];
-        if ((item.text || '').indexOf(t) === -1) {
-          ok = false;
-          break;
-        }
+        if ((item.text || '').indexOf(t) === -1) { ok = false; break; }
         if (regL === t) score += 50;
         else if (titleL.indexOf(t) !== -1) score += 25;
         else score += 5;
@@ -100,24 +83,15 @@
       if (ok) matches.push({ item: item, score: score });
     }
 
-    matches.sort(function (a, b) {
-      return b.score - a.score;
-    });
-
+    matches.sort(function (a, b) { return b.score - a.score; });
     if (tabArtCount) tabArtCount.textContent = terms.length || cat ? String(matches.length) : String(ARTICLES.length);
-
-    if (!terms.length && !cat) {
-      countEl.textContent = ARTICLES.length + ' records indexed (showing top 30)';
-    } else {
-      countEl.textContent = matches.length + (matches.length === 1 ? ' match' : ' matches');
-    }
+    countEl.textContent = (!terms.length && !cat)
+      ? ARTICLES.length + ' records indexed (showing top 30)'
+      : matches.length + (matches.length === 1 ? ' match' : ' matches');
 
     if (!matches.length) {
       resultsEl.className = 'search-results-list';
-      resultsEl.innerHTML =
-        '<div class="archival-notice">No archived vessels or articles matched <strong>' +
-        escapeHtml(inputEl.value) +
-        '</strong>. Try switching to the <strong>Photographs</strong> tab or using a shorter term.</div>';
+      resultsEl.innerHTML = '<div class="archival-notice">No archived vessels or articles matched <strong>' + escapeHtml(inputEl.value) + '</strong>. Try switching to the <strong>Photographs</strong> tab or using a shorter term.</div>';
       return;
     }
 
@@ -152,7 +126,7 @@
 
   function renderPhotos(terms) {
     if (!PHOTOS) {
-      countEl.textContent = 'Loading 1,896 photographs...';
+      countEl.textContent = 'Loading photographs...';
       ensurePhotosLoaded();
       return;
     }
@@ -161,10 +135,7 @@
       var p = PHOTOS[i];
       var ok = true;
       for (var j = 0; j < terms.length; j++) {
-        if ((p.search || '').indexOf(terms[j]) === -1) {
-          ok = false;
-          break;
-        }
+        if (p._q.indexOf(terms[j]) === -1) { ok = false; break; }
       }
       if (ok) matches.push(p);
     }
@@ -176,10 +147,7 @@
 
     if (!matches.length) {
       resultsEl.className = 'search-results-list';
-      resultsEl.innerHTML =
-        '<div class="archival-notice">No captioned photographs matched <strong>' +
-        escapeHtml(inputEl.value) +
-        '</strong>. Try a harbour name (e.g. <code>Belleek</code>, <code>Sallins</code>, <code>Killaloe</code>) or hull number (e.g. <code>76M</code>, <code>72M</code>, <code>4B</code>).</div>';
+      resultsEl.innerHTML = '<div class="archival-notice">No captioned photographs matched <strong>' + escapeHtml(inputEl.value) + '</strong>. Try a harbour name (e.g. <code>Belleek</code>, <code>Sallins</code>, <code>Killaloe</code>) or hull number (e.g. <code>76M</code>, <code>72M</code>, <code>4B</code>).</div>';
       return;
     }
 
@@ -187,19 +155,16 @@
     var figs = [];
     for (var k = 0; k < Math.min(matches.length, cap); k++) {
       var ph = matches[k];
-      var fullHref = '..' + ph.full;
-      var thumbHref = '..' + ph.thumb;
-      var srcHref = '..' + ph.source_url;
-      var titleAttr = escapeHtml((ph.caption || '') + ' — ' + (ph.source_title || ''));
+      var titleAttr = escapeHtml((ph.c || '') + ' — ' + (ph.st || ''));
       figs.push(
         '<figure class="archive-figure">' +
-          '<a href="' + escapeHtml(fullHref) + '" data-lightbox="search-photos" data-title="' + titleAttr + '">' +
-            '<img src="' + escapeHtml(thumbHref) + '" alt="' + escapeHtml(ph.caption) + '" loading="lazy" />' +
+          '<a href="..' + escapeHtml(ph.f) + '" data-lightbox="search-photos" data-title="' + titleAttr + '">' +
+            '<img src="..' + escapeHtml(ph.t) + '" alt="' + escapeHtml(ph.c) + '" loading="lazy" />' +
           '</a>' +
           '<figcaption>' +
-            '<div>' + highlight(ph.caption, terms) + '</div>' +
+            '<div>' + highlight(ph.c, terms) + '</div>' +
             '<div style="margin-top:4px;font-size:0.76rem;">' +
-              '<a href="' + escapeHtml(srcHref) + '">' + escapeHtml(ph.source_title) + ' &rarr;</a>' +
+              '<a href="..' + escapeHtml(ph.su) + '">' + escapeHtml(ph.st) + ' &rarr;</a>' +
             '</div>' +
           '</figcaption>' +
         '</figure>'
@@ -213,11 +178,13 @@
     if (PHOTOS || PHOTOS_LOADING) return;
     PHOTOS_LOADING = true;
     fetch('../data/photos_index.json')
-      .then(function (r) {
-        if (!r.ok) throw new Error('HTTP ' + r.status);
-        return r.json();
-      })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (data) {
+        // Compute searchable string client-side from compact schema (saves ~45% bandwidth!)
+        for (var i = 0; i < data.length; i++) {
+          var p = data[i];
+          p._q = [p.c, p.st, p.s, (p.v || []).join(' '), (p.p || []).join(' '), p.y].join(' ').toLowerCase();
+        }
         PHOTOS = data;
         PHOTOS_LOADING = false;
         if (tabPhotoCount) tabPhotoCount.textContent = String(PHOTOS.length);
@@ -259,7 +226,7 @@
           for (var i = 0; i < PHOTOS.length; i++) {
             var ok = true;
             for (var j = 0; j < terms.length; j++) {
-              if ((PHOTOS[i].search || '').indexOf(terms[j]) === -1) { ok = false; break; }
+              if (PHOTOS[i]._q.indexOf(terms[j]) === -1) { ok = false; break; }
             }
             if (ok) pc++;
           }
@@ -281,10 +248,7 @@
   catEl.addEventListener('change', render);
 
   fetch('../data/search_index.json')
-    .then(function (r) {
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      return r.json();
-    })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       ARTICLES = data;
       var params = new URLSearchParams(window.location.search);
@@ -292,12 +256,10 @@
       var initTab = params.get('tab');
       if (initQ) inputEl.value = initQ;
       setTab(initTab === 'photos' ? 'photos' : 'articles');
-      // Quietly warm photo counts in background
       ensurePhotosLoaded();
     })
     .catch(function () {
       countEl.textContent = 'Index unavailable';
-      resultsEl.innerHTML =
-        '<div class="archival-notice">Could not load the search index. Please browse the <a href="../archive/vessels/index.html">Vessels Register</a> directly.</div>';
+      resultsEl.innerHTML = '<div class="archival-notice">Could not load the search index. Please browse the <a href="../archive/vessels/index.html">Vessels Register</a> directly.</div>';
     });
 })();

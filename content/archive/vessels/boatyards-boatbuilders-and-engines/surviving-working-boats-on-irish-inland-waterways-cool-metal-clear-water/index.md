@@ -5,7 +5,7 @@ Slug: archive/vessels/boatyards-boatbuilders-and-engines/surviving-working-boats
 Save_as: archive/vessels/boatyards-boatbuilders-and-engines/surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water/index.html
 URL: archive/vessels/boatyards-boatbuilders-and-engines/surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water/index.html
 Template: vessel_detail
-Summary: Cover Cool Metal - Clear water "As for as it is possible to befriend a piece of steel, I look on the 59M as an old friend who has repaid my efforts a hundred times...
+Summary: The history of the building of the canals and our inland navigations has been covered by a number of authors, most notably by Ruth Delany. Gerard D'Arcy's "Portrait...
 Vessel_Category: Boatyards, Boatbuilders and Engines
 Vessel_Category_Slug: boatyards-boatbuilders-and-engines
 Reg_Number: Surviving Working Boats on Irish Inland Waterways
@@ -34,6 +34,8 @@ Prev_URL: /archive/vessels/boatyards-boatbuilders-and-engines/report-to-gcc-dire
 Next_Title: 
 Next_URL: 
 
+The history of the building of the canals and our inland navigations has been covered by a number of authors, most notably by Ruth Delany. Gerard D'Arcy's "Portrait of the Grand Canal" gave us a great insight into the operational side of the Grand prior to its closure in 1960. More recently Joe O'Reilly and Caitriona Killaly's 'Through the Locks" gave us an excellent first hand account of boatmen's memories of their time working on the canal.  The book, Cool Metal - Clear Water, has been compiled as a reference guide to the surviving trading boats that were used on Ireland's inland waterway system of rivers, lakes and canals. It documents the history of each known boat with technical and anecdotal information supported by photos from the past trading days to date.  This and other books of interest are reviewed in the Publications & References section of this site. |
+
 <div class="single-photo-wrap">
 <figure class="archive-figure"><a href="{static}/images/vessels/coolmetalclearwaterb-1.gif" data-lightbox="vessel-surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water" data-title="Cover Cool Metal - Clear water"><img src="{static}/images/vessels/coolmetalclearwaterb-1.gif" alt="Cover Cool Metal - Clear water" loading="lazy" /></a><figcaption>Cover Cool Metal - Clear water</figcaption></figure>
 </div>
@@ -53,6 +55,6 @@ We trust that the book and this website will go some way to providing an appreci
 As boat owners we are all proud of our boats and their history. Some owners are more passionate than others which is best summarised by the following statement - "As for as it is possible to befriend a piece of steel, I look on the 59M as an old friend who has repaid my efforts a hundred times over"
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/hba-events-w-boatmans-r-banagher-jul-06-rl.jpg" data-lightbox="vessel-surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water" data-title="Boatmen&#x27;s Reunion Banagher 2006"><img src="{static}/images/vessels/hba-events-w-boatmans-r-banagher-jul-06-rl.jpg" alt="Boatmen&#x27;s Reunion Banagher 2006" loading="lazy" /></a><figcaption>Boatmen&#x27;s Reunion Banagher 2006</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/hba-events-w-carrick-02-ls-3.jpg" data-lightbox="vessel-surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water" data-title="Carrick 2002"><img src="{static}/images/vessels/hba-events-w-carrick-02-ls-3.jpg" alt="Carrick 2002" loading="lazy" /></a><figcaption>Carrick 2002</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/hba-events-w-boatmans-r-banagher-jul-06-rl.jpg" data-lightbox="vessel-surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water" data-title="Boatmen&#x27;s Reunion Banagher 2006"><img src="{static}/images/thumbs/hba-events-w-boatmans-r-banagher-jul-06-rl.jpg" alt="Boatmen&#x27;s Reunion Banagher 2006" loading="lazy" /></a><figcaption>Boatmen&#x27;s Reunion Banagher 2006</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/hba-events-w-carrick-02-ls-3.jpg" data-lightbox="vessel-surviving-working-boats-on-irish-inland-waterways-cool-metal-clear-water" data-title="Carrick 2002"><img src="{static}/images/thumbs/hba-events-w-carrick-02-ls-3.jpg" alt="Carrick 2002" loading="lazy" /></a><figcaption>Carrick 2002</figcaption></figure>
 </div>

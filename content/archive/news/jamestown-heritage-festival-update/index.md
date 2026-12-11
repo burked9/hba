@@ -7,17 +7,13 @@ URL: archive/news/jamestown-heritage-festival-update/index.html
 Template: page
 Summary: Little did we know 6 years ago in 2006 that the 4 biggest events to be held in Ireland in 2012 would be water themed. Cork will commemorate the centenary of the...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Jamestown Heritage Festival update</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Jamestown Heritage Festival update</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-03-12</span>
   <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20171030192610/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=504&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192610/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=504&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Little did we know 6 years ago in 2006 that the 4 biggest events to be held in Ireland in 2012 would be water themed. Cork will commemorate the centenary of the Titanic, the Volvo Ocean Race returns to Galway, Dublin hosts the Tall Ships and in Leitrim the Jamestown Heritage Festival will take place with the largest gathering of Heritage barges and boats ever seen on the Irish Waterways.

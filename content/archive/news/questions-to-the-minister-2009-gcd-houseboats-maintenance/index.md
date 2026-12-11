@@ -7,17 +7,13 @@ URL: archive/news/questions-to-the-minister-2009-gcd-houseboats-maintenance/inde
 Template: page
 Summary: Over the past six months a number of written questions have been submitted in the Dail about our waterways. These may be of interest to those currently on the Grand...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Questions to the Minister 2009  GCD, Houseboats, Maintenance</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Questions to the Minister 2009  GCD, Houseboats, Maintenance</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-11-06</span>
   
-  <a href="https://web.archive.org/web/20171030195220/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=256&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030195220/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=256&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Over the past six months a number of written questions have been submitted in the Dail about our waterways. These may be of interest to those currently on the Grand Canal heading east.

@@ -7,17 +7,13 @@ URL: archive/news/grand-canal-dublin-kildare-dredging-news-2009/index.html
 Template: page
 Summary: Circular Line of Grand Canal, Dublin - 6km with 7 Locks We understand work will commence in November on recreating (dredging) the navigation on the 6 kilometres of...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Grand Canal Dublin &amp; Kildare - Dredging News - 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Grand Canal Dublin &amp; Kildare - Dredging News - 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-08-31</span>
   
-  <a href="https://web.archive.org/web/20100301143608/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=235&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20100301143608/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=235&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Circular Line of Grand Canal, Dublin - 6km with 7 Locks

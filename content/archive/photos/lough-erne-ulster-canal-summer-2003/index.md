@@ -7,17 +7,13 @@ URL: archive/photos/lough-erne-ulster-canal-summer-2003/index.html
 Template: page
 Summary: The first trip to the Erne and the Ulster Canal by the HBA was by all accounts, truly memorable. Helen Elliott and her helpers were praised by everyone for doing an...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Lough Erne &amp; Ulster Canal - Summer 2003</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Lough Erne &amp; Ulster Canal - Summer 2003</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2009-02-12</span>
   <span class="pill-slate">26 Photographs</span>
-  <a href="https://web.archive.org/web/20171031170954/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=192&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171031170954/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=192&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
@@ -26,7 +22,7 @@ The first trip to the Erne and the Ulster Canal by the HBA was by all accounts, 
 
 Here are some great photographs of the 'Heavy Metal Brigade' taken by © Brian Goggin.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-ulster-canal-erne-trip-2003-w1-4e-snark-ulster-erne-2003-bg-109134287-raum2cku.jpg" data-lightbox="p4-photos-192" data-title="4E &amp; 42B Snark"><img src="{static}/images/thumbs/archive/photos/event-photos-ulster-canal-erne-trip-2003-w1-4e-snark-ulster-erne-2003-bg-109134287-raum2cku.jpg" alt="4E &amp; 42B Snark" loading="lazy" /></a><figcaption>4E &amp; 42B Snark</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-ulster-canal-erne-trip-2003-w2-4e-nears-quivvy-ulster-erne-2003-bg-109134289-7kv6lxmm.jpg" data-lightbox="p4-photos-192" data-title="4E nears Quivvy"><img src="{static}/images/thumbs/archive/photos/event-photos-ulster-canal-erne-trip-2003-w2-4e-nears-quivvy-ulster-erne-2003-bg-109134289-7kv6lxmm.jpg" alt="4E nears Quivvy" loading="lazy" /></a><figcaption>4E nears Quivvy</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-ulster-canal-erne-trip-2003-w3-34b-nears-quivvy-ulster-erne-2003-bg-109134291-58klo59m.jpg" data-lightbox="p4-photos-192" data-title="34B"><img src="{static}/images/thumbs/archive/photos/event-photos-ulster-canal-erne-trip-2003-w3-34b-nears-quivvy-ulster-erne-2003-bg-109134291-58klo59m.jpg" alt="34B" loading="lazy" /></a><figcaption>34B</figcaption></figure>

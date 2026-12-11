@@ -7,17 +7,13 @@ URL: archive/news/june-2011-updates/index.html
 Template: page
 Summary: The Rambler And The Royal B The Rambler And The Connons On The Royal June 2011 \ \ \ \ STOP PRESS \ \ \ \ On June 29th at 18:40 or thereabouts, The Rambler entered...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>June 2011 Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>June 2011 Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-06-01</span>
-  <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20171030193726/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=435&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <span class="pill-slate">2 Photographs</span>
+  <a href="https://web.archive.org/web/20171030193726/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=435&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <figure class="archive-figure"><a href="{static}/images/archive/news/event-photos-2011-the-rambler-and-the-royal-b-the-rambler-and-the-connons-on-the-royal-june-2011.jpg" data-lightbox="p4-news-435" data-title="The Rambler And The Royal B The Rambler And The Connons On The Royal June 2011"><img src="{static}/images/archive/news/event-photos-2011-the-rambler-and-the-royal-b-the-rambler-and-the-connons-on-the-royal-june-2011.jpg" alt="The Rambler And The Royal B The Rambler And The Connons On The Royal June 2011" loading="lazy" /></a><figcaption>The Rambler And The Royal B The Rambler And The Connons On The Royal June 2011</figcaption></figure>

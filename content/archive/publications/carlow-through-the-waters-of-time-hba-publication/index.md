@@ -7,17 +7,13 @@ URL: archive/publications/carlow-through-the-waters-of-time-hba-publication/inde
 Template: page
 Summary: Cover of Carlow through the Waters of Time - Floating Heritage on the Barrow Floating Heritage on the Barrow We published this book to celebrate the visit of the...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>Carlow through the Waters of Time - HBA Publication</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>Carlow through the Waters of Time - HBA Publication</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2008-06-14</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030145557/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=49&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030145557/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=49&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <figure class="archive-figure"><a href="{static}/images/archive/publications/untitled-5.jpg" data-lightbox="p4-publications-49" data-title="Cover of Carlow through the Waters of Time - Floating Heritage on the Barrow"><img src="{static}/images/archive/publications/untitled-5.jpg" alt="Cover of Carlow through the Waters of Time - Floating Heritage on the Barrow" loading="lazy" /></a><figcaption>Cover of Carlow through the Waters of Time - Floating Heritage on the Barrow</figcaption></figure>
@@ -32,7 +28,6 @@ A great number of people and organisations have been involved in the production 
 Chairman—Heritage Boat Association**
 
 Available from the HBA
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
 
 Available on-line by clicking on the URL below (Note: the document is over 6MB)
 

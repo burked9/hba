@@ -7,17 +7,13 @@ URL: archive/publications/glossary-of-barges-as-used-in-ireland-2008/index.html
 Template: page
 Summary: Barges, Canal Boats, Horse Boats, Hack Boats, Bye Trader, M Boats, B Boats, G Boats, E Boats, Guinness Barges, Guinness Boats, Sailing Barges, it's all very...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>Glossary of Barges as used in Ireland - 2008</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>Glossary of Barges as used in Ireland - 2008</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2008-10-21</span>
   <span class="pill-slate">8 Photographs</span>
-  <a href="https://web.archive.org/web/20171030145443/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=130&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030145443/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=130&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Barges, Canal Boats, Horse Boats, Hack Boats, Bye Trader, M Boats, B Boats, G Boats, E Boats, Guinness Barges, Guinness Boats, Sailing Barges, it's all very confusing. In the context of the Irish Waterways the following is a brief description of each of these work boats in simple layman’s terms.

@@ -5,23 +5,18 @@ Slug: archive/news/press-release-clodiagh-expedition-leads-to-new-industrial-her
 Save_as: archive/news/press-release-clodiagh-expedition-leads-to-new-industrial-heritage-find-sep/index.html
 URL: archive/news/press-release-clodiagh-expedition-leads-to-new-industrial-heritage-find-sep/index.html
 Template: page
-Summary: PRESS RELEASE September 12th 2011 HERITAGE BOAT ASSOCIATION (HBA) START… CLODIAGH EXPEDITION LEADS TO NEW INDUSTRIAL HERITAGE FIND In a recent reconnoitre carried...
+Summary: Press Release September 12th 2011 HERITAGE BOAT ASSOCIATION (HBA) START… CLODIAGH EXPEDITION LEADS TO NEW INDUSTRIAL HERITAGE FIND In a recent reconnoitre carried...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release  Clodiagh expedition leads to new industrial heritage find - Sep 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release  Clodiagh expedition leads to new industrial heritage find - Sep 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-09-13</span>
   
-  <a href="https://web.archive.org/web/20171030193426/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=469&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030193426/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=469&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
-**PRESS RELEASE**
-
+#### Press Release
 September 12th 2011
 
 HERITAGE BOAT ASSOCIATION (HBA)
@@ -46,27 +41,7 @@ The Heritage Boat Association’s aspiration is to protect, promote and celebrat
 
 ENDS
 
-Contact Paul Martin, Chair HBA on 087 2523908 or [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy78399 = 'pro' + '@';
- addy78399 = addy78399 + 'heritageboatassociation' + '.' + 'ie';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy78399 + '\'>' );
- document.write( addy78399 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
+Contact Paul Martin, Chair HBA on 087 2523908 or
 
 For HBA details and histories of Barges 68M and 72M see [www.heritageboatassociation.ie](http://www.heritageboatassociation.ie/).
 

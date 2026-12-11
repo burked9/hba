@@ -50,9 +50,9 @@ Her first skipper was Ned Pender. Tom Connolly, Shannon Harbour, who was a greas
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (2)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>59M</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>59M</strong>:</p>
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w-59m-107b-dscf1325.jpg" data-lightbox="crossref-59m-countess-corinne" data-title="Events Tullamore Ballycommon Kilbeggan 2009 W 59M 107B Dscf1325 — from Tullamore - Float to the Fleadh - Aug 2009"><img src="{static}/images/thumbs/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w-59m-107b-dscf1325.jpg" alt="Events Tullamore Ballycommon Kilbeggan 2009 W 59M 107B Dscf1325" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/tullamore-float-to-the-fleadh-aug-2009/index.md">Tullamore - Float to the Fleadh - Aug 2009</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w-59m-107b-dscf1325.jpg" data-lightbox="crossref-59m-countess-corinne" data-title="Events Tullamore Ballycommon Kilbeggan 2009 W 59M 107B Dscf1325 — Tullamore - Float to the Fleadh - Aug 2009"><img src="{static}/images/thumbs/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w-59m-107b-dscf1325.jpg" alt="Events Tullamore Ballycommon Kilbeggan 2009 W 59M 107B Dscf1325" loading="lazy" /></a><figcaption><a href="{filename}/archive/photos/tullamore-float-to-the-fleadh-aug-2009/index.md">Tullamore - Float to the Fleadh - Aug 2009</a></figcaption></figure>
 </div>
 <ul class="crossref-list">
 <li><span class="cat-tag">Event Photo Galleries</span> <a href="{filename}/archive/photos/tullamore-float-to-the-fleadh-aug-2009/index.md"><strong>Tullamore - Float to the Fleadh - Aug 2009</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-08-22)</span></li>

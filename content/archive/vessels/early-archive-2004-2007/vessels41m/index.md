@@ -4,26 +4,20 @@ Slug: archive/vessels/early-archive-2004-2007/vessels41m
 Save_as: archive/vessels/early-archive-2004-2007/vessels41m/index.html
 URL: archive/vessels/early-archive-2004-2007/vessels41m/index.html
 Template: page
-Summary: History Of Canal Boat 41M 41Mdigbybridgegc1954 41Mupshnaug2002 41M with a load of Manure on the Grand Canal Circ 1954. Digby Bridge (16th Lock ) in the...
+Summary: History Of Canal Boat 41M 41mdigbybridgegc1954 41mupshnaug2002 41M with a load of Manure on the Grand Canal Circ 1954. Digby Bridge (16th Lock ) in the...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels41M.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels41M.htm</code>).</div>
 
 **History Of Canal Boat 41M**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/41mdigbybridgegc1954.gif" data-lightbox="early-vessels41m" data-title="41Mdigbybridgegc1954"><img src="{static}/images/vessels/41mdigbybridgegc1954.gif" alt="41Mdigbybridgegc1954" loading="lazy" /></a><figcaption>41Mdigbybridgegc1954</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/41mdigbybridgegc1954.gif" data-lightbox="early-vessels41m" data-title="41mdigbybridgegc1954"><img src="{static}/images/vessels/41mdigbybridgegc1954.gif" alt="41mdigbybridgegc1954" loading="lazy" /></a><figcaption>41mdigbybridgegc1954</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/41mupshnaug2002.gif" data-lightbox="early-vessels41m" data-title="41Mupshnaug2002"><img src="{static}/images/vessels/41mupshnaug2002.gif" alt="41Mupshnaug2002" loading="lazy" /></a><figcaption>41Mupshnaug2002</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/41mupshnaug2002.gif" data-lightbox="early-vessels41m" data-title="41mupshnaug2002"><img src="{static}/images/vessels/41mupshnaug2002.gif" alt="41mupshnaug2002" loading="lazy" /></a><figcaption>41mupshnaug2002</figcaption></figure>
 
 **41M with a load of Manure on the Grand Canal Circ 1954. Digby
-Bridge (16th Lock )
+Bridge (16th Lock )  
  in the background.**
 
 **41M on the Shannon, 2002.**
@@ -38,8 +32,8 @@ canal and weighed and calibrated in Killaloe. When weighed the
 following stores were aboard, 40 planks, 6 covers, 2 poles, 1 boat
 hook, 3 rope fenders, 1 cork fender, 2 stop ropes, 2 hand ropes, 3
 lash lines, 2 trippers, 1 empty cask, 1 anchor and 120 gallons of
-fuel oil for the Bollinder engine.
-
+fuel oil for the Bollinder engine.  
+  
 Working History
 
 She then went into service with the
@@ -107,8 +101,8 @@ distinction of being the centre barge in the raft of 16 heading into
 Enniskillen, from which the raft was directed and filmed for UTV
 (Ulster Television). The 41M now cruises the Shannon in comfort and
 style with great reliability, and is set to continue to do so for
-many more years.
-
+many more years.   
+  
 What’s Living Heritage?
 
 "Taking something that is finished its useful

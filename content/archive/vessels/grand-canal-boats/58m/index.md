@@ -5,7 +5,7 @@ Slug: archive/vessels/grand-canal-boats/58m
 Save_as: archive/vessels/grand-canal-boats/58m/index.html
 URL: archive/vessels/grand-canal-boats/58m/index.html
 Template: vessel_detail
-Summary: 58M was built in 1929 at Ringsend Dockyard, Dublin, for the Grand Canal Company(GCC) and, like a lot of the McMillan boats, was used for the most part on the Barrow...
+Summary: 58M 58M was built in 1929 at Ringsend Dockyard, Dublin, for the Grand Canal Company(GCC) and, like a lot of the McMillan boats, was used for the most part on the...
 Vessel_Category: Grand Canal Boats
 Vessel_Category_Slug: grand-canal-boats
 Reg_Number: 58M
@@ -22,7 +22,7 @@ Former_Names:
 Home_Base: 
 Hero_Image: /images/vessels/then-b-w-photos-taken-in-the-1900s-w-58m.jpg
 Hero_Thumb: /images/thumbs/then-b-w-photos-taken-in-the-1900s-w-58m.jpg
-Hero_Caption: 58M - GCC Canal Boat - Dublin 1929
+Hero_Caption: 58M
 Article_ID: 78
 Original_URL: http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=78&Itemid=64
 Wayback_URL: https://web.archive.org/web/20171031001400/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=78&Itemid=64
@@ -35,7 +35,7 @@ Next_Title: 59M - Countess Corinne - GCC Canal Boat - Dublin 1929
 Next_URL: /archive/vessels/grand-canal-boats/59m-countess-corinne/index.html
 
 <div class="single-photo-wrap">
-<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-58m.jpg" data-lightbox="vessel-58m" data-title=""><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-58m.jpg" alt="" loading="lazy" /></a></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-58m.jpg" data-lightbox="vessel-58m" data-title="58M"><img src="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-58m.jpg" alt="58M" loading="lazy" /></a><figcaption>58M</figcaption></figure>
 </div>
 
 58M was built in 1929 at Ringsend Dockyard, Dublin, for the Grand Canal Company(GCC) and, like a lot of the McMillan boats, was used for the most part on the Barrow Navigation. She would have carried cargo from Dublin to Waterford with occasional ventures to the Shannon. As with all cargo boats she was calibrated for payload in Killaloe, on the 17th July 1929. This exercise involved the recording of boat draft at 2 ton intervals until she reached 4"6'. This information could be used to identify the payload carried by each barge at various locks and calculate tolls, etc.

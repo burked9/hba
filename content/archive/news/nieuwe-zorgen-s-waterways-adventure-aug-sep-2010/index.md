@@ -7,17 +7,13 @@ URL: archive/news/nieuwe-zorgen-s-waterways-adventure-aug-sep-2010/index.html
 Template: page
 Summary: On Saturday Aug 21st the Rehab Waterways Adventure was officially launched in Sallins. Eric Kemp and his crew on Nieuwe Zorgen will travel from Kildare to...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Nieuwe Zorgen&#x27;s waterways adventure - Aug - Sep 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Nieuwe Zorgen&#x27;s waterways adventure - Aug - Sep 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-08-22</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171101043535/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=328&Itemid=35%20" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101043535/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=328&Itemid=35%20" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 On Saturday Aug 21st the [Rehab Waterways Adventure](http://www.rehab.ie/foundation/waterwaysadventure.aspx) was officially launched in Sallins. Eric Kemp and his crew on Nieuwe Zorgen will travel from Kildare to Carrick-on-Shannon in Leitrim, stopping at various places along the way. The trip, supported by Bord na Mona, is to raise awareness and funds for Rehab. See [Kildare Post](http://kildarepost.com/2010/08/16/waterways-adventure-to-set-sail/) and some of the boat’s history at [HBA Nieuwe Zorgen]({filename}/archive/vessels/dutch-barges/nieuwe-zorgen-skutsje-tjalk-netherlands-1904/index.md).

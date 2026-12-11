@@ -5,7 +5,7 @@ Slug: archive/vessels/other-vessels/lough-neagh-sand-barges-various
 Save_as: archive/vessels/other-vessels/lough-neagh-sand-barges-various/index.html
 URL: archive/vessels/other-vessels/lough-neagh-sand-barges-various/index.html
 Template: vessel_detail
-Crossref_Count: 2
+Crossref_Count: 3
 Summary: The largest commercial enterprise working on Lough Neagh, which is also the most significant commercial inland waterway activity on the island, is the sand...
 Vessel_Category: Other Vessels
 Vessel_Category_Slug: other-vessels
@@ -54,10 +54,11 @@ Scotts of Toomebridge have the largest purpose-built fleet; six identical barges
 
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
-### Also Appears Elsewhere in the Archive (2)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Lough Neagh</strong>:</p>
+### Also Appears Elsewhere in the Archive (3)
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>Lough Neagh</strong>:</p>
 <ul class="crossref-list">
 <li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/may-2010-updates/index.md"><strong>May 2010 Updates</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2010-05-03)</span></li>
 <li><span class="cat-tag">Publications &amp; References</span> <a href="{filename}/archive/publications/fine-lines-clear-water-hba-publication/index.md"><strong>Fine Lines - Clear Water - HBA Publication</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2009-12-02)</span></li>
+<li><span class="cat-tag">Publications &amp; References</span> <a href="{filename}/archive/publications/cool-metal-clear-water-hba-publication/index.md"><strong>Cool Metal - Clear Water - HBA Publication</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2008-04-27)</span></li>
 </ul>
 <!-- CROSSREF_END -->

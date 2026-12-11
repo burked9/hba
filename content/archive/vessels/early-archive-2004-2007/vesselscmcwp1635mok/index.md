@@ -6,15 +6,9 @@ URL: archive/vessels/early-archive-2004-2007/vesselscmcwp1635mok/index.html
 Template: page
 Summary: The HBA membership includes a range of heritage boats of Irish and other nationalities. The craft age spans includes vessels over 100 years old to more recent...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp1635Mok.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp1635Mok.htm</code>).</div>
 
 The HBA
 membership includes a range of heritage boats of Irish and other
@@ -30,7 +24,7 @@ Member Services
 
 >>Links
 
-**Heritage Horse Boat**
+**Heritage Horse Boat** 
 **35M**
 
 *35M*was commissioned in March 1927
@@ -100,39 +94,50 @@ Simon "Hairy" Noonan (Robertstown/Killaloe) was Driver/Engineman.
 Technical
 Details
 
-Reg.No.
-Name
-Built By
-
-Year
-Length
-Beam
-Draft
-
-Payload
-
-Weighed
-
-Engine Propeller
-
-Steering
-
+Reg.No.  
+Name  
+Built By  
+  
+Year   
+Length   
+Beam  
+Draft  
+  
+  
+Payload  
+  
+Weighed  
+  
+Engine Propeller  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+Steering  
+  
+  
+  
 Home base
 
-35M
-
-McMillans for Grand Canal Company
-1926
-61 ’ 6 "
-13 ’3"
+35M  
+  
+McMillans for Grand Canal Company  
+1926  
+61 ’ 6 "  
+13 ’3"  
 1ft 6ins unladen, 4ft 6ins full load, 3ft 3ins
-currently
-61 tons full laden, 50 tons currently
-Killaloe, Co Clare, 15 March 1927
-Originally fitted with a Bolinder
+currently  
+61 tons full laden, 50 tons currently  
+Killaloe, Co Clare, 15 March 1927  
+Originally fitted with a Bolinder  
 Current engine purchased from a fisheries boat in Killybegs and
-rebuilt in 1993 - Ford 120hp K Series 6 cylinder diesel.
-Original tiller replaced by hydraulic pump and ram system
+rebuilt in 1993 - Ford 120hp K Series 6 cylinder diesel.  
+Original tiller replaced by hydraulic pump and ram system  
 Cloondavaun Bay, Lough Derg
 
 **©2007

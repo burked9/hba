@@ -49,8 +49,8 @@ Christy"Nigger" Cross was Skipper on her at one stage with Jack "Flinter" Bagnel
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (1)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>63M</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>63M</strong>:</p>
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-62m-esb-being-raised-by-63m-1986-cnv00002.jpg" data-lightbox="crossref-63m" data-title="62M being raised by 63M in 1986 — from 62M - GCC Canal Boat - Dublin 1929"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-62m-esb-being-raised-by-63m-1986-cnv00002.jpg" alt="62M being raised by 63M in 1986" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/grand-canal-boats/62m/index.md">62M - GCC Canal Boat - Dublin 1929</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-62m-esb-being-raised-by-63m-1986-cnv00002.jpg" data-lightbox="crossref-63m" data-title="62M being raised by 63M in 1986 — 62M - GCC Canal Boat - Dublin 1929"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-62m-esb-being-raised-by-63m-1986-cnv00002.jpg" alt="62M being raised by 63M in 1986" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/grand-canal-boats/62m/index.md">62M - GCC Canal Boat - Dublin 1929</a></figcaption></figure>
 </div>
 <!-- CROSSREF_END -->

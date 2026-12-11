@@ -7,17 +7,13 @@ URL: archive/news/proposed-calendar-of-events-for-2015/index.html
 Template: page
 Summary: HBA Calendar of Events for 2015. At our committee meeting on the 7th of January, the following schedule of events has been proposed. It is our intention to try to...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Proposed Calendar of Events for 2015.</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Proposed Calendar of Events for 2015.</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2015-01-22</span>
   
-  <a href="https://web.archive.org/web/20171029085012/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=623&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029085012/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=623&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **HBA Calendar of Events for 2015.**
@@ -31,27 +27,7 @@ Each event has a member of the HBA as the contact person, and their details are 
  10am-5.30pm  
  Donal Boland  
  087-2653468  
- [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy70701 = 'donaboland' + '@';
- addy70701 = addy70701 + 'eircom' + '.' + 'net';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy70701 + '\'>' );
- document.write( addy70701 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)  
+   
  Booking not required.  
  Talks by members of HBA and INIHS on the Irish Canals.  
    
@@ -61,27 +37,7 @@ Each event has a member of the HBA as the contact person, and their details are 
 10th May to 1st June   
  Ger Bayly  
  083-3617545  
- [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy90358 = 'baylyg' + '@';
- addy90358 = addy90358 + 'gmail' + '.' + 'com';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy90358 + '\'>' );
- document.write( addy90358 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)  
+   
  Please contact Ger if you are intending to come.  
    
  **Shannon Harbour Rally** 19th â“ 21st June.
@@ -98,28 +54,7 @@ Please let Damien know if you intend to come.
 
 Donal Boland
 
-087-2653468  
- [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy70701 = 'donaboland' + '@';
- addy70701 = addy70701 + 'eircom' + '.' + 'net';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy70701 + '\'>' );
- document.write( addy70701 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
+087-2653468
 
 Please let Donal know if you intend to come.
 
@@ -141,28 +76,6 @@ Cliff Jeffers
 
 087-2390849
 
-[This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy56410 = 'cliff4b' + '@';
- addy56410 = addy56410 + 'gmail' + '.' + 'com';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy56410 + '\'>' );
- document.write( addy56410 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
-
 Please let Cliff know if you intend to come.
 
 **Portumna Community Event**
@@ -173,27 +86,6 @@ Still in planning stage.
 
 Donal Boland
 
-087-2653468  
- [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy70701 = 'donaboland' + '@';
- addy70701 = addy70701 + 'eircom' + '.' + 'net';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy70701 + '\'>' );
- document.write( addy70701 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
+087-2653468
 
 More info at a later date.

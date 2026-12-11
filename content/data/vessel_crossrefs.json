@@ -13,7 +13,7 @@
   },
   "35M": {
     "articles": 12,
-    "external_photos": 21
+    "external_photos": 20
   },
   "36M": {
     "articles": 1,
@@ -24,11 +24,11 @@
     "external_photos": 3
   },
   "40M": {
-    "articles": 2,
+    "articles": 3,
     "external_photos": 3
   },
   "41M": {
-    "articles": 6,
+    "articles": 7,
     "external_photos": 13
   },
   "42M": {
@@ -37,7 +37,11 @@
   },
   "45M": {
     "articles": 14,
-    "external_photos": 20
+    "external_photos": 21
+  },
+  "47M": {
+    "articles": 1,
+    "external_photos": 0
   },
   "49M": {
     "articles": 2,
@@ -49,11 +53,11 @@
   },
   "51M": {
     "articles": 9,
-    "external_photos": 7
+    "external_photos": 6
   },
   "52M": {
     "articles": 2,
-    "external_photos": 5
+    "external_photos": 4
   },
   "54M": {
     "articles": 1,
@@ -64,7 +68,7 @@
     "external_photos": 0
   },
   "57M": {
-    "articles": 1,
+    "articles": 2,
     "external_photos": 0
   },
   "59M": {
@@ -84,8 +88,8 @@
     "external_photos": 1
   },
   "68M": {
-    "articles": 45,
-    "external_photos": 82
+    "articles": 46,
+    "external_photos": 84
   },
   "69M": {
     "articles": 2,
@@ -100,11 +104,11 @@
     "external_photos": 1
   },
   "72M": {
-    "articles": 28,
-    "external_photos": 48
+    "articles": 29,
+    "external_photos": 49
   },
   "74M": {
-    "articles": 16,
+    "articles": 15,
     "external_photos": 25
   },
   "75M": {
@@ -112,7 +116,7 @@
     "external_photos": 1
   },
   "76M": {
-    "articles": 10,
+    "articles": 11,
     "external_photos": 21
   },
   "77M": {
@@ -128,8 +132,8 @@
     "external_photos": 2
   },
   "4B": {
-    "articles": 15,
-    "external_photos": 20
+    "articles": 16,
+    "external_photos": 23
   },
   "31B": {
     "articles": 9,
@@ -156,7 +160,7 @@
     "external_photos": 19
   },
   "118B": {
-    "articles": 2,
+    "articles": 3,
     "external_photos": 0
   },
   "Float No. 1": {
@@ -200,15 +204,15 @@
     "external_photos": 1
   },
   "Snocat": {
-    "articles": 4,
+    "articles": 3,
     "external_photos": 7
   },
   "Vicki May": {
-    "articles": 9,
+    "articles": 11,
     "external_photos": 20
   },
   "4E": {
-    "articles": 29,
+    "articles": 30,
     "external_photos": 25
   },
   "34B": {
@@ -241,7 +245,7 @@
   },
   "Nieuwe Zorgen": {
     "articles": 10,
-    "external_photos": 10
+    "external_photos": 9
   },
   "Paradijs Vogel": {
     "articles": 2,
@@ -260,7 +264,7 @@
     "external_photos": 0
   },
   "Lough Neagh": {
-    "articles": 2,
+    "articles": 3,
     "external_photos": 0
   }
 }

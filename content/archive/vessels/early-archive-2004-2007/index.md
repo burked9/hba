@@ -4,15 +4,11 @@ Slug: archive/vessels/early-archive-2004-2007
 Save_as: archive/vessels/early-archive-2004-2007/index.html
 URL: archive/vessels/early-archive-2004-2007/index.html
 Template: page
-Summary: All 32 early static HTML vessel profiles and Cool Metal – Clear Water draft pages captured between 2004 and Spring 2007.
+Summary: All 32 early static HTML vessel profiles and Cool Metal – Clear Water drafts (2004–2007).
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <span>2004–2007 Static Edition</span>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <span>2004–2007 Static Edition</span></nav>
 
-In accordance with our archival principle of preserving every historical edition of `heritageboatassociation.ie`, this section holds all **32** static `.htm` vessel histories and *Cool Metal – Clear Water* book drafts captured between 2004 and Spring 2007 (prior to the Joomla CMS migration).
+Preserved static `.htm` vessel histories and *Cool Metal – Clear Water* book drafts recovered from `heritageboatassociation.ie` (2004–2007):
 
 - **[Spring 2007: vesselsCMCW1Misneach]({filename}/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw1misneach/index.md)** &mdash; `2007 Book Draft` (`HBASiteSpring2007__vesselsCMCW1Misneach.htm`)
 - **[Spring 2007: vesselsCMCW61MAnMurrough]({filename}/archive/vessels/early-archive-2004-2007/spring2007-vesselscmcw61manmurrough/index.md)** &mdash; `2007 Book Draft` (`HBASiteSpring2007__vesselsCMCW61MAnMurrough.htm`)

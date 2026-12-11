@@ -7,17 +7,13 @@ URL: archive/memories/the-spirit-of-the-boots-mccann-kilbeggan-2009/index.html
 Template: page
 Summary: For those who might remember, my name is The Boots McCann. They called me that because I was very particular about my nails. Not my finger nails, most of us had few...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>The Spirit of The Boots McCann - Kilbeggan - 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>The Spirit of The Boots McCann - Kilbeggan - 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2009-09-02</span>
   <span class="pill-slate">2 Photographs</span>
-  <a href="https://web.archive.org/web/20171030144653/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=236&Itemid=74" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030144653/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=236&Itemid=74" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 For those who might remember, my name is The Boots McCann. They called me that because I was very particular about my nails. Not my finger nails, most of us had few enough of those left. No it was my boot nails. You see I had gone for a slip off a deck, 72M I think, one frosty February night up near Derry Bridge and only the lock keeper’s dog found me in the reeds it might have all ended there. After that I was very particular about my boot nails. As it was I worked on for another twenty years till they closed the canals down. That took the heart out of a lot of us, being too old to start something new. A few years later the reaper I had cheated up at Derry Bridge came to call again, and this time there was no lock keeper’s dog.

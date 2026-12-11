@@ -57,9 +57,9 @@ The Bat has travelled the navigation extensively in recent years, from Graiguena
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (2)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>The Bat</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>The Bat</strong>:</p>
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dabu-b-w-1.jpg" data-lightbox="crossref-the-bat" data-title="The Bat &amp; Dabu — from Dabu - Horse Boat 2 - Dublin 1878"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-dabu-b-w-1.jpg" alt="The Bat &amp; Dabu" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/horse-boats/dabu/index.md">Dabu - Horse Boat 2 - Dublin 1878</a></figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg" data-lightbox="crossref-the-bat" data-title="The Bat 2002 — from Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg" alt="The Bat 2002" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/then-b-w-photos-taken-in-the-1900s-w-dabu-b-w-1.jpg" data-lightbox="crossref-the-bat" data-title="The Bat &amp; Dabu — Dabu - Horse Boat 2 - Dublin 1878"><img src="{static}/images/thumbs/then-b-w-photos-taken-in-the-1900s-w-dabu-b-w-1.jpg" alt="The Bat &amp; Dabu" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/horse-boats/dabu/index.md">Dabu - Horse Boat 2 - Dublin 1878</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg" data-lightbox="crossref-the-bat" data-title="The Bat 2002 — Barge Lines"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-4-w-the-bat-jan-2002-gb.jpg" alt="The Bat 2002" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/boat-photos/barge-lines/index.md">Barge Lines</a></figcaption></figure>
 </div>
 <!-- CROSSREF_END -->

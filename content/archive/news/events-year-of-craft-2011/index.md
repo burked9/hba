@@ -7,17 +7,13 @@ URL: archive/news/events-year-of-craft-2011/index.html
 Template: page
 Summary: Anyone who has regenerated, restored or replicated an old vessel understands the concept of craft . The author Jeannette Winterspoon stated recently in Craft – the...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Events  Year of Craft 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Events  Year of Craft 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-02-14</span>
-  <span class="pill-slate">20 Photographs</span>
-  <a href="https://web.archive.org/web/20171030194140/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=390&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <span class="pill-slate">19 Photographs</span>
+  <a href="https://web.archive.org/web/20171030194140/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=390&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Anyone who has regenerated, restored or replicated an old vessel understands the concept of *craft*.

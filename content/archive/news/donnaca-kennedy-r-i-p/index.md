@@ -7,17 +7,13 @@ URL: archive/news/donnaca-kennedy-r-i-p/index.html
 Template: page
 Summary: Donnaca Kennedy R.I.P. A legend in early canal boat restoration and putting them to good use. His Weaver Boats fleet included 34.M / 40.M / 42.M and 47.M and he...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Donnaca Kennedy R.I.P.</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Donnaca Kennedy R.I.P.</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2019-06-25</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20190716170622/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=691&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20190716170622/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=691&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 ## Donnaca Kennedy R.I.P.

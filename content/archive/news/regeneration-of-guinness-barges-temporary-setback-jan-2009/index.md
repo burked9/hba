@@ -7,17 +7,13 @@ URL: archive/news/regeneration-of-guinness-barges-temporary-setback-jan-2009/ind
 Template: page
 Summary: This r eport is taken directly from the Irish Times, Thurs Jan 22nd 2009 Cold water poured on Liffey pontoon proposal ANOTHER PROPOSAL for the River Liffey has been...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Regeneration of Guinness Barges - Temporary Setback? - Jan 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Regeneration of Guinness Barges - Temporary Setback? - Jan 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-01-25</span>
   
-  <a href="https://web.archive.org/web/20171101121156/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=176&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101121156/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=176&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 This r**eport is taken directly from the Irish Times, Thurs Jan 22nd 2009**

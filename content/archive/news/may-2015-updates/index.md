@@ -7,17 +7,13 @@ URL: archive/news/may-2015-updates/index.html
 Template: page
 Summary: New: Ballycommon CiC Some further details for the June bank holiday weekend have been published. Details for Bank Holiday weekend Sat - Boats depart Tullamore for...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>May 2015 - Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>May 2015 - Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2015-05-01</span>
   
-  <a href="https://web.archive.org/web/20150627021700/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=634&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20150627021700/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=634&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 ***New: Ballycommon CiC*****Some further details for the June bank holiday weekend have been published.**
@@ -43,7 +39,7 @@ Summary: New: Ballycommon CiC Some further details for the June bank holiday wee
 
 *****Reminder**: Membership Fee now due*  
  Members may find it convenient to pay their membership fee by Standing Order. A form is available in the Contact Us section of the website or directly from this link - [SO Form]({static}/documents/HBASOForm_20151.pdf). The completed form should be handed to your bank or. alternatively, you can use the details on the form to set up a Standing Order on-line. Ensure that you inform the HBA Treasurer (
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
+
 ) that your membership is now being paid by Standing Order. If known please include your membership number in the reference.
 
 It is also possible to make a once-off payment through your bank for the current year's membership fee using the details on the form.**

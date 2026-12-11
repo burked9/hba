@@ -4,23 +4,18 @@ Slug: archive/vessels/early-archive-2004-2007/vessels2dabu
 Save_as: archive/vessels/early-archive-2004-2007/vessels2dabu/index.html
 URL: archive/vessels/early-archive-2004-2007/vessels2dabu/index.html
 Template: page
-Summary: History Of Canal Boat No 2. Dabu Vesselsimages 2Dabu Image13 Dabu south of Carrick No.2 DABU Built in 1878, Canal Boat No.2 is the second iron boat ever built...
+Summary: History Of Canal Boat No 2. Dabu Vesselsimages 2dabu Image13 Dabu south of Carrick No.2 DABU Built in 1878, Canal Boat No.2 is the second iron boat ever built...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels2Dabu.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels2Dabu.htm</code>).</div>
 
 **History Of Canal Boat**
 **No 2. Dabu**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image13.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image13"><img src="{static}/images/vessels/vesselsimages-2dabu-image13.gif" alt="Vesselsimages 2Dabu Image13" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image13</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image13.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2dabu Image13"><img src="{static}/images/vessels/vesselsimages-2dabu-image13.gif" alt="Vesselsimages 2dabu Image13" loading="lazy" /></a><figcaption>Vesselsimages 2dabu Image13</figcaption></figure>
 
+  
 *Dabu south of Carrick*
 
 No.2 DABU
@@ -55,7 +50,7 @@ the building of Ardnacrusha power station in the 1940s and early 50s.
 Construction completed, she lay abandoned to a watery grave opposite the hotel
 in Killaloe after approximately 75 years of service.
 
-<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image6.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image6"><img src="{static}/images/vessels/vesselsimages-2dabu-image6.gif" alt="Vesselsimages 2Dabu Image6" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image6</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image6.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2dabu Image6"><img src="{static}/images/vessels/vesselsimages-2dabu-image6.gif" alt="Vesselsimages 2dabu Image6" loading="lazy" /></a><figcaption>Vesselsimages 2dabu Image6</figcaption></figure>
 
  *P**ic 1*
 
@@ -86,7 +81,7 @@ family in August of 1966. You now had one very proud and happy couple, and some
 might say stupid as their pride and joy ‘Barracuda’ and a holiday home in
 Clogher Head had now to be sold to finance a very large pile of iron!
 
-<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image7.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image7"><img src="{static}/images/vessels/vesselsimages-2dabu-image7.gif" alt="Vesselsimages 2Dabu Image7" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image7</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image7.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2dabu Image7"><img src="{static}/images/vessels/vesselsimages-2dabu-image7.gif" alt="Vesselsimages 2dabu Image7" loading="lazy" /></a><figcaption>Vesselsimages 2dabu Image7</figcaption></figure>
 
 #### Shannon Harbour To 9Th Lock Clondalkin
 Since No.2 never had an engine, and all her horses had long since retired! A
@@ -116,7 +111,7 @@ as a greaser on the old bolinder engine. It was extremely hard work for a young
 lad of 10 years old. 4 weeks later No.2 reached Clondalkin where she was to be
 transformed.
 
-<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image8.jpg" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image8"><img src="{static}/images/vessels/vesselsimages-2dabu-image8.jpg" alt="Vesselsimages 2Dabu Image8" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image8</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image8.jpg" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2dabu Image8"><img src="{static}/images/vessels/vesselsimages-2dabu-image8.jpg" alt="Vesselsimages 2dabu Image8" loading="lazy" /></a><figcaption>Vesselsimages 2dabu Image8</figcaption></figure>
 
 #### Conversion
 All hands on deck! Every person we knew was conscripted to help out with the
@@ -131,7 +126,7 @@ ribs to take battens.
 The new look No.2, with superstructure and engine was heading west for the
 Shannon, on her maiden voyage within 8 months.
 
-<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image9.jpg" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image9"><img src="{static}/images/vessels/vesselsimages-2dabu-image9.jpg" alt="Vesselsimages 2Dabu Image9" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image9</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image9.jpg" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2dabu Image9"><img src="{static}/images/vessels/vesselsimages-2dabu-image9.jpg" alt="Vesselsimages 2dabu Image9" loading="lazy" /></a><figcaption>Vesselsimages 2dabu Image9</figcaption></figure>
 
 #### The Name
 No.2 needed a name, "a short name" my father stated. Owing to the yearly
@@ -154,9 +149,9 @@ Irish breakfast, morning coffee, 4 course lunch, afternoon tea, 4 course dinner
 & supper while she cruised the waterways, and all this for the paltry sum of
 £12.50 for a weekend. (see pic 3)
 
-<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image10.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image10"><img src="{static}/images/vessels/vesselsimages-2dabu-image10.gif" alt="Vesselsimages 2Dabu Image10" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image10</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image10.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2dabu Image10"><img src="{static}/images/vessels/vesselsimages-2dabu-image10.gif" alt="Vesselsimages 2dabu Image10" loading="lazy" /></a><figcaption>Vesselsimages 2dabu Image10</figcaption></figure>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image11.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image11"><img src="{static}/images/vessels/vesselsimages-2dabu-image11.gif" alt="Vesselsimages 2Dabu Image11" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image11</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image11.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2dabu Image11"><img src="{static}/images/vessels/vesselsimages-2dabu-image11.gif" alt="Vesselsimages 2dabu Image11" loading="lazy" /></a><figcaption>Vesselsimages 2dabu Image11</figcaption></figure>
 
 *Pic 3****THE 80s***
 
@@ -170,8 +165,9 @@ My father, Sean Bayly died in 1984 at the dry-dock in Shannon Harbour as Dabu
 was in for her yearly maintenance work. As a result Dabu sat lonely in Shannon
 Harbour for the next few years, falling into a state of disrepair.
 
-<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image12.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2Dabu Image12"><img src="{static}/images/vessels/vesselsimages-2dabu-image12.gif" alt="Vesselsimages 2Dabu Image12" loading="lazy" /></a><figcaption>Vesselsimages 2Dabu Image12</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vesselsimages-2dabu-image12.gif" data-lightbox="early-vessels2dabu" data-title="Vesselsimages 2dabu Image12"><img src="{static}/images/vessels/vesselsimages-2dabu-image12.gif" alt="Vesselsimages 2dabu Image12" loading="lazy" /></a><figcaption>Vesselsimages 2dabu Image12</figcaption></figure>
 
+  
  *Dabu’s visit to IWAI harbour Carrick on Shannon*
 
 #### 1988 – A New Era

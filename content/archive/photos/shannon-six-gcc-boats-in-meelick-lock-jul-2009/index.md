@@ -7,17 +7,13 @@ URL: archive/photos/shannon-six-gcc-boats-in-meelick-lock-jul-2009/index.html
 Template: page
 Summary: These photos show six of the former Grand Canal Company boats making their way through the lock at Meelick, during the Lough Derg Rally. We believe this is a first,...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Shannon - Six GCC Boats in Meelick Lock - Jul 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Shannon - Six GCC Boats in Meelick Lock - Jul 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2009-08-07</span>
   <span class="pill-slate">31 Photographs</span>
-  <a href="https://web.archive.org/web/20100109084600/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=226&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20100109084600/http://heritageboatassociation.ie:80/cms/index.php?option=com_content&task=view&id=226&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
@@ -26,7 +22,7 @@ These photos show six of the former Grand Canal Company boats making their way t
 
 These photos were taken by Markie Becker.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-meelick-lock-jul-2009-w1-meelick-lock-six-forward-mb-wp69ae6bda-0f.jpg" data-lightbox="p4-photos-226" data-title="Event Photos Meelick Lock Jul 2009 W1 Meelick Lock Six Forward Mb Wp69ae6bda 0f"><img src="{static}/images/thumbs/archive/photos/event-photos-meelick-lock-jul-2009-w1-meelick-lock-six-forward-mb-wp69ae6bda-0f.jpg" alt="Event Photos Meelick Lock Jul 2009 W1 Meelick Lock Six Forward Mb Wp69ae6bda 0f" loading="lazy" /></a><figcaption>Event Photos Meelick Lock Jul 2009 W1 Meelick Lock Six Forward Mb Wp69ae6bda 0f</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-meelick-lock-jul-2009-w2-meelick-lock-six-last-three-mb-wp3ff39a93-0f.jpg" data-lightbox="p4-photos-226" data-title="Event Photos Meelick Lock Jul 2009 W2 Meelick Lock Six Last Three Mb Wp3ff39a93 0f"><img src="{static}/images/thumbs/archive/photos/event-photos-meelick-lock-jul-2009-w2-meelick-lock-six-last-three-mb-wp3ff39a93-0f.jpg" alt="Event Photos Meelick Lock Jul 2009 W2 Meelick Lock Six Last Three Mb Wp3ff39a93 0f" loading="lazy" /></a><figcaption>Event Photos Meelick Lock Jul 2009 W2 Meelick Lock Six Last Three Mb Wp3ff39a93 0f</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/news/event-photos-meelick-lock-jul-2009-w3-meelick-lock-rear-mb-wp8cd16599-0f.jpg" data-lightbox="p4-photos-226" data-title="Event Photos Meelick Lock Jul 2009 W3 Meelick Lock Rear Mb Wp8cd16599 0f"><img src="{static}/images/thumbs/archive/news/event-photos-meelick-lock-jul-2009-w3-meelick-lock-rear-mb-wp8cd16599-0f.jpg" alt="Event Photos Meelick Lock Jul 2009 W3 Meelick Lock Rear Mb Wp8cd16599 0f" loading="lazy" /></a><figcaption>Event Photos Meelick Lock Jul 2009 W3 Meelick Lock Rear Mb Wp8cd16599 0f</figcaption></figure>
@@ -41,7 +37,7 @@ These photos were taken by Markie Becker.
 
 These photos were taken by the Jeffers Family.
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-meelick-lock-jul-2009-w43-heavy-metal-waiting-for-meelick-lock-jul-2009-0708-043.jpg" data-lightbox="p4-photos-226" data-title="Event Photos Meelick Lock Jul 2009 W43 Heavy Metal Waiting For Meelick Lock Jul 2009 0708 043"><img src="{static}/images/thumbs/archive/photos/event-photos-meelick-lock-jul-2009-w43-heavy-metal-waiting-for-meelick-lock-jul-2009-0708-043.jpg" alt="Event Photos Meelick Lock Jul 2009 W43 Heavy Metal Waiting For Meelick Lock Jul 2009 0708 043" loading="lazy" /></a><figcaption>Event Photos Meelick Lock Jul 2009 W43 Heavy Metal Waiting For Meelick Lock Jul 2009 0708 043</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-meelick-lock-jul-2009-w46-76m-meelick-lock-jul-2009-0708-046.jpg" data-lightbox="p4-photos-226" data-title="Event Photos Meelick Lock Jul 2009 W46 76M Meelick Lock Jul 2009 0708 046"><img src="{static}/images/thumbs/archive/photos/event-photos-meelick-lock-jul-2009-w46-76m-meelick-lock-jul-2009-0708-046.jpg" alt="Event Photos Meelick Lock Jul 2009 W46 76M Meelick Lock Jul 2009 0708 046" loading="lazy" /></a><figcaption>Event Photos Meelick Lock Jul 2009 W46 76M Meelick Lock Jul 2009 0708 046</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/event-photos-meelick-lock-jul-2009-w48-74m-68m-meelick-lock-jul-2009-0708-048.jpg" data-lightbox="p4-photos-226" data-title="Event Photos Meelick Lock Jul 2009 W48 74M 68M Meelick Lock Jul 2009 0708 048"><img src="{static}/images/thumbs/archive/photos/event-photos-meelick-lock-jul-2009-w48-74m-68m-meelick-lock-jul-2009-0708-048.jpg" alt="Event Photos Meelick Lock Jul 2009 W48 74M 68M Meelick Lock Jul 2009 0708 048" loading="lazy" /></a><figcaption>Event Photos Meelick Lock Jul 2009 W48 74M 68M Meelick Lock Jul 2009 0708 048</figcaption></figure>

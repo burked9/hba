@@ -7,17 +7,13 @@ URL: archive/news/october-2012-updates/index.html
 Template: page
 Summary: Notice of the 2012 AGM can be found for members only on the Latest News page. Spring 2013 will see our association have a major event on the Royal Canal and plans...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>October 2012 Updates.</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>October 2012 Updates.</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-10-02</span>
   
-  <a href="https://web.archive.org/web/20171030192057/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=531&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192057/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=531&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Notice of the 2012 AGM can be found for members only on the Latest News page.

@@ -7,17 +7,13 @@ URL: archive/memories/labour-history-on-irish-waterways-snippets-3-1919-20/index
 Template: page
 Summary: The paperwork contained in the Irish Transport & General Workers’ Union (ITGWU) archive of ‘Canals 1919 to 1927’ is a study in its own right. The initial complaint...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>Labour history on Irish waterways - snippets - 3 - 1919/20</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>Labour history on Irish waterways - snippets - 3 - 1919/20</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2011-02-16</span>
   <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20171101011349/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=391&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101011349/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=391&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The paperwork contained in the Irish Transport & General Workers’ Union (ITGWU) archive of ‘Canals 1919 to 1927’ is a study in its own right.

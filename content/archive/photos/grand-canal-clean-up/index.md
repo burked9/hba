@@ -7,17 +7,13 @@ URL: archive/photos/grand-canal-clean-up/index.html
 Template: page
 Summary: Breffnie O'Kelly and the Friends of the Grand Canal organise a clean-up of the canal bank on the first Saturday of each month. In April a number of HBA members...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Grand Canal Clean-up</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Grand Canal Clean-up</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2012-04-21</span>
   
-  <a href="https://web.archive.org/web/20171029090136/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=510&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029090136/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=510&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Breffnie O'Kelly and the Friends of the Grand Canal organise a clean-up of the canal bank on the first Saturday of each month. In April a number of HBA members joined them for a clean-up in the Leeson Street area.

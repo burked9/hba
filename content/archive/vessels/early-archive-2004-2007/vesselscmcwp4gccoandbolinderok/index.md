@@ -6,15 +6,9 @@ URL: archive/vessels/early-archive-2004-2007/vesselscmcwp4gccoandbolinderok/inde
 Template: page
 Summary: The HBA membership includes a range of heritage boats of Irish and other nationalities. The craft age span includes vessels over 100 years old to more recent...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp4GCCoAndBolinderOk.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp4GCCoAndBolinderOk.htm</code>).</div>
 
 The HBA
 membership includes a range of heritage boats of Irish and other
@@ -32,7 +26,7 @@ Member Services
 
 >>Links
 
-**Bolinder Engine**
+**Bolinder Engine** 
 **Notes:**
 
 **HBA Reference Book:**
@@ -44,6 +38,8 @@ Book from 2006:
 Clear Water**
 
 <figure class="archive-figure"><a href="{static}/images/vessels/coolmetalclearwaterb.gif" data-lightbox="early-vesselscmcwp4gccoandbolinderok" data-title="Coolmetalclearwaterb"><img src="{static}/images/vessels/coolmetalclearwaterb.gif" alt="Coolmetalclearwaterb" loading="lazy" /></a><figcaption>Coolmetalclearwaterb</figcaption></figure>
+
+  
 
 **The Grand Canal Company**
 had long been aware of the problems of transportation on a mixed

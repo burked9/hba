@@ -6,15 +6,9 @@ URL: archive/vessels/early-archive-2004-2007/vesselscmcwp4452m/index.html
 Template: page
 Summary: The HBA membership includes a range of heritage boats of Irish and other nationalities. The craft age spans includes vessels over 100 years old to more recent...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp4452M.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vesselsCMCWp4452M.htm</code>).</div>
 
 The HBA
 membership includes a range of heritage boats of Irish and other
@@ -33,10 +27,10 @@ Member Services
 ***The
 Eustace***
 
-**Heritage Horse Boat**
+**Heritage Horse Boat** 
 **52M**
 
-*52M*
+*52M* 
 was built for the
 Grand Canal Company in 1928 by Vickers in Dublin. Company boats had
 different crews on and off but we know that Michael and John Connolly
@@ -98,33 +92,34 @@ Robertstown.
 Technical
 Details
 
-Reg.No.
-Name
-Built By
-Year
-Construction
-Length
-Beam
-Payload
-Draft
-Weighed
-
-Engine
-
+Reg.No.  
+Name  
+Built By  
+Year   
+Construction   
+Length   
+Beam   
+Payload  
+Draft   
+Weighed  
+  
+Engine   
+  
+  
 Home Base
 
-52M
-"The Eustace "
-Vickers (Ireland)Ltd
-1928
-Riveted Steel
-61 ’ 6 "
-13 ’ 2"
-60Tons
-4 ’ 5.5 "
-Killaloe 1928
-
-Bolinder EType 15Hp Ford 5000 Diesel 1991
+52M  
+"The Eustace "  
+Vickers (Ireland)Ltd  
+1928  
+Riveted Steel  
+61 ’ 6 "  
+13 ’ 2"  
+60Tons  
+4 ’ 5.5 "  
+Killaloe 1928  
+  
+Bolinder EType 15Hp Ford 5000 Diesel 1991  
 Robertstown
 
 **©2007

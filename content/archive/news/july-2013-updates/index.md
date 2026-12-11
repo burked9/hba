@@ -7,17 +7,13 @@ URL: archive/news/july-2013-updates/index.html
 Template: page
 Summary: The Daingean Heritage Day event on Sunday 9th June was a splendid affair held in glorious sunshine. Quite a lot of activity on and off the water and some pictures...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>July 2013 updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>July 2013 updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2013-07-02</span>
   
-  <a href="https://web.archive.org/web/20171029085543/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=569&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029085543/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=569&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The Daingean Heritage Day event on Sunday 9th June was a splendid affair held in glorious sunshine. Quite a lot of activity on and off the water and some pictures on our Facebook page.

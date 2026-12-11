@@ -7,22 +7,18 @@ URL: archive/photos/grand-crew-kilbeggan-challenge-ballycommon-aug-2009/index.ht
 Template: page
 Summary: Casks at Locke& x27;s Events Tullamore Ballycommon Kilbeggan 2009 Wx1 Kilbeggan Cyclists Action Dscf1356 2 Events Tullamore Ballycommon Kilbeggan 2009 Wx2 Kilbeggan...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Grand Crew - Kilbeggan Challenge Ballycommon - Aug 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Grand Crew - Kilbeggan Challenge Ballycommon - Aug 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2009-08-29</span>
   <span class="pill-slate">18 Photographs</span>
-  <a href="https://web.archive.org/web/20171031165810/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=233&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171031165810/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=233&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w-lockes-crowd-scene-barrels-iws-mg-0269.jpg" data-lightbox="p4-photos-233" data-title="Casks at Locke&#x27;s"><img src="{static}/images/thumbs/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w-lockes-crowd-scene-barrels-iws-mg-0269.jpg" alt="Casks at Locke&#x27;s" loading="lazy" /></a><figcaption>Casks at Locke&#x27;s</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-wx1-kilbeggan-cyclists-action-dscf1356-2.jpg" data-lightbox="p4-photos-233" data-title="Events Tullamore Ballycommon Kilbeggan 2009 Wx1 Kilbeggan Cyclists Action Dscf1356 2"><img src="{static}/images/thumbs/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-wx1-kilbeggan-cyclists-action-dscf1356-2.jpg" alt="Events Tullamore Ballycommon Kilbeggan 2009 Wx1 Kilbeggan Cyclists Action Dscf1356 2" loading="lazy" /></a><figcaption>Events Tullamore Ballycommon Kilbeggan 2009 Wx1 Kilbeggan Cyclists Action Dscf1356 2</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-wx2-kilbeggan-lockes-crowd-dscf1352.jpg" data-lightbox="p4-photos-233" data-title="Events Tullamore Ballycommon Kilbeggan 2009 Wx2 Kilbeggan Lockes Crowd Dscf1352"><img src="{static}/images/thumbs/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-wx2-kilbeggan-lockes-crowd-dscf1352.jpg" alt="Events Tullamore Ballycommon Kilbeggan 2009 Wx2 Kilbeggan Lockes Crowd Dscf1352" loading="lazy" /></a><figcaption>Events Tullamore Ballycommon Kilbeggan 2009 Wx2 Kilbeggan Lockes Crowd Dscf1352</figcaption></figure>

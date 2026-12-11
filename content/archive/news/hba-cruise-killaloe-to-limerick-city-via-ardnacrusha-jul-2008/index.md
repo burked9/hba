@@ -7,17 +7,13 @@ URL: archive/news/hba-cruise-killaloe-to-limerick-city-via-ardnacrusha-jul-2008/
 Template: page
 Summary: Saturday 19th July saw some HBA members and friends travel to Limerick City from Killaloe via Ardnacrusha, incorporating a tour of the power station. Great weather,...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>HBA Cruise - Killaloe to Limerick City via Ardnacrusha - Jul 2008</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>HBA Cruise - Killaloe to Limerick City via Ardnacrusha - Jul 2008</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2008-07-21</span>
   <span class="pill-slate">5 Photographs</span>
-  <a href="https://web.archive.org/web/20171101121838/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=58&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101121838/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=58&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Saturday 19th July saw some HBA members and friends travel to Limerick City from Killaloe via Ardnacrusha, incorporating a tour of the power station. Great weather, calm waters and advance planning re lock times, tides etc saw the fleet make good passage as far as Custom House quay, (on the water side of the Hunt Museum and Revenue buildings in the city) for the weekend. The Limerick Civic Trust were on board 68M from Ardnacrusha in to town, and hosted a buffet and welcome event at the Shannon Rowing Club later on Saturday.

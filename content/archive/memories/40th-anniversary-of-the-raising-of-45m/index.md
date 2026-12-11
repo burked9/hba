@@ -7,17 +7,13 @@ URL: archive/memories/40th-anniversary-of-the-raising-of-45m/index.html
 Template: page
 Summary: Log of 45M Sunday 9th of August 2015. Scarriff Harbour 45M at Scarriff Harbour - Lough Derg. (Niall O'Dowda) 45M set out from Scarriff Harbour on a sentimental...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>40th Anniversary of the Raising of 45M</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>40th Anniversary of the Raising of 45M</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2015-11-02</span>
   <span class="pill-slate">6 Photographs</span>
-  <a href="https://web.archive.org/web/20171101121559/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=650&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101121559/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=650&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 # Log of 45M Sunday 9th of August 2015.

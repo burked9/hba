@@ -7,24 +7,20 @@ URL: archive/photos/tullamore-float-to-the-fleadh-aug-2009/index.html
 Template: page
 Summary: Here is a description of a walk along the Grand Canal from Dublin to the Fleadh Carry Me Harp from Dublin. Events Tullamore Ballycommon Kilbeggan 2009 W 53M 4B...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo;
-  <span>Tullamore - Float to the Fleadh - Aug 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/photos/index.md">Event Photo Galleries</a> &rsaquo; <span>Tullamore - Float to the Fleadh - Aug 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Event Photo Galleries</span>
   <span class="pill-slate">Published 2009-08-22</span>
   <span class="pill-slate">18 Photographs</span>
-  <a href="https://web.archive.org/web/20171031165930/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=230&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171031165930/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=230&Itemid=43" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <p class="gallery-hint">Click any photograph to open the full-resolution Lightbox viewer and browse with keyboard arrow keys.</p>
 
 Here is a description of a walk along the Grand Canal from Dublin to the Fleadh [Carry Me Harp from Dublin](http://www.nolafugees.com/index.php?option=com_content&view=article&id=339:carry-me-harp-from-dublin-to-tullamore&catid=19:Investigations&Itemid=10026 "http://www.nolafugees.com/index.php?option=com_content&view=article&id=339:carry-me-harp-from-dublin-to-tullamore&catid=19:Investigations&Itemid=10026").
 
-<div class="photo-gallery-grid">
+<div class="photo-gallery-grid is-wide-grid">
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w-53m-4b-dscf1317.jpg" data-lightbox="p4-photos-230" data-title="Events Tullamore Ballycommon Kilbeggan 2009 W 53M 4B Dscf1317"><img src="{static}/images/thumbs/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w-53m-4b-dscf1317.jpg" alt="Events Tullamore Ballycommon Kilbeggan 2009 W 53M 4B Dscf1317" loading="lazy" /></a><figcaption>Events Tullamore Ballycommon Kilbeggan 2009 W 53M 4B Dscf1317</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w-vicki-may-dscf1304.jpg" data-lightbox="p4-photos-230" data-title="Events Tullamore Ballycommon Kilbeggan 2009 W Vicki May Dscf1304"><img src="{static}/images/thumbs/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w-vicki-may-dscf1304.jpg" alt="Events Tullamore Ballycommon Kilbeggan 2009 W Vicki May Dscf1304" loading="lazy" /></a><figcaption>Events Tullamore Ballycommon Kilbeggan 2009 W Vicki May Dscf1304</figcaption></figure>
 <figure class="archive-figure"><a href="{static}/images/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w1-johanna-74m-dscf1283.jpg" data-lightbox="p4-photos-230" data-title="Events Tullamore Ballycommon Kilbeggan 2009 W1 Johanna 74M Dscf1283"><img src="{static}/images/thumbs/archive/photos/events-tullamore-ballycommon-kilbeggan-2009-w1-johanna-74m-dscf1283.jpg" alt="Events Tullamore Ballycommon Kilbeggan 2009 W1 Johanna 74M Dscf1283" loading="lazy" /></a><figcaption>Events Tullamore Ballycommon Kilbeggan 2009 W1 Johanna 74M Dscf1283</figcaption></figure>

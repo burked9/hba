@@ -7,17 +7,13 @@ URL: archive/resources/l-erne-visit-2014-week-4/index.html
 Template: page
 Summary: Following a great weekend in Lough Erne Yacht Club, the plan was to cruise the calm waters of the Lower Lough to Belleek. Well the unseasonal wind and rain during...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/resources/index.md">Technical &amp; Waterways Resources</a> &rsaquo;
-  <span>L. Erne Visit 2014 - Week 4</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/resources/index.md">Technical &amp; Waterways Resources</a> &rsaquo; <span>L. Erne Visit 2014 - Week 4</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Technical &amp; Waterways Resources</span>
   <span class="pill-slate">Published 2014-09-01</span>
   
-  <a href="https://web.archive.org/web/20171030152422/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=603&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030152422/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=603&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Following a great weekend in Lough Erne Yacht Club, the plan was to cruise the calm waters of the Lower Lough to Belleek. Well the unseasonal wind and rain during the week put an end to that idea. The week was spent trying to plan safe times to move as all available weather forecasts were watched, listened to, analysed and discussed. Each one seemed to tell a different story. Sometimes a window would open up, allowing some of the barges to venture out, while people who had gone back to Dublin and other places made plans over re-made plans, as we all tried to make sense of the changing forecasts.By thursday 21st, many had been able to venture further afield, some to Lough Erne Resort for a dinner that turned out more costly than expected for Cormac on 76M where his barge had uninvited guests. Others enjoyed the delights of Lusty Beg Spa before travelling on. the remainder of the fleet in LEYC left on Thursday afternoon, 49M, Ida, 57M and Fermate crossing the Broad Lough heading straight for Belleek. The "Lung" did take a slight detour enroute trying to find a new North West Passage. Having discovered why Stony Islands got their name when the skipper thought he was nearer Troublesome Rocks, it was decided that this was not a good plan and while Tom on Ida and Jimmy Dundas on Fermate stood by, we happily took great assistance and a good boat washing from Mick from Affaja on his Jetski. Many thanks to all involved.

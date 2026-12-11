@@ -7,17 +7,13 @@ URL: archive/news/british-waterways-to-become-charitable-body-uk-gov-oct-2010/in
 Template: page
 Summary: Press Release from British Waterways today, Thursday October 14th 2010 British Waterways welcomes the UK Government’s announcement today of its intention to...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>British Waterways to become charitable body - UK Gov - Oct 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>British Waterways to become charitable body - UK Gov - Oct 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-10-14</span>
   
-  <a href="https://web.archive.org/web/20171030194646/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=349&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194646/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=349&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **Press Release from British Waterways today, Thursday October 14th 2010**

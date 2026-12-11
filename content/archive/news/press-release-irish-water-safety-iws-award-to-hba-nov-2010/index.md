@@ -7,17 +7,13 @@ URL: archive/news/press-release-irish-water-safety-iws-award-to-hba-nov-2010/ind
 Template: page
 Summary: Buttons HBA Logo Heritage Boat Association “Celebrating Ireland's Floating Heritage” PRESS RELEASE .......... IMMEDIATE .......... Nov 23rd 2010 IRISH WATER SAFETY...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release - Irish Water Safety (IWS) award to HBA - Nov 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release - Irish Water Safety (IWS) award to HBA - Nov 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-11-22</span>
-  <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20171030194602/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=362&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <span class="pill-slate">2 Photographs</span>
+  <a href="https://web.archive.org/web/20171030194602/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=362&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">
@@ -52,27 +48,7 @@ Chairman HBA
 
 Tel: 087 2523908
 
-EM: [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy24288 = 'paul' + '@';
- addy24288 = addy24288 + 'comma' + '.' + 'ie';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy24288 + '\'>' );
- document.write( addy24288 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
+EM:
 
 Web: [www.heritageboatassociation.ie](http://www.heritageboatassociation.ie/)
 

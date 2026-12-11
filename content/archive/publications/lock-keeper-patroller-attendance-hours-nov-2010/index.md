@@ -7,17 +7,13 @@ URL: archive/publications/lock-keeper-patroller-attendance-hours-nov-2010/index.
 Template: page
 Summary: MARINE NOTICE No. 117 of 2010 GRAND CANAL, BARROW NAVIGATION , ROYAL CANAL Updated Lock Keeper / Water Patroller attendance hours Keepershours2010 Keepers1...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>Lock Keeper &amp; Patroller attendance hours - Nov 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>Lock Keeper &amp; Patroller attendance hours - Nov 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2010-11-15</span>
   <span class="pill-slate">2 Photographs</span>
-  <a href="https://web.archive.org/web/20171030145255/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=358&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030145255/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=358&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **MARINE NOTICE No. 117 of 2010 GRAND CANAL, BARROW NAVIGATION , ROYAL CANAL Updated Lock Keeper / Water Patroller attendance hours**

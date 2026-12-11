@@ -63,9 +63,9 @@ We are hopeful that she can be saved and Old Grey given a new lease of life and 
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (3)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>95E</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>95E</strong>:</p>
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" data-lightbox="crossref-95e" data-title="92E in the foreground with 95E behind her in Tullamore Harbour 2009 — from 92E - Horse Boat 66 - Dublin 1905"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" alt="92E in the foreground with 95E behind her in Tullamore Harbour 2009" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/horse-boats/92e/index.md">92E - Horse Boat 66 - Dublin 1905</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" data-lightbox="crossref-95e" data-title="92E in the foreground with 95E behind her in Tullamore Harbour 2009 — 92E - Horse Boat 66 - Dublin 1905"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" alt="92E in the foreground with 95E behind her in Tullamore Harbour 2009" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/horse-boats/92e/index.md">92E - Horse Boat 66 - Dublin 1905</a></figcaption></figure>
 </div>
 <ul class="crossref-list">
 <li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/surplus-boats-re-floated-update-3/index.md"><strong>Surplus Boats Re-floated (update 3)</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2014-05-21)</span></li>

@@ -7,17 +7,13 @@ URL: archive/memories/hba-and-the-year-of-the-barrow-2007/index.html
 Template: page
 Summary: When President Mary McAleese launched the Year of the Barrow from the deck of the Tall Ship Dunbrody in January 2007, she extended an invitation on behalf of all...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>HBA and the Year of the Barrow - 2007</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>HBA and the Year of the Barrow - 2007</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2009-02-11</span>
   <span class="pill-slate">2 Photographs</span>
-  <a href="https://web.archive.org/web/20171101120742/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=191&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120742/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=191&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 When President Mary McAleese launched the Year of the Barrow from the deck of the Tall Ship Dunbrody in January 2007, she extended an invitation on behalf of all the groups along the river, to what promised to be a year of fun and adventure, on one of the most stunning waterways of our inland system. The HBA in turn, promised they would be there.

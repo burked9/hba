@@ -7,17 +7,13 @@ URL: archive/news/hba-head-to-the-kilbeggan-line-to-mark-heritage-week-aug-2008/
 Template: page
 Summary: HBA members and friends head east from Tullamore along the Grand Canal to Ballycommon. The HBA have gathered over the last number of years to mark the (dry)...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>HBA head to the Kilbeggan Line to mark Heritage Week - Aug 2008</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>HBA head to the Kilbeggan Line to mark Heritage Week - Aug 2008</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2008-08-27</span>
   
-  <a href="https://web.archive.org/web/20171101121727/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=61&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101121727/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=61&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 HBA members and friends head east from Tullamore along the Grand Canal to Ballycommon. The HBA have gathered over the last number of years to mark the (dry) Kilbeggan line of the Grand Canal, running from Ballycommon to Kilbeggan. This year the event marks <http://www.heritageweek.ie>

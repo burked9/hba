@@ -7,17 +7,13 @@ URL: archive/news/join-the-grand-canal-experience/index.html
 Template: page
 Summary: Experience Members of the public are invited to participate in A Grand Experience a public art project by Offaly County Council with the crew of the historic Lora...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Join the Grand ( Canal ) experience.</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Join the Grand ( Canal ) experience.</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-02-22</span>
   
-  <a href="https://web.archive.org/web/20171030192651/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=500&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192651/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=500&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 **Experience**
@@ -42,30 +38,10 @@ The project is one of three being funded by Offaly County Council under the perc
 
 **Saturday 24th March** **-**arriveEdenderry 3pm
 
-This is a great opportunity for community groups, school children, retirement groups and the general public to come along and share a story, a cup of tea or even just to wave at the barge as it passes by. If you feel there is a member of The Grand Canal community that we should meet along the way, then email [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy36850 = 'info' + '@';
- addy36850 = addy36850 + 'mixedbagmedia' + '.' + 'com';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy36850 + '\'>' );
- document.write( addy36850 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>) or visit the Facebook page **A Grand Experience**
+This is a great opportunity for community groups, school children, retirement groups and the general public to come along and share a story, a cup of tea or even just to wave at the barge as it passes by. If you feel there is a member of The Grand Canal community that we should meet along the way, then email or visit the Facebook page **A Grand Experience**
 
 **Sinéad O'Reilly l Arts Officer l Offaly County Council**
 
 **T** [057 9357](callto:+1057%209357)400 **E**
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- **W** [www.offaly.ie](http://www.offaly.ie/)
+
+**W** [www.offaly.ie](http://www.offaly.ie/)

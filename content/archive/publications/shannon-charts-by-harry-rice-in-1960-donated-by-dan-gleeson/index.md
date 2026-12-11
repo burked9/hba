@@ -7,17 +7,13 @@ URL: archive/publications/shannon-charts-by-harry-rice-in-1960-donated-by-dan-gl
 Template: page
 Summary: These charts created by Harry Rice in 1960 have been donated to the HBA by Dan Gleeson and displayed here with the kind permission of Betty Williams. Dan Gleeson...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo;
-  <span>Shannon Charts - by Harry Rice in 1960 donated by Dan Gleeson</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/publications/index.md">Publications &amp; References</a> &rsaquo; <span>Shannon Charts - by Harry Rice in 1960 donated by Dan Gleeson</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Publications &amp; References</span>
   <span class="pill-slate">Published 2008-11-17</span>
   <span class="pill-slate">7 Photographs</span>
-  <a href="https://web.archive.org/web/20171030145435/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=163&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030145435/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=163&Itemid=42" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 These charts created by Harry Rice in 1960 have been donated to the HBA by Dan Gleeson and displayed here with the kind permission of Betty Williams.

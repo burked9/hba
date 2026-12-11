@@ -7,17 +7,13 @@ URL: archive/news/hba-events-for-2016/index.html
 Template: page
 Summary: HBA CIC events for 2016. Inland Navigations of Ireland Historical Society Conference in partnership with IWAI & HBA Hugh Lynch's Function Room, Tullamore. Sat. 12th...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>HBA Events for 2016</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>HBA Events for 2016</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2016-01-22</span>
   
-  <a href="https://web.archive.org/web/20170527151242/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=656&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20170527151242/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=656&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 ***HBA CIC events for 2016.***
@@ -29,7 +25,6 @@ Hugh Lynch's Function Room, Tullamore.  Sat. 12th March 2016.  10am – 5pm.
 The talks this year will focus on the Mid Shannon area.
 
 Contact :  Donal Boland.  087-2653468  or
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
 
 **Kildare IWAI  Branch Easter Rally** -  25th - 28th of March 2016 (Inviting the HBA to participate)
 
@@ -37,27 +32,7 @@ Meeting at Allenwood cruising to Robertstown on the Sunday.
 
 Possibility of linking up with some of the Old Boatmen over this weekend.
 
-Contact – Adele Kelly – [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy44621 = 'adele.picard' + '@';
- addy44621 = addy44621 + 'hotmail' + '.' + 'com';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy44621 + '\'>' );
- document.write( addy44621 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)    086-3522444
+Contact – Adele Kelly –     086-3522444
 
 **Dublin - Possible Easter Monday run on the Liffey to tie in with 1916 celebrations.**
 

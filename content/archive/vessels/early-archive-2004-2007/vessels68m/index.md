@@ -4,46 +4,52 @@ Slug: archive/vessels/early-archive-2004-2007/vessels68m
 Save_as: archive/vessels/early-archive-2004-2007/vessels68m/index.html
 URL: archive/vessels/early-archive-2004-2007/vessels68m/index.html
 Template: page
-Summary: Vessels 68Minternalcorridorview 68M Bar/Entrance/Sitting view towards the stern Vessels 68Minternalkitchena 68M Kitchen/Dining/Sitting View towards the Bow...
+Summary: Vessels 68minternalcorridorview 68M Bar/Entrance/Sitting view towards the stern Vessels 68minternalkitchena 68M Kitchen/Dining/Sitting View towards the Bow...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/early-archive-2004-2007/index.md">2004–2007 Static Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels68M.htm</code>).
-</div>
+<div class="archival-notice"><strong>Earlier Website Edition (2004–2007):</strong> Preserved from the original static HTML version of <code>heritageboatassociation.ie</code> (source file: <code>vessels68M.htm</code>).</div>
 
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-68minternalcorridorview.jpg" data-lightbox="early-vessels68m" data-title="Vessels 68Minternalcorridorview"><img src="{static}/images/vessels/vessels-68minternalcorridorview.jpg" alt="Vessels 68Minternalcorridorview" loading="lazy" /></a><figcaption>Vessels 68Minternalcorridorview</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-68minternalcorridorview.jpg" data-lightbox="early-vessels68m" data-title="Vessels 68minternalcorridorview"><img src="{static}/images/vessels/vessels-68minternalcorridorview.jpg" alt="Vessels 68minternalcorridorview" loading="lazy" /></a><figcaption>Vessels 68minternalcorridorview</figcaption></figure>
 
+  
 68M Bar/Entrance/Sitting view towards
-the stern
+the stern  
+  
+  
+  
+  
+  
+  
+  
 
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-68minternalkitchena.jpg" data-lightbox="early-vessels68m" data-title="Vessels 68Minternalkitchena"><img src="{static}/images/vessels/vessels-68minternalkitchena.jpg" alt="Vessels 68Minternalkitchena" loading="lazy" /></a><figcaption>Vessels 68Minternalkitchena</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-68minternalkitchena.jpg" data-lightbox="early-vessels68m" data-title="Vessels 68minternalkitchena"><img src="{static}/images/vessels/vessels-68minternalkitchena.jpg" alt="Vessels 68minternalkitchena" loading="lazy" /></a><figcaption>Vessels 68minternalkitchena</figcaption></figure>
 
+  
+  
 68M Kitchen/Dining/Sitting View towards the Bow
 
 **History Of Canal Boat  68M**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/68old-ballycommongc1980.jpg" data-lightbox="early-vessels68m" data-title="68Old Ballycommongc1980"><img src="{static}/images/vessels/68old-ballycommongc1980.jpg" alt="68Old Ballycommongc1980" loading="lazy" /></a><figcaption>68Old Ballycommongc1980</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/68old-ballycommongc1980.jpg" data-lightbox="early-vessels68m" data-title="68old Ballycommongc1980"><img src="{static}/images/vessels/68old-ballycommongc1980.jpg" alt="68old Ballycommongc1980" loading="lazy" /></a><figcaption>68old Ballycommongc1980</figcaption></figure>
 
+  
 **68M, Ballycommon c. 1980**
 
-<figure class="archive-figure"><a href="{static}/images/vessels/vessels-68mballycmmlockapr2004.jpg" data-lightbox="early-vessels68m" data-title="Vessels 68Mballycmmlockapr2004"><img src="{static}/images/vessels/vessels-68mballycmmlockapr2004.jpg" alt="Vessels 68Mballycmmlockapr2004" loading="lazy" /></a><figcaption>Vessels 68Mballycmmlockapr2004</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/vessels-68mballycmmlockapr2004.jpg" data-lightbox="early-vessels68m" data-title="Vessels 68mballycmmlockapr2004"><img src="{static}/images/vessels/vessels-68mballycmmlockapr2004.jpg" alt="Vessels 68mballycmmlockapr2004" loading="lazy" /></a><figcaption>Vessels 68mballycmmlockapr2004</figcaption></figure>
 
+  
 **68M, Ballycommon Lock 2004**
 
-**Built by : Vickers (Ireland) Ltd.
-Year : 1936.
-Length : 61ft 6in
-Beam : 13ft 1.1/2 in
-Draft : 1ft 6in (Empty)
-Payload : 50 Tonnes
-Weighed : Killaloe, July 8th 1936
-Draft Now : 3ft. 3in (With ballast)
-Engine Now : 120 hp Perkins S6M.**
+**Built by : Vickers (Ireland) Ltd.   
+Year : 1936.  
+Length : 61ft 6in  
+Beam : 13ft 1.1/2 in  
+Draft : 1ft 6in (Empty)  
+Payload : 50 Tonnes   
+Weighed : Killaloe, July 8th 1936  
+Draft Now : 3ft. 3in (With ballast)  
+Engine Now : 120 hp Perkins S6M.** 
 
 68M was built by Vickers in Dublin in 1936, before she went into
 service it was weighed and marked in Killaloe by Denis Crowe. The

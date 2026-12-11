@@ -7,17 +7,13 @@ URL: archive/news/june-2013-updates/index.html
 Template: page
 Summary: The River Rats Calendar project has been concluded with a public handover of €10,490.12, a truly magnificent final figure and a credit to all involved in producing...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>June 2013 - Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>June 2013 - Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2013-05-20</span>
   
-  <a href="https://web.archive.org/web/20171030191640/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=565&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030191640/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=565&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The River Rats Calendar project has been concluded with a public handover of €10,490.12, a truly magnificent final figure and a credit to all involved in producing and selling the item. Some photos of the event can be seen at..[.iwai forum](http://www.iwai.ie/forum/read.php?1,43395,49944#msg-49944)

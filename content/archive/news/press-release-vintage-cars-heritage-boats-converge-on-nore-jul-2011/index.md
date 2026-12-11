@@ -5,25 +5,21 @@ Slug: archive/news/press-release-vintage-cars-heritage-boats-converge-on-nore-ju
 Save_as: archive/news/press-release-vintage-cars-heritage-boats-converge-on-nore-jul-2011/index.html
 URL: archive/news/press-release-vintage-cars-heritage-boats-converge-on-nore-jul-2011/index.html
 Template: page
-Summary: Buttons B HBA Logo Round Blue Barrow 220 280411 Buttons B Inland Waterways Assoc Logo Buttons B Irish Vintage Society Logo PRESS RELEASE - July 26th 2011 ........
+Summary: HBA Logo Round Blue Barrow 220 280411 Inland Waterways Assoc Logo Irish Vintage Society Logo PRESS RELEASE - July 26th 2011 ..... immediate A MEETING OF MINDS!...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release - Vintage Cars &amp; Heritage Boats converge on Nore - Jul 2011</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release - Vintage Cars &amp; Heritage Boats converge on Nore - Jul 2011</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-07-25</span>
-  <span class="pill-slate">3 Photographs</span>
-  <a href="https://web.archive.org/web/20171030193633/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=449&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  
+  <a href="https://web.archive.org/web/20171030193633/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=449&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-hba-logo-round-blue-barrow-220-280411.jpg" data-lightbox="p4-news-449" data-title="Buttons B HBA Logo Round Blue Barrow 220 280411"><img src="{static}/images/thumbs/archive/news/buttons-b-hba-logo-round-blue-barrow-220-280411.jpg" alt="Buttons B HBA Logo Round Blue Barrow 220 280411" loading="lazy" /></a><figcaption>Buttons B HBA Logo Round Blue Barrow 220 280411</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-inland-waterways-assoc-logo.jpg" data-lightbox="p4-news-449" data-title="Buttons B Inland Waterways Assoc Logo"><img src="{static}/images/thumbs/archive/news/buttons-b-inland-waterways-assoc-logo.jpg" alt="Buttons B Inland Waterways Assoc Logo" loading="lazy" /></a><figcaption>Buttons B Inland Waterways Assoc Logo</figcaption></figure>
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-irish-vintage-society-logo.jpg" data-lightbox="p4-news-449" data-title="Buttons B Irish Vintage Society Logo"><img src="{static}/images/thumbs/archive/news/buttons-b-irish-vintage-society-logo.jpg" alt="Buttons B Irish Vintage Society Logo" loading="lazy" /></a><figcaption>Buttons B Irish Vintage Society Logo</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-hba-logo-round-blue-barrow-220-280411.jpg" data-lightbox="p4-news-449" data-title="HBA Logo Round Blue Barrow 220 280411"><img src="{static}/images/thumbs/archive/news/buttons-b-hba-logo-round-blue-barrow-220-280411.jpg" alt="HBA Logo Round Blue Barrow 220 280411" loading="lazy" /></a><figcaption>HBA Logo Round Blue Barrow 220 280411</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-inland-waterways-assoc-logo.jpg" data-lightbox="p4-news-449" data-title="Inland Waterways Assoc Logo"><img src="{static}/images/thumbs/archive/news/buttons-b-inland-waterways-assoc-logo.jpg" alt="Inland Waterways Assoc Logo" loading="lazy" /></a><figcaption>Inland Waterways Assoc Logo</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-irish-vintage-society-logo.jpg" data-lightbox="p4-news-449" data-title="Irish Vintage Society Logo"><img src="{static}/images/thumbs/archive/news/buttons-b-irish-vintage-society-logo.jpg" alt="Irish Vintage Society Logo" loading="lazy" /></a><figcaption>Irish Vintage Society Logo</figcaption></figure>
 </div>
 
 PRESS RELEASE - July 26th 2011 ..... immediate
@@ -46,27 +42,7 @@ ENDS…..
 
 Contacts:
 
-Paul Martin, Chair HBA, 087 2523908 or [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy1418 = 'pro' + '@';
- addy1418 = addy1418 + 'heritageboatassociation' + '.' + 'ie';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy1418 + '\'>' );
- document.write( addy1418 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
+Paul Martin, Chair HBA, 087 2523908 or
 
 Roy Rothwell, Inistioge Vintage Rally, 087 9183930
 

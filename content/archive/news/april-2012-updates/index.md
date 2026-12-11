@@ -7,17 +7,13 @@ URL: archive/news/april-2012-updates/index.html
 Template: page
 Summary: Further details regarding the "rolling rally" from Coolnahay to Richmond Harbour on the Royal Canal have been issued. The Abbeyshrule Canal Group have very kindly...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>April 2012 - Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>April 2012 - Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-04-06</span>
   
-  <a href="https://web.archive.org/web/20171030192556/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=506&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192556/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=506&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Further details regarding the "rolling rally" from Coolnahay to Richmond Harbour on the Royal Canal have been issued. The Abbeyshrule Canal Group have very kindly invited the HBA to join this [event.]({filename}/archive/news/midsummer-boat-rally-2012-royal-canal-updated/index.md)

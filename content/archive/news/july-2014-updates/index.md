@@ -7,17 +7,13 @@ URL: archive/news/july-2014-updates/index.html
 Template: page
 Summary: The HBA Lough Erne trip is the associations main event this year and interest is building as the time draws near. There has been considerable interest so far and...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>July 2014 - Updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>July 2014 - Updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2014-07-01</span>
   
-  <a href="https://web.archive.org/web/20171029085122/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=594&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171029085122/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=594&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 The HBA Lough Erne trip is the associations main event this year and interest is building as the time draws near. There has been considerable interest so far and plans are well on the way to make this the success it deserves to be. It is eight years since the HBA travelled to the Erne so watch our progress and read all about it [here.]({filename}/archive/news/lough-erne-visit-2014/index.md)

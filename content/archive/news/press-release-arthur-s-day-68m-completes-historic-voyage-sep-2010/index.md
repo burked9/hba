@@ -5,23 +5,19 @@ Slug: archive/news/press-release-arthur-s-day-68m-completes-historic-voyage-sep-
 Save_as: archive/news/press-release-arthur-s-day-68m-completes-historic-voyage-sep-2010/index.html
 URL: archive/news/press-release-arthur-s-day-68m-completes-historic-voyage-sep-2010/index.html
 Template: page
-Summary: Buttons B HBA Flag Arthurs Day 2010, Dolan’s Limerick Thursday September 23rd Canal Boat 68M completes a historic voyage 50 years on… Dolans celebrates Arthurs Day...
+Summary: HBA Flag Arthurs Day 2010, Dolan’s Limerick Thursday September 23rd Canal Boat 68M completes a historic voyage 50 years on… Dolans celebrates Arthurs Day in style...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release - Arthur&#x27;s Day - 68M completes historic voyage Sep 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release - Arthur&#x27;s Day - 68M completes historic voyage Sep 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-09-17</span>
   <span class="pill-slate">7 Photographs</span>
-  <a href="https://web.archive.org/web/20171030194715/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=341&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194715/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=341&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-hba-flag.jpg" data-lightbox="p4-news-341" data-title="Buttons B HBA Flag"><img src="{static}/images/archive/news/buttons-b-hba-flag.jpg" alt="Buttons B HBA Flag" loading="lazy" /></a><figcaption>Buttons B HBA Flag</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-hba-flag.jpg" data-lightbox="p4-news-341" data-title="HBA Flag"><img src="{static}/images/archive/news/buttons-b-hba-flag.jpg" alt="HBA Flag" loading="lazy" /></a><figcaption>HBA Flag</figcaption></figure>
 </div>
 
 **Arthurs Day 2010, Dolan’s Limerick**

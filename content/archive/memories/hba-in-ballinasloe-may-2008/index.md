@@ -7,17 +7,13 @@ URL: archive/memories/hba-in-ballinasloe-may-2008/index.html
 Template: page
 Summary: Weather fantastic, great ambience, 19 heritage boats and lots of other craft made the trip. Hbaballinasloejune2008b Gerry Burke, Hon Chair 2008 greets the Mayor of...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo;
-  <span>HBA in Ballinasloe - May 2008</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/memories/index.md">Crew Memories &amp; Oral Histories</a> &rsaquo; <span>HBA in Ballinasloe - May 2008</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Crew Memories &amp; Oral Histories</span>
   <span class="pill-slate">Published 2008-06-01</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171101120220/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=41&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120220/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=41&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Weather fantastic, great ambience, 19 heritage boats and lots of other craft made the trip.

@@ -7,17 +7,13 @@ URL: archive/news/waterways-adventure-for-rehab-with-heritage-boat-nieuwe-zorgen
 Template: page
 Summary: Every good wish to Eric Kemp on his Dutch Sailing barge (1904 Skutsje Tjalk) Nieuwe Zorgen as he sets sail from Grand Canal Docks, Ringsend once again, on another...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Waterways Adventure for Rehab with Heritage Boat Nieuwe Zorgen and Bord na Mona</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Waterways Adventure for Rehab with Heritage Boat Nieuwe Zorgen and Bord na Mona</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-05-13</span>
-  <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030193837/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=424&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  
+  <a href="https://web.archive.org/web/20171030193837/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=424&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 Every good wish to Eric Kemp on his Dutch Sailing barge (1904 Skutsje Tjalk) Nieuwe Zorgen as he sets sail from Grand Canal Docks, Ringsend once again, on another of his Waterways Adventures for Rehab. This picture was in the Metro Herald.

@@ -7,17 +7,13 @@ URL: archive/news/grand-crew-start-of-the-journey-to-dublin-aug-2009/index.html
 Template: page
 Summary: Events Tullamore Ballycommon Kilbeggan 2009 W Kilbeggan Casks Dscf1345 Locke’s Grand Crew Casks 696 and 700, were carefully loaded onto Canal Boat 107B yesterday at...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Grand Crew - start of the journey to Dublin - Aug 2009</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Grand Crew - start of the journey to Dublin - Aug 2009</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2009-08-30</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171101120241/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=234&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171101120241/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=234&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 <div class="single-photo-wrap">

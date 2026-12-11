@@ -7,17 +7,13 @@ URL: archive/news/bristol-and-dublin-s-floating-harbours-nov-2010/index.html
 Template: page
 Summary: When reading the study commissioned by Waterways Ireland, (HBA Dublin City Canal Study Jul 2010 and Dublin IWAI Canal Study Review) it’s difficult to picture how...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Bristol and Dublin&#x27;s floating harbours - Nov 2010</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Bristol and Dublin&#x27;s floating harbours - Nov 2010</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2010-11-22</span>
   
-  <a href="https://web.archive.org/web/20171030194608/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=361&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030194608/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=361&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 When reading the study commissioned by Waterways Ireland, ([HBA Dublin City Canal Study Jul 2010]({filename}/archive/news/dublin-city-canals-study-opportunities-proposals-jul-2010/index.md) and [Dublin IWAI Canal Study Review](http://dublin.iwai.ie/canals_report_2010.html)) it’s difficult to picture how the heart of Dublin would look with a thriving community of boats visiting Grand Canal Docks (GCD) all year round.

@@ -6,15 +6,9 @@ URL: archive/vessels/wordpress-2020-2026/essential-grid-enterprize-lagan-lighter
 Template: page
 Summary: Enterprize – Lagan Lighter – Portadown c1890 Home Blog Enterprize – Lagan Lighter – Portadown c1890 + SEPTEMBER 20, 2017 + 0 COMMENTS Enterprize – Lagan...
 
-<nav class="breadcrumb">
-  <a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo;
-  <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo;
-  <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a>
-</nav>
+<nav class="breadcrumb"><a href="{filename}/archive/vessels/index.md">Vessels Register</a> &rsaquo; <a href="{filename}/archive/snapshots/index.md">Archival Snapshots</a> &rsaquo; <a href="{filename}/archive/vessels/wordpress-2020-2026/index.md">2020–2026 WordPress Edition</a></nav>
 
-<div class="archival-notice">
-  <strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/enterprize-lagan-lighter-portadown-c1890/</code>.
-</div>
+<div class="archival-notice"><strong>2020–2026 WordPress Edition Snapshot:</strong> Preserved from <code>heritageboatassociation.ie/essential_grid/enterprize-lagan-lighter-portadown-c1890/</code>.</div>
 
 # Enterprize – Lagan Lighter – Portadown c1890
 

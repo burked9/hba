@@ -5,25 +5,20 @@ Slug: archive/news/press-release-quay-to-unlock-old-memories-cheekpoint-hosts-he
 Save_as: archive/news/press-release-quay-to-unlock-old-memories-cheekpoint-hosts-heritage-boats-e/index.html
 URL: archive/news/press-release-quay-to-unlock-old-memories-cheekpoint-hosts-heritage-boats-e/index.html
 Template: page
-Summary: Buttons B Logo Friends Of Cheekpoint Quay QUAY TO UNLOCK OLD MEMORIES Cheekpoint hosts the Heritage Boats The magnificent Tall Ships are not the only rare boats...
+Summary: Logo Friends Of Cheekpoint Quay Quay To Unlock Old Memories Cheekpoint hosts the Heritage Boats The magnificent Tall Ships are not the only rare boats visiting...
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>Press Release - Quay to unlock old memories - Cheekpoint hosts Heritage Boats - English/Gaeilge</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>Press Release - Quay to unlock old memories - Cheekpoint hosts Heritage Boats - English/Gaeilge</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2011-06-20</span>
-  <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030193656/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=441&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  
+  <a href="https://web.archive.org/web/20171030193656/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=441&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
-<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-logo-friends-of-cheekpoint-quay.jpg" data-lightbox="p4-news-441" data-title="Buttons B Logo Friends Of Cheekpoint Quay"><img src="{static}/images/archive/news/buttons-b-logo-friends-of-cheekpoint-quay.jpg" alt="Buttons B Logo Friends Of Cheekpoint Quay" loading="lazy" /></a><figcaption>Buttons B Logo Friends Of Cheekpoint Quay</figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/archive/news/buttons-b-logo-friends-of-cheekpoint-quay.jpg" data-lightbox="p4-news-441" data-title="Logo Friends Of Cheekpoint Quay"><img src="{static}/images/archive/news/buttons-b-logo-friends-of-cheekpoint-quay.jpg" alt="Logo Friends Of Cheekpoint Quay" loading="lazy" /></a><figcaption>Logo Friends Of Cheekpoint Quay</figcaption></figure>
 
-**QUAY TO UNLOCK OLD MEMORIES**
-
+#### Quay To Unlock Old Memories
 **Cheekpoint hosts the Heritage Boats**
 
 The magnificent Tall Ships are not the only rare boats visiting Waterford next week. Coming to salute their past partners in maritime commerce is the fleet of the Heritage Boat Association. Amongst their number are Grand Canal Company barges 68M and 72M. These veteran boats, in their commercial working life, carried cargos from all over the country along the rivers and canals, to the port of Waterford. From there they were transhipped to the far corners of the world by boats similar to the current Tall Ships and their successors.
@@ -40,27 +35,7 @@ ENDS
 
 **Contacts:**
 
-Paul Martin, Chair Heritage Boat Association 087 2523908 or [This e-mail address is being protected from spam bots, you need JavaScript enabled to view it](mailto:
- <script language='JavaScript' type='text/javascript'>
- <!--
- var prefix = 'ma' + 'il' + 'to';
- var path = 'hr' + 'ef' + '=';
- var addy1837 = 'pro' + '@';
- addy1837 = addy1837 + 'heritageboatassociation' + '.' + 'ie';
- document.write( '<a ' + path + '\'' + prefix + ':' + addy1837 + '\'>' );
- document.write( addy1837 );
- document.write( '<\/a>' );
- //-->\n </script><script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '<span style=\'display: none;\'>' );
- //-->
- </script>This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
- <script language='JavaScript' type='text/javascript'>
- <!--
- document.write( '</' );
- document.write( 'span>' );
- //-->
- </script>)
+Paul Martin, Chair Heritage Boat Association 087 2523908 or
 
 Sean Doherty, Friends of Cheekpoint Quay 087 6236112
 
@@ -89,10 +64,8 @@ CRÍOCH
 **Contacts:**
 
 Andy Roche, CBO as Gaeilge, 086 2573671,
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
 
 Paul Martin, Cathaoirleach Cumman Bád Oidhreachta, 087 2523908,
-This e-mail address is being protected from spam bots, you need JavaScript enabled to view it
 
 Sean Doherty, Cairde Cé/*Friends of Cheekpoint Quay,* 087 6236112
 

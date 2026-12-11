@@ -7,17 +7,13 @@ URL: archive/news/february-2012-updates/index.html
 Template: page
 Summary: A first meeting with AJ Vosse and the subsequent opening up of his work is an interesting good news story and may provide a bigger picture of a regular contributor....
 
-<nav class="breadcrumb" aria-label="Breadcrumb">
-  <a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo;
-  <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo;
-  <span>February 2012- updates</span>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="{filename}/pages/archive.md">Archive Hub</a> &rsaquo; <a href="{filename}/archive/news/index.md">Historical News &amp; Rally Reports (2001–2017)</a> &rsaquo; <span>February 2012- updates</span></nav>
 
 <div class="article-meta-bar">
   <span class="pill-navy">Historical News &amp; Rally Reports (2001–2017)</span>
   <span class="pill-slate">Published 2012-02-01</span>
   <span class="pill-slate">1 Photographs</span>
-  <a href="https://web.archive.org/web/20171030192656/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=498&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Wayback Snapshot &nearr;</a>
+  <a href="https://web.archive.org/web/20171030192656/http://heritageboatassociation.ie/cms/index.php?option=com_content&task=view&id=498&Itemid=35" target="_blank" rel="noopener" class="meta-wb-link">Source Wayback Snapshot &nearr;</a>
 </div>
 
 A first meeting with AJ Vosse and the subsequent opening up of his work is an interesting good news story and may provide a bigger picture of a regular contributor. His interests lie not only in our inland waterways, but in the nature and heritage of his adopted country. The story is told at [The Saffer I met]({filename}/archive/news/the-saffer-i-met/index.md).
@@ -29,6 +25,8 @@ Waterways Ireland have asked the Association to inform our members of a serviced
 Articles are always welcome for inclusion in our Memories Section and for these pre-season evenings there is a varied supply of interesting topics *[there](http://heritageboatassociation.ie/cms/index.php?option=com_content&task=category&sectionid=15&id=44&Itemid=74).*
 
 *Dublin Branch IWAI have a busy month planned wih something of interest for everyone. Details can be seen [here.](http://www.iwai.ie/forum/read.php?1,40685 )*
+
+The documentry series *Waterways - The Royal Canal* won two awards at the Irish Film & Television Awards 2012. Well done Stephen, Larry, Dick, Ronan, Peter and all the crew at Tile Films. Our thanks to the Connon family and Rambler for the opportunity to share their superb voyage. |
 
 <div class="single-photo-wrap">
 <figure class="archive-figure"><a href="{static}/images/archive/news/ifta.jpg" data-lightbox="p4-news-498" data-title="ifta_statuette"><img src="{static}/images/archive/news/ifta.jpg" alt="ifta_statuette" loading="lazy" /></a><figcaption>ifta_statuette</figcaption></figure>

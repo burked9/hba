@@ -55,9 +55,9 @@ It has been done in the past so until then 93E is patiently lying in wait for an
 <!-- CROSSREF_START -->
 <hr id="appears-elsewhere" />
 ### Also Appears Elsewhere in the Archive (3)
-<p class="crossref-intro">Other archived galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>92E</strong>:</p>
+<p class="crossref-intro">Other archived photo galleries, rally reports, crew memories, and vessel collections mentioning or depicting <strong>92E</strong>:</p>
 <div class="photo-gallery-grid">
-<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" data-lightbox="crossref-92e" data-title="95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009 — from 95E - Horse Boat Old Grey - Scotland 1895"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" alt="95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/horse-boats/95e/index.md">95E - Horse Boat Old Grey - Scotland 1895</a></figcaption></figure>
+<figure class="archive-figure"><a href="{static}/images/vessels/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" data-lightbox="crossref-92e" data-title="95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009 — 95E - Horse Boat Old Grey - Scotland 1895"><img src="{static}/images/thumbs/old-barges-regenerated-recent-photos-5-w-92e-inside-with-95e-outside.jpg" alt="95E Old Grey in the background with 92E in the foreground Tullamore Harbour 2009" loading="lazy" /></a><figcaption><a href="{filename}/archive/vessels/horse-boats/95e/index.md">95E - Horse Boat Old Grey - Scotland 1895</a></figcaption></figure>
 </div>
 <ul class="crossref-list">
 <li><span class="cat-tag">Historical News &amp; Rally Reports (2001–2017)</span> <a href="{filename}/archive/news/surplus-boats-re-floated-update-3/index.md"><strong>Surplus Boats Re-floated (update 3)</strong></a> <span style="color:#64748b;font-size:0.84rem;">(2014-05-21)</span></li>
